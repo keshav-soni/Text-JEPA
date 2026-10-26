@@ -1,0 +1,36 @@
+# Text-JEPA Phase 1: ALFWorld Baseline Configuration
+
+model:
+  backbone_name: "roberta-base"
+  latent_dim: 64
+  action_dim: 64
+  hidden_dim: 512
+  use_layer_norm: true
+
+loss:
+  horizon_k: 3
+  gamma: 1.0
+  lambda_sigreg: 0.01
+  sigreg_num_projections: 64
+  sigreg_alpha: 1.0
+
+training:
+  batch_size: 16
+  learning_rate: 0.0001
+  weight_decay: 0.01
+  num_epochs: 20
+  warmup_ratio: 0.1
+  max_grad_norm: 1.0
+  device: "auto"  # "auto", "cuda", "mps", or "cpu"
+
+data:
+  train_path: "data/trajectories/alfworld_train.jsonl"
+  val_path: "data/trajectories/alfworld_val.jsonl"
+  max_obs_length: 512
+  max_action_length: 32
+  max_history_tokens: 480
+
+output:
+  checkpoint_dir: "checkpoints"
+  log_dir: "runs/baseline"
+  save_best_only: true
