@@ -42,6 +42,9 @@ logs/
 wandb/
 runs/
 
+# Testing
+.pytest_cache/
+
 # Trajectories cache (large files)
 data/trajectories/*.jsonl
 !data/trajectories/.gitkeep

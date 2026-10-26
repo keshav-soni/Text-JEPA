@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "text-jepa"
+version = "0.1.0"
+description = "Text-JEPA: A Latent World Model for Textual Environments"
+authors = [
+    {name = "Keshav Soni", email = "krsoni2@illinois.edu"},
+    {name = "Shubham Kumar"},
+    {name = "Qianwen Wei"}
+]
+readme = "README.md"
+requires-python = ">=3.9"
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
