@@ -3,7 +3,8 @@
 Architecture:
 - 3-layer MLP: 128 -> 512 -> 512 -> 64 with GELU non-linearities.
 - Input: Concatenation of current latent state z_t (64-d) and action latent a_t (64-d).
-- Output: Predicted next latent state z_hat_{t+1} (64-d).
+- MLP output: Predicted state change delta_z_t (64-d).
+- Transition output: z_hat_{t+1} = z_t + delta_z_t.
 - Autoregressive multi-step rollout in latent space for horizon K (e.g., K=3).
 """
 
@@ -13,7 +14,7 @@ import torch.nn as nn
 
 
 class PredictorMLP(nn.Module):
-    """3-layer MLP predicting next latent state from current latent state and action."""
+    """Residual next-state transition with a 3-layer state/action MLP."""
 
     def __init__(
         self,
@@ -35,7 +36,7 @@ class PredictorMLP(nn.Module):
         )
 
     def forward(self, z_t: torch.Tensor, a_t: torch.Tensor) -> torch.Tensor:
-        """Single-step transition: z_hat_{t+1} = P([z_t; a_t]).
+        """Single-step transition: z_hat_{t+1} = z_t + MLP([z_t; a_t]).
 
         Args:
             z_t: Current latent state tensor of shape [B, latent_dim].
@@ -45,10 +46,11 @@ class PredictorMLP(nn.Module):
             z_hat_{t+1}: Predicted next latent state of shape [B, latent_dim].
         """
         x = torch.cat([z_t, a_t], dim=-1)  # [B, 128]
-        return self.net(x)                 # [B, 64]
+        delta_z = self.net(x)               # [B, 64]
+        return z_t + delta_z
 
     def rollout(self, z_0: torch.Tensor, actions: torch.Tensor) -> torch.Tensor:
-        """Autoregressive multi-step rollout in latent space.
+        """Autoregressive rollout, adding a residual to the current state each step.
 
         Args:
             z_0: Initial latent state [B, latent_dim].

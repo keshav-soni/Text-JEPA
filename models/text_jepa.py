@@ -3,7 +3,7 @@
 Combines:
 - Observation Encoder psi_O
 - Action Encoder psi_A
-- Latent Predictor MLP P
+- Residual latent transition z_next = z + MLP([z; action])
 - Multi-step rollout mechanics with strict target detachment
 """
 
@@ -29,14 +29,15 @@ class TextJEPA(nn.Module):
         self.latent_dim = latent_dim
         self.action_dim = action_dim
 
-        # Encoders (frozen RoBERTa + learned attention pooling + linear projections)
+        # Observation MLP: 1024-wide BatchNorm/GELU, then unnormalized state output.
+        # Action MLP: 1024-wide optional LayerNorm/GELU, then unnormalized output.
         self.encoders = TextJEPAEncoders(
             model_name=model_name,
             latent_dim=latent_dim,
             use_layer_norm=use_layer_norm,
         )
 
-        # 3-layer MLP Predictor: [z_t; a_t] -> z_hat_{t+1}
+        # Residual transition: z_hat_{t+1} = z_t + MLP([z_t; a_t])
         self.predictor = PredictorMLP(
             latent_dim=latent_dim,
             action_dim=action_dim,

@@ -40,9 +40,33 @@ def test_learned_attention_pooling_masking():
 
 def test_projection_head():
     head = ProjectionHead(embed_dim=768, latent_dim=64, use_layer_norm=True)
+    assert head.proj.in_features == 768 and head.proj.out_features == 1024
+    assert isinstance(head.ln, torch.nn.LayerNorm) and head.ln.normalized_shape == (1024,)
+    assert isinstance(head.activation, torch.nn.GELU)
+    assert head.output_proj.in_features == 1024 and head.output_proj.out_features == 64
+    assert not any(isinstance(module, torch.nn.BatchNorm1d) for module in head.modules())
     feats = torch.randn(4, 12, 768)
     out = head(feats)
     assert out.shape == (4, 64)
+
+
+def test_action_projection_is_independent_of_batch_and_train_eval_mode():
+    torch.manual_seed(23)
+    head = ProjectionHead(embed_dim=24, latent_dim=8)
+    features = torch.randn(4, 7, 24)
+    mask = torch.ones(4, 7, dtype=torch.long)
+    mask[:, -2:] = 0
+    head.train()
+    output = head(features, mask)
+    singleton = head(features[:1], mask[:1])
+    torch.testing.assert_close(output[:1], singleton, atol=1e-6, rtol=1e-5)
+    changed = features.clone()
+    changed[1:] = torch.randn_like(changed[1:]) * 100
+    changed[0, -2:] = 1000  # Padding must remain irrelevant through the MLP.
+    torch.testing.assert_close(head(changed, mask)[:1], singleton, atol=1e-6, rtol=1e-5)
+    head.eval()
+    torch.testing.assert_close(head(features, mask), output)
+    torch.testing.assert_close(head(features[:1], mask[:1]), singleton)
 
 
 def test_frozen_backbone():

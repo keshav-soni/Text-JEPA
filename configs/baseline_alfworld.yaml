@@ -5,14 +5,14 @@ model:
   latent_dim: 64
   action_dim: 64
   hidden_dim: 512
-  use_layer_norm: true
+  use_layer_norm: true  # LayerNorm(1024) inside the action MLP; observation MLP uses BatchNorm.
 
 loss:
   horizon_k: 3
   gamma: 1.0
   lambda_sigreg: 0.01
-  sigreg_num_projections: 64
-  sigreg_alpha: 1.0
+  sigreg_num_projections: 1024
+  sigreg_knots: 17
 
 training:
   batch_size: 16
@@ -28,7 +28,7 @@ data:
   val_path: "data/trajectories/alfworld_val.jsonl"
   max_obs_length: 512
   max_action_length: 32
-  max_history_tokens: 480
+  max_history_tokens: 510
 
 output:
   checkpoint_dir: "checkpoints"

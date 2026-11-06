@@ -15,12 +15,104 @@ Text-JEPA learns action-conditioned dynamics directly in a compact abstract late
 
 ## Phase 1: Baseline Architecture
 
-- **Observation Encoder ($\psi_O$):** Frozen `roberta-base` ($D' = 768$) $\to$ Learned Attention Pooling $\to$ Linear Projection ($768 \to 64$) $\to$ $z_t \in \mathbb{R}^{64}$.
-- **Action Encoder ($\psi_A$):** Frozen `roberta-base` $\to$ Learned Attention Pooling $\to$ Linear Projection ($768 \to 64$) $\to$ $a_t \in \mathbb{R}^{64}$.
-- **Predictor ($P$):** 3-layer MLP with GELU activations: $128 \to 512 \to 512 \to 64$.
+- **Observation Encoder ($\psi_O$):** Frozen `roberta-base` ($D' = 768$) $\to$ Learned Attention Pooling $\to$ Linear ($768 \to 1024$) $\to$ BatchNorm1d $\to$ GELU $\to$ Linear ($1024 \to 64$) $\to$ unnormalized $z_t \in \mathbb{R}^{64}$.
+- **Action Encoder ($\psi_A$):** Shared frozen `roberta-base` $\to$ separate Learned Attention Pooling $\to$ Linear ($768 \to 1024$) $\to$ LayerNorm $\to$ GELU $\to$ Linear ($1024 \to 64$) $\to$ unnormalized $a_t \in \mathbb{R}^{64}$.
+- **Predictor ($P$):** Residual next-state prediction, $\hat z_{t+1} = z_t + \mathrm{MLP}([z_t; a_t])$, with a GELU MLP: $128 \to 512 \to 512 \to 64$.
 - **Multi-step Rollout:** $K = 3$ autoregressive rollout steps in latent space with discounted MSE loss.
-- **Regularization:** SigReg (Sketched Isotropic Gaussian Regularizer) to prevent representation collapse without needing EMA target encoders.
+- **Regularization:** SIGReg encourages diversity in observation latents. Prediction targets are detached; there is no EMA encoder.
 - **Target Environment:** ALFWorld text environment.
+
+---
+
+## State, prediction, and regularization
+
+Each state input is the goal plus an observation/action history ending at the
+current observation. The current action is encoded separately. History formatting
+retains the goal and initial observation and removes older intermediate turns
+when needed; the default history budget is 510 tokens, with a final observation
+limit of 512 and action limit of 32.
+
+RoBERTa is shared and frozen. Its contextual token features are computed without
+autograd; the training loop also keeps it in evaluation mode. Each trainable
+pooling head scores tokens with a learned query, masks padding, and forms a
+weighted sum. The observation and action heads use different pooling queries
+and projections.
+
+The observation head is attention pooling followed by
+`Linear(768, 1024) -> BatchNorm1d(1024) -> GELU -> Linear(1024, 64)`.
+There is no normalization or activation after the final Linear. This final state
+is used by **the predictor, future-observation targets, and SIGReg**. The separate
+action head uses attention pooling followed by
+`Linear(768, 1024) -> LayerNorm(1024) -> GELU -> Linear(1024, 64)`.
+`use_layer_norm` controls only its hidden LayerNorm. Action embeddings have no
+final normalization and are independent of other actions in the batch in both
+training and evaluation. Actions learn through prediction loss and do not receive
+SIGReg.
+
+BatchNorm uses batch statistics and updates running statistics during training,
+including detached target forwards (`torch.no_grad()` does not freeze buffers).
+Evaluation uses fixed running statistics. A singleton training batch uses running
+statistics without updating them, preserving every record and retaining gradients
+through the affine parameters and projection. Larger training batches use ordinary
+BatchNorm1d behavior.
+
+The predictor concatenates a state and action latent and applies
+`128 -> 512 -> GELU -> 512 -> GELU -> 64` to predict a state change. The transition
+returns `z_next = z_current + delta_z`; each predicted next state is fed back into
+the autoregressive three-step rollout. The residual is added to the current
+predicted state at every horizon. A zero residual therefore preserves the state.
+The MLP retains its standard initialization. Losses and diagnostics compare full
+next-state predictions against full encoded targets. The prediction objective sums mean
+squared errors at horizons 1, 2, and 3 (the default discount is 1). Targets use the
+same observation encoder, including the new output projection, under
+`torch.no_grad()`. Prediction gradients pass through the initial state, action
+heads, and all predictor steps; target computations receive no gradients.
+Stop-gradient alone does not prevent collapsed representations.
+
+SIGReg is applied across the batch of initial observation latents. It now uses
+[LeWM's upstream implementation](https://github.com/lucas-maes/le-wm/blob/8edfeb336732b5f3ce7b8b210d0ba370a09e2cac/module.py),
+vendored in `losses/lewm_sigreg.py` with its MIT license in
+`LICENSES/lewm-MIT.txt`. The wrapper supplies a single time slice to its
+`[T, B, D]` interface and retains the project's representation diagnostics.
+
+The upstream defaults are 1,024 fresh random unit directions and 17 trapezoidal
+frequency knots from 0 to 3, with symmetry accounting for negative frequencies.
+It compares each empirical projected characteristic function to the standard
+normal characteristic function, weights by `exp(-t^2 / 2)`, **multiplies the entire
+discrepancy by batch size**, and averages over directions and time. Only the random
+**directions** are unit normalized; input embeddings are not standardized. The
+frequency grid and weights are registered buffers moved to the training device.
+
+The old implementation's pairwise normalization error is eliminated by using
+upstream's empirical means directly. The corrected closed-form mean discrepancy
+has also been replaced: upstream integrates over a finite frequency interval,
+uses an unnormalized Gaussian window, and includes the batch multiplier, so its
+loss values differ. `sigreg_alpha` is replaced by `sigreg_knots`; projection count
+is now 1,024. The existing `lambda_sigreg: 0.01` remains an untuned baseline.
+Singleton-batch diagnostics use population standard deviation and remain finite.
+
+This adopts the upstream **regularizer**, not LeWM's full training objective:
+Text-JEPA regularizes initial observation states only, keeps detached future
+targets, and sums prediction MSE over three rollout horizons. LeWM regularizes
+all encoded time positions and does not detach its prediction targets.
+
+At default dimensions, each encoder head has 855,872 trainable parameters,
+and the predictor has 361,536: **2,073,280 total**.
+
+The previous 64-dimensional LayerNorm/Linear output was confined to an affine
+subspace with at most 63 independent dimensions. The observation head now
+normalizes a wider 1,024-dimensional hidden representation across the batch,
+applies GELU, and projects down to 64 dimensions. It has no analogous structural
+63-dimensional output constraint; a deterministic capacity test checks that the
+centered output can have rank 64. This permits, but does not guarantee, learning
+a suitable Gaussian distribution.
+
+The model predicts continuous embeddings. There is no observation decoder,
+reward/value head, action policy, or implemented latent planner. Evaluation
+provides prediction MSE, an identity baseline, action scrambling, and latent
+spread/effective-rank diagnostics; these do not themselves measure ALFWorld task
+success. The encoder/predictor setup also differs from LeWM's fully trainable,
+no-stop-gradient visual model.
 
 ---
 
@@ -176,6 +268,26 @@ with **25,148 real environment transitions**, including **66 flagged invalid-act
 no-ops across 52 trajectories**. No seen-validation, unseen-validation, or unknown
 game IDs enter the corpus. All accepted data is for training; the dataset yields
 **18,042 windows** at the current three-step horizon.
+
+A uniform sample of 100 trajectories (seed 42), measured with the actual RoBERTa
+tokenizer and no truncation, contains 714 transitions and 814 history prefixes.
+Full histories have median 405.5, 95th percentile 598.7, and maximum 735 text
+tokens; 15/100 exceed the 510-token budget. Across all prefixes, 43/814 (5.3%)
+exceed 510. Accounting for overlapping training windows and future-target uses,
+101/2,056 history uses (4.9%) exceed 510, compared with 160/2,056 (7.8%) at 480.
+These counts exclude two special tokens and include goals, observation/action
+labels, executed actions, and terminal observations. They describe this sample,
+not a bound on the entire corpus. The truncation algorithm is unchanged.
+
+The sample manifest, tokenizer revision, dataset hash, summary statistics, and
+per-history counts are in `reports/alfworld_history_tokens_seed42_n100/`.
+With training dependencies installed, reproduce the analysis using:
+
+```bash
+python scripts/analyze_history_tokens.py --sample-size 100 --seed 42 \
+    --revision e2da8e2f811d1448a5b465c236feacd80ffbac7b \
+    --output reports/alfworld_history_tokens_seed42_n100
+```
 
 Replay stops at actual environment termination. Fourteen source actions followed
 already-successful terminal states and are not executed; the original sequences

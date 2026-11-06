@@ -2,8 +2,8 @@
 
 Architecture:
 - Frozen Transformer backbone (RoBERTa-base, D' = 768).
-- Observation Head (psi_O): Learned Attention Pooling + Linear Projection to D = 64.
-- Action Head (psi_A): Separate Learned Attention Pooling + Linear Projection to D = 64.
+- Observation Head (psi_O): Attention Pooling -> Linear(1024) -> BatchNorm -> GELU -> Linear(64).
+- Action Head (psi_A): Attention Pooling -> Linear(1024) -> LayerNorm -> GELU -> Linear(64).
 """
 
 from typing import Dict, List, Optional, Tuple, Union
@@ -59,33 +59,61 @@ class LearnedAttentionPooling(nn.Module):
 
 
 class ProjectionHead(nn.Module):
-    """Learned Attention Pooling + Linear Projection to target latent dimension."""
+    """Action pooling -> Linear -> optional hidden LayerNorm -> GELU -> Linear."""
 
     def __init__(
         self,
         embed_dim: int = 768,
         latent_dim: int = 64,
         use_layer_norm: bool = True,
+        hidden_dim: int = 1024,
     ):
         super().__init__()
         self.pooler = LearnedAttentionPooling(embed_dim=embed_dim)
-        self.proj = nn.Linear(embed_dim, latent_dim)
-        self.ln = nn.LayerNorm(latent_dim) if use_layer_norm else nn.Identity()
+        self.proj = nn.Linear(embed_dim, hidden_dim)
+        self.ln = nn.LayerNorm(hidden_dim) if use_layer_norm else nn.Identity()
+        self.activation = nn.GELU()
+        self.output_proj = nn.Linear(hidden_dim, latent_dim)
 
     def forward(
         self,
         token_embeddings: torch.Tensor,
         attention_mask: Optional[torch.Tensor] = None,
     ) -> torch.Tensor:
-        """Pools token embeddings and projects down to latent dimension.
+        pooled = self.pooler(token_embeddings, attention_mask=attention_mask)
+        hidden = self.activation(self.ln(self.proj(pooled)))
+        return self.output_proj(hidden)
 
-        Returns:
-            Latent representation tensor of shape [B, latent_dim].
-        """
+
+class ObservationProjectionHead(nn.Module):
+    """Attention pooling -> Linear -> BatchNorm1d -> GELU -> unnormalized Linear."""
+
+    def __init__(self, embed_dim: int = 768, latent_dim: int = 64, hidden_dim: int = 1024):
+        super().__init__()
+        self.pooler = LearnedAttentionPooling(embed_dim=embed_dim)
+        self.proj = nn.Linear(embed_dim, hidden_dim)
+        self.bn = nn.BatchNorm1d(hidden_dim)
+        self.activation = nn.GELU()
+        self.output_proj = nn.Linear(hidden_dim, latent_dim)
+
+    def forward(
+        self,
+        token_embeddings: torch.Tensor,
+        attention_mask: Optional[torch.Tensor] = None,
+    ) -> torch.Tensor:
         pooled = self.pooler(token_embeddings, attention_mask=attention_mask)
         out = self.proj(pooled)
-        out = self.ln(out)
-        return out
+        if self.bn.training and out.shape[0] == 1:
+            # Preserve singleton batches (including a final training remainder).
+            # Batch variance is undefined here; use stored running statistics
+            # without updating them, while keeping affine/projection gradients.
+            out = F.batch_norm(
+                out, self.bn.running_mean, self.bn.running_var,
+                self.bn.weight, self.bn.bias, training=False, eps=self.bn.eps,
+            )
+        else:
+            out = self.bn(out)
+        return self.output_proj(self.activation(out))
 
 
 class TextJEPAEncoders(nn.Module):
@@ -113,11 +141,10 @@ class TextJEPAEncoders(nn.Module):
 
         embed_dim = self.backbone.config.hidden_size  # 768 for roberta-base
 
-        # Observation Head (psi_O)
-        self.obs_head = ProjectionHead(
+        # Observation head: unnormalized final latent for dynamics and SIGReg.
+        self.obs_head = ObservationProjectionHead(
             embed_dim=embed_dim,
             latent_dim=latent_dim,
-            use_layer_norm=use_layer_norm,
         )
 
         # Action Head (psi_A)

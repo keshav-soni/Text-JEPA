@@ -7,7 +7,7 @@ from losses.sigreg import SIGRegLoss
 
 def test_sigreg_gaussian_vs_collapsed():
     """Verify that a collapsed representation incurs much higher loss than isotropic Gaussian."""
-    sigreg = SIGRegLoss(num_projections=64, alpha=1.0)
+    sigreg = SIGRegLoss(num_projections=64)
     batch_size = 64
     dim = 64
 
@@ -27,7 +27,7 @@ def test_sigreg_gaussian_vs_collapsed():
 
 def test_sigreg_backward():
     """Verify gradients properly backpropagate through SIGReg into representations."""
-    sigreg = SIGRegLoss(num_projections=32, alpha=1.0)
+    sigreg = SIGRegLoss(num_projections=32)
     z = torch.randn(16, 64, requires_grad=True)
 
     loss, _ = sigreg(z)
@@ -35,3 +35,70 @@ def test_sigreg_backward():
 
     assert z.grad is not None
     assert not torch.isnan(z.grad).any()
+
+
+def test_matches_independent_characteristic_function_integral():
+    """Check both frequency-window normalization and the batch multiplier."""
+    samples = torch.tensor([[-1.5], [-0.3], [0.7], [2.0]], dtype=torch.float64)
+    frequency = torch.linspace(-3, 3, 20001, dtype=torch.float64)
+    phase = frequency[:, None] * samples[:, 0]
+    empirical_real = phase.cos().mean(dim=1)
+    empirical_imaginary = phase.sin().mean(dim=1)
+    target = torch.exp(-0.5 * frequency.square())
+    integrand = ((empirical_real - target).square() + empirical_imaginary.square()) * target
+    expected = len(samples) * torch.trapezoid(integrand, frequency)
+    # A finer upstream grid checks convergence to an independent dense integral.
+    # In one dimension random directions are +/-1 and give the same discrepancy.
+    actual, _ = SIGRegLoss(num_projections=1, knots=1025)(samples.float())
+    torch.testing.assert_close(actual.double(), expected, atol=1e-5, rtol=1e-5)
+
+
+def test_repeating_batch_scales_whole_statistic_by_batch_size():
+    samples = torch.tensor([[-1.5, 0.2], [-0.3, -0.8], [0.7, 1.4], [2.0, 0.5]])
+    loss = SIGRegLoss(num_projections=16)
+    torch.manual_seed(42)
+    original, _ = loss(samples)
+    torch.manual_seed(42)
+    repeated, _ = loss(samples.repeat(3, 1))
+    torch.testing.assert_close(repeated, 3 * original)
+
+
+def test_standard_normal_beats_collapsed_shifted_and_rescaled():
+    probabilities = (torch.arange(512, dtype=torch.float32) + 0.5) / 512
+    samples = torch.distributions.Normal(0.0, 1.0).icdf(probabilities)[:, None]
+    loss = SIGRegLoss(num_projections=1)
+    normal, _ = loss(samples)
+    assert normal < 0.01
+    for alternative in (torch.zeros_like(samples), samples * 0.25, samples * 4, samples + 2):
+        penalty, _ = loss(alternative)
+        assert penalty > normal + 0.05
+
+
+def test_default_settings_and_registered_device_buffers():
+    loss = SIGRegLoss().to("cpu")
+    assert loss.num_projections == 1024
+    assert loss.regularizer.t.numel() == 17
+    assert set(dict(loss.named_buffers())) == {"regularizer.t", "regularizer.phi", "regularizer.weights"}
+    assert all(buffer.device.type == "cpu" for buffer in loss.buffers())
+
+
+@pytest.mark.parametrize("kwargs", [{"num_projections": 0}, {"knots": 1}])
+def test_rejects_invalid_settings(kwargs):
+    with pytest.raises(ValueError):
+        SIGRegLoss(**kwargs)
+
+
+def test_singleton_has_finite_loss_diagnostics_and_gradients():
+    samples = torch.randn(1, 8, requires_grad=True)
+    loss, diagnostics = SIGRegLoss(num_projections=8)(samples)
+    loss.backward()
+    assert torch.isfinite(loss)
+    assert samples.grad is not None and torch.isfinite(samples.grad).all()
+    assert diagnostics["latent_avg_std"] == 0.0
+    assert all(torch.isfinite(torch.tensor(value)) for value in diagnostics.values())
+
+
+@pytest.mark.parametrize("shape", [(0, 8), (4, 0), (4, 8, 1)])
+def test_rejects_empty_or_non_matrix_embeddings(shape):
+    with pytest.raises(ValueError, match="nonempty"):
+        SIGRegLoss()(torch.empty(shape))

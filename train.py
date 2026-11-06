@@ -239,8 +239,8 @@ def train(config: Dict[str, Any]) -> None:
     pred_loss_fn = MultiStepPredictionLoss(gamma=config["loss"]["gamma"])
     sigreg_loss_fn = SIGRegLoss(
         num_projections=config["loss"]["sigreg_num_projections"],
-        alpha=config["loss"]["sigreg_alpha"],
-    )
+        knots=config["loss"].get("sigreg_knots", 17),
+    ).to(device)
     lambda_sigreg = config["loss"]["lambda_sigreg"]
 
     # Datasets

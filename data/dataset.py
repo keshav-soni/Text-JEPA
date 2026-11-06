@@ -22,7 +22,7 @@ class TrajectoryDataset(Dataset):
         self,
         file_path_or_data: Union[str, List[Dict[str, Any]]],
         horizon_k: int = 3,
-        max_tokens: int = 480,
+        max_tokens: int = 510,
         tokenizer: Optional[PreTrainedTokenizerBase] = None,
     ):
         """Args:

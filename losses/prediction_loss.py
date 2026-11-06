@@ -4,7 +4,8 @@ L_pred = sum_{k=1}^K gamma^k * || z_hat_{t+k} - z*_{t+k} ||_2^2
 
 CRITICAL SENIOR ENGINEER SAFEGUARD:
 Gradients must NEVER propagate into the target representations z*_{t+k}.
-Targets are strictly detached to prevent trivial representation collapse.
+Targets are detached for the one-sided prediction objective. SIGReg encourages
+representation diversity; stop-gradient alone does not prevent collapse.
 """
 
 from typing import Dict, Tuple

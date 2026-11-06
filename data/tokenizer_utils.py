@@ -23,7 +23,7 @@ def format_step(obs: str, action: Optional[str] = None) -> str:
 def build_history_string(
     task_desc: str,
     history_steps: List[Dict[str, Optional[str]]],
-    max_tokens: int = 480,
+    max_tokens: int = 510,
     tokenizer: Optional[PreTrainedTokenizerBase] = None,
 ) -> str:
     """Builds a formatted history string H_t up to the current step.
@@ -36,7 +36,7 @@ def build_history_string(
     Args:
         task_desc: High-level goal string (e.g., 'Task: put a clean mug on desk 1').
         history_steps: List of dicts, each with 'obs' and optional 'action'.
-        max_tokens: Max token threshold (default 480 to leave room for special tokens).
+        max_tokens: Max token threshold (default 510 to leave room for two special tokens).
         tokenizer: Optional tokenizer instance for exact token counting.
 
     Returns:
