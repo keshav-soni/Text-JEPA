@@ -1,0 +1,23 @@
+{
+  "verified_utc": "2026-11-06T18:20:07.200025+00:00",
+  "csv_rows": 2022,
+  "row_counts": {
+    "probe_initial": 2,
+    "train_step": 2000,
+    "probe_final": 2,
+    "probe_checkpoint": 18
+  },
+  "numeric_values_match_logs": true,
+  "png_decoded": true,
+  "sigreg_batch_scaling": false,
+  "figure_visually_inspected": true,
+  "plotted_sigreg_weights": [
+    10
+  ],
+  "hidden_sigreg_weights": [
+    1
+  ],
+  "all_metrics_preserved": true,
+  "aggregate_csv_unchanged": true,
+  "weight1_results_hashes_verified": true
+}

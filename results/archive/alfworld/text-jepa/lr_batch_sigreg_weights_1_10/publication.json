@@ -1,0 +1,149 @@
+{
+  "published_utc": "2026-11-06T17:19:08.522639+00:00",
+  "source_run": "/work/hdd/bgzj/skumar4/text-jepa/training-runs/interactive_sigreg_weights_1_10_20261106T171109Z",
+  "source_identity": {
+    "created_utc": "2026-11-06T17:11:15.801537+00:00",
+    "dataset_sha256": "23c9d5cdc3e6f273232f5b7faea8b003c77168c7b3e11fa2ffc97ce782924756",
+    "frozen_source_sha256": {
+      "requirements-training.lock.txt": "a94b4fd7c41b686be9be3ac4e591cff153c7f108cf39074a015cc7946bdcbc04",
+      "requirements-results.txt": "030191e017c835daf1c424ea3945d37f22bdaf7f853b84e2501f8ef5438838bf",
+      "LICENSES/lewm-MIT.txt": "4882021920cbd61e050e4dc2e02440e9bd36ea4cbc5803e738a2ee3d63502e07",
+      "train.py": "b4155074b12fab4c94c6ba87bdca626fadd1c497bf37a8e56783ae03e55a0e0d",
+      "evaluate.py": "14a4f32e4c85b72e05f8feb6062ff16a8ab8d18cdde0b1933a5ef014b74ac8c5",
+      "scripts/pilot_training.py": "a062ef133a138d375076fff3826a5d67008d9c028eb4b7c345b74244667dd30c",
+      "scripts/watch_training.py": "2b55924fb59d86ace936045a833ae5035f3919cb6de60a25149044cedc65ccc5",
+      "scripts/publish_training_pilot.py": "ffd8983df43557f2432adc40f7c23bab4979a36a24b40ea6024c3bb4c37e2a89",
+      "models/__init__.py": "1faa2de0bc7557b185ed34ded9b8b63f5c464a2108171d7ec74e5209f5e0b4c7",
+      "models/encoders.py": "5a574c653bc4bebdba70ba94c0d2c71946d9fc22fa01088bf378265b5a682118",
+      "models/text_jepa.py": "cf52f64a1c2804d11ade1765c8dcc7268f935c9c3f406353c9dc93aed95ba123",
+      "models/predictor.py": "dc9c6164cffd4c182b1e40d3b433a759fa59eb22e683e60a73ff31db7b043bc6",
+      "losses/__init__.py": "d4010a08392c148d3aaec856940f192dddfbf57eb281ad552ae6a8e6222b0fa8",
+      "losses/lewm_sigreg.py": "85610c9b6d2e40ebf6c4db9dd4d5fb907bf88258379aa3083cbbce055b94fb0e",
+      "losses/sigreg.py": "0db06e025cd440064b1cd5478ce1fb8b6cfd2702f00a579d5d50d73e13a064f8",
+      "losses/prediction_loss.py": "4a902c70e10ecec60fe4e3752905f376c92062593e893daa7fc33c6ef43c6a55",
+      "data/__init__.py": "c20259bac4fe69c6cd3da94f271c8c6e6ff9125063e3791eae71941d00d7af5a",
+      "data/dataset.py": "98c9c4b186dcb57a36676f7ddd860feb5856feac29f62754c34923ad889ca5a1",
+      "data/tokenizer_utils.py": "e28742188eab35e54f82fa579d344ef2f0f05075ca8b4a37d67b2de7d0fa8b73",
+      "configs/alfworld.yaml": "f630dbb28eee91c2aa7ffe654ba2f9a687a2f2727ec7f0bc2ff07992ec562269",
+      "configs/baseline_alfworld.yaml": "41ea6726e1a397d9d284189f29e456e263672be4538b28a3970e0c17eaf9a1c7"
+    }
+  },
+  "job_id": "23608251",
+  "sigreg_batch_scaling": false,
+  "batch_sizes": [
+    32,
+    64
+  ],
+  "learning_rates": [
+    0.0003,
+    0.001
+  ],
+  "sigreg_weights": [
+    1.0,
+    10.0
+  ],
+  "original_executed_trial_count": 8,
+  "source_trial_count": 8,
+  "excluded_trial_count": 0,
+  "matplotlib_version": "3.10.9",
+  "source_sha256": {
+    "run.json": "56f1baeaf4baccce75c67dc1ec6afdd77eccc855aebcacf331d9b40bf29ebf75",
+    "summary.json": "7566f02fcb79b1189533aef1c2a80b296cc145c6ac5a1126b57679f3b73bc559",
+    "steps.jsonl": "95c88a1e808bfc4fb4380f45f77cea1b7d14b5b33f45af9fbaf75dfb0f3129b5",
+    "trials.jsonl": "9acde36ee988f0764591180a927f13046ef9eddc737bf14d4a565db8a971e45a",
+    "baseline.json": "3e8396790b744eaf284d937f560b0bc62672c010818509d56b539716f89256e1",
+    "verification.json": "563151b3c3890a1ef593873d1572e710dc675ba8388058274917fefc224d7668"
+  },
+  "candidates": [
+    {
+      "trial_id": "lr0.0003_b32_sig1",
+      "experiment": "lr_batch_sigreg_weights_1_10_lr_3e-4_batch_32_sigreg_1",
+      "train_steps": 32,
+      "csv_rows": 34
+    },
+    {
+      "trial_id": "lr0.0003_b32_sig10",
+      "experiment": "lr_batch_sigreg_weights_1_10_lr_3e-4_batch_32_sigreg_10",
+      "train_steps": 32,
+      "csv_rows": 34
+    },
+    {
+      "trial_id": "lr0.0003_b64_sig1",
+      "experiment": "lr_batch_sigreg_weights_1_10_lr_3e-4_batch_64_sigreg_1",
+      "train_steps": 16,
+      "csv_rows": 18
+    },
+    {
+      "trial_id": "lr0.0003_b64_sig10",
+      "experiment": "lr_batch_sigreg_weights_1_10_lr_3e-4_batch_64_sigreg_10",
+      "train_steps": 16,
+      "csv_rows": 18
+    },
+    {
+      "trial_id": "lr0.001_b32_sig1",
+      "experiment": "lr_batch_sigreg_weights_1_10_lr_1e-3_batch_32_sigreg_1",
+      "train_steps": 32,
+      "csv_rows": 34
+    },
+    {
+      "trial_id": "lr0.001_b32_sig10",
+      "experiment": "lr_batch_sigreg_weights_1_10_lr_1e-3_batch_32_sigreg_10",
+      "train_steps": 32,
+      "csv_rows": 34
+    },
+    {
+      "trial_id": "lr0.001_b64_sig1",
+      "experiment": "lr_batch_sigreg_weights_1_10_lr_1e-3_batch_64_sigreg_1",
+      "train_steps": 16,
+      "csv_rows": 18
+    },
+    {
+      "trial_id": "lr0.001_b64_sig10",
+      "experiment": "lr_batch_sigreg_weights_1_10_lr_1e-3_batch_64_sigreg_10",
+      "train_steps": 16,
+      "csv_rows": 18
+    }
+  ],
+  "training_step_rows": 192,
+  "probe_rows": 16,
+  "aggregate_csv_rows": 208,
+  "optimizer_step_base": 1,
+  "source_step_index_base": 0,
+  "smoothing": "none",
+  "x_axis": "processed training windows",
+  "script_sha256": "62be22eb8ba5e8788aceac9efdcee771c4f04fa2750906e269a41774433a1b0c",
+  "published_sha256": {
+    "alfworld/text-jepa/lr_batch_sigreg_weights_1_10/metrics.csv": "73f7bea9c531c3b18cf20dac6f59ee7c1f412925b01ecf1bc337495875388c1d",
+    "alfworld/text-jepa/lr_batch_sigreg_weights_1_10/README.md": "0ed48d8a4a6e075440f01197707444cfe73a4185b79578486580ed97229218bf",
+    "alfworld/text-jepa/lr_batch_sigreg_weights_1_10/convergence.png": "e80c89c1211449615255fe6bb9ce15cad5997efc21d19e7c3ca349b0f5eac2e4",
+    "alfworld/text-jepa/lr_batch_sigreg_weights_1_10_lr_3e-4_batch_32_sigreg_1/metrics.csv": "de3f5de6ad59af4bda472d9ea629501347941f1b66f0772c391c1f6ac49e0c0d",
+    "alfworld/text-jepa/lr_batch_sigreg_weights_1_10_lr_3e-4_batch_32_sigreg_1/README.md": "8a4a726d88b2e3a230374be75b6586230f49a838a3de34b1719ba603cd7c08d6",
+    "alfworld/text-jepa/lr_batch_sigreg_weights_1_10_lr_3e-4_batch_32_sigreg_1/convergence.png": "99bfc033b924c4d49cbffc7ed7ca2290562f5bcd40ea93f684f79b853de7a604",
+    "alfworld/text-jepa/lr_batch_sigreg_weights_1_10_lr_3e-4_batch_64_sigreg_1/metrics.csv": "fdf8413fca5a82012a4d302ae96c9af860d61db7a3213c8e9283ff27b1672008",
+    "alfworld/text-jepa/lr_batch_sigreg_weights_1_10_lr_3e-4_batch_64_sigreg_1/README.md": "dc967c96a749ea7aa65d0ba2f5069dd8bb69abca927b27942c6f47106dab1add",
+    "alfworld/text-jepa/lr_batch_sigreg_weights_1_10_lr_3e-4_batch_64_sigreg_1/convergence.png": "cf3c3d48e2cce1871065bf2ae1185d56dd943adc8fd789ccf35256912ba226fa",
+    "alfworld/text-jepa/lr_batch_sigreg_weights_1_10_lr_3e-4_batch_32_sigreg_10/metrics.csv": "2fb45c88ed7bea169bff7b0ba6b97aef934bcf253c749878b2a5dbe9031dc01b",
+    "alfworld/text-jepa/lr_batch_sigreg_weights_1_10_lr_3e-4_batch_32_sigreg_10/README.md": "f93e29c683820e7259f1aac2be065d3cd35bd7554b074d170c92767d2f71e48f",
+    "alfworld/text-jepa/lr_batch_sigreg_weights_1_10_lr_3e-4_batch_32_sigreg_10/convergence.png": "247c4421fb67651ec438ed57c3b0246554725e52579449499e2514d1561e80ba",
+    "alfworld/text-jepa/lr_batch_sigreg_weights_1_10_lr_3e-4_batch_64_sigreg_10/metrics.csv": "a0898aa3030ef2e692a6fd16c8d9a4c2ca05d4f2f8577be177394944a255afce",
+    "alfworld/text-jepa/lr_batch_sigreg_weights_1_10_lr_3e-4_batch_64_sigreg_10/README.md": "f8dbc14a0476f3caeb413ef39597212e730e99277dc9d0f03527221189e909b6",
+    "alfworld/text-jepa/lr_batch_sigreg_weights_1_10_lr_3e-4_batch_64_sigreg_10/convergence.png": "a7d947fd9ccc42ef76d82229d5a613c67bcd350d2328a663cc9ddcd753e8a132",
+    "alfworld/text-jepa/lr_batch_sigreg_weights_1_10_lr_1e-3_batch_32_sigreg_1/metrics.csv": "f4938d8d731b98f6830b03d505a50024b2768eb8162fc35d921be5c91254221e",
+    "alfworld/text-jepa/lr_batch_sigreg_weights_1_10_lr_1e-3_batch_32_sigreg_1/README.md": "6428f02db55b0b7a6cf00e9867ef83018014935673f8c1ea3bf7c9910d78c430",
+    "alfworld/text-jepa/lr_batch_sigreg_weights_1_10_lr_1e-3_batch_32_sigreg_1/convergence.png": "2d3de5d491454a9f8708e50bf8ab9952a818c0746c17803954bf9d3e2cca8320",
+    "alfworld/text-jepa/lr_batch_sigreg_weights_1_10_lr_1e-3_batch_64_sigreg_1/metrics.csv": "24664eac0795b8a1b63b904f660121576d62f24b7cac794231da08b4f8d8814d",
+    "alfworld/text-jepa/lr_batch_sigreg_weights_1_10_lr_1e-3_batch_64_sigreg_1/README.md": "d0692cc822a6148b643092f6a57ee93021da0c33a4b0eba7c771e179c818f3fc",
+    "alfworld/text-jepa/lr_batch_sigreg_weights_1_10_lr_1e-3_batch_64_sigreg_1/convergence.png": "fa7e9675e7c21515b3562b9dbec949d50bcdc33531b347138d2c401998574456",
+    "alfworld/text-jepa/lr_batch_sigreg_weights_1_10_lr_1e-3_batch_32_sigreg_10/metrics.csv": "e4febf59c5161edf0e19d59ca8f108f305413e6042023db71346dd4d7bf0ad25",
+    "alfworld/text-jepa/lr_batch_sigreg_weights_1_10_lr_1e-3_batch_32_sigreg_10/README.md": "0a91a652edeed336e4024df997faa66a06e17936c885e654b5d80ab4c34d32e2",
+    "alfworld/text-jepa/lr_batch_sigreg_weights_1_10_lr_1e-3_batch_32_sigreg_10/convergence.png": "39a597a938112deb2c070e80047148a6877b4f18e1a4cf4db14502f4a0c2928e",
+    "alfworld/text-jepa/lr_batch_sigreg_weights_1_10_lr_1e-3_batch_64_sigreg_10/metrics.csv": "0696617c172435e55c9f71e9112782e6eacf336a30480b9df84eff7726c2ca14",
+    "alfworld/text-jepa/lr_batch_sigreg_weights_1_10_lr_1e-3_batch_64_sigreg_10/README.md": "ab7ec5a94ac34f469f05ef394da1bd24a81da011edd2016387af745b3628a336",
+    "alfworld/text-jepa/lr_batch_sigreg_weights_1_10_lr_1e-3_batch_64_sigreg_10/convergence.png": "0334ca545f12a9daa8273892761ba24624e0fd26f42531db5837413d9a402b25"
+  },
+  "completion_manifest_refresh": {
+    "previous_sha256": "53756821c5730ae091ab32dd16f7e170bf0b37f2702e25cc1446f78dbadf2f79",
+    "final_sha256": "56f1baeaf4baccce75c67dc1ec6afdd77eccc855aebcacf331d9b40bf29ebf75",
+    "reason": "Completion recorded after model/run and publication verification; scientific identity unchanged."
+  }
+}

@@ -38,7 +38,7 @@ def test_sigreg_backward():
 
 
 def test_matches_independent_characteristic_function_integral():
-    """Check both frequency-window normalization and the batch multiplier."""
+    """Check frequency-window normalization without a batch multiplier."""
     samples = torch.tensor([[-1.5], [-0.3], [0.7], [2.0]], dtype=torch.float64)
     frequency = torch.linspace(-3, 3, 20001, dtype=torch.float64)
     phase = frequency[:, None] * samples[:, 0]
@@ -46,21 +46,24 @@ def test_matches_independent_characteristic_function_integral():
     empirical_imaginary = phase.sin().mean(dim=1)
     target = torch.exp(-0.5 * frequency.square())
     integrand = ((empirical_real - target).square() + empirical_imaginary.square()) * target
-    expected = len(samples) * torch.trapezoid(integrand, frequency)
+    expected = torch.trapezoid(integrand, frequency)
     # A finer upstream grid checks convergence to an independent dense integral.
     # In one dimension random directions are +/-1 and give the same discrepancy.
     actual, _ = SIGRegLoss(num_projections=1, knots=1025)(samples.float())
     torch.testing.assert_close(actual.double(), expected, atol=1e-5, rtol=1e-5)
 
 
-def test_repeating_batch_scales_whole_statistic_by_batch_size():
-    samples = torch.tensor([[-1.5, 0.2], [-0.3, -0.8], [0.7, 1.4], [2.0, 0.5]])
+def test_repeating_batch_preserves_discrepancy_and_aggregate_gradients():
+    samples = torch.tensor([[-1.5, 0.2], [-0.3, -0.8], [0.7, 1.4], [2.0, 0.5]], requires_grad=True)
     loss = SIGRegLoss(num_projections=16)
     torch.manual_seed(42)
     original, _ = loss(samples)
+    original_gradient = torch.autograd.grad(original, samples)[0]
     torch.manual_seed(42)
     repeated, _ = loss(samples.repeat(3, 1))
-    torch.testing.assert_close(repeated, 3 * original)
+    repeated_gradient = torch.autograd.grad(repeated, samples)[0]
+    torch.testing.assert_close(repeated, original)
+    torch.testing.assert_close(repeated_gradient, original_gradient)
 
 
 def test_standard_normal_beats_collapsed_shifted_and_rescaled():

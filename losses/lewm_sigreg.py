@@ -1,7 +1,10 @@
-"""SIGReg vendored unchanged from LeWM's module.py (PyTorch imports only).
+"""SIGReg adapted from LeWM's module.py, without batch-size scaling.
 
 Source: https://github.com/lucas-maes/le-wm/blob/8edfeb336732b5f3ce7b8b210d0ba370a09e2cac/module.py
 Copyright (c) 2026 Lucas Maes. MIT license: ../LICENSES/lewm-MIT.txt.
+
+The quadrature and empirical characteristic function are unchanged. The
+upstream multiplication of the discrepancy by batch size is removed entirely.
 """
 
 import torch
@@ -32,5 +35,5 @@ class SIGReg(torch.nn.Module):
         # compute the epps-pulley statistic
         x_t = (proj @ A).unsqueeze(-1) * self.t
         err = (x_t.cos().mean(-3) - self.phi).square() + x_t.sin().mean(-3).square()
-        statistic = (err @ self.weights) * proj.size(-2)
+        statistic = err @ self.weights
         return statistic.mean() # average over projections and time

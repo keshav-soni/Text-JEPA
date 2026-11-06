@@ -69,7 +69,7 @@ same observation encoder, including the new output projection, under
 heads, and all predictor steps; target computations receive no gradients.
 Stop-gradient alone does not prevent collapsed representations.
 
-SIGReg is applied across the batch of initial observation latents. It now uses
+SIGReg is applied across the batch of initial observation latents. It adapts
 [LeWM's upstream implementation](https://github.com/lucas-maes/le-wm/blob/8edfeb336732b5f3ce7b8b210d0ba370a09e2cac/module.py),
 vendored in `losses/lewm_sigreg.py` with its MIT license in
 `LICENSES/lewm-MIT.txt`. The wrapper supplies a single time slice to its
@@ -79,16 +79,18 @@ The upstream defaults are 1,024 fresh random unit directions and 17 trapezoidal
 frequency knots from 0 to 3, with symmetry accounting for negative frequencies.
 It compares each empirical projected characteristic function to the standard
 normal characteristic function, weights by `exp(-t^2 / 2)`, **multiplies the entire
-discrepancy by batch size**, and averages over directions and time. Only the random
+discrepancy by batch size** in the original LeWM code. Our implementation removes
+that multiplication entirely and averages the unscaled discrepancy over
+directions and time. Only the random
 **directions** are unit normalized; input embeddings are not standardized. The
 frequency grid and weights are registered buffers moved to the training device.
 
 The old implementation's pairwise normalization error is eliminated by using
 upstream's empirical means directly. The corrected closed-form mean discrepancy
 has also been replaced: upstream integrates over a finite frequency interval,
-uses an unnormalized Gaussian window, and includes the batch multiplier, so its
-loss values differ. `sigreg_alpha` is replaced by `sigreg_knots`; projection count
-is now 1,024. The existing `lambda_sigreg: 0.01` remains an untuned baseline.
+uses an unnormalized Gaussian window. We retain that quadrature and remove its
+batch multiplier; current loss values therefore differ from earlier scaled runs. `sigreg_alpha` is replaced by `sigreg_knots`; projection count
+is now 1,024. The default `lambda_sigreg` is 1; the larger training comparison uses weights 1 and 10.
 Singleton-batch diagnostics use population standard deviation and remain finite.
 
 This adopts the upstream **regularizer**, not LeWM's full training objective:
@@ -153,8 +155,9 @@ python scripts/prepare_alfworld.py --download --stage-local --smoke-test
 # Check setup and split isolation (no model download or trajectory collection)
 python -m pytest tests/test_alfworld_setup.py
 
-# 2. Install training dependencies when preparing to train
-uv pip install -r requirements.txt
+# 2. Build the separate pinned CUDA training runtime on local disk
+bash scripts/setup_training_env.sh
+source env-train.sh
 
 # 3. Run unit tests
 pytest tests/
@@ -295,4 +298,126 @@ remain in the raw source and each episode records `unused_source_actions`.
 Independent checks cover all exported records, and seven trajectories covering
 all six task types plus a no-op example match the upstream ALFWorld Gym API on
 all 55 checked transitions. See `verification.json` and `report.json` in the
-runtime data directory. No model training has been started.
+runtime data directory. GPU profiling and sweep run locations are recorded
+in `reports/latest_training_pilot.txt`.
+
+
+### Retired low-weight results
+
+All results with SIGReg weights below 1 were deleted at the user's request,
+including the historical scaled sweep, its candidate folders, generated archives,
+and original work-run metrics (job 23588052). The earlier unscaled pilot
+23605737 also remains deleted. Batch 16 and LR 1e-4 results remain retired.
+Deletion records and fingerprints are in `results/archive/retired_runs.json`;
+do not regenerate these artifacts. The weights-1/10 pilot below remains available.
+The shared model cache, CUDA runtime, and real ALFWorld dataset are preserved.
+
+Mean latent standard deviation is the arithmetic mean, over the 64 latent
+coordinates, of each coordinate's standard deviation across examples. Training
+curves use population standard deviation within the training batch; final probes
+use sample standard deviation across the 64 probe examples. This measures
+marginal spread, not independent dimensions or predictive usefulness. A value
+near one matches the intended standard-normal marginal scale but can coexist
+with highly correlated coordinates; inspect effective rank and mean norm too.
+
+
+### SIGReg weights 1 and 10 sweep
+
+The fresh user-authorized sweep, job **23608251**, completed all eight
+candidates on an A40 in **5 minutes 34 seconds**, without OOMs or nonfinite metrics. The eight combinations are batch sizes
+`32, 64`, learning rates `3e-4, 1e-3`, and SIGReg weights `1, 10`. It uses the
+current **unscaled SIGReg** implementation with no batch multiplier. The deleted
+unscaled pilot 23605737 remains retired; this is a distinct experiment named
+`lr_batch_sigreg_weights_1_10`.
+
+The same 256 training trajectories, ordered 1,024-window pool, seed 42, 64-window
+in-training-pool probe, and 10% linear-warmup/cosine schedule are retained.
+Each candidate starts from identical trainable parameters and BatchNorm buffers.
+Memory/timing probes also use the requested grid's first LR and weight, rather
+than a retired setting. No official validation/test episodes are used.
+The frozen source and exact grid are recorded in `run.json`, with persistent
+monitor PID/session ID and notification receipts in `monitor.json`.
+
+Per-candidate loss curves, CSVs, and READMEs are verified and published under
+`results/alfworld/text-jepa/lr_batch_sigreg_weights_1_10/` and its candidate folders. The publisher command in the run manifest includes
+all requested LR and SIGReg-weight values, overriding historical export filters.
+
+
+All SIGReg figure panels now plot the unweighted discrepancy **without a batch
+multiplier**, using the `sigreg_discrepancy` CSV column. The current
+`sigreg_discrepancy` equals `raw_sigreg_loss` directly. Historical scaled results
+have been retired and deleted.
+
+The weights-1/10 pilot has two useful candidates: LR **3e-4**, batch **32**, weight
+**10** has the best prediction/identity ratio (0.509, a 49.1% error reduction),
+while LR **1e-3**, batch **32**, weight **10** has stronger measured action
+sensitivity (10.8% scrambling penalty), a 37.9% identity-error reduction, and
+higher effective rank (20.8 versus 19.7). These single-seed, training-pool results
+show a fit/action-sensitivity tradeoff, not a converged or held-out selection.
+The pilot itself did not start larger training. Median end-to-end batch timing is approximately
+0.94/1.90 seconds at batch 32/64; maximum-length memory probes remain 1.11/1.72
+GiB allocated. Original scientific logs remain in the work run, and final
+analysis and publication-verification records are linked from the result catalog.
+
+
+### Full-corpus, 1,000-update training
+
+The selected recipe is batch **64**, peak LR **1e-3**, SIGReg weights **1** and
+**10**, with **no batch multiplier**. Each candidate starts fresh with seed 42
+and identical shuffled full-corpus batch ordering; the pilot heads are not reused.
+The 3,553 real training trajectories yield 18,042 three-step windows. Each run
+processes 64,000 windows (about 3.5 passes), shuffling each epoch and dropping its
+incomplete final batch. No official validation/test episodes or held-out split.
+The existing 510-token text budget, residual predictor, AdamW weight decay .01,
+gradient clipping 1.0, and FP32 precision remain unchanged. The LR schedule is
+100 updates of linear warmup followed by cosine decay through update 1,000.
+
+`scripts/train_updates.py` drives the exact update budget through the existing
+training step. It saves a rolling restart checkpoint every 25 updates and retains
+checkpoints plus fixed 64-window training-pool probes every 100 updates.
+Checkpoints include trainable modules, BatchNorm buffers, optimizer, scheduler,
+and RNG states; the frozen backbone is referenced separately. Mechanical restarts
+resume the same frozen source and batch schedule, rolling logs back to the last
+atomic checkpoint. `scripts/launch_update_training.py` queues on both A40 and A100
+partitions and attaches persistent event notifications. The initial GPU run also
+exercises checkpoint/resume after updates 2 and 4 before continuing.
+
+The study and run directories are linked by `reports/update_training` and recorded
+in `reports/latest_update_training.txt`. `run.json` stores the exact publisher and
+resume commands; `study.json` stores the aggregate comparison command.
+Completed per-weight results will be published under
+`results/alfworld/text-jepa/full_corpus_1000_updates_sigreg_1/` and
+`full_corpus_1000_updates_sigreg_10/`, followed by
+`full_corpus_1000_updates_sigreg_comparison/`. Every completed folder contains
+`README.md`, `metrics.csv`, and `convergence.png`; detailed verification stays in
+the result archive. Do not treat training probes as held-out evaluation.
+
+
+Both 1,000-update runs completed successfully: weight 1, job **23608632** (A100),
+and weight 10, job **23608700** (A40). The [completed comparison](results/alfworld/text-jepa/full_corpus_1000_updates_sigreg_comparison/README.md)
+includes verified per-candidate and aggregate curves, CSVs, and checkpoint links.
+**Weight 10 is recommended for the next iteration**: final training-pool
+prediction/identity is 0.411 versus 0.656 for weight 1, effective rank is 33.52
+versus 21.88, action-scrambling penalties are 156.9% versus 74.5%, and latent std
+is 1.020 versus 1.113. Neither run shows variance collapse; neither establishes
+held-out generalization. No additional training was launched.
+
+There were no OOMs or nonfinite values. Median compute plus collation is
+1.602 s/update on A100 (weight 1) and 1.939 s/update on A40 (weight 10), with
+peak allocated memory 1.715/1.708 GiB. Different GPU types prevent attributing
+timing differences to SIGReg weight. All 2,000 update records, 22 probe rows,
+training-ID isolation, complete schedules and final checkpoints were verified;
+the two runs use identical batch orders and no SIGReg batch multiplier.
+
+
+The user extended the same recipe to **SIGReg weights 25 and 50**, 1,000 updates
+apiece, seed 42, batch 64, peak LR 1e-3, 100-update warmup/cosine, and no batch
+multiplier. New jobs are **23609403** (25) and **23609404** (50),
+queued on both A40/A100 partitions with persistent notification monitors.
+`reports/update_training` now points to this extension study. The completed
+weight-10 run is reused; no duplicate baseline is trained. The active new
+comparison will plot **10, 25 and 50**. Weight-1 results, checkpoints and CSV
+records remain preserved, while the existing comparison figure hides weight 1.
+The final extension result will use the distinct experiment name
+`full_corpus_1000_updates_sigreg_10_25_50_comparison` and retain all supplied
+candidates in its metrics CSV, including weight 1 hidden from the figure.

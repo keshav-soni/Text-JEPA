@@ -1,0 +1,16 @@
+{
+  "verified_utc": "2026-11-06T17:21:05.468497+00:00",
+  "experiment": "lr_batch_sigreg_weights_1_10",
+  "training_sigreg_batch_scaling": false,
+  "plotted_sigreg_has_batch_multiplier": false,
+  "plotted_sigreg_has_loss_weight": false,
+  "original_raw_and_total_losses_unchanged": true,
+  "training_rows": 192,
+  "probe_rows": 16,
+  "aggregate_csv_rows": 208,
+  "figures_verified": 9,
+  "numeric_values_and_artifact_hashes_match": true,
+  "visual_inspection": [
+    "aggregate comparison"
+  ]
+}

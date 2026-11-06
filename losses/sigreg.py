@@ -1,8 +1,8 @@
-"""LeWM SIGReg with the Text-JEPA loss/diagnostics interface.
+"""Unscaled LeWM-style SIGReg with the Text-JEPA diagnostics interface.
 
-The vendored upstream routine uses 17 trapezoidal knots over [0, 3],
-reflects the integral to negative frequencies, and multiplies the entire
-characteristic-function discrepancy by batch size. Random directions are
+The adapted routine uses 17 trapezoidal knots over [0, 3],
+reflects the integral to negative frequencies, and averages the discrepancy
+without any multiplication by batch size. Random directions are
 normalized; input embeddings are not. Only the current observation batch is
 regularized here, represented as one time slice for the upstream [T, B, D] API.
 """
@@ -16,7 +16,7 @@ from losses.lewm_sigreg import SIGReg
 
 
 class SIGRegLoss(nn.Module):
-    """Upstream LeWM statistic plus finite representation-health diagnostics."""
+    """Unscaled characteristic-function discrepancy and latent diagnostics."""
 
     def __init__(self, num_projections: int = 1024, knots: int = 17):
         super().__init__()
