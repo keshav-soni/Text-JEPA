@@ -1,0 +1,37 @@
+{
+  "repository": "AgentGym/AgentTraj-L",
+  "revision": "cb518f5359f0b635a6b8c0c5cbf0469939a927c7",
+  "filename": "alfworld_train.json",
+  "source_sha256": "423a6316906b56359d350cded873bf55b7642881056f830beb4b649e4243e52f",
+  "manifest_sha256": {
+    "train": "ba7c91daae27085d21c8e4af59329cd88e5f22d09f5a88cbcdd087fdf4cc5162",
+    "valid_seen": "6275be8f7cec39f41b11ea247f426bd74b69d3b662c7fda11b86754dc2b658f9",
+    "valid_unseen": "2d3f857db1d9592b49301b20272da8874c4fda321b37c631263ec1e5e1ab8bb0"
+  },
+  "game_archive_sha256": "5df77ea759f2211a4106082839ddbbb790f1ba4e7d097ed732cf453f72aa36cf",
+  "candidate_sha256": "b4adac0cd43dc15d114793e2c39a6d4583ee65d605797c4440c0f46bc21f8970",
+  "seed": 42,
+  "max_steps": 200,
+  "expert_enabled": false,
+  "action_normalization": "explicit_action_envelope_then_strip_only_no_aliases",
+  "invalid_action_policy": "retain_real_noop_and_continue",
+  "workers": 16,
+  "max_tasks_per_worker": 25,
+  "packages": {
+    "alfworld": "0.4.2",
+    "textworld": "1.7.0"
+  },
+  "python": "3.10.21",
+  "implementation_sha256": {
+    "publish_agenttraj_expansion.py": "40e74a1cc7bdaa8b5e077be0db36ac7a68324a5d743c83ea9b58eb9ece8fd132",
+    "watch_agenttraj_expansion.py": "a5e9cb30f1c6eb2dcbf8f551dc384ccdaf638e5a8209e0c73b84a9df186c8982",
+    "import_agenttraj_l.py": "91da869ade85644c343d7b6f43d76c1f1f7e06077122bf71fb8d0b26520a4331",
+    "launch_agenttraj_expansion.py": "e6df9c9a0c0177b5339ec5b40ad5323a05395d760ffcdaade0de99b508d9d792",
+    "audit_public_trajectories.py": "6306ee660bc60bb9e75a0a99da273b1cb08813d301f45cc2b71f84b6e8994f9c",
+    "alfworld.yaml": "f630dbb28eee91c2aa7ffe654ba2f9a687a2f2727ec7f0bc2ff07992ec562269",
+    "verify_agenttraj_l.py": "eb90f05b1289e46c60e654aed2df5eb413177cc21a79b707144107751f3e04c7",
+    "import_agentg2.py": "201d458070013d0f6446e03e559d172390ef1a6113677833043ffc14dde679c8",
+    "watch_agentg2.py": "1e16d3f7586eccfbee7b48deb1de9660dc6aabd373dc4b5c212af3660e88e174"
+  },
+  "run_fingerprint": "63ab7fd258267b11c9f261ccae651b2234a9af873bb4dfe220c5a79a1dd157cf"
+}

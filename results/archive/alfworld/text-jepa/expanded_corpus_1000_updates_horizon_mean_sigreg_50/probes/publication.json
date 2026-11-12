@@ -1,0 +1,61 @@
+{
+  "identity": {
+    "run": "/work/hdd/bgzj/skumar4/text-jepa/probe-runs/expanded_corpus_1000_updates_horizon_mean_sigreg_50_probes",
+    "created_utc": "2026-11-12T16:08:17.983064+00:00",
+    "curves": {
+      "original_sigreg_50": {
+        "label": "SIGReg 50 \u00b7 original",
+        "corpus": "original",
+        "sigreg_weight": 50,
+        "dataset_windows": 18042,
+        "points": {
+          "0": "shared_init_step_000000",
+          "100": "original_sigreg_50_step_000100",
+          "300": "original_sigreg_50_step_000300",
+          "600": "original_sigreg_50_step_000600",
+          "1000": "original_sigreg_50_step_001000"
+        }
+      },
+      "expanded_sigreg_50": {
+        "label": "SIGReg 50 \u00b7 expanded",
+        "corpus": "expanded",
+        "sigreg_weight": 50,
+        "dataset_windows": 42078,
+        "points": {
+          "0": "shared_init_step_000000",
+          "100": "expanded_sigreg_50_step_000100",
+          "300": "expanded_sigreg_50_step_000300",
+          "600": "expanded_sigreg_50_step_000600",
+          "1000": "expanded_sigreg_50_step_001000"
+        }
+      },
+      "horizon_sigreg_50": {
+        "label": "SIGReg 50 \u00b7 horizon mean (expanded)",
+        "corpus": "expanded",
+        "sigreg_weight": 50,
+        "dataset_windows": 42078,
+        "points": {
+          "0": "shared_init_step_000000",
+          "100": "horizon_sigreg_50_step_000100",
+          "300": "horizon_sigreg_50_step_000300",
+          "600": "horizon_sigreg_50_step_000600",
+          "1000": "horizon_sigreg_50_step_001000"
+        }
+      }
+    },
+    "checkpoints": {
+      "horizon_sigreg_50_step_000100": "1f397a92402d43def17ffa90e34a36da6fecec87d02529336b9b3ba561d33716",
+      "horizon_sigreg_50_step_000300": "0d7f9445b2b0463eec3db99fe77b5d7a73ff5ef32d0fd3e81237a038bee187ab",
+      "horizon_sigreg_50_step_000600": "affd288d0352c3cc525fe4c1a85e283258fa5cd02ac032bd7486eded3d819427",
+      "horizon_sigreg_50_step_001000": "a9d185132623b5262e47f2ced258516e18736f23b745035a82f50c465a6effd9"
+    },
+    "split_sha256": "20a00f05e9a00a09195e1e852734128f5123d6f771236a5a36820262ba041a29"
+  },
+  "published_sha256": {
+    "metrics.csv": "84d27fe7a05904793428b7b50a4147dbd04f26f2644706b05b3dbf0204252628",
+    "README.md": "c098e8c670a1b6c0cd256df1ce9bf18757b87383e4d9a316034b677a293003a0",
+    "convergence.png": "62f30aff2326c9c8fe6929fdf215d7535cd372ab26be755934f5482e3a0a4112"
+  },
+  "analysis_file": "/work/hdd/bgzj/skumar4/text-jepa/probe-runs/expanded_corpus_1000_updates_horizon_mean_sigreg_50_probes/analysis.json",
+  "independent_verification_file": "/projects/bgzj/Text-JEPA/results/archive/alfworld/text-jepa/expanded_corpus_1000_updates_horizon_mean_sigreg_50/probes/independent_verification.json"
+}

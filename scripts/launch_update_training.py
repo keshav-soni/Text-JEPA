@@ -30,6 +30,10 @@ def main():
     parser.add_argument('--debug-resume',action='store_true')
     parser.add_argument('--stop-after',type=int,help='Stop after this many updates with a restart checkpoint (GPU preflight)')
     parser.add_argument('--resume-minutes',type=int,help='Initial estimate for the production allocation after preflight')
+    parser.add_argument('--reuse-dataset-cache-from',type=Path,
+                        help='Reuse an existing tokenized pool after checking dataset and tokenization identity')
+    parser.add_argument('--monitor-script',default='watch_training.py',
+                        choices=['watch_training.py','watch_corpus_training.py'])
     args=parser.parse_args()
     assert 5<=args.minutes<=(60 if args.interactive else 120)
     if args.stop_after is not None:
@@ -79,6 +83,7 @@ def main():
                 'batch_size':args.batch_size,'learning_rate':.001,'sigreg_weight':args.sigreg_weight,'updates':1000,
                 'warmup_updates':100,'scheduler':'linear_warmup_cosine','weight_decay':.01,
                 'max_grad_norm':1.,'seed':42,'horizon_k':3,'max_history_tokens':510,
+                'sigreg_scope':'initial_and_future_horizon_mean',
                 'sigreg_batch_scaling':False,'full_training_corpus':True}
         # JSON is a valid YAML document, avoiding a launcher PyYAML dependency.
         save(run/'config.yaml',config)
@@ -89,6 +94,7 @@ def main():
                       training_manifest_sha256=train_digest,training_only=True,held_out=False,
                       batch_size=args.batch_size,learning_rate=.001,sigreg_weight=args.sigreg_weight,updates=1000,
                       sigreg_batch_scaling=False,full_training_authorized=True,
+                      sigreg_scope=config['sigreg_scope'],
                       experiment=args.experiment,study_file=str(args.study_file.resolve()),handled=False,
                       runtime_archive=str(runtime/'training-env-cu128.tar'))
         manifest['publisher_command']=['/tmp/text-jepa-results/bin/python',str(source/'scripts/publish_training_run.py'),
@@ -96,6 +102,20 @@ def main():
         manifest['resume_command']=[sys.executable,str(source/'scripts/launch_update_training.py'),'--run-dir',str(run),'--resume','--minutes',str(args.resume_minutes or args.minutes)]
         manifest['preflight_only']=args.stop_after is not None
         manifest['preflight_updates']=args.stop_after
+        manifest['monitor_script']=args.monitor_script
+        if args.reuse_dataset_cache_from is not None:
+            previous=args.reuse_dataset_cache_from.resolve()
+            previous_manifest=json.loads((previous/'run.json').read_text())
+            previous_config=json.loads((previous/'config.yaml').read_text())
+            assert previous_manifest['dataset_sha256']==manifest['dataset_sha256']
+            assert previous_manifest['training_manifest_sha256']==manifest['training_manifest_sha256']
+            for key in ['horizon_k','max_history_tokens']:
+                assert previous_config[key]==config[key]
+            for name in ['data/dataset.py','data/tokenizer_utils.py']:
+                assert previous_manifest['source_sha256'][name]==hashes[name]
+            cache=previous/'dataset_cache.pt'
+            shutil.copyfile(cache,run/'dataset_cache.pt')
+            manifest['dataset_cache_reuse']=dict(source=str(cache),sha256=hashlib.sha256(cache.read_bytes()).hexdigest())
     worker=run/'run_gpu.sh'
     model=runtime/'hf-home/hub/models--FacebookAI--roberta-base/snapshots/e2da8e2f811d1448a5b465c236feacd80ffbac7b'
     variables={'TEXT_JEPA_BACKBONE':str(model),'HF_HOME':str(runtime/'hf-home'),
@@ -113,7 +133,11 @@ def main():
         lines += [f'{invocation} --max-seconds "$(({budget} - SECONDS))" --stop-after 2 || test "$?" -eq 75',
                   f'{invocation} --max-seconds "$(({budget} - SECONDS))" --stop-after 4 || test "$?" -eq 75']
     stop_args=f' --stop-after {args.stop_after}' if args.stop_after is not None else ''
-    lines += [f'exec {invocation} --max-seconds "$(({budget} - SECONDS))"{stop_args}']
+    if manifest.get('monitor_script')=='watch_corpus_training.py':
+        lines += [f'{invocation} --max-seconds "$(({budget} - SECONDS))"{stop_args}',
+                  'exec "$text_jepa_stage/venv/bin/python" '+shlex.join(['-B',str(run/'source/scripts/verify_corpus_checkpoint.py'),'--run-dir',str(run)])]
+    else:
+        lines += [f'exec {invocation} --max-seconds "$(({budget} - SECONDS))"{stop_args}']
     worker.write_text('\n'.join(lines)+'\n')
     partitions='gpuA40x4-interactive,gpuA100x4-interactive' if args.interactive else 'gpuA40x4,gpuA100x4'
     name=f"tj-1000-b{manifest['batch_size']}-sig{manifest['sigreg_weight']:g}"
@@ -142,7 +166,7 @@ def main():
         job=subprocess.check_output(command,text=True).strip().split(';')[0]
     manifest.update(command=command,job_id=job,handled=False)
     save(run/'run.json',manifest)
-    monitor=subprocess.Popen([sys.executable,'-u',str(run/'source/scripts/watch_training.py'),str(run/'run.json')],
+    monitor=subprocess.Popen([sys.executable,'-u',str(run/'source/scripts'/manifest.get('monitor_script','watch_training.py')),str(run/'run.json')],
                stdin=subprocess.DEVNULL,stdout=(run/'monitor.log').open('a'),stderr=subprocess.STDOUT,start_new_session=True)
     manifest.update(monitor_pid=monitor.pid,monitor_session_id=monitor.pid)
     save(run/'run.json',manifest)

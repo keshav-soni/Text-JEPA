@@ -1,0 +1,24 @@
+{
+  "notifications": {
+    "23806768:monitor-ready": {
+      "delivery": "queued",
+      "attempts": 1,
+      "receipt": "Queued message 01a1cc11-5bfe-76e0-a38e-b21b570f8b8c for thread 01a1cbca-c9f8-73a2-a8d8-25f9cd127f08.",
+      "queued_utc": "2026-11-11T19:24:12.171335+00:00"
+    },
+    "23806768:COMPLETED": {
+      "delivery": "queued",
+      "attempts": 1,
+      "receipt": "Queued message 01a1cc31-145c-7ad3-9273-23d91c35a5ff for thread 01a1cbca-c9f8-73a2-a8d8-25f9cd127f08.",
+      "queued_utc": "2026-11-11T19:58:51.118675+00:00"
+    }
+  },
+  "pid": 2300183,
+  "session_id": 2300183,
+  "host": "dt-login01.delta.ncsa.illinois.edu",
+  "job_id": "23806768",
+  "updated_utc": "2026-11-11T19:58:39.906053+00:00",
+  "job_state": "COMPLETED",
+  "exit_code": "0:0",
+  "publication": "verified"
+}

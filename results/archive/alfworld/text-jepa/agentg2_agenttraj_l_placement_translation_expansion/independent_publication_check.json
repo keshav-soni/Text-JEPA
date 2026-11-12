@@ -1,0 +1,19 @@
+{
+  "verified": true,
+  "episodes": 5567,
+  "transitions": 53212,
+  "three_step_windows": 42078,
+  "unique_games": 3553,
+  "added_unchanged": 230,
+  "added_translated": 1784,
+  "translated_commands_independently_checked": 2196,
+  "baseline_bytes_preserved": true,
+  "unchanged_corpus_bytes_preserved": true,
+  "official_validation_overlap": 0,
+  "unique_executed_game_action_sequences": 5567,
+  "csv_rows": 8,
+  "csv_figure_hashes_match": true,
+  "rendered_figure_viewed": true,
+  "report_links_resolve": true,
+  "monitor_terminal_event_delivered": true
+}

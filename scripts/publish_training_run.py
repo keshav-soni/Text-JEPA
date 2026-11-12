@@ -65,6 +65,19 @@ def main():
     assert args.experiment.replace('_','').replace('-','').isalnum()
     runs = [p.resolve() for p in args.run_dir]
     loaded = [load_run(run) for run in runs]
+    scopes={m.get('sigreg_scope','initial_only') for m,_,_ in loaded}
+    assert len(scopes)==1, 'Publish different SIGReg scopes as separate experiments'
+    scope=next(iter(scopes))
+    averaged=scope=='initial_and_future_horizon_mean'
+    recipe=[]
+    for run,(manifest,_,_) in zip(runs,loaded):
+        selection=json.loads((run/'selection.json').read_text())
+        recipe.append(f"{selection['dataset_windows']:,} windows / {selection['population_trajectories']:,} trajectories")
+    scope_note=('SIGReg independently matches the batch at each of the four encoded observation positions '
+                '(initial plus horizons 1–3), then averages the discrepancies. Future encodings receive SIGReg gradients; '
+                'prediction targets remain detached. Training latent diagnostics average within-horizon statistics across '
+                'those four positions; probe spread/effective rank retain the initial-state diagnostic scope.'
+                if averaged else 'SIGReg regularizes only initial observation embeddings.')
     plotted = loaded if args.plot_sigreg_weights is None else [item for item in loaded if item[0]['sigreg_weight'] in args.plot_sigreg_weights]
     assert plotted, 'No candidates selected for the plot'
     if args.plot_sigreg_weights is not None:
@@ -91,13 +104,19 @@ def main():
             if not backup.exists():
                 shutil.copy2(path,backup)
     rows = [r for _,_,items in loaded for r in items]
-    fields = pilot.FIELDS + ['applied_learning_rate','peak_allocated_gib','peak_reserved_gib']
+    for row in rows:
+        row['sigreg_scope']=scope
+        row['latent_diagnostic_scope']='encoded_horizon_mean' if averaged and row['record_type']=='train_step' else 'initial_state'
+    fields = pilot.FIELDS + ['applied_learning_rate','peak_allocated_gib','peak_reserved_gib','sigreg_scope','latent_diagnostic_scope']
     with (folder/'metrics.csv').open('w', newline='') as stream:
         writer = csv.DictWriter(stream, fieldnames=fields)
         writer.writeheader()
         writer.writerows(rows)
     if len(loaded) == 1 and args.plot_sigreg_weights is None:
-        pilot.plot_candidate(folder/'convergence.png', loaded[0][1], rows)
+        trial=dict(loaded[0][1])
+        if averaged:
+            trial['display_scope']='Full training corpus · SIGReg mean over encoded horizons 0–3'
+        pilot.plot_candidate(folder/'convergence.png', trial, rows)
     else:
         fig, axes = plt.subplots(3 if varying_batches else 2,3,figsize=(16,13 if varying_batches else 9))
         fields_plot = [('total_loss','Total objective'),('prediction_loss','Prediction MSE sum'),
@@ -138,9 +157,11 @@ def main():
     sources='\n'.join(f'- [Job {m["job_id"]}: logs and checkpoints]({run})' for run,(m,_,_) in zip(runs,loaded))
     (folder/'README.md').write_text(f'''# Text-JEPA: 1,000-update SIGReg comparison
 
-Completed full-corpus training: batches {', '.join(str(b) for b in sorted({m['batch_size'] for m,_,_ in loaded}))}, peak LR 1e-3, SIGReg weights {', '.join(str(w) for w in sorted({m['sigreg_weight'] for m,_,_ in loaded}))}, seed 42. Exposure: {exposure_label}. Candidates shuffle all 18,042 real ALFWorld K=3 windows in each epoch and drop the final incomplete batch. All 3,553 trajectories belong to official training episodes; real no-op transitions are retained. No validation/test data or held-out split. Equal updates with different batch sizes do not imply equal data exposure; the batch-comparison figure includes both optimizer-update and processed-window views.
+Completed full-corpus training: batches {', '.join(str(b) for b in sorted({m['batch_size'] for m,_,_ in loaded}))}, peak LR 1e-3, SIGReg weights {', '.join(str(w) for w in sorted({m['sigreg_weight'] for m,_,_ in loaded}))}, seed 42. Exposure: {exposure_label}. Corpus per supplied run: {'; '.join(recipe)}. Candidates shuffle all real ALFWorld K=3 windows in each epoch and drop the final incomplete batch. All trajectories belong to official training episodes; real no-op transitions are retained. No validation/test data or held-out split. Equal updates with different batch sizes do not imply equal data exposure.
 
 Frozen RoBERTa-base; learned attention pooling; observation projection 768→1024→BatchNorm→GELU→64; action projection 768→1024→LayerNorm→GELU→64; residual next-state MLP 128→512→512→64; detached targets, no EMA. AdamW, weight decay .01, clip norm 1.0, 100-update linear warmup followed by cosine decay. FP32. Text budget 510 (512 with special tokens), action budget 32. SIGReg uses 1,024 random projections and 17 knots, with **no batch multiplier**. Raw discrepancy and its weighted contribution are separate CSV columns.
+
+{scope_note}
 
 ![Loss curves](convergence.png)
 
@@ -165,6 +186,7 @@ The figure displays SIGReg weights {', '.join(f"{m['sigreg_weight']:g}" for m,_,
     (archive/'verification.json').write_text(json.dumps(verification,indent=2)+'\n')
     published={str(p.relative_to(args.results_root)):pilot.digest(p) for p in folder.iterdir()}
     record=dict(identity=identity, published_sha256=published,
+                sigreg_scope=scope,
                 plotted_sigreg_weights=[m['sigreg_weight'] for m,_,_ in plotted],
                 plotted_batch_sizes=batches,
                 comparison_axes=['optimizer_step','processed_windows'] if varying_batches else ['processed_windows'],
@@ -175,6 +197,10 @@ The figure displays SIGReg weights {', '.join(f"{m['sigreg_weight']:g}" for m,_,
     entry=f'- [ALFWorld / Text-JEPA: {args.experiment}](alfworld/text-jepa/{args.experiment}/README.md) — full-corpus, 1,000 updates per setting.\n'
     if entry not in text:
         index.write_text(text+entry)
+    if averaged and len(runs)==1:
+        (runs[0]/'publication_verified.json').write_text(json.dumps(dict(
+            verified=True,experiment=args.experiment,results=str(folder),sigreg_scope=scope,
+            csv_rows=len(rows),png_decoded=True,all_metrics_match_source_logs=True),indent=2)+'\n')
     print(json.dumps(dict(results=str(folder),verification=verification)))
 
 

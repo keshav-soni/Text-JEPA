@@ -50,7 +50,7 @@ training and evaluation. Actions learn through prediction loss and do not receiv
 SIGReg.
 
 BatchNorm uses batch statistics and updates running statistics during training,
-including detached target forwards (`torch.no_grad()` does not freeze buffers).
+including future observation forwards used by SIGReg.
 Evaluation uses fixed running statistics. A singleton training batch uses running
 statistics without updating them, preserving every record and retaining gradients
 through the affine parameters and projection. Larger training batches use ordinary
@@ -64,16 +64,23 @@ predicted state at every horizon. A zero residual therefore preserves the state.
 The MLP retains its standard initialization. Losses and diagnostics compare full
 next-state predictions against full encoded targets. The prediction objective sums mean
 squared errors at horizons 1, 2, and 3 (the default discount is 1). Targets use the
-same observation encoder, including the new output projection, under
-`torch.no_grad()`. Prediction gradients pass through the initial state, action
-heads, and all predictor steps; target computations receive no gradients.
+same observation encoder, including the new output projection. Future observations
+are encoded with gradients enabled for SIGReg, and detached copies are supplied
+to the prediction loss. Prediction gradients pass through the initial state,
+action heads, and all predictor steps; they do not pass through future targets.
 Stop-gradient alone does not prevent collapsed representations.
 
-SIGReg is applied across the batch of initial observation latents. It adapts
+SIGReg is applied across the batch separately at the initial observation and
+each encoded future horizon, then averaged over all `K+1` time positions:
+`L = L_pred + lambda_sigreg * mean_k(SIGReg(z_{t+k}))`, for `k = 0, ..., K`.
+For `K=3`, all four observation positions have equal weight. Predicted rollout
+states do not receive a direct SIGReg term. The loss wrapper accepts `[B, D]`
+or `[T, B, D]`; time positions are never pooled into a larger batch. It adapts
 [LeWM's upstream implementation](https://github.com/lucas-maes/le-wm/blob/8edfeb336732b5f3ce7b8b210d0ba370a09e2cac/module.py),
 vendored in `losses/lewm_sigreg.py` with its MIT license in
-`LICENSES/lewm-MIT.txt`. The wrapper supplies a single time slice to its
-`[T, B, D]` interface and retains the project's representation diagnostics.
+`LICENSES/lewm-MIT.txt`. The wrapper supplies all observation time slices to its
+`[T, B, D]` interface. Its representation diagnostics are computed within each
+time slice and averaged over time (including each slice's min/max dimension std).
 
 The upstream defaults are 1,024 fresh random unit directions and 17 trapezoidal
 frequency knots from 0 to 3, with symmetry accounting for negative frequencies.
@@ -94,9 +101,11 @@ is now 1,024. The default `lambda_sigreg` is 1; the larger training comparison u
 Singleton-batch diagnostics use population standard deviation and remain finite.
 
 This adopts the upstream **regularizer**, not LeWM's full training objective:
-Text-JEPA regularizes initial observation states only, keeps detached future
-targets, and sums prediction MSE over three rollout horizons. LeWM regularizes
-all encoded time positions and does not detach its prediction targets.
+Text-JEPA keeps detached prediction targets and sums prediction MSE over three
+rollout horizons. Both regularize all encoded observation time positions;
+LeWM does not detach its prediction targets. Existing published runs used only
+initial-state SIGReg; this implementation change does not alter their recorded
+objectives or results.
 
 At default dimensions, each encoder head has 855,872 trainable parameters,
 and the predictor has 361,536: **2,073,280 total**.
@@ -186,7 +195,7 @@ persistent data directory. Temporary files are removed on completion. Omit
 
 ## Agent-G2 training trajectories
 
-The production data source is the ALFWorld file from
+The original Agent-G2 corpus uses the ALFWorld file from
 [Agent-G2](https://huggingface.co/datasets/xiamoent/Agent-G2-ALFWorld-Webshop-sft-data),
 pinned to revision `b7df19d089710a581c1d7bdd1127379ae7f2d72d` and its exact Git
 blob. The importer downloads only `alfworld_sft_data.jsonl`. No expert policy is
@@ -396,7 +405,7 @@ the result archive. Do not treat training probes as held-out evaluation.
 Both 1,000-update runs completed successfully: weight 1, job **23608632** (A100),
 and weight 10, job **23608700** (A40). The [completed comparison](results/alfworld/text-jepa/full_corpus_1000_updates_sigreg_comparison/README.md)
 includes verified per-candidate and aggregate curves, CSVs, and checkpoint links.
-**Weight 10 is recommended for the next iteration**: final training-pool
+In that initial 1/10 comparison, **weight 10 was stronger**: final training-pool
 prediction/identity is 0.411 versus 0.656 for weight 1, effective rank is 33.52
 versus 21.88, action-scrambling penalties are 156.9% versus 74.5%, and latent std
 is 1.020 versus 1.113. Neither run shows variance collapse; neither establishes
@@ -421,3 +430,176 @@ records remain preserved, while the existing comparison figure hides weight 1.
 The final extension result will use the distinct experiment name
 `full_corpus_1000_updates_sigreg_10_25_50_comparison` and retain all supplied
 candidates in its metrics CSV, including weight 1 hidden from the figure.
+
+
+A separate batch-size study is now authorized for **SIGReg 10, batches 64 and
+128, 1,000 updates each**, peak LR 1e-3, seed 42, and the same 100-update linear
+warmup/cosine schedule. The completed batch-64 run is reused; only batch 128 is
+new. Both use true per-device batches, without gradient accumulation or a
+SIGReg batch multiplier. The fixed 64-window training probe and official
+training corpus match the baseline. Exposure is **64,000 versus 128,000 windows**
+(about 3.5 versus 7.1 passes); equal updates do not control data exposure. At equal
+windows, optimizer-update count and learning-rate schedule phase differ.
+
+The batch-128 A40 interactive preflight (23609509) passed four updates, peaking
+at 2.908 GiB allocated / 4.516 GiB reserved, with median compute plus collation
+3.719 s/update. Its exit 75 is an intentional checkpoint stop. Production job
+**23609618**, requested on both A40/A100 batch partitions for 67 minutes, resumes
+that checkpoint at update 4 for the remaining 996 updates; it does not start a
+new training budget. Persistent monitor PID/session **1994876** has verified
+notification delivery. `reports/batch_comparison` and
+`reports/latest_batch_comparison.txt` identify the separate study; the concurrent
+weight-25/50 study remains under `reports/update_training`.
+
+The completed batch comparison will have its own experiment:
+`results/alfworld/text-jepa/full_corpus_1000_updates_sigreg_10_batch_64_128_comparison/`.
+Its figure shows total loss, prediction, raw SIGReg, and representation diagnostics
+against optimizer updates, plus loss panels against processed windows. Legends,
+score tables, and CSVs distinguish both batch size and actual training exposure.
+Per-candidate batch-128 results will be published under
+`full_corpus_1000_updates_sigreg_10_batch_128/`. Existing results are preserved.
+
+
+The weight-25/50 extension has now completed: jobs **23609403** and **23609404**,
+1,000 updates each on A40, without OOMs or nonfinite values. Per-candidate and
+[10/25/50 comparison artifacts](results/alfworld/text-jepa/full_corpus_1000_updates_sigreg_10_25_50_comparison/README.md)
+are independently verified. Final prediction/identity is **0.4106 / 0.3343 / 0.2948**,
+effective rank **33.52 / 39.55 / 41.76**, action-scrambling penalty
+**156.9% / 184.3% / 213.0%**, and latent std **1.020 / 1.007 / 1.014**, respectively.
+Weight 50 is the strongest final training-probe candidate, provisionally; raw
+prediction MSE improves only 3.29% relative to weight 10, and the identity-error
+denominator increases. Learned target geometry and one training-pool seed limit
+the conclusion. All three use 64,000 windows; weight 1 remains preserved but
+hidden from the figure. The separate batch-128 study is complete under job **23609618**; its comparison is linked below.
+
+
+The separate **SIGReg-10 batch-64/128 study is complete**. Job **23609618**
+finished all 1,000 updates; the four-update preflight was resumed without
+repeating updates. [Verified comparison and curves](results/alfworld/text-jepa/full_corpus_1000_updates_sigreg_10_batch_64_128_comparison/README.md)
+show both optimizer-update and processed-window views. Batch 128's final
+prediction/identity is **0.38751** versus **0.41063**, effective rank **35.13**
+versus **33.52**, and scrambling penalty **176.13%** versus **156.94%**.
+It processes twice as many windows (**128,000 versus 64,000**) and takes about
+twice as long (**3.804 versus 1.939 s/update**, including collation, both A40).
+Peak allocated memory is **2.920 versus 1.708 GiB**; no OOMs or nonfinite values.
+At the common 64,000-window point, batch 64 is slightly stronger on the probe
+ratio (**0.41063 versus 0.42270**). Batch 64 remains the more economical default
+from this single-seed training-only screen; the comparison does not isolate
+batch size from exposure, schedule phase or learned target geometry. Both
+candidate and aggregate CSVs, source hashes, checkpoints, schedules and plots
+are verified. All currently authorized Text-JEPA training studies are complete;
+no additional training was launched.
+
+### Linear state probes on the existing training corpus
+
+The state-probe workflow compares the completed **batch-64, SIGReg-10/25/50,
+1,000-update** encoders with two supervised affine readouts: **holding anything**
+and **all co-located receptacle types**. The encoder remains frozen. A deterministic,
+task-type-stratified split assigns **2,842 training trajectories to probe fitting**
+and **711 to probe evaluation** (seed 42), grouping by game ID. Both partitions
+come from the encoder's original training corpus; this is not unseen-game
+evaluation of JEPA. No official validation/test trajectories are used.
+
+[Relabeling](scripts/label_alfworld_states.py) replays the original actions and
+checks every observation and transition outcome before attaching simulator
+labels to a separate trajectory copy. Labels align with observation t, before
+action t; the original training export is preserved. The starting middle-of-room
+position has every receptacle-type label false, with additional location scores
+excluding states away from receptacles. Every type at the agent's simulator
+position is labeled true, including positions shared by different types.
+[Feature extraction and probe fitting](scripts/train_state_probes.py) preserve
+the training history format, use saved BatchNorm evaluation statistics, cache
+all three frozen representations, and fit independent, training-standardized
+sigmoid linear outputs with fixed L2 regularization and a 0.5 threshold.
+There is no probe hyperparameter
+selection using the 20% evaluation partition.
+
+[Launch script](scripts/launch_state_probes.py) performs an interactive A40/A100
+preflight before production. [Persistent monitoring](scripts/watch_state_probes.py)
+queues assistant events and continues through independent result export.
+[Publication](scripts/publish_state_probes.py) recomputes predictions from cached
+features and saved readout weights, rescores confusion matrices, and verifies
+the compact CSV, convergence PNG and README. Raw labeled data, features,
+readout weights, source snapshots, split manifests and monitor receipts remain
+under `/work/hdd/bgzj/skumar4/text-jepa/probe-runs/`; project results use the
+experiment name `linear_state_probes_holding_receptacle_sigreg_10_25_50`.
+
+The first state-probe study is **complete and independently verified** (job
+**23613318**). All 3,553 trajectories replayed exactly, producing **28,701 states**
+and **27 receptacle-type outputs**, including **1,108 states with multiple types**.
+The 80/20 trajectory split contains 22,946 fitting states and 5,755 evaluation
+states, with zero game overlap. [Comparison, CSV and convergence curves](results/alfworld/text-jepa/linear_state_probes_holding_receptacle_sigreg_10_25_50/README.md)
+and individual candidate folders are published. For encoder SIGReg 10/25/50,
+holding evaluation accuracy is **73.52% / 76.54% / 76.32%** (majority: **53.15%**).
+On the 5,044 evaluation states at a receptacle, location macro positive F1 is
+**49.28% / 53.90% / 55.59%**, and exact-set accuracy is **40.11% / 43.75% / 46.47%**.
+Weight 50 gives the strongest location readout in this comparison; weights 25
+and 50 are close for holding. This is probe evaluation within the encoder's
+training corpus, with a fixed split and seed; it does not isolate memory from
+current textual cues or demonstrate generalization to new JEPA environments.
+Original data and encoder weights are preserved. The ten targeted tests pass,
+and every exported prediction, objective and score was independently recomputed.
+
+The probe reports and CSVs also include fitting-selected constant and random
+accuracy baselines. For holding, always **No** scores **53.15%**, fair-coin
+guessing has expected accuracy **50.00%**, and training-frequency random guessing
+has expected accuracy **50.19%**. For location, always predicting every type false
+already scores **96.59% per-output accuracy** across all evaluation states;
+exact-set accuracy and positive F1 give more useful context for the probes.
+On evaluation states at a receptacle, the fitting-selected most frequent full
+set, **fridge alone**, scores **9.30% exact-set accuracy**, versus **40.11–46.47%**
+for the probes. Random scores are analytic expectations. Baseline choices use
+only fitting labels, with matching fitting subsets for conditional evaluation;
+the original probe scores, weights and trajectory split are preserved.
+
+The [five-checkpoint training-dynamics study](results/alfworld/text-jepa/linear_state_probes_holding_receptacle_sigreg_10_25_50/README.md)
+compares frozen encoders at **0, 100, 300, 600 and 1,000 updates** for the same
+SIGReg-10/25/50 runs. Step zero is reconstructed from seed 42 and the original
+constructor, with the checked original initialization diagnostics reproduced
+exactly; the three curves share that initialization and its fitted readouts.
+RoBERTa remains pretrained/frozen; the probed observation head is random at step
+zero. Saved 100/300/600 checkpoints get fresh probes with the original fixed
+split and fitting recipe, while all 1,000-update results are reused exactly.
+No world-model training or new episode collection is involved.
+
+Across the five checkpoints, holding accuracy starts at **83.08%** and finishes
+at **73.52% / 76.54% / 76.32%** for SIGReg 10/25/50. Location macro positive F1
+at receptacles starts at **50.74%**, initially dips at update 100, and finishes
+at **49.28% / 53.90% / 55.59%**. Weight 50 peaks at **56.25%** at update 600
+among these five measured points. Thus the fixed-probe study shows stronger
+location decodability with larger SIGReg weights, while holding is more
+linearly accessible at initialization. These are variable-specific diagnostics
+within the encoder's training corpus and do not measure control performance.
+The figure uses effective training epochs (`processed windows / 18,042`),
+with a second axis for optimizer updates; both exposure and the sampler's
+281-update epoch count are retained in the CSV. Constant/random references,
+all readout loss records and independent prediction/score verification are
+published in the consolidated report; the earlier final-only export is preserved in the archive.
+
+## Expanded Agent-G2 + AgentTraj-L training corpus
+
+The preserved unchanged-command expansion contains **3,783 trajectories, 27,661 transitions and 20,095 K=3 windows**, adding 230 AgentTraj-L trajectories to the preserved Agent-G2 corpus. All episodes are from the original 3,553 training games. No model training was launched. [Dataset recipe, exclusions and verification](results/alfworld/text-jepa/agentg2_agenttraj_l_training_expansion/README.md). The active training path uses the placement-translation expansion below; earlier Agent-G2 sections describe the preserved original corpus.
+
+## AgentTraj-L placement-translation expansion
+
+The active dataset is now **5,567 trajectories, 53,212 transitions and 42,078 K=3 windows**. It reuses verified unchanged AgentTraj-L trajectories and adds separately labeled placement-command translations. Original corpora, checkpoints and historical reports are preserved. [Recipe, measured counts and verification](results/alfworld/text-jepa/agentg2_agenttraj_l_placement_translation_expansion/README.md).
+
+## Expanded-corpus SIGReg-50 training comparison
+
+Completed 1,000 updates on the expanded 42,078-window corpus with the original batch-64, LR-1e-3, unscaled-SIGReg-50, seed-42 recipe. Both runs process 64,000 windows. Final-100 mean prediction loss is 0.1840 versus 0.1688 originally; SIGReg discrepancy is similar and latent variance remains healthy. Distinct training-pool probes prevent a common-evaluation claim. [Loss curves, metrics, interpretation and verification](results/alfworld/text-jepa/original_vs_expanded_corpus_1000_updates_sigreg_50/README.md). Original experiment identities and checkpoints are preserved.
+
+## Matched linear probes after corpus expansion
+
+Completed linear holding and multi-label co-located-receptacle probes of the expanded SIGReg-50 encoder on the original 28,701 labeled states and fixed 80/20 game split, reusing original readouts for comparison. Holding accuracy increases **76.32% → 78.14%**; at-receptacle location macro F1 decreases **55.59% → 53.23%**. This is a variable-specific tradeoff within games seen during JEPA training, not an unseen-game evaluation. [Matched scores, readout convergence, recipe and verification](results/alfworld/text-jepa/linear_state_probes_original_vs_expanded_corpus_sigreg_50/README.md). No new encoder training or labels.
+
+## Expanded-corpus checkpoint probe curve
+
+Added expanded-corpus SIGReg-50 linear state probes at updates 0/100/300/600/1000 to the original SIGReg-10/25/50 figure in a separate experiment. Only updates 100/300/600 needed new fits; step-zero head equality and original initialization diagnostics were verified, and matched final probes were reused. The axes use common optimizer updates and processed windows; own-corpus effective passes remain in the CSV. [Four-curve checkpoint comparison](results/alfworld/text-jepa/linear_state_probes_original_and_expanded_corpus/README.md).
+
+<!-- consolidated-state-probes -->
+
+## Consolidated current-state and next-state probes
+
+Final-checkpoint scores, current-state dynamics and frozen one-step next-state evaluation now share each configuration's original probe folder, with one CSV, README and comparison plot. The superseded separate exports are archived with source hashes. [Original SIGReg 10/25/50 comparison](results/alfworld/text-jepa/linear_state_probes_holding_receptacle_sigreg_10_25_50/README.md) · [Original and expanded corpus comparison](results/alfworld/text-jepa/linear_state_probes_original_and_expanded_corpus/README.md).
+
+At 1,000 updates, predicted-next holding accuracy is **66.73% / 69.47% / 69.53%** for original SIGReg 10/25/50 and **73.43%** for expanded SIGReg 50. Predicted-next location exact-set accuracy is **38.24% / 43.10% / 45.20%** and **42.62%**, respectively. All use the same 5,044 held-out-probe transitions within the original training corpus, unchanged readouts/normalization, and a common fixed split. No new world-model training or probe fitting was performed for next-state evaluation. Independent NumPy predictor checks and rescoring passed at all checkpoints.

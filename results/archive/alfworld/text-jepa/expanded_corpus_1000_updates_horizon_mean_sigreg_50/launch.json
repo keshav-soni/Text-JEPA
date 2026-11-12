@@ -1,0 +1,10 @@
+{
+  "job_id": "23814054",
+  "thread_id": "01a1cc55-3990-75e1-82bc-c34b10a59ec3",
+  "monitor_pid": 1675974,
+  "monitor_session_id": 1675974,
+  "notification_delivery": "queued",
+  "run": "/work/hdd/bgzj/skumar4/text-jepa/training-runs/expanded_corpus_1000_updates_horizon_mean_sigreg_50",
+  "study_file": "/projects/bgzj/Text-JEPA/reports/horizon_mean_sigreg_training/study.json",
+  "sigreg_scope": "initial_and_future_horizon_mean"
+}

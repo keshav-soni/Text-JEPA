@@ -1,0 +1,32 @@
+{
+  "verified": true,
+  "verified_utc": "2026-11-12T16:16:58.343113+00:00",
+  "unique_checkpoint_points": 13,
+  "displayed_points": 15,
+  "score_rows": 360,
+  "transitions": 25148,
+  "eval_transitions": 5044,
+  "probe_weights_unchanged": true,
+  "probe_normalization_unchanged": true,
+  "probe_training_performed": false,
+  "world_model_training_performed": false,
+  "same_target_pairs_for_all_methods": true,
+  "game_overlap": 0,
+  "independent_numpy_transition_sample_per_point": 64,
+  "numpy_transition_max_abs_error": 7.884814481329272e-07,
+  "prediction_logits_and_all_scores_recomputed": true,
+  "encoded_next_location_scores_equal_prior_matched_state_scores": true,
+  "official_validation_test_used": false,
+  "current_state_scores_recomputed": true,
+  "newly_fitted_checkpoint_pairs": 4,
+  "reused_checkpoint_pairs": 9,
+  "comparison_weights": [
+    50
+  ],
+  "current_state_score_rows": 90,
+  "csv_rows": 20205,
+  "all_serialized_values_match_logs": true,
+  "png_decoded": true,
+  "parent_training_csv_and_figure_unchanged": true,
+  "publication_scope": "parent_experiment/probes"
+}

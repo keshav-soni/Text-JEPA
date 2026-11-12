@@ -1,0 +1,17 @@
+{
+  "identity": {
+    "run": "/work/hdd/bgzj/skumar4/text-jepa/probe-runs/linear_state_probes_holding_receptacle_sigreg_10_25_50",
+    "created_utc": "2026-11-06T20:11:13.627609+00:00",
+    "dataset_sha256": "23c9d5cdc3e6f273232f5b7faea8b003c77168c7b3e11fa2ffc97ce782924756",
+    "location_label_policy": "all_colocated_types_true",
+    "split_sha256": "20a00f05e9a00a09195e1e852734128f5123d6f771236a5a36820262ba041a29",
+    "checkpoint_hashes": {
+      "sigreg_50": "45197f0d637fd545a93047e07ecd744c07b13962d3bdeff67b38b20c3b1cd868"
+    }
+  },
+  "published_sha256": {
+    "metrics.csv": "1fc0181b6e0b71ee335b829be045485483321d1498f616df14580beed90ad9fb",
+    "README.md": "d37233d5784b81f65c11d2bdf4c25334e05f148112419398ca3857c722547a5e",
+    "convergence.png": "456df867fb34f3feedd0b0325485c962c9e409e606e4cf7de0e538a55721934c"
+  }
+}

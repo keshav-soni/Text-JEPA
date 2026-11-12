@@ -1,0 +1,24 @@
+{
+  "verified": true,
+  "checks": {
+    "expanded_corpus_1000_updates_sigreg_50": {
+      "csv_rows": 1011,
+      "all_train_fields_match_logs": true,
+      "probe_values_match_logs": true,
+      "all_loss_decompositions_verified": true,
+      "all_batch_hashes_verified": true,
+      "finite_steps": true
+    },
+    "original_vs_expanded_corpus_1000_updates_sigreg_50": {
+      "csv_rows": 2022,
+      "all_train_fields_match_logs": true,
+      "probe_values_match_logs": true,
+      "all_loss_decompositions_verified": true,
+      "all_batch_hashes_verified": true,
+      "finite_steps": true
+    }
+  },
+  "rendered_figures_viewed": true,
+  "checkpoint_verified": true,
+  "completed_utc": "2026-11-11T20:02:46.559102+00:00"
+}

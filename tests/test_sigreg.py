@@ -101,7 +101,44 @@ def test_singleton_has_finite_loss_diagnostics_and_gradients():
     assert all(torch.isfinite(torch.tensor(value)) for value in diagnostics.values())
 
 
-@pytest.mark.parametrize("shape", [(0, 8), (4, 0), (4, 8, 1)])
+@pytest.mark.parametrize("shape", [(0, 8), (4, 0), (0, 4, 8), (4, 0, 8), (4, 8, 0), (8,), (2, 3, 4, 8)])
 def test_rejects_empty_or_non_matrix_embeddings(shape):
     with pytest.raises(ValueError, match="nonempty"):
         SIGRegLoss()(torch.empty(shape))
+
+
+@pytest.mark.parametrize("horizons", [1, 2, 4])
+def test_horizons_average_independent_batch_discrepancies_and_gradients(horizons):
+    torch.manual_seed(19)
+    states = torch.randn(horizons, 8, 5, requires_grad=True)
+    loss_fn = SIGRegLoss(num_projections=16)
+    # Each separate call must use the same random directions as the joint call.
+    torch.manual_seed(42)
+    actual, diagnostics = loss_fn(states)
+    separate = []
+    separate_diagnostics = []
+    for state in states:
+        torch.manual_seed(42)
+        loss, diag = loss_fn(state)
+        separate.append(loss)
+        separate_diagnostics.append(diag)
+    expected = torch.stack(separate).mean()
+    torch.testing.assert_close(actual, expected)
+    actual_grad = torch.autograd.grad(actual, states, retain_graph=True)[0]
+    expected_grad = torch.autograd.grad(expected, states)[0]
+    torch.testing.assert_close(actual_grad, expected_grad)
+    assert torch.isfinite(actual_grad).all()
+    assert (actual_grad.abs().sum(dim=(1, 2)) > 0).all()
+    for key, value in diagnostics.items():
+        assert value == pytest.approx(sum(d[key] for d in separate_diagnostics) / horizons)
+
+
+def test_horizon_statistics_do_not_pool_temporal_variation_into_batch_diversity():
+    # Every horizon is collapsed, even though states differ between horizons.
+    states = torch.tensor([-2., -1., 1., 2.])[:, None, None].expand(4, 8, 1)
+    loss_fn = SIGRegLoss(num_projections=1)
+    separate, diagnostics = loss_fn(states)
+    pooled, _ = loss_fn(states.reshape(-1, 1))
+    assert separate > pooled
+    assert diagnostics['latent_avg_std'] == 0
+    assert diagnostics['latent_mean_norm'] == 1.5

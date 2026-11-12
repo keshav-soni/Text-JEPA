@@ -1,0 +1,8 @@
+{
+  "complete": true,
+  "initialization_verified": true,
+  "initial_and_final_features_reproduced": true,
+  "new_checkpoint_heads": 3,
+  "common_first_512_inputs_verified": true,
+  "first_shard_reused": true
+}

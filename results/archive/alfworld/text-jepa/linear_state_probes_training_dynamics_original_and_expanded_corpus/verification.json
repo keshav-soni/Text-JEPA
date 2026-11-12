@@ -1,0 +1,20 @@
+{
+  "verified": true,
+  "newly_fitted_points": 3,
+  "reused_expanded_points": 2,
+  "displayed_points": 20,
+  "score_rows": 120,
+  "source_original_points_preserved": true,
+  "identical_inputs_and_split": true,
+  "game_overlap": 0,
+  "initial_head_tensor_equality_verified": true,
+  "expanded_initial_diagnostics_match": true,
+  "predictions_recomputed": true,
+  "fitting_normalization_only": true,
+  "readout_objectives_verified": true,
+  "official_validation_test_used": false,
+  "encoder_training_performed": false,
+  "csv_rows": 18365,
+  "csv_values_match": true,
+  "png_decoded": true
+}

@@ -1,0 +1,181 @@
+{
+  "verified": true,
+  "independently_rescored_splits": 12,
+  "scores": [
+    {
+      "encoder": "original",
+      "probe": "holding_anything",
+      "split": "probe_train",
+      "n": 22946,
+      "correct_exact_sets": 17781,
+      "accuracy": 0.7749063017519393,
+      "balanced_accuracy": 0.7751833270920687,
+      "macro_f1": 0.7652166007545798
+    },
+    {
+      "encoder": "original",
+      "probe": "holding_anything",
+      "split": "probe_eval",
+      "n": 5755,
+      "correct_exact_sets": 4392,
+      "accuracy": 0.7631624674196351,
+      "balanced_accuracy": 0.7644502334406523,
+      "macro_f1": 0.7563896336014299
+    },
+    {
+      "encoder": "original",
+      "probe": "current_receptacle_types",
+      "split": "probe_train",
+      "n": 22946,
+      "correct_exact_sets": 12627,
+      "accuracy": 0.5502919898893053,
+      "balanced_accuracy": 0.7687230849512622,
+      "macro_f1": 0.6079699268525626
+    },
+    {
+      "encoder": "original",
+      "probe": "current_receptacle_types",
+      "split": "probe_eval",
+      "n": 5755,
+      "correct_exact_sets": 3048,
+      "accuracy": 0.5296264118158124,
+      "balanced_accuracy": 0.7413263074361198,
+      "macro_f1": 0.5554642356754417
+    },
+    {
+      "encoder": "original",
+      "probe": "current_receptacle_types",
+      "split": "probe_train_at_receptacle",
+      "n": 20104,
+      "correct_exact_sets": 9811,
+      "accuracy": 0.48801233585356146,
+      "balanced_accuracy": 0.7681778601857373,
+      "macro_f1": 0.6083028010657996
+    },
+    {
+      "encoder": "original",
+      "probe": "current_receptacle_types",
+      "split": "probe_eval_at_receptacle",
+      "n": 5044,
+      "correct_exact_sets": 2344,
+      "accuracy": 0.464710547184774,
+      "balanced_accuracy": 0.7407528978663641,
+      "macro_f1": 0.5558837941418406
+    },
+    {
+      "encoder": "expanded",
+      "probe": "holding_anything",
+      "split": "probe_train",
+      "n": 22946,
+      "correct_exact_sets": 17772,
+      "accuracy": 0.7745140765274994,
+      "balanced_accuracy": 0.7748804429798216,
+      "macro_f1": 0.7651810837796134
+    },
+    {
+      "encoder": "expanded",
+      "probe": "holding_anything",
+      "split": "probe_eval",
+      "n": 5755,
+      "correct_exact_sets": 4497,
+      "accuracy": 0.7814074717636837,
+      "balanced_accuracy": 0.7833293157419416,
+      "macro_f1": 0.7771873893021608
+    },
+    {
+      "encoder": "expanded",
+      "probe": "current_receptacle_types",
+      "split": "probe_train",
+      "n": 22946,
+      "correct_exact_sets": 12052,
+      "accuracy": 0.5252331561056394,
+      "balanced_accuracy": 0.7458458810755781,
+      "macro_f1": 0.5654080292808646
+    },
+    {
+      "encoder": "expanded",
+      "probe": "current_receptacle_types",
+      "split": "probe_eval",
+      "n": 5755,
+      "correct_exact_sets": 2903,
+      "accuracy": 0.5044309296264118,
+      "balanced_accuracy": 0.7280419969363627,
+      "macro_f1": 0.531976735695125
+    },
+    {
+      "encoder": "expanded",
+      "probe": "current_receptacle_types",
+      "split": "probe_train_at_receptacle",
+      "n": 20104,
+      "correct_exact_sets": 9230,
+      "accuracy": 0.4591126144050935,
+      "balanced_accuracy": 0.7452931657548528,
+      "macro_f1": 0.5656635131876127
+    },
+    {
+      "encoder": "expanded",
+      "probe": "current_receptacle_types",
+      "split": "probe_eval_at_receptacle",
+      "n": 5044,
+      "correct_exact_sets": 2200,
+      "accuracy": 0.43616177636796194,
+      "balanced_accuracy": 0.7274746507871699,
+      "macro_f1": 0.5322795980831646
+    }
+  ],
+  "comparison": {
+    "holding_anything": {
+      "original": {
+        "encoder": "original",
+        "probe": "holding_anything",
+        "split": "probe_eval",
+        "n": 5755,
+        "correct_exact_sets": 4392,
+        "accuracy": 0.7631624674196351,
+        "balanced_accuracy": 0.7644502334406523,
+        "macro_f1": 0.7563896336014299
+      },
+      "expanded": {
+        "encoder": "expanded",
+        "probe": "holding_anything",
+        "split": "probe_eval",
+        "n": 5755,
+        "correct_exact_sets": 4497,
+        "accuracy": 0.7814074717636837,
+        "balanced_accuracy": 0.7833293157419416,
+        "macro_f1": 0.7771873893021608
+      },
+      "delta_accuracy_percentage_points": 1.8245004344048632,
+      "delta_balanced_accuracy_percentage_points": 1.8879082301289318,
+      "delta_macro_f1_percentage_points": 2.0797755700730947
+    },
+    "current_receptacle_types": {
+      "original": {
+        "encoder": "original",
+        "probe": "current_receptacle_types",
+        "split": "probe_eval_at_receptacle",
+        "n": 5044,
+        "correct_exact_sets": 2344,
+        "accuracy": 0.464710547184774,
+        "balanced_accuracy": 0.7407528978663641,
+        "macro_f1": 0.5558837941418406
+      },
+      "expanded": {
+        "encoder": "expanded",
+        "probe": "current_receptacle_types",
+        "split": "probe_eval_at_receptacle",
+        "n": 5044,
+        "correct_exact_sets": 2200,
+        "accuracy": 0.43616177636796194,
+        "balanced_accuracy": 0.7274746507871699,
+        "macro_f1": 0.5322795980831646
+      },
+      "delta_accuracy_percentage_points": -2.8548770816812064,
+      "delta_balanced_accuracy_percentage_points": -1.3278247079194228,
+      "delta_macro_f1_percentage_points": -2.360419605867603
+    }
+  },
+  "same_token_inputs": true,
+  "same_split": true,
+  "rendered_figures_viewed": true
+}

@@ -1,0 +1,106 @@
+{
+  "study": "expanded_corpus_1000_updates_horizon_mean_sigreg_50",
+  "thread_id": "01a1cc55-3990-75e1-82bc-c34b10a59ec3",
+  "status": "complete",
+  "workflow_complete": true,
+  "run_directories": [
+    "/work/hdd/bgzj/skumar4/text-jepa/training-runs/expanded_corpus_1000_updates_horizon_mean_sigreg_50"
+  ],
+  "new_run_directories": [
+    "/work/hdd/bgzj/skumar4/text-jepa/training-runs/expanded_corpus_1000_updates_horizon_mean_sigreg_50"
+  ],
+  "results_root": "/projects/bgzj/Text-JEPA/results",
+  "new_experiment": "expanded_corpus_1000_updates_horizon_mean_sigreg_50",
+  "reference_run": "/work/hdd/bgzj/skumar4/text-jepa/training-runs/expanded_corpus_1000_updates_sigreg_50",
+  "sigreg_scope": "initial_and_future_horizon_mean",
+  "sigreg_weight": 50,
+  "batch_size": 64,
+  "learning_rate": 0.001,
+  "updates": 1000,
+  "seed": 42,
+  "processed_windows_per_run": 64000,
+  "dataset_windows": 42078,
+  "trajectories": 5567,
+  "training_only": true,
+  "held_out": false,
+  "sigreg_batch_scaling": false,
+  "checkpoint_verifier_command": [
+    "/usr/bin/python",
+    "-c",
+    "import json; from pathlib import Path; v=json.loads(Path('/work/hdd/bgzj/skumar4/text-jepa/training-runs/expanded_corpus_1000_updates_horizon_mean_sigreg_50/checkpoint_verification.json').read_text()); assert v[\"verified\"] and v[\"completed_updates\"]==1000 and v[\"sigreg_scope\"]==\"initial_and_future_horizon_mean\" and v[\"source_and_dataset_hashes_verified\"] and v[\"sampler_and_lr_schedule_verified\"]; print(\"Compute-node checkpoint verification passed\")"
+  ],
+  "publisher_command": [
+    "/tmp/text-jepa-results/bin/python",
+    "-B",
+    "/work/hdd/bgzj/skumar4/text-jepa/training-runs/expanded_corpus_1000_updates_horizon_mean_sigreg_50/source/scripts/publish_training_run.py",
+    "--run-dir",
+    "/work/hdd/bgzj/skumar4/text-jepa/training-runs/expanded_corpus_1000_updates_horizon_mean_sigreg_50",
+    "--results-root",
+    "/projects/bgzj/Text-JEPA/results",
+    "--experiment",
+    "expanded_corpus_1000_updates_horizon_mean_sigreg_50"
+  ],
+  "preflight_job": {
+    "job_id": "23814036",
+    "allocation_pid": 1622086,
+    "allocation_session_id": 1622086,
+    "monitor_pid": 1622326,
+    "monitor_session_id": 1622326,
+    "walltime_minutes": 8,
+    "ready_notification_delivery": "queued",
+    "monitor_status_path": "/work/hdd/bgzj/skumar4/text-jepa/training-runs/expanded_corpus_1000_updates_horizon_mean_sigreg_50/monitor_23814036.json"
+  },
+  "verification": {
+    "offline_cpu_tests_passed": 38,
+    "renderer_smoke_csv_rows": 1011,
+    "renderer_png_decoded": true
+  },
+  "preflight": {
+    "verified": true,
+    "completed_updates": 10,
+    "finite_steps": true,
+    "measured_seconds_per_update": 1.8994631218956783,
+    "production_minutes": 37,
+    "source_job": "23814036",
+    "checkpoint": "/work/hdd/bgzj/skumar4/text-jepa/training-runs/expanded_corpus_1000_updates_horizon_mean_sigreg_50/checkpoints/latest.pt"
+  },
+  "production_job": {
+    "job_id": "23814054",
+    "monitor_pid": 1675974,
+    "monitor_session_id": 1675974,
+    "partitions": [
+      "gpuA40x4",
+      "gpuA100x4"
+    ],
+    "walltime_minutes": 37,
+    "ready_notification_delivery": "queued",
+    "monitor_status_path": "/work/hdd/bgzj/skumar4/text-jepa/training-runs/expanded_corpus_1000_updates_horizon_mean_sigreg_50/monitor_23814054.json",
+    "terminal_notification_delivery": "queued"
+  },
+  "last_verified_utc": "2026-11-11T22:50:26.416457+00:00",
+  "resume_verified": {
+    "event": "resumed",
+    "utc": "2026-11-11T22:10:20.556992+00:00",
+    "completed_updates": 10
+  },
+  "observed_completed_updates": 1000,
+  "completed_utc": "2026-11-11T22:50:26.416457+00:00",
+  "independent_publication_verified": true,
+  "results": "/projects/bgzj/Text-JEPA/results/alfworld/text-jepa/expanded_corpus_1000_updates_horizon_mean_sigreg_50",
+  "analysis_file": "/work/hdd/bgzj/skumar4/text-jepa/training-runs/expanded_corpus_1000_updates_horizon_mean_sigreg_50/analysis.json",
+  "effective_rank_figure_refresh": {
+    "verified": true,
+    "updated_utc": "2026-11-12T15:49:04.264423+00:00",
+    "csv_rows": 1011,
+    "csv_unchanged": true,
+    "recorded_rank_points": 11,
+    "plotted_rank_points_match_csv": true,
+    "png_decoded": true,
+    "panels": 8,
+    "initial_effective_rank": 23.013877868652344,
+    "final_effective_rank": 40.668888092041016,
+    "original_run_identity_preserved": true,
+    "training_or_evaluation_launched": false,
+    "convergence_sha256": "a37ef2cdc01ba26a2c319bc3c1b8b2ebdb2682fc97d2d35606253b0a6dbd8b79"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "verified": true,
+  "verified_utc": "2026-11-12T16:19:03.056747+00:00",
+  "csv_rows": 1011,
+  "row_counts": {
+    "probe_initial": 1,
+    "train_step": 1000,
+    "probe_final": 1,
+    "probe_checkpoint": 9
+  },
+  "numeric_field_comparisons": 23286,
+  "all_csv_scores_match_source_logs": true,
+  "complete_1000_update_exposure": true,
+  "source_and_dataset_hashes_match": true,
+  "checkpoint_digest_matches_verification": true,
+  "baseline_config_and_probe_selection_match": true,
+  "initial_prediction_and_representation_diagnostics_match": true,
+  "published_artifact_hashes_match": true,
+  "rendered_convergence_visually_inspected": true
+}

@@ -1,0 +1,60 @@
+{
+  "identity": {
+    "run": "/work/hdd/bgzj/skumar4/text-jepa/probe-runs/linear_state_probes_next_state_dynamics_original_and_expanded_corpus",
+    "created_utc": "2026-11-11T22:27:57.170932+00:00",
+    "curves": [
+      "original_sigreg_10",
+      "original_sigreg_25",
+      "original_sigreg_50"
+    ],
+    "steps": [
+      0,
+      100,
+      300,
+      600,
+      1000
+    ],
+    "source_readout_sha256": {
+      "/work/hdd/bgzj/skumar4/text-jepa/probe-runs/linear_state_probes_training_dynamics_sigreg_10_25_50/points/shared_init_step_000000/probes/shared_init_step_000000__holding_anything.npz": "130571318f2681ff7631612449c99367214612db103de2b74418653696de46a3",
+      "/work/hdd/bgzj/skumar4/text-jepa/probe-runs/linear_state_probes_training_dynamics_sigreg_10_25_50/points/shared_init_step_000000/probes/shared_init_step_000000__current_receptacle_types.npz": "a09bdc407562c02ce94e96f333043bc13b22ee8c1e939a6dca257cef59c48d6d",
+      "/work/hdd/bgzj/skumar4/text-jepa/probe-runs/linear_state_probes_training_dynamics_sigreg_10_25_50/points/sigreg_10_step_000100/probes/sigreg_10_step_000100__holding_anything.npz": "41c7595f0377403dc35b010f68a24d4d777449178426c2a5de10ac68f7753acb",
+      "/work/hdd/bgzj/skumar4/text-jepa/probe-runs/linear_state_probes_training_dynamics_sigreg_10_25_50/points/sigreg_10_step_000100/probes/sigreg_10_step_000100__current_receptacle_types.npz": "d86280ac5e309832b20fe12d72acf274c0d4c54e21e4c345b916b88c8ed173fb",
+      "/work/hdd/bgzj/skumar4/text-jepa/probe-runs/linear_state_probes_training_dynamics_sigreg_10_25_50/points/sigreg_10_step_000300/probes/sigreg_10_step_000300__holding_anything.npz": "401fff0ea4dcef532e141614e2adbb924ff4a73c49965d475c5922bd314b50ee",
+      "/work/hdd/bgzj/skumar4/text-jepa/probe-runs/linear_state_probes_training_dynamics_sigreg_10_25_50/points/sigreg_10_step_000300/probes/sigreg_10_step_000300__current_receptacle_types.npz": "cd66d108033560708fa523fb3761878e54214c336d4e4bc15eef9f77e9d656e3",
+      "/work/hdd/bgzj/skumar4/text-jepa/probe-runs/linear_state_probes_training_dynamics_sigreg_10_25_50/points/sigreg_10_step_000600/probes/sigreg_10_step_000600__holding_anything.npz": "48cb7f7f3812146b120fab4fad258f9a04044e38c17a5e562e6d0e5aa93d7fac",
+      "/work/hdd/bgzj/skumar4/text-jepa/probe-runs/linear_state_probes_training_dynamics_sigreg_10_25_50/points/sigreg_10_step_000600/probes/sigreg_10_step_000600__current_receptacle_types.npz": "024d78f370c8d940e5de9a166ebcc5e909c048a93818e472bf71fd2bc665772b",
+      "/work/hdd/bgzj/skumar4/text-jepa/probe-runs/linear_state_probes_holding_receptacle_sigreg_10_25_50/probes/sigreg_10__holding_anything.npz": "cea66feca87851623a97c42f9efccb7056efb3e73aa89726ce47973126d7be19",
+      "/work/hdd/bgzj/skumar4/text-jepa/probe-runs/linear_state_probes_holding_receptacle_sigreg_10_25_50/probes/sigreg_10__current_receptacle_types.npz": "fd41ab59bca7660547755652d4f171dd2e9b81cff5992d7cf71e7b1ba0861d42",
+      "/work/hdd/bgzj/skumar4/text-jepa/probe-runs/linear_state_probes_training_dynamics_sigreg_10_25_50/points/sigreg_25_step_000100/probes/sigreg_25_step_000100__holding_anything.npz": "e77ac9674a7bb537b3505c0f39c58036efc3c54c3e6ff84ac55acc910e905c3c",
+      "/work/hdd/bgzj/skumar4/text-jepa/probe-runs/linear_state_probes_training_dynamics_sigreg_10_25_50/points/sigreg_25_step_000100/probes/sigreg_25_step_000100__current_receptacle_types.npz": "7ff97a49aa69deb3cb787ac0a233307b3894af8f26289f8444134311fdab0ece",
+      "/work/hdd/bgzj/skumar4/text-jepa/probe-runs/linear_state_probes_training_dynamics_sigreg_10_25_50/points/sigreg_25_step_000300/probes/sigreg_25_step_000300__holding_anything.npz": "e4645273cdf2a73a5f94aa7d6fff6bbec2c94e88c3f958b506b0636ecd014373",
+      "/work/hdd/bgzj/skumar4/text-jepa/probe-runs/linear_state_probes_training_dynamics_sigreg_10_25_50/points/sigreg_25_step_000300/probes/sigreg_25_step_000300__current_receptacle_types.npz": "acf79dddf6a09fb60ba50074b194b2906444a729acf7f3a999bfea79bc938a03",
+      "/work/hdd/bgzj/skumar4/text-jepa/probe-runs/linear_state_probes_training_dynamics_sigreg_10_25_50/points/sigreg_25_step_000600/probes/sigreg_25_step_000600__holding_anything.npz": "402e8871c052ac6008b36424d2e70c1b332859d6add06e5b07b3c70888245f55",
+      "/work/hdd/bgzj/skumar4/text-jepa/probe-runs/linear_state_probes_training_dynamics_sigreg_10_25_50/points/sigreg_25_step_000600/probes/sigreg_25_step_000600__current_receptacle_types.npz": "4cc6df32aea445ec4158594aaddc7e0cba2bb850499857703482f8748e6aa651",
+      "/work/hdd/bgzj/skumar4/text-jepa/probe-runs/linear_state_probes_holding_receptacle_sigreg_10_25_50/probes/sigreg_25__holding_anything.npz": "a8127eeb17704bb2f5780dbcd41e629c50804b04116aadf423dd472b10d41d48",
+      "/work/hdd/bgzj/skumar4/text-jepa/probe-runs/linear_state_probes_holding_receptacle_sigreg_10_25_50/probes/sigreg_25__current_receptacle_types.npz": "73ab3dd24695bd0641540a1504be8a3876b8dc8086b546220c18d1891fce4fb1",
+      "/work/hdd/bgzj/skumar4/text-jepa/probe-runs/linear_state_probes_training_dynamics_sigreg_10_25_50/points/sigreg_50_step_000100/probes/sigreg_50_step_000100__holding_anything.npz": "ed18589f272348009532652079cbe881927c058a5b422c8906a0a4c91e9b14ad",
+      "/work/hdd/bgzj/skumar4/text-jepa/probe-runs/linear_state_probes_training_dynamics_sigreg_10_25_50/points/sigreg_50_step_000100/probes/sigreg_50_step_000100__current_receptacle_types.npz": "e1d2d8549745279a84f1c16a2dbe63f7a71a2f9e0209553f3006615974804fd9",
+      "/work/hdd/bgzj/skumar4/text-jepa/probe-runs/linear_state_probes_training_dynamics_sigreg_10_25_50/points/sigreg_50_step_000300/probes/sigreg_50_step_000300__holding_anything.npz": "81f4fcd421e8b1d974f0ca8c72c33444a8228d7dbdd632469573659770cbd1d5",
+      "/work/hdd/bgzj/skumar4/text-jepa/probe-runs/linear_state_probes_training_dynamics_sigreg_10_25_50/points/sigreg_50_step_000300/probes/sigreg_50_step_000300__current_receptacle_types.npz": "0068d9127d9583db06d984cb47e68f88c5f62ac391703e8e33c430b2a6bdc3fc",
+      "/work/hdd/bgzj/skumar4/text-jepa/probe-runs/linear_state_probes_training_dynamics_sigreg_10_25_50/points/sigreg_50_step_000600/probes/sigreg_50_step_000600__holding_anything.npz": "a256afd18216cde1ac4ebe1d2661fd0d7201cabce34af530943e090655b4e4e7",
+      "/work/hdd/bgzj/skumar4/text-jepa/probe-runs/linear_state_probes_training_dynamics_sigreg_10_25_50/points/sigreg_50_step_000600/probes/sigreg_50_step_000600__current_receptacle_types.npz": "7fb2ce1ecafb7825bc8eef55c5df46d23e037ae6c7e85002d4b583a21a2fa9f8",
+      "/work/hdd/bgzj/skumar4/text-jepa/probe-runs/linear_state_probes_holding_receptacle_sigreg_10_25_50/probes/sigreg_50__holding_anything.npz": "7d34951c8078382dfb50f8ca99332475fa9732343c37312dbfb94e045b03c6aa",
+      "/work/hdd/bgzj/skumar4/text-jepa/probe-runs/linear_state_probes_holding_receptacle_sigreg_10_25_50/probes/sigreg_50__current_receptacle_types.npz": "d427a1e7a2c4c1961ebb10271ca7ceff52bcbd9f0801b3ea4a75487eeb508d75",
+      "/work/hdd/bgzj/skumar4/text-jepa/probe-runs/linear_state_probes_training_dynamics_original_and_expanded_corpus/points/expanded_sigreg_50_step_000100/probes/expanded_sigreg_50_step_000100__holding_anything.npz": "3570b3d8e74e35ee156d157a6160c851ea8ff6677791dd8943f991b5215ab39a",
+      "/work/hdd/bgzj/skumar4/text-jepa/probe-runs/linear_state_probes_training_dynamics_original_and_expanded_corpus/points/expanded_sigreg_50_step_000100/probes/expanded_sigreg_50_step_000100__current_receptacle_types.npz": "977cf00593a2fd773721d467f2c0a11fc22c85b80578f7598da07cf1b2e9cc9b",
+      "/work/hdd/bgzj/skumar4/text-jepa/probe-runs/linear_state_probes_training_dynamics_original_and_expanded_corpus/points/expanded_sigreg_50_step_000300/probes/expanded_sigreg_50_step_000300__holding_anything.npz": "2f6bd1ef6174f04929bc28cc27e0704f3c7e80c4cba8cb3bfabc7265acc4eb16",
+      "/work/hdd/bgzj/skumar4/text-jepa/probe-runs/linear_state_probes_training_dynamics_original_and_expanded_corpus/points/expanded_sigreg_50_step_000300/probes/expanded_sigreg_50_step_000300__current_receptacle_types.npz": "8a0e6f68ebf91673c713489e9c9270e82227c058e65b66bb81ca407ce573ea32",
+      "/work/hdd/bgzj/skumar4/text-jepa/probe-runs/linear_state_probes_training_dynamics_original_and_expanded_corpus/points/expanded_sigreg_50_step_000600/probes/expanded_sigreg_50_step_000600__holding_anything.npz": "735028d3db09fa323a53775b94d3ee5a98c6ad2d9c299ec2be5472a35a557783",
+      "/work/hdd/bgzj/skumar4/text-jepa/probe-runs/linear_state_probes_training_dynamics_original_and_expanded_corpus/points/expanded_sigreg_50_step_000600/probes/expanded_sigreg_50_step_000600__current_receptacle_types.npz": "8211d140a5698ddc02232304de4c0394e0060f84341bac122f018aa6c60bed0f",
+      "/work/hdd/bgzj/skumar4/text-jepa/probe-runs/linear_state_probes_expanded_corpus_sigreg_50/probes/expanded_sigreg_50__holding_anything.npz": "695d13bda5b7321b10b415eb164f241a615abc669413463717a2314931feb9f9",
+      "/work/hdd/bgzj/skumar4/text-jepa/probe-runs/linear_state_probes_expanded_corpus_sigreg_50/probes/expanded_sigreg_50__current_receptacle_types.npz": "4007a39d44ec5270409477fe395ab90edcf3a502defed9ac0487a798badd2499"
+    },
+    "common_transitions_sha256": "3497c8bc3c9c4004d09240780e7b3f4bb3f1bb8c0ea9b2fa819ba17065190526"
+  },
+  "published_sha256": {
+    "metrics.csv": "31ea5e18fe560e53c0020e8c9c1270fe7e9bca1b66f5fba2f00a4750602086b4",
+    "README.md": "7eb078d99e61540406b0f239fc4967a87c62ba84c8dde07c4918338c31a45ab6",
+    "convergence.png": "ba9dacf595d336d395224e8c7afe31ddcf38dcd2e2d7be9e91daddfa5c717ab8"
+  }
+}

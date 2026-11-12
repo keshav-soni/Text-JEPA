@@ -1,0 +1,23 @@
+{
+  "verified": true,
+  "verified_utc": "2026-11-11T22:32:53.393526+00:00",
+  "unique_checkpoint_points": 17,
+  "displayed_points": 20,
+  "score_rows": 480,
+  "transitions": 25148,
+  "eval_transitions": 5044,
+  "probe_weights_unchanged": true,
+  "probe_normalization_unchanged": true,
+  "probe_training_performed": false,
+  "world_model_training_performed": false,
+  "same_target_pairs_for_all_methods": true,
+  "game_overlap": 0,
+  "independent_numpy_transition_sample_per_point": 64,
+  "numpy_transition_max_abs_error": 7.884814481329272e-07,
+  "prediction_logits_and_all_scores_recomputed": true,
+  "encoded_next_location_scores_equal_prior_matched_state_scores": true,
+  "official_validation_test_used": false,
+  "csv_rows": 7922,
+  "csv_values_match": true,
+  "png_decoded": true
+}

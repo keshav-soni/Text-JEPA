@@ -1,0 +1,92 @@
+{
+  "original": {
+    "run": "/work/hdd/bgzj/skumar4/text-jepa/training-runs/full_corpus_sigreg_25_50_20261106T182007Z/sigreg_50",
+    "dataset_windows": 18042,
+    "processed_windows": 64000,
+    "unique_window_indices_used": 18042,
+    "effective_data_passes": 3.5472785722203746,
+    "last100_mean": {
+      "total_loss": 0.7550777101516724,
+      "pred_loss": 0.16881612926721573,
+      "sigreg_loss": 0.011725231623277068,
+      "latent_avg_std": 0.97580282330513
+    },
+    "final_probe": {
+      "prediction_loss": 0.3561108857393265,
+      "sigreg_loss": 0.04595973528921604,
+      "identity_prediction_loss": 1.2081056609749794,
+      "prediction_over_identity": 0.2947679969084275,
+      "model_mse_per_step": [
+        0.05171377211809158,
+        0.11396787315607071,
+        0.19042924046516418
+      ],
+      "scramble_mse_per_step": [
+        0.21450385451316833,
+        0.3677641451358795,
+        0.5321878045797348
+      ],
+      "identity_mse_per_step": [
+        0.22852232307195663,
+        0.4102247804403305,
+        0.5693585574626923
+      ],
+      "latent_avg_std": 1.0143698453903198,
+      "latent_min_std": 0.7643442749977112,
+      "latent_mean_norm": 1.3611085414886475,
+      "effective_rank": 41.760860443115234
+    },
+    "median_compute_plus_collation_seconds": 1.9152637489896733,
+    "peak_allocated_gib": 1.7083468437194824,
+    "peak_reserved_gib": 3.859375,
+    "action_scrambling_penalty_percent": 212.9519059534073
+  },
+  "expanded": {
+    "run": "/work/hdd/bgzj/skumar4/text-jepa/training-runs/expanded_corpus_1000_updates_sigreg_50",
+    "dataset_windows": 42078,
+    "processed_windows": 64000,
+    "unique_window_indices_used": 42068,
+    "effective_data_passes": 1.5209848376823993,
+    "last100_mean": {
+      "total_loss": 0.7927729177474976,
+      "pred_loss": 0.18403227910399436,
+      "sigreg_loss": 0.012174812788143754,
+      "latent_avg_std": 0.9796628934144974
+    },
+    "final_probe": {
+      "prediction_loss": 0.31957264244556427,
+      "sigreg_loss": 0.05101713910698891,
+      "identity_prediction_loss": 1.2427156418561935,
+      "prediction_over_identity": 0.257156691106126,
+      "model_mse_per_step": [
+        0.05405614525079727,
+        0.10456889867782593,
+        0.16094759106636047
+      ],
+      "scramble_mse_per_step": [
+        0.23280101269483566,
+        0.38498257100582123,
+        0.6029401421546936
+      ],
+      "identity_mse_per_step": [
+        0.2219870686531067,
+        0.412105068564415,
+        0.6086235046386719
+      ],
+      "latent_avg_std": 0.9732764959335327,
+      "latent_min_std": 0.7553306221961975,
+      "latent_mean_norm": 1.6735244989395142,
+      "effective_rank": 40.179561614990234
+    },
+    "median_compute_plus_collation_seconds": 1.9813452110392973,
+    "peak_allocated_gib": 1.7174501419067383,
+    "peak_reserved_gib": 3.048828125,
+    "action_scrambling_penalty_percent": 281.9863130253666
+  },
+  "relative_last100_change_percent": {
+    "total_loss": 4.992228891017514,
+    "pred_loss": 9.013445517811448,
+    "sigreg_loss": 3.8343051916703397
+  },
+  "scope": "Single-seed training-distribution comparison; distinct probe pools and learned target geometries; no held-out generalization conclusion."
+}

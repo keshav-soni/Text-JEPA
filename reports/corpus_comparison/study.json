@@ -1,0 +1,79 @@
+{
+  "study": "original_vs_expanded_corpus_sigreg_50",
+  "run_directories": [
+    "/work/hdd/bgzj/skumar4/text-jepa/training-runs/full_corpus_sigreg_25_50_20261106T182007Z/sigreg_50",
+    "/work/hdd/bgzj/skumar4/text-jepa/training-runs/expanded_corpus_1000_updates_sigreg_50"
+  ],
+  "new_run_directories": [
+    "/work/hdd/bgzj/skumar4/text-jepa/training-runs/expanded_corpus_1000_updates_sigreg_50"
+  ],
+  "reused_run_directories": [
+    "/work/hdd/bgzj/skumar4/text-jepa/training-runs/full_corpus_sigreg_25_50_20261106T182007Z/sigreg_50"
+  ],
+  "results_root": "/projects/bgzj/Text-JEPA/results",
+  "new_experiment": "expanded_corpus_1000_updates_sigreg_50",
+  "comparison_experiment": "original_vs_expanded_corpus_1000_updates_sigreg_50",
+  "sigreg_weight": 50,
+  "batch_size": 64,
+  "updates": 1000,
+  "processed_windows_per_run": 64000,
+  "original_dataset_windows": 18042,
+  "expanded_dataset_windows": 42078,
+  "original_trajectories": 3553,
+  "expanded_trajectories": 5567,
+  "training_only": true,
+  "held_out": false,
+  "sigreg_batch_scaling": false,
+  "workflow_complete": true,
+  "checkpoint_verifier_command": [
+    "/usr/bin/python",
+    "-c",
+    "import json; from pathlib import Path; v=json.loads(Path('/work/hdd/bgzj/skumar4/text-jepa/training-runs/expanded_corpus_1000_updates_sigreg_50/checkpoint_verification.json').read_text()); assert v[\"verified\"] and v[\"completed_updates\"]==1000; print(\"Compute-node checkpoint verification passed\")"
+  ],
+  "publisher_command": [
+    "/tmp/text-jepa-results/bin/python",
+    "-B",
+    "/work/hdd/bgzj/skumar4/text-jepa/training-runs/expanded_corpus_1000_updates_sigreg_50/publication_source/publish_corpus_training.py",
+    "--study-file",
+    "/projects/bgzj/Text-JEPA/reports/corpus_comparison/study.json"
+  ],
+  "renderer_verification": {
+    "passed": true,
+    "original_sampler_hashes": 1000,
+    "lr_schedule_verified": true,
+    "metrics_schema_verified": true,
+    "png_rendered": true
+  },
+  "preflight": {
+    "verified": true,
+    "completed_updates": 10,
+    "finite_steps": true,
+    "measured_seconds_per_update": 1.911622293991968,
+    "production_minutes": 37,
+    "source_job": "23805394",
+    "checkpoint": "/work/hdd/bgzj/skumar4/text-jepa/training-runs/expanded_corpus_1000_updates_sigreg_50/checkpoints/latest.pt"
+  },
+  "production_job": {
+    "job_id": "23806768",
+    "monitor_pid": 2300183,
+    "monitor_session_id": 2300183,
+    "ready_notification_delivery": "queued",
+    "walltime_minutes": 37,
+    "terminal_notification_delivery": "queued"
+  },
+  "status": "complete",
+  "training_config_matches_reference": true,
+  "model_loss_training_data_source_matches_reference": true,
+  "publication_renderer_revision": {
+    "reason": "Log-scale probe prediction/identity axis so initialization does not obscure trained values; no metric or training change.",
+    "source_sha256": {
+      "publish_corpus_training.py": "ec3ab4d66a8bd8520104e297218cfa5a2b0fd9804dc2742025688c9d08002b48",
+      "publish_training_pilot.py": "778264e0ab18f7cb9da69ad054ca8e46d4c2edf6d8684676dcbd75a042ef3c9c",
+      "publish_training_run.py": "3a40c44b51273d479bd1fe818c89c02839e35bf54714d16abf91a40459b0c226"
+    }
+  },
+  "comparison_verified": true,
+  "completed_utc": "2026-11-11T20:02:47.115384+00:00",
+  "analysis_file": "/work/hdd/bgzj/skumar4/text-jepa/training-runs/expanded_corpus_1000_updates_sigreg_50/analysis.json",
+  "comparison_results": "/projects/bgzj/Text-JEPA/results/alfworld/text-jepa/original_vs_expanded_corpus_1000_updates_sigreg_50"
+}

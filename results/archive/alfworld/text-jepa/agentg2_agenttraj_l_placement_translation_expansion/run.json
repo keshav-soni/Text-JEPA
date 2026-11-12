@@ -1,0 +1,87 @@
+{
+  "data_root": "/work/hdd/bgzj/skumar4/text-jepa/alfworld",
+  "baseline_path": "/work/hdd/bgzj/skumar4/text-jepa/datasets/agentg2/b7df19d08971/alfworld_train.jsonl",
+  "baseline_sha256": "23c9d5cdc3e6f273232f5b7faea8b003c77168c7b3e11fa2ffc97ce782924756",
+  "raw_source": "/work/hdd/bgzj/skumar4/text-jepa/datasets/public_trajectory_audit/agenttraj_l/cb518f5359f0/raw/alfworld_train.json",
+  "raw_source_sha256": "423a6316906b56359d350cded873bf55b7642881056f830beb4b649e4243e52f",
+  "manifest_sha256": {
+    "train": "ba7c91daae27085d21c8e4af59329cd88e5f22d09f5a88cbcdd087fdf4cc5162",
+    "valid_seen": "6275be8f7cec39f41b11ea247f426bd74b69d3b662c7fda11b86754dc2b658f9",
+    "valid_unseen": "2d3f857db1d9592b49301b20272da8874c4fda321b37c631263ec1e5e1ab8bb0"
+  },
+  "game_archive_sha256": "5df77ea759f2211a4106082839ddbbb790f1ba4e7d097ed732cf453f72aa36cf",
+  "workflow": "agenttraj_l_translated_dataset_expansion",
+  "experiment": "agentg2_agenttraj_l_placement_translation_expansion",
+  "thread_id": "01a1cbca-c9f8-73a2-a8d8-25f9cd127f08",
+  "created_utc": "2026-11-11T18:56:28.555219+00:00",
+  "parent_run": "/work/hdd/bgzj/skumar4/text-jepa/datasets/agentg2_agenttraj_l_training_expansion",
+  "parent_failures_path": "/work/hdd/bgzj/skumar4/text-jepa/datasets/agentg2_agenttraj_l_training_expansion/failed_replays.jsonl",
+  "parent_failures_sha256": "ee062f6c8c693d69f1ffc925ea1545527293b0a37e042e4d0329a64b641df708",
+  "reused_added_sha256": "e4ffbf5935fa5049119a4240920144bf481555efc786c2272a87033842fffd4e",
+  "expected_candidates": 1784,
+  "action_translation": "put_in_on_to_move_to_v1",
+  "candidate_path": "/work/hdd/bgzj/skumar4/text-jepa/datasets/agentg2_agenttraj_l_placement_translation_expansion/inputs/translation_candidates.jsonl",
+  "candidate_sha256": "03c0c0be0a4f347e33013f4023c43c0bf954682bbd5bbd04e29922b4fcc506ba",
+  "source_sha256": {
+    "publish_agenttraj_expansion.py": "40e74a1cc7bdaa8b5e077be0db36ac7a68324a5d743c83ea9b58eb9ece8fd132",
+    "watch_agenttraj_expansion.py": "5a41ea88d1e97efaf8dfc98752e0a48443dc90dbaa80b050f3eea5a03001ef4e",
+    "import_agenttraj_l.py": "66087bedec760f9c920cd2a8728e2fcae42dbefa111e5364cd31cf6010e42e6d",
+    "launch_agenttraj_expansion.py": "e6df9c9a0c0177b5339ec5b40ad5323a05395d760ffcdaade0de99b508d9d792",
+    "audit_public_trajectories.py": "6306ee660bc60bb9e75a0a99da273b1cb08813d301f45cc2b71f84b6e8994f9c",
+    "alfworld.yaml": "f630dbb28eee91c2aa7ffe654ba2f9a687a2f2727ec7f0bc2ff07992ec562269",
+    "prepare_agenttraj_translation.py": "eabb890e5c1518ec3a756ed3a65792866141dcf1ebea7376dde17350cc7db908",
+    "verify_agenttraj_l.py": "001d4c1ad6c044a18eb67586a7540ce711696c4294a176ee0e76b9a4c4ab2bda",
+    "import_agentg2.py": "201d458070013d0f6446e03e559d172390ef1a6113677833043ffc14dde679c8",
+    "publish_translated_agenttraj.py": "3d750f0581d97816b3bd51c277e4bff59eb9f9bc33f087c96ce36f9f8bd858f3",
+    "watch_agentg2.py": "1e16d3f7586eccfbee7b48deb1de9660dc6aabd373dc4b5c212af3660e88e174"
+  },
+  "workers": 16,
+  "seed": 42,
+  "jobs": [
+    {
+      "job_id": "23803844",
+      "command": [
+        "sbatch",
+        "--parsable",
+        "--account=bgzj-delta-gpu",
+        "--partition=gpuA40x4,gpuA100x4",
+        "--nodes=1",
+        "--ntasks=1",
+        "--cpus-per-task=16",
+        "--gpus-per-node=1",
+        "--mem=12G",
+        "--time=00:15:00",
+        "--job-name=tj-agenttraj-replay",
+        "--output=/work/hdd/bgzj/skumar4/text-jepa/datasets/agentg2_agenttraj_l_placement_translation_expansion/allocation_1.log",
+        "--open-mode=append",
+        "/work/hdd/bgzj/skumar4/text-jepa/datasets/agentg2_agenttraj_l_placement_translation_expansion/replay_and_verify.sh"
+      ],
+      "log": "/work/hdd/bgzj/skumar4/text-jepa/datasets/agentg2_agenttraj_l_placement_translation_expansion/allocation_1.log",
+      "walltime_minutes": 15,
+      "submitted_utc": "2026-11-11T18:56:53.143006+00:00",
+      "monitor_pid": 1501468,
+      "monitor_session_id": 1501468,
+      "monitor_status_path": "/work/hdd/bgzj/skumar4/text-jepa/datasets/agentg2_agenttraj_l_placement_translation_expansion/monitor_23803844.json"
+    }
+  ],
+  "completed": true,
+  "handled": true,
+  "allocation_choice": "User explicitly selected keeping BGZJ GPU allocation; replay is CPU-only",
+  "resume_command": [
+    "/projects/bgzj/Text-JEPA/.venv/bin/python",
+    "-B",
+    "/work/hdd/bgzj/skumar4/text-jepa/datasets/agentg2_agenttraj_l_placement_translation_expansion/source/launch_agenttraj_expansion.py",
+    "--run-dir",
+    "/work/hdd/bgzj/skumar4/text-jepa/datasets/agentg2_agenttraj_l_placement_translation_expansion"
+  ],
+  "publisher_command": [
+    "/tmp/text-jepa-results/bin/python",
+    "-B",
+    "/work/hdd/bgzj/skumar4/text-jepa/datasets/agentg2_agenttraj_l_placement_translation_expansion/source/publish_translated_agenttraj.py",
+    "--run-dir",
+    "/work/hdd/bgzj/skumar4/text-jepa/datasets/agentg2_agenttraj_l_placement_translation_expansion"
+  ],
+  "publication_verified": true,
+  "verified": true,
+  "independent_publication_check": "/work/hdd/bgzj/skumar4/text-jepa/datasets/agentg2_agenttraj_l_placement_translation_expansion/independent_publication_check.json"
+}

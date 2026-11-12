@@ -1,0 +1,24 @@
+{
+  "identity": {
+    "run": "/work/hdd/bgzj/skumar4/text-jepa/probe-runs/linear_state_probes_expanded_corpus_sigreg_50",
+    "prior_run": "/work/hdd/bgzj/skumar4/text-jepa/probe-runs/linear_state_probes_holding_receptacle_sigreg_10_25_50",
+    "created_utc": "2026-11-11T20:12:35.217669+00:00",
+    "split_sha256": "20a00f05e9a00a09195e1e852734128f5123d6f771236a5a36820262ba041a29",
+    "examples_sha256": "dfcf824af40ee4cfcdd41ce185526f20bd7e8f3951e82c3b708c9a9276b5dfe7",
+    "checkpoint_hashes": {
+      "expanded_sigreg_50": "ba85e37394a219f84391f63dc9d29173fc36ef6e6454c5d2843218a9d2c4f079",
+      "sigreg_50": "45197f0d637fd545a93047e07ecd744c07b13962d3bdeff67b38b20c3b1cd868"
+    }
+  },
+  "published_sha256": {
+    "metrics.csv": "4b6d88109263dd8a15c891bdc2d6842b5ecfcdd7eff0ae1bbd39a14a2b06ceed",
+    "README.md": "23195a1f009461f6ae29280921e28254a8757ece464589c0a845b037e6e88ac4",
+    "convergence.png": "d93c0eb3322f99762ac026adf8324e8c29a9177d9c06ae7d30bbef5e3d9d7139"
+  },
+  "layout": "consolidated_current_and_next_state",
+  "source_exports": [
+    "/projects/bgzj/Text-JEPA/results/archive/alfworld/text-jepa/linear_state_probe_report_consolidation/original_exports/linear_state_probes_original_vs_expanded_corpus_sigreg_50",
+    "/projects/bgzj/Text-JEPA/results/archive/alfworld/text-jepa/linear_state_probe_report_consolidation/original_exports/linear_state_probes_training_dynamics_original_and_expanded_corpus",
+    "/projects/bgzj/Text-JEPA/results/archive/alfworld/text-jepa/linear_state_probe_report_consolidation/original_exports/linear_state_probes_next_state_dynamics_original_and_expanded_corpus"
+  ]
+}

@@ -131,7 +131,11 @@ def test_train_and_validation_use_same_unnormalized_state_space(offline_backbone
         "target_obs_attention_mask": torch.ones(batch_size, 3, 7, dtype=torch.long),
     }
     with torch.no_grad():
-        expected = model.encoders.encode_observation(batch["obs_0_input_ids"], batch["obs_0_attention_mask"])
+        expected = torch.stack([
+            model.encoders.encode_observation(batch["obs_0_input_ids"], batch["obs_0_attention_mask"]),
+            *[model.encoders.encode_observation(batch["target_obs_input_ids"][:, k],
+                                               batch["target_obs_attention_mask"][:, k]) for k in range(3)],
+        ])
     initial_batches = model.encoders.obs_head.bn.num_batches_tracked.item()
     initial_backbone = next(model.encoders.backbone.parameters()).detach().clone()
     initial_output = model.encoders.obs_head.output_proj.weight.detach().clone()
@@ -143,18 +147,65 @@ def test_train_and_validation_use_same_unnormalized_state_space(offline_backbone
     assert not torch.equal(initial_output, model.encoders.obs_head.output_proj.weight)
     torch.testing.assert_close(initial_backbone, next(model.encoders.backbone.parameters()))
     assert not model.encoders.backbone.training
-    # Initial observation plus three detached target batches update BatchNorm.
+    # Initial observation plus three future observation batches update BatchNorm.
     assert model.encoders.obs_head.bn.num_batches_tracked.item() == initial_batches + (4 if batch_size > 1 else 0)
     assert torch.isfinite(torch.tensor(metrics["train/total_loss"]))
     model.eval()
     before_eval = {name: buffer.clone() for name, buffer in model.encoders.obs_head.bn.named_buffers()}
     with torch.no_grad():
-        expected_eval = model.encoders.encode_observation(batch["obs_0_input_ids"], batch["obs_0_attention_mask"])
+        expected_eval = torch.stack([
+            model.encoders.encode_observation(batch["obs_0_input_ids"], batch["obs_0_attention_mask"]),
+            *[model.encoders.encode_observation(batch["target_obs_input_ids"][:, k],
+                                               batch["target_obs_attention_mask"][:, k]) for k in range(3)],
+        ])
     metrics = evaluate_epoch(model, [batch], pred, sigreg, 0.01, torch.device("cpu"))
     torch.testing.assert_close(sigreg.input, expected_eval)
     assert torch.isfinite(torch.tensor(metrics["val/total_loss"]))
     for name, buffer in model.encoders.obs_head.bn.named_buffers():
         torch.testing.assert_close(buffer, before_eval[name])
+
+
+@pytest.mark.parametrize("sigreg_weight", [0., 1.])
+@pytest.mark.parametrize("horizon", [1, 3])
+def test_future_observation_gradients_come_only_from_sigreg(offline_backbone, sigreg_weight, horizon):
+    torch.manual_seed(23)
+    model = TextJEPA(latent_dim=8, action_dim=8, hidden_dim=16)
+    batch_size = 4
+    batch = {
+        "obs_0_input_ids": torch.randint(3, 32, (batch_size, 7)),
+        "obs_0_attention_mask": torch.ones(batch_size, 7, dtype=torch.long),
+        "action_input_ids": torch.randint(3, 32, (batch_size, horizon, 4)),
+        "action_attention_mask": torch.ones(batch_size, horizon, 4, dtype=torch.long),
+        "target_obs_input_ids": torch.randint(3, 32, (batch_size, horizon, 7)),
+        "target_obs_attention_mask": torch.ones(batch_size, horizon, 7, dtype=torch.long),
+    }
+    observations = []
+    def record_observation(module, args, output):
+        assert output.requires_grad
+        output.retain_grad()
+        observations.append(output)
+    handle = model.encoders.obs_head.register_forward_hook(record_observation)
+    optimizer = torch.optim.SGD((p for p in model.parameters() if p.requires_grad), lr=0.)
+    sigreg = RecordingSIGReg(num_projections=16)
+    try:
+        metrics = train_epoch(model, [batch], optimizer, None, RecordingPredictionLoss(),
+                              sigreg, sigreg_weight, 0., torch.device("cpu"))
+    finally:
+        handle.remove()
+    assert sigreg.input.shape == (horizon + 1, batch_size, 8)
+    assert len(observations) == horizon + 1
+    assert observations[0].grad.abs().sum() > 0
+    for future in observations[1:]:
+        assert future.grad is not None and torch.isfinite(future.grad).all()
+        if sigreg_weight:
+            assert future.grad.abs().sum() > 0
+        else:
+            assert torch.count_nonzero(future.grad) == 0
+    assert all(p.grad is None for p in model.encoders.backbone.parameters())
+    assert any(p.grad is not None and p.grad.abs().sum() > 0 for p in model.predictor.parameters())
+    assert any(p.grad is not None and p.grad.abs().sum() > 0 for p in model.encoders.action_head.parameters())
+    assert metrics['train/total_loss'] == pytest.approx(
+        metrics['train/pred_loss'] + sigreg_weight * metrics['train/sigreg_loss'])
 
 
 def test_prediction_loss_trains_entire_action_projection(offline_backbone):

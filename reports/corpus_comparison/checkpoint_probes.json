@@ -1,0 +1,99 @@
+{
+  "run_directory": "/work/hdd/bgzj/skumar4/text-jepa/probe-runs/linear_state_probes_training_dynamics_original_and_expanded_corpus",
+  "experiment": "linear_state_probes_training_dynamics_original_and_expanded_corpus",
+  "workflow": "expanded_corpus_probe_dynamics",
+  "jobs": [
+    {
+      "job_id": "23811820",
+      "allocation_pid": 16560,
+      "allocation_session_id": 16560,
+      "phase": "preflight",
+      "command": [
+        "salloc",
+        "--account=bgzj-delta-gpu",
+        "--partition=gpuA40x4-interactive,gpuA100x4-interactive",
+        "--nodes=1",
+        "--ntasks=1",
+        "--cpus-per-task=8",
+        "--gpus-per-node=1",
+        "--mem=24G",
+        "--time=00:05:00",
+        "--job-name=tj-expanded-probes-preflight",
+        "srun",
+        "--ntasks=1",
+        "--cpu-bind=cores",
+        "bash",
+        "/work/hdd/bgzj/skumar4/text-jepa/probe-runs/linear_state_probes_training_dynamics_original_and_expanded_corpus/run_preflight.sh"
+      ],
+      "minutes": 5,
+      "log": "/work/hdd/bgzj/skumar4/text-jepa/probe-runs/linear_state_probes_training_dynamics_original_and_expanded_corpus/preflight_1_allocation.log",
+      "partitions": [
+        "gpuA40x4-interactive",
+        "gpuA100x4-interactive"
+      ],
+      "monitor_pid": 20044,
+      "monitor_session_id": 20044,
+      "handled": true,
+      "completed": true,
+      "verified": true,
+      "notification_delivery": "queued",
+      "monitor_host": "dt-login01.delta.ncsa.illinois.edu"
+    },
+    {
+      "job_id": "23811840",
+      "phase": "production",
+      "command": [
+        "sbatch",
+        "--parsable",
+        "--account=bgzj-delta-gpu",
+        "--partition=gpuA40x4,gpuA100x4",
+        "--nodes=1",
+        "--ntasks=1",
+        "--cpus-per-task=8",
+        "--gpus-per-node=1",
+        "--mem=24G",
+        "--time=00:10:00",
+        "--job-name=tj-expanded-probes-production",
+        "--output=/work/hdd/bgzj/skumar4/text-jepa/probe-runs/linear_state_probes_training_dynamics_original_and_expanded_corpus/production_2_allocation.log",
+        "/work/hdd/bgzj/skumar4/text-jepa/probe-runs/linear_state_probes_training_dynamics_original_and_expanded_corpus/run_production.sh"
+      ],
+      "minutes": 10,
+      "log": "/work/hdd/bgzj/skumar4/text-jepa/probe-runs/linear_state_probes_training_dynamics_original_and_expanded_corpus/production_2_allocation.log",
+      "partitions": [
+        "gpuA40x4",
+        "gpuA100x4"
+      ],
+      "monitor_pid": 57705,
+      "monitor_session_id": 57705,
+      "handled": true,
+      "completed": true,
+      "verified": true,
+      "notification_delivery": "queued",
+      "monitor_host": "dt-login01.delta.ncsa.illinois.edu"
+    }
+  ],
+  "steps": [
+    0,
+    100,
+    300,
+    600,
+    1000
+  ],
+  "new_checkpoints": [
+    100,
+    300,
+    600
+  ],
+  "reused_checkpoints": [
+    0,
+    1000
+  ],
+  "common_states": 28701,
+  "split_sha256": "20a00f05e9a00a09195e1e852734128f5123d6f771236a5a36820262ba041a29",
+  "initialization_validation": "/work/hdd/bgzj/skumar4/text-jepa/probe-runs/linear_state_probes_training_dynamics_original_and_expanded_corpus/initialization_validation.json",
+  "status": "complete",
+  "workflow_complete": true,
+  "verified": true,
+  "results": "/projects/bgzj/Text-JEPA/results/alfworld/text-jepa/linear_state_probes_training_dynamics_original_and_expanded_corpus",
+  "independent_verification": "/work/hdd/bgzj/skumar4/text-jepa/probe-runs/linear_state_probes_training_dynamics_original_and_expanded_corpus/independent_verification.json"
+}

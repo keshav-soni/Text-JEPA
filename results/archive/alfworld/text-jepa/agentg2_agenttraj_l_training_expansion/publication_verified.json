@@ -1,0 +1,29 @@
+{
+  "verified": true,
+  "dataset_path": "/work/hdd/bgzj/skumar4/text-jepa/datasets/agentg2_agenttraj_l_training_expansion/alfworld_train.jsonl",
+  "dataset_sha256": "a2803cc3216ab6f89f9c0631293527519955e7ce3a95152d74ebb5a13b815e8e",
+  "baseline_sha256": "23c9d5cdc3e6f273232f5b7faea8b003c77168c7b3e11fa2ffc97ce782924756",
+  "added_sha256": "e4ffbf5935fa5049119a4240920144bf481555efc786c2272a87033842fffd4e",
+  "baseline_preserved": true,
+  "active_training_link": "/projects/bgzj/Text-JEPA/data/trajectories/alfworld_train.jsonl",
+  "results_directory": "/projects/bgzj/Text-JEPA/results/alfworld/text-jepa/agentg2_agenttraj_l_training_expansion",
+  "counts": {
+    "trajectories": 3783,
+    "unique_games": 3553,
+    "transitions": 27661,
+    "three_step_windows": 20095,
+    "no_op_transitions": 186
+  },
+  "added_counts": {
+    "trajectories": 230,
+    "unique_games": 230,
+    "transitions": 2513,
+    "three_step_windows": 2053,
+    "no_op_transitions": 120
+  },
+  "figure_sha256": "f5c71a2c9ec08c2edf89291c578035649e5580bd742105815143e5f11fd78129",
+  "metrics_sha256": "c4d6bbb9a35d60421d3225fd8cdbe85c235af3d7563935c315e28e2d6dcf7020",
+  "unique_executed_game_action_sequences": 3783,
+  "training_only": true,
+  "figure_refresh_reason": "Legend moved below panels to avoid covering count label; saved CSV counts unchanged."
+}

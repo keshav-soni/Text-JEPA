@@ -1,0 +1,25 @@
+{
+  "verified": true,
+  "verified_utc": "2026-11-07T18:22:47.371775+00:00",
+  "original_data_unchanged": true,
+  "training_trajectories": 3553,
+  "frames": 28701,
+  "split_counts": {
+    "probe_train": 2842,
+    "probe_eval": 711
+  },
+  "game_overlap": 0,
+  "prediction_rows": 172206,
+  "independent_scores_verified": 18,
+  "oracle_predicate_joins_verified": true,
+  "predictions_recomputed_from_saved_linear_weights": true,
+  "normalization_uses_probe_train_only": true,
+  "final_losses_recomputed": true,
+  "official_validation_test_used": false,
+  "baselines_training_only": true,
+  "baseline_rows": 696,
+  "baselines_sha256": "dd02fbe89b5b8ab5d3e294d9fec9ce639bd85f33d87762ba39858da0ebae93e1",
+  "csv_rows": 1932,
+  "csv_values_match": true,
+  "png_decoded": true
+}

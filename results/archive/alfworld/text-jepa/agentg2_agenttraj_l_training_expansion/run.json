@@ -1,0 +1,79 @@
+{
+  "workflow": "agenttraj_l_dataset_expansion",
+  "experiment": "agentg2_agenttraj_l_training_expansion",
+  "thread_id": "01a1cbca-c9f8-73a2-a8d8-25f9cd127f08",
+  "created_utc": "2026-11-11T18:47:16.834745+00:00",
+  "data_root": "/work/hdd/bgzj/skumar4/text-jepa/alfworld",
+  "baseline_path": "/work/hdd/bgzj/skumar4/text-jepa/datasets/agentg2/b7df19d08971/alfworld_train.jsonl",
+  "baseline_sha256": "23c9d5cdc3e6f273232f5b7faea8b003c77168c7b3e11fa2ffc97ce782924756",
+  "candidate_path": "/work/hdd/bgzj/skumar4/text-jepa/datasets/agentg2_agenttraj_l_training_expansion/inputs/replay_candidates.jsonl",
+  "candidate_sha256": "b4adac0cd43dc15d114793e2c39a6d4583ee65d605797c4440c0f46bc21f8970",
+  "raw_source": "/work/hdd/bgzj/skumar4/text-jepa/datasets/public_trajectory_audit/agenttraj_l/cb518f5359f0/raw/alfworld_train.json",
+  "raw_source_sha256": "423a6316906b56359d350cded873bf55b7642881056f830beb4b649e4243e52f",
+  "manifest_sha256": {
+    "train": "ba7c91daae27085d21c8e4af59329cd88e5f22d09f5a88cbcdd087fdf4cc5162",
+    "valid_seen": "6275be8f7cec39f41b11ea247f426bd74b69d3b662c7fda11b86754dc2b658f9",
+    "valid_unseen": "2d3f857db1d9592b49301b20272da8874c4fda321b37c631263ec1e5e1ab8bb0"
+  },
+  "game_archive_sha256": "5df77ea759f2211a4106082839ddbbb790f1ba4e7d097ed732cf453f72aa36cf",
+  "source_sha256": {
+    "publish_agenttraj_expansion.py": "40e74a1cc7bdaa8b5e077be0db36ac7a68324a5d743c83ea9b58eb9ece8fd132",
+    "watch_agenttraj_expansion.py": "a5e9cb30f1c6eb2dcbf8f551dc384ccdaf638e5a8209e0c73b84a9df186c8982",
+    "import_agenttraj_l.py": "91da869ade85644c343d7b6f43d76c1f1f7e06077122bf71fb8d0b26520a4331",
+    "launch_agenttraj_expansion.py": "e6df9c9a0c0177b5339ec5b40ad5323a05395d760ffcdaade0de99b508d9d792",
+    "audit_public_trajectories.py": "6306ee660bc60bb9e75a0a99da273b1cb08813d301f45cc2b71f84b6e8994f9c",
+    "alfworld.yaml": "f630dbb28eee91c2aa7ffe654ba2f9a687a2f2727ec7f0bc2ff07992ec562269",
+    "verify_agenttraj_l.py": "eb90f05b1289e46c60e654aed2df5eb413177cc21a79b707144107751f3e04c7",
+    "import_agentg2.py": "201d458070013d0f6446e03e559d172390ef1a6113677833043ffc14dde679c8",
+    "watch_agentg2.py": "1e16d3f7586eccfbee7b48deb1de9660dc6aabd373dc4b5c212af3660e88e174"
+  },
+  "workers": 16,
+  "seed": 42,
+  "jobs": [
+    {
+      "job_id": "23803717",
+      "command": [
+        "sbatch",
+        "--parsable",
+        "--account=bgzj-delta-gpu",
+        "--partition=gpuA40x4,gpuA100x4",
+        "--nodes=1",
+        "--ntasks=1",
+        "--cpus-per-task=16",
+        "--gpus-per-node=1",
+        "--mem=12G",
+        "--time=00:15:00",
+        "--job-name=tj-agenttraj-replay",
+        "--output=/work/hdd/bgzj/skumar4/text-jepa/datasets/agentg2_agenttraj_l_training_expansion/allocation_1.log",
+        "--open-mode=append",
+        "/work/hdd/bgzj/skumar4/text-jepa/datasets/agentg2_agenttraj_l_training_expansion/replay_and_verify.sh"
+      ],
+      "log": "/work/hdd/bgzj/skumar4/text-jepa/datasets/agentg2_agenttraj_l_training_expansion/allocation_1.log",
+      "walltime_minutes": 15,
+      "submitted_utc": "2026-11-11T18:47:31.313273+00:00",
+      "monitor_pid": 1252763,
+      "monitor_session_id": 1252763,
+      "monitor_status_path": "/work/hdd/bgzj/skumar4/text-jepa/datasets/agentg2_agenttraj_l_training_expansion/monitor_23803717.json"
+    }
+  ],
+  "completed": true,
+  "handled": true,
+  "expected_candidates": 2156,
+  "original_training_link": "/work/hdd/bgzj/skumar4/text-jepa/datasets/agentg2/b7df19d08971/alfworld_train.jsonl",
+  "resume_command": [
+    "/projects/bgzj/Text-JEPA/.venv/bin/python",
+    "-B",
+    "/work/hdd/bgzj/skumar4/text-jepa/datasets/agentg2_agenttraj_l_training_expansion/source/launch_agenttraj_expansion.py",
+    "--run-dir",
+    "/work/hdd/bgzj/skumar4/text-jepa/datasets/agentg2_agenttraj_l_training_expansion"
+  ],
+  "publisher_command": [
+    "/tmp/text-jepa-results/bin/python",
+    "-B",
+    "/work/hdd/bgzj/skumar4/text-jepa/datasets/agentg2_agenttraj_l_training_expansion/source/publish_agenttraj_expansion.py",
+    "--run-dir",
+    "/work/hdd/bgzj/skumar4/text-jepa/datasets/agentg2_agenttraj_l_training_expansion"
+  ],
+  "publication_verified": true,
+  "verified": true
+}

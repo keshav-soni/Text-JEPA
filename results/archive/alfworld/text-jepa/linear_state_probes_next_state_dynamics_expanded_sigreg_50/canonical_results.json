@@ -1,0 +1,9 @@
+{
+  "canonical": "/projects/bgzj/Text-JEPA/results/alfworld/text-jepa/linear_state_probes_expanded_corpus_sigreg_50",
+  "preserved_export": "/projects/bgzj/Text-JEPA/results/archive/alfworld/text-jepa/linear_state_probes_next_state_dynamics_expanded_sigreg_50/superseded_export",
+  "source_sha256": {
+    "metrics.csv": "a8596a785f8148eec60ada98d8fd902a7ca91c8e100870e8cdc6154114634f76",
+    "README.md": "2e866db75dc24be76ada808e188fdd1e38886899512f393cc708cc730b37fe02",
+    "convergence.png": "0b48de740864dd68fe344e9a9d272633cf2e20c152b46e0016d89a6f6d2fa588"
+  }
+}

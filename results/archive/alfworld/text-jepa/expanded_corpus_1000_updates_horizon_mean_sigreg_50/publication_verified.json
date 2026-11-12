@@ -1,0 +1,9 @@
+{
+  "verified": true,
+  "experiment": "expanded_corpus_1000_updates_horizon_mean_sigreg_50",
+  "results": "/projects/bgzj/Text-JEPA/results/alfworld/text-jepa/expanded_corpus_1000_updates_horizon_mean_sigreg_50",
+  "sigreg_scope": "initial_and_future_horizon_mean",
+  "csv_rows": 1011,
+  "png_decoded": true,
+  "all_metrics_match_source_logs": true
+}

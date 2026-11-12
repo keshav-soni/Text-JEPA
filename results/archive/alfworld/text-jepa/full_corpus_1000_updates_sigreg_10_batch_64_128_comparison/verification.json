@@ -1,0 +1,22 @@
+{
+  "verified_utc": "2026-11-06T19:50:15.999685+00:00",
+  "csv_rows": 2022,
+  "row_counts": {
+    "probe_initial": 2,
+    "train_step": 2000,
+    "probe_final": 2,
+    "probe_checkpoint": 18
+  },
+  "numeric_values_match_logs": true,
+  "png_decoded": true,
+  "sigreg_batch_scaling": false,
+  "independently_verified_utc": "2026-11-06T19:51:26.936525+00:00",
+  "exact_union_of_candidate_csvs": true,
+  "identical_fixed_training_probe_verified": true,
+  "both_training_id_allowlists_verified": true,
+  "exposures_verified": {
+    "64": 64000,
+    "128": 128000
+  },
+  "figure_visually_inspected": true
+}

@@ -1,0 +1,11 @@
+{
+  "verified": true,
+  "results": "/projects/bgzj/Text-JEPA/results/alfworld/text-jepa/expanded_corpus_1000_updates_horizon_mean_sigreg_50/probes",
+  "csv_rows": 20205,
+  "checkpoints": 15,
+  "physical_points": 13,
+  "compared_weights": [
+    50
+  ],
+  "parent_training_artifacts_preserved": true
+}

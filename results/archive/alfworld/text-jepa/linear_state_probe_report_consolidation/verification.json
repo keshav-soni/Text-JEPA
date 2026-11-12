@@ -1,0 +1,194 @@
+{
+  "verified": true,
+  "verified_utc": "2026-11-11T22:45:08.818216+00:00",
+  "reports": {
+    "linear_state_probes_holding_receptacle_sigreg_10": {
+      "csv_rows": 9841,
+      "curves": [
+        "original_sigreg_10"
+      ],
+      "png_decoded": true,
+      "values_preserved": true
+    },
+    "linear_state_probes_holding_receptacle_sigreg_25": {
+      "csv_rows": 8557,
+      "curves": [
+        "original_sigreg_25"
+      ],
+      "png_decoded": true,
+      "values_preserved": true
+    },
+    "linear_state_probes_holding_receptacle_sigreg_50": {
+      "csv_rows": 9859,
+      "curves": [
+        "original_sigreg_50"
+      ],
+      "png_decoded": true,
+      "values_preserved": true
+    },
+    "linear_state_probes_expanded_corpus_sigreg_50": {
+      "csv_rows": 9502,
+      "curves": [
+        "expanded_sigreg_50"
+      ],
+      "png_decoded": true,
+      "values_preserved": true
+    },
+    "linear_state_probes_holding_receptacle_sigreg_10_25_50": {
+      "csv_rows": 24023,
+      "curves": [
+        "original_sigreg_10",
+        "original_sigreg_25",
+        "original_sigreg_50"
+      ],
+      "png_decoded": true,
+      "values_preserved": true
+    },
+    "linear_state_probes_original_vs_expanded_corpus_sigreg_50": {
+      "csv_rows": 17244,
+      "curves": [
+        "original_sigreg_50",
+        "expanded_sigreg_50"
+      ],
+      "png_decoded": true,
+      "values_preserved": true
+    },
+    "linear_state_probes_original_and_expanded_corpus": {
+      "csv_rows": 32104,
+      "curves": [
+        "original_sigreg_10",
+        "original_sigreg_25",
+        "original_sigreg_50",
+        "expanded_sigreg_50"
+      ],
+      "png_decoded": true,
+      "values_preserved": true
+    }
+  },
+  "source_exports": {
+    "linear_state_probes_expanded_corpus_sigreg_50": {
+      "metrics.csv": "e16902ecf02883223ef6f7594d7e19f8159e375ca1cd7bdd50f50e967c155ac9",
+      "README.md": "d495907bb15f1f9610b8f0d4c5ca99af516dbb83ed1b2e1a5967500033771788",
+      "convergence.png": "a136a3cd566aeb2262ca05f3956ca4a0100fe23812c6168459d3f0f3427f778c"
+    },
+    "linear_state_probes_holding_receptacle_next_state_training_dynamics_sigreg_10_25_50": {
+      "metrics.csv": "31ea5e18fe560e53c0020e8c9c1270fe7e9bca1b66f5fba2f00a4750602086b4",
+      "README.md": "7eb078d99e61540406b0f239fc4967a87c62ba84c8dde07c4918338c31a45ab6",
+      "convergence.png": "ba9dacf595d336d395224e8c7afe31ddcf38dcd2e2d7be9e91daddfa5c717ab8"
+    },
+    "linear_state_probes_holding_receptacle_sigreg_10": {
+      "metrics.csv": "fd8da7933ed368923663400b9e7c6f97fcbf845bb9a9f3a86b2b42ede90116c8",
+      "README.md": "267013f8ae5de962b14d4358de10bd49340eaeeb86169621f2665d76d6021562",
+      "convergence.png": "c45d1c5eb9e816ad33413319eb2c4a809025d99dce1dcdc2374b39a38d203124"
+    },
+    "linear_state_probes_holding_receptacle_sigreg_10_25_50": {
+      "metrics.csv": "d298e9022ece7a1091aa4991747df590b381ba58c585dd811386dcf4d002ac10",
+      "README.md": "418845a7fede2bb34ba9ab56f67d18d6779d6c635eb7f2a2c16b2c73a5d63b34",
+      "convergence.png": "d7c5152ff1b64319ea318895b13488195a98c6ecb73216d4fe91b91b214e4d0c"
+    },
+    "linear_state_probes_holding_receptacle_sigreg_25": {
+      "metrics.csv": "101b4224de0dfa3413d01d221f9b9fce98b51614fd8ba24c15fc30c00f2abb69",
+      "README.md": "eea4ad2841265f744632bb044e99097f719cd0e363300c71d7761723f2ef61f0",
+      "convergence.png": "29404c09ef003532d83989a25906d547d462379c8927eef6e16c7bdffee86508"
+    },
+    "linear_state_probes_holding_receptacle_sigreg_50": {
+      "metrics.csv": "2e387cdc2278c218c6a5634f5803502b0d1c5cd667facba601dc9bf328d80e73",
+      "README.md": "278126692c105872050bfd9d760c19228853001cd744b78c10c15f358d1ac3ec",
+      "convergence.png": "456df867fb34f3feedd0b0325485c962c9e409e606e4cf7de0e538a55721934c"
+    },
+    "linear_state_probes_holding_receptacle_training_dynamics_sigreg_10": {
+      "metrics.csv": "c9ed0aaace2f2b197232c5a30ad23ac74b5b6ac570213d62f0b4bfec4b604df8",
+      "README.md": "36b294cf0cd9fe1e90ab84a1768a46dbba304f7dfec4451ba0692e57020d2cea",
+      "convergence.png": "702cc13cd5c4a1d6cf31201efabf9fd3f497d8eed685d0f18f5fae228d7ca999"
+    },
+    "linear_state_probes_holding_receptacle_training_dynamics_sigreg_10_25_50": {
+      "metrics.csv": "9767f9ca907990a6f2ee5161848e3c8daae0e28b41b8eec1f7e311ffd0e5a776",
+      "README.md": "17625b4b885fb77b02ec4f45c34dc019a7078e9f27a5bc28980cc5294083269b",
+      "convergence.png": "95cd4705d2c37d2b8760257501bb33118a17526d216a3f32e8820ddd11208655"
+    },
+    "linear_state_probes_holding_receptacle_training_dynamics_sigreg_25": {
+      "metrics.csv": "ff8cef16ea578cefc363bd5f41a82874b9cf0ba0f23ac246bbe3f03febf13639",
+      "README.md": "7b948f2bbf8b92d41eccd25944242035fe2fa3b2f1cbcd786700917737f3475e",
+      "convergence.png": "0a9c0ec78c89d55d7ba0b6871ea609500d4d42896a4128baf390e7667205adea"
+    },
+    "linear_state_probes_holding_receptacle_training_dynamics_sigreg_50": {
+      "metrics.csv": "73f355b4e8de14c6750bdc9df874ead5d8abeba668be2959a9dcd9dcf4fa42dd",
+      "README.md": "0ff24ccec81304a689940b913ebb57c62566fdbe459a8b970191cdd7cfbdfde6",
+      "convergence.png": "9511093cb6852e8359e236f506591b3bf47f197fca40c630902b1150f13f2c22"
+    },
+    "linear_state_probes_next_state_dynamics_expanded_sigreg_50": {
+      "metrics.csv": "a8596a785f8148eec60ada98d8fd902a7ca91c8e100870e8cdc6154114634f76",
+      "README.md": "2e866db75dc24be76ada808e188fdd1e38886899512f393cc708cc730b37fe02",
+      "convergence.png": "0b48de740864dd68fe344e9a9d272633cf2e20c152b46e0016d89a6f6d2fa588"
+    },
+    "linear_state_probes_next_state_dynamics_original_and_expanded_corpus": {
+      "metrics.csv": "e80101cea9b170bdbe41ee19f1ac2859dbe3f9c74b76c30d854c651fed7f29fd",
+      "README.md": "0d3acd47323e372cd4ff568cbcc8af62f963f14aab8573e71d06b7e152932c37",
+      "convergence.png": "d1f6bb26e0a30f4b69d000ec67f4f89ca4efc22bd5d54a8a27ef4df51a4ef279"
+    },
+    "linear_state_probes_next_state_dynamics_original_sigreg_10": {
+      "metrics.csv": "7a3cbf09f6989781622c94f99037b812c3e1d69c3af14b48a6666a69ad6343ad",
+      "README.md": "e05d02e400499a6c52102e27ad8b1acd702c61d69c1e1b66fa42847cb84c327b",
+      "convergence.png": "e5ca978e981556e871a6f163b403b6321d1479fad8c1c16421f6e4782db1b37e"
+    },
+    "linear_state_probes_next_state_dynamics_original_sigreg_25": {
+      "metrics.csv": "f7460f171608dc1d88f983c5f1e8fa68a71e1efbf015ca50dd6dbf6e536fe13c",
+      "README.md": "2c227244aff85ec11a298d385ccc966221dab216084da9aa9b8cfe3e523a78d0",
+      "convergence.png": "159c18345333734409d26a0c9711c49be611f0c85fa4a4f5b6d4337f681a6c5d"
+    },
+    "linear_state_probes_next_state_dynamics_original_sigreg_50": {
+      "metrics.csv": "8cd179698556f4ade2a939336a235b3716de3151233552ce20b972151f2b802e",
+      "README.md": "de59de3fccfb7105da6e09a2c57aea409ff2e955bc44f7375172486f0d1a72e7",
+      "convergence.png": "dd7c26ee2946a4b1cbbd9dfea06808a21624c8010cb8f660246c452f93e5cbe8"
+    },
+    "linear_state_probes_original_vs_expanded_corpus_sigreg_50": {
+      "metrics.csv": "d764d83c4e93c9ef3e57c1a887be5e69fdce413467d5adc11dfec2c816c43938",
+      "README.md": "9d852ac82b19730f15f2487726bc03a0de29d4a5df20edfcd09c10014f14e373",
+      "convergence.png": "a9cdca53d3ec8d59a63da170d1c301b8d91afca7ef487918b48134abbffd2a8a"
+    },
+    "linear_state_probes_training_dynamics_original_and_expanded_corpus": {
+      "metrics.csv": "9331ed9ee05701900668e8886ce0eac91c6b8a0e6515c07c3d60db37e51ace98",
+      "README.md": "791c7f298adc84c814de2815b394ec70a03bae920889112aaadfe4beef43de41",
+      "convergence.png": "65bd474f6f2be065f5c7eb76cba945ebeb0aeac961f465b2b9e2fecc23c9024f"
+    }
+  },
+  "archived_all_original_exports": true,
+  "csv_all_selected_source_values_preserved": true,
+  "all_original_source_rows_covered": true,
+  "canonical_readme_links_exist": true,
+  "current_and_next_score_grids_match": true,
+  "renderer_sha256": "4b4cf249f546428c193f94c2173f81190ee03fa8bfa893e569741544c5e22232",
+  "predictions_independently_verified": {
+    "verified": true,
+    "verified_utc": "2026-11-11T22:44:36.150902+00:00",
+    "unique_checkpoint_points": 17,
+    "displayed_points": 20,
+    "score_rows": 480,
+    "transitions": 25148,
+    "eval_transitions": 5044,
+    "probe_weights_unchanged": true,
+    "probe_normalization_unchanged": true,
+    "probe_training_performed": false,
+    "world_model_training_performed": false,
+    "same_target_pairs_for_all_methods": true,
+    "game_overlap": 0,
+    "independent_numpy_transition_sample_per_point": 64,
+    "numpy_transition_max_abs_error": 7.884814481329272e-07,
+    "prediction_logits_and_all_scores_recomputed": true,
+    "encoded_next_location_scores_equal_prior_matched_state_scores": true,
+    "official_validation_test_used": false
+  },
+  "canonical_mapping": {
+    "linear_state_probes_holding_receptacle_next_state_training_dynamics_sigreg_10_25_50": "linear_state_probes_holding_receptacle_sigreg_10_25_50",
+    "linear_state_probes_holding_receptacle_training_dynamics_sigreg_10": "linear_state_probes_holding_receptacle_sigreg_10",
+    "linear_state_probes_holding_receptacle_training_dynamics_sigreg_10_25_50": "linear_state_probes_holding_receptacle_sigreg_10_25_50",
+    "linear_state_probes_holding_receptacle_training_dynamics_sigreg_25": "linear_state_probes_holding_receptacle_sigreg_25",
+    "linear_state_probes_holding_receptacle_training_dynamics_sigreg_50": "linear_state_probes_holding_receptacle_sigreg_50",
+    "linear_state_probes_next_state_dynamics_expanded_sigreg_50": "linear_state_probes_expanded_corpus_sigreg_50",
+    "linear_state_probes_next_state_dynamics_original_and_expanded_corpus": "linear_state_probes_original_and_expanded_corpus",
+    "linear_state_probes_next_state_dynamics_original_sigreg_10": "linear_state_probes_holding_receptacle_sigreg_10",
+    "linear_state_probes_next_state_dynamics_original_sigreg_25": "linear_state_probes_holding_receptacle_sigreg_25",
+    "linear_state_probes_next_state_dynamics_original_sigreg_50": "linear_state_probes_holding_receptacle_sigreg_50",
+    "linear_state_probes_training_dynamics_original_and_expanded_corpus": "linear_state_probes_original_and_expanded_corpus"
+  }
+}

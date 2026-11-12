@@ -1,0 +1,116 @@
+{
+  "identity": [
+    {
+      "run": "/work/hdd/bgzj/skumar4/text-jepa/training-runs/full_corpus_1000_updates_20261106T173145Z/sigreg_10",
+      "created_utc": "2026-11-06T17:34:00.868294+00:00",
+      "source_sha256": {
+        "train.py": "b4155074b12fab4c94c6ba87bdca626fadd1c497bf37a8e56783ae03e55a0e0d",
+        "evaluate.py": "14a4f32e4c85b72e05f8feb6062ff16a8ab8d18cdde0b1933a5ef014b74ac8c5",
+        "requirements-training.lock.txt": "a94b4fd7c41b686be9be3ac4e591cff153c7f108cf39074a015cc7946bdcbc04",
+        "requirements-results.txt": "030191e017c835daf1c424ea3945d37f22bdaf7f853b84e2501f8ef5438838bf",
+        "LICENSES/lewm-MIT.txt": "4882021920cbd61e050e4dc2e02440e9bd36ea4cbc5803e738a2ee3d63502e07",
+        "scripts/publish_training_run.py": "664a812ae841f52ef052aa96dad30433a3a1c137e53e1a416c68f0c6040b9ad9",
+        "scripts/prepare_alfworld.py": "d356cdd5d30bc380730c905e7f6c7cf9c36fa7536e1e984117f1c27faebea025",
+        "scripts/verify_agentg2.py": "d88d3311f22ed4dcc4e3c0dd94db2932b464e227056f1f04848f996453ce50ec",
+        "scripts/launch_update_training.py": "fea1a905c8517dd8fbde754e18b4441dd8be4f2869df94530d7e4d71cb7c8a83",
+        "scripts/pilot_training.py": "a062ef133a138d375076fff3826a5d67008d9c028eb4b7c345b74244667dd30c",
+        "scripts/train_updates.py": "beb86fd934908b6dc0376ccd915bdf7d732ea6f81dfd766ca01c718f7e7d5d12",
+        "scripts/watch_agentg2.py": "1e16d3f7586eccfbee7b48deb1de9660dc6aabd373dc4b5c212af3660e88e174",
+        "scripts/publish_training_pilot.py": "778264e0ab18f7cb9da69ad054ca8e46d4c2edf6d8684676dcbd75a042ef3c9c",
+        "scripts/watch_training.py": "9193afdee959de3b313cd14d0b291570758b8d63ab54776363eb33d3c8937c57",
+        "scripts/analyze_history_tokens.py": "ed6eabf1d93abae20aa73a92e26c161da00051bad0656497ffe8e42d5a3a56c4",
+        "scripts/launch_training_pilot.py": "a7972547f47c023c4ec57c14258de38636827564b1e5c325059d5006efd33455",
+        "scripts/import_agentg2.py": "201d458070013d0f6446e03e559d172390ef1a6113677833043ffc14dde679c8",
+        "models/__init__.py": "1faa2de0bc7557b185ed34ded9b8b63f5c464a2108171d7ec74e5209f5e0b4c7",
+        "models/encoders.py": "5a574c653bc4bebdba70ba94c0d2c71946d9fc22fa01088bf378265b5a682118",
+        "models/text_jepa.py": "cf52f64a1c2804d11ade1765c8dcc7268f935c9c3f406353c9dc93aed95ba123",
+        "models/predictor.py": "dc9c6164cffd4c182b1e40d3b433a759fa59eb22e683e60a73ff31db7b043bc6",
+        "losses/__init__.py": "d4010a08392c148d3aaec856940f192dddfbf57eb281ad552ae6a8e6222b0fa8",
+        "losses/lewm_sigreg.py": "85610c9b6d2e40ebf6c4db9dd4d5fb907bf88258379aa3083cbbce055b94fb0e",
+        "losses/sigreg.py": "0db06e025cd440064b1cd5478ce1fb8b6cfd2702f00a579d5d50d73e13a064f8",
+        "losses/prediction_loss.py": "4a902c70e10ecec60fe4e3752905f376c92062593e893daa7fc33c6ef43c6a55",
+        "data/__init__.py": "c20259bac4fe69c6cd3da94f271c8c6e6ff9125063e3791eae71941d00d7af5a",
+        "data/dataset.py": "98c9c4b186dcb57a36676f7ddd860feb5856feac29f62754c34923ad889ca5a1",
+        "data/tokenizer_utils.py": "e28742188eab35e54f82fa579d344ef2f0f05075ca8b4a37d67b2de7d0fa8b73",
+        "configs/alfworld.yaml": "f630dbb28eee91c2aa7ffe654ba2f9a687a2f2727ec7f0bc2ff07992ec562269",
+        "configs/baseline_alfworld.yaml": "f563d9c9556355211bc364578e8e7ab62c4c994204ffd38bc879ca2f5a480498"
+      },
+      "dataset_sha256": "23c9d5cdc3e6f273232f5b7faea8b003c77168c7b3e11fa2ffc97ce782924756"
+    },
+    {
+      "run": "/work/hdd/bgzj/skumar4/text-jepa/training-runs/full_corpus_batch_64_128_20261106T182435Z/batch_128_sigreg_10",
+      "created_utc": "2026-11-06T18:24:45.586500+00:00",
+      "source_sha256": {
+        "train.py": "b4155074b12fab4c94c6ba87bdca626fadd1c497bf37a8e56783ae03e55a0e0d",
+        "evaluate.py": "14a4f32e4c85b72e05f8feb6062ff16a8ab8d18cdde0b1933a5ef014b74ac8c5",
+        "requirements-training.lock.txt": "a94b4fd7c41b686be9be3ac4e591cff153c7f108cf39074a015cc7946bdcbc04",
+        "requirements-results.txt": "030191e017c835daf1c424ea3945d37f22bdaf7f853b84e2501f8ef5438838bf",
+        "LICENSES/lewm-MIT.txt": "4882021920cbd61e050e4dc2e02440e9bd36ea4cbc5803e738a2ee3d63502e07",
+        "scripts/publish_training_run.py": "3a40c44b51273d479bd1fe818c89c02839e35bf54714d16abf91a40459b0c226",
+        "scripts/prepare_alfworld.py": "d356cdd5d30bc380730c905e7f6c7cf9c36fa7536e1e984117f1c27faebea025",
+        "scripts/verify_agentg2.py": "d88d3311f22ed4dcc4e3c0dd94db2932b464e227056f1f04848f996453ce50ec",
+        "scripts/launch_update_training.py": "f317eac861eb9f712f9ee3b8804042ab85ec93d4c8df5085c9f9dd2e840f5a49",
+        "scripts/pilot_training.py": "a062ef133a138d375076fff3826a5d67008d9c028eb4b7c345b74244667dd30c",
+        "scripts/train_updates.py": "beb86fd934908b6dc0376ccd915bdf7d732ea6f81dfd766ca01c718f7e7d5d12",
+        "scripts/watch_agentg2.py": "1e16d3f7586eccfbee7b48deb1de9660dc6aabd373dc4b5c212af3660e88e174",
+        "scripts/publish_training_pilot.py": "778264e0ab18f7cb9da69ad054ca8e46d4c2edf6d8684676dcbd75a042ef3c9c",
+        "scripts/watch_training.py": "61098ad52876235a20c98b6df40741eefd183a501ac51532f12391d7c17c37f6",
+        "scripts/analyze_history_tokens.py": "ed6eabf1d93abae20aa73a92e26c161da00051bad0656497ffe8e42d5a3a56c4",
+        "scripts/launch_training_pilot.py": "a7972547f47c023c4ec57c14258de38636827564b1e5c325059d5006efd33455",
+        "scripts/import_agentg2.py": "201d458070013d0f6446e03e559d172390ef1a6113677833043ffc14dde679c8",
+        "models/__init__.py": "1faa2de0bc7557b185ed34ded9b8b63f5c464a2108171d7ec74e5209f5e0b4c7",
+        "models/encoders.py": "5a574c653bc4bebdba70ba94c0d2c71946d9fc22fa01088bf378265b5a682118",
+        "models/text_jepa.py": "cf52f64a1c2804d11ade1765c8dcc7268f935c9c3f406353c9dc93aed95ba123",
+        "models/predictor.py": "dc9c6164cffd4c182b1e40d3b433a759fa59eb22e683e60a73ff31db7b043bc6",
+        "losses/__init__.py": "d4010a08392c148d3aaec856940f192dddfbf57eb281ad552ae6a8e6222b0fa8",
+        "losses/lewm_sigreg.py": "85610c9b6d2e40ebf6c4db9dd4d5fb907bf88258379aa3083cbbce055b94fb0e",
+        "losses/sigreg.py": "0db06e025cd440064b1cd5478ce1fb8b6cfd2702f00a579d5d50d73e13a064f8",
+        "losses/prediction_loss.py": "4a902c70e10ecec60fe4e3752905f376c92062593e893daa7fc33c6ef43c6a55",
+        "data/__init__.py": "c20259bac4fe69c6cd3da94f271c8c6e6ff9125063e3791eae71941d00d7af5a",
+        "data/dataset.py": "98c9c4b186dcb57a36676f7ddd860feb5856feac29f62754c34923ad889ca5a1",
+        "data/tokenizer_utils.py": "e28742188eab35e54f82fa579d344ef2f0f05075ca8b4a37d67b2de7d0fa8b73",
+        "configs/alfworld.yaml": "f630dbb28eee91c2aa7ffe654ba2f9a687a2f2727ec7f0bc2ff07992ec562269",
+        "configs/baseline_alfworld.yaml": "f563d9c9556355211bc364578e8e7ab62c4c994204ffd38bc879ca2f5a480498"
+      },
+      "dataset_sha256": "23c9d5cdc3e6f273232f5b7faea8b003c77168c7b3e11fa2ffc97ce782924756"
+    }
+  ],
+  "published_sha256": {
+    "alfworld/text-jepa/full_corpus_1000_updates_sigreg_10_batch_64_128_comparison/metrics.csv": "ce55d17da323e1981881c7d61205b1715f9632281b804b4639a07c7980293dd9",
+    "alfworld/text-jepa/full_corpus_1000_updates_sigreg_10_batch_64_128_comparison/README.md": "4077070b297a1132931af33839de7e45f1339d2ab3d2c96db99ddd2ae82d0471",
+    "alfworld/text-jepa/full_corpus_1000_updates_sigreg_10_batch_64_128_comparison/convergence.png": "84e36fbe3184beac44837cffe08ec3d02ab09093ba9ce77a7ec729a68ee71c9c"
+  },
+  "plotted_sigreg_weights": [
+    10.0,
+    10.0
+  ],
+  "plotted_batch_sizes": [
+    64,
+    128
+  ],
+  "comparison_axes": [
+    "optimizer_step",
+    "processed_windows"
+  ],
+  "source_sha256": {
+    "/work/hdd/bgzj/skumar4/text-jepa/training-runs/full_corpus_1000_updates_20261106T173145Z/sigreg_10": {
+      "config.yaml": "fc45b6c205d13d6a0140b03b3d055ec617a9c15277b65eddfbcf9b3651ced275",
+      "summary.json": "16216d3513edd13f1b6d8ed86a21328dc16a7f261d63804025b1aaa6bdda93e1",
+      "steps.jsonl": "28ed6ec3b25666357a94cc0584d7a2f92cef91d3e66a89308d319a6fae8470b0",
+      "probes.jsonl": "f89c7c2629a214e21d7191b188de1108b0bad99f17768341fe12a61da0880e46",
+      "baseline.json": "01f0f921ff6c02538f0ff1189976046992d6f96f029d24d4107da285ab6b8e31",
+      "trials.jsonl": "542a9a5b3e17b0acb7185a271a46154781f692c5530a960242be48b5ca216570",
+      "training_ids.json": "01402a70397701fa0847b574d93f3e3efd1e307808663c3efa594475942ffbaf"
+    },
+    "/work/hdd/bgzj/skumar4/text-jepa/training-runs/full_corpus_batch_64_128_20261106T182435Z/batch_128_sigreg_10": {
+      "config.yaml": "a3a1a317cf21109b7958294d5dfdeffd47af9bbe729f341115fe3a7ea6d889f5",
+      "summary.json": "b935315778eea38c8ed8a9e696954e89b96cb5fa3b29122a09faa5ad3f7a8191",
+      "steps.jsonl": "01d689d357547245a0df7fc0a8ddad0367ef7fc1316dcbf24a7d56f790b0d0f1",
+      "probes.jsonl": "2666b5e510f7904b326c9736edba7af7cd8d9446fd3da94e9a704e8e3ca06946",
+      "baseline.json": "01f0f921ff6c02538f0ff1189976046992d6f96f029d24d4107da285ab6b8e31",
+      "trials.jsonl": "3cc84d19f27c8c6401ecde13fc0832635f3f6dab8c92b561e9295c53565e261b",
+      "training_ids.json": "01402a70397701fa0847b574d93f3e3efd1e307808663c3efa594475942ffbaf"
+    }
+  },
+  "interpretation_added_utc": "2026-11-06T19:53:20.901121+00:00"
+}

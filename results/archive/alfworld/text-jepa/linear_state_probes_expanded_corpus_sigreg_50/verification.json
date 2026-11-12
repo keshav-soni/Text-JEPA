@@ -1,0 +1,45 @@
+{
+  "verified": true,
+  "new_encoder": {
+    "verified": true,
+    "verified_utc": "2026-11-11T20:18:24.376227+00:00",
+    "original_data_unchanged": true,
+    "training_trajectories": 3553,
+    "frames": 28701,
+    "split_counts": {
+      "probe_train": 2842,
+      "probe_eval": 711
+    },
+    "game_overlap": 0,
+    "prediction_rows": 57402,
+    "independent_scores_verified": 6,
+    "oracle_predicate_joins_verified": true,
+    "predictions_recomputed_from_saved_linear_weights": true,
+    "normalization_uses_probe_train_only": true,
+    "final_losses_recomputed": true,
+    "official_validation_test_used": false
+  },
+  "reused_original": {
+    "verified": true,
+    "verified_utc": "2026-11-11T20:18:35.648390+00:00",
+    "original_data_unchanged": true,
+    "training_trajectories": 3553,
+    "frames": 28701,
+    "split_counts": {
+      "probe_train": 2842,
+      "probe_eval": 711
+    },
+    "game_overlap": 0,
+    "prediction_rows": 172206,
+    "independent_scores_verified": 6,
+    "oracle_predicate_joins_verified": true,
+    "predictions_recomputed_from_saved_linear_weights": true,
+    "normalization_uses_probe_train_only": true,
+    "final_losses_recomputed": true,
+    "official_validation_test_used": false
+  },
+  "same_labeled_states_split_and_token_inputs": true,
+  "csv_rows": 1862,
+  "csv_values_match": true,
+  "png_decoded": true
+}

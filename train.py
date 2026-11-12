@@ -2,8 +2,8 @@
 
 Features:
 - Frozen RoBERTa backbone with optimized attention heads and predictor MLP.
-- Multi-step prediction loss (K=3) with strict target stop-gradients.
-- SIGReg regularization to prevent representation collapse.
+- Multi-step prediction loss (K=3) with strict prediction-target stop-gradients.
+- SIGReg averaged over initial and encoded future states to prevent collapse.
 - Latent distribution monitoring (standard deviation and mean norm per epoch).
 - Best checkpoint saving and TensorBoard metric logging.
 """
@@ -94,17 +94,18 @@ def train_epoch(
         # 3. Rollout in latent space
         predicted_latents = model.rollout(z_0, action_latents)  # [B, K, D]
 
-        # 4. Target representations: strictly detached without gradients
-        with torch.no_grad():
-            targ_latents_list = []
-            for k in range(horizon_k):
-                z_targ_k = model.encoders.encode_observation(targ_ids[:, k, :], targ_mask[:, k, :])
-                targ_latents_list.append(z_targ_k.detach())
-            target_latents = torch.stack(targ_latents_list, dim=1)  # [B, K, D]
+        # 4. Encode future observations with gradients for SIGReg only.
+        targ_latents_list = [
+            model.encoders.encode_observation(targ_ids[:, k, :], targ_mask[:, k, :])
+            for k in range(horizon_k)
+        ]
+        target_latents = torch.stack(targ_latents_list, dim=1)  # [B, K, D]
 
         # 5. Compute losses
-        l_pred, pred_metrics = pred_loss_fn(predicted_latents, target_latents)
-        l_sigreg, sig_metrics = sigreg_loss_fn(z_0)
+        l_pred, pred_metrics = pred_loss_fn(predicted_latents, target_latents.detach())
+        # [K+1, B, D]: match each horizon's batch, then average horizons.
+        encoded_states = torch.stack([z_0, *targ_latents_list], dim=0)
+        l_sigreg, sig_metrics = sigreg_loss_fn(encoded_states)
         loss = l_pred + lambda_sigreg * l_sigreg
 
         # 6. Backward and step
@@ -184,7 +185,8 @@ def evaluate_epoch(
         )
 
         l_pred, pred_metrics = pred_loss_fn(predicted_latents, target_latents)
-        l_sigreg, sig_metrics = sigreg_loss_fn(z_0)
+        encoded_states = torch.cat([z_0.unsqueeze(0), target_latents.transpose(0, 1)], dim=0)
+        l_sigreg, sig_metrics = sigreg_loss_fn(encoded_states)
         loss = l_pred + lambda_sigreg * l_sigreg
         last_sig_metrics = sig_metrics
 

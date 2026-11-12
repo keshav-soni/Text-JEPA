@@ -1,0 +1,7 @@
+source,scope,trajectories,unique_games,transitions,three_step_windows,no_op_transitions
+agentg2,original_training,3553,3553,25148,18042,66
+agenttraj_l,all_candidate_replays,2156,2156,28823,24511,3694
+agenttraj_l,successful_replays_before_dedup,230,230,2513,2053,120
+agenttraj_l,failed_replays_excluded,1926,1926,26310,22458,3574
+agenttraj_l,added_training_after_dedup,230,230,2513,2053,120
+agentg2+agenttraj_l,combined_training,3783,3553,27661,20095,186

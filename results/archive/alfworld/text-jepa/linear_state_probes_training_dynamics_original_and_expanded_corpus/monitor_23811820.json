@@ -1,0 +1,26 @@
+{
+  "notifications": {
+    "23811820:monitor-ready": {
+      "delivery": "queued",
+      "attempts": 1,
+      "receipt": "Queued message 01a1cc58-e294-7473-87c8-b5a1fbc02e9e for thread 01a1cbca-c9f8-73a2-a8d8-25f9cd127f08.",
+      "queued_utc": "2026-11-11T20:42:19.688415+00:00"
+    },
+    "23811820:COMPLETED": {
+      "delivery": "queued",
+      "attempts": 1,
+      "receipt": "Queued message 01a1cc5a-5cdd-7de2-955a-4af0a0d5d252 for thread 01a1cbca-c9f8-73a2-a8d8-25f9cd127f08.",
+      "queued_utc": "2026-11-11T20:43:56.525907+00:00"
+    }
+  },
+  "pid": 20044,
+  "session_id": 20044,
+  "host": "dt-login01.delta.ncsa.illinois.edu",
+  "job_id": "23811820",
+  "phase": "preflight",
+  "job_state": "COMPLETED",
+  "exit_code": "0:0",
+  "updated_utc": "2026-11-11T20:43:53.532385+00:00",
+  "production_submitted": true,
+  "production_receipt": "{\"job_id\": \"23811840\", \"phase\": \"production\", \"command\": [\"sbatch\", \"--parsable\", \"--account=bgzj-delta-gpu\", \"--partition=gpuA40x4,gpuA100x4\", \"--nodes=1\", \"--ntasks=1\", \"--cpus-per-task=8\", \"--gpus-per-node=1\", \"--mem=24G\", \"--time=00:10:00\", \"--job-name=tj-expanded-probes-production\", \"--output=/work/hdd/bgzj/skumar4/text-jepa/probe-runs/linear_state_probes_training_dynamics_original_and_expanded_corpus/production_2_allocation.log\", \"/work/hdd/bgzj/skumar4/text-jepa/probe-runs/linear_state_probes_training_dynamics_original_and_expanded_corpus/run_production.sh\"], \"minutes\": 10, \"log\": \"/work/hdd/bgzj/skumar4/text-jepa/probe-runs/linear_state_probes_training_dynamics_original_and_expanded_corpus/production_2_allocation.log\", \"partitions\": [\"gpuA40x4\", \"gpuA100x4\"], \"monitor_pid\": 57705, \"monitor_session_id\": 57705}"
+}

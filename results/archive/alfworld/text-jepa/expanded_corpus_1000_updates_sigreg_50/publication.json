@@ -1,0 +1,18 @@
+{
+  "identity": [
+    {
+      "run": "/work/hdd/bgzj/skumar4/text-jepa/training-runs/expanded_corpus_1000_updates_sigreg_50",
+      "dataset_sha256": "eda08a56f04ce52d73fcf600b9e2918f054977e467d247bde677cb03ae45f78f",
+      "created_utc": "2026-11-11T19:20:37.422386+00:00"
+    }
+  ],
+  "published_sha256": {
+    "metrics.csv": "6b74e899488a1b84f9b643c935e7b7d8c7a2a5de57cf4fb100dc8ff5888a172f",
+    "README.md": "4d4d9edcc4125a5cfa00f3e729cea6f241917a3b67fab90b2c6868203cd13520",
+    "convergence.png": "cde0b9585f191dbef2162a67512cb620c6493467a7b652b73d6d4d876c34fdc0"
+  },
+  "renderer": {
+    "path": "/work/hdd/bgzj/skumar4/text-jepa/training-runs/expanded_corpus_1000_updates_sigreg_50/publication_source/publish_corpus_training.py",
+    "sha256": "ec3ab4d66a8bd8520104e297218cfa5a2b0fd9804dc2742025688c9d08002b48"
+  }
+}

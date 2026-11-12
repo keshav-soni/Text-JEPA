@@ -1,0 +1,450 @@
+{
+  "workflow": "horizon_sigreg_probe_comparison",
+  "experiment": "expanded_corpus_1000_updates_horizon_mean_sigreg_50_probes",
+  "created_utc": "2026-11-12T16:08:17.983064+00:00",
+  "thread_id": "01a1cc55-3990-75e1-82bc-c34b10a59ec3",
+  "source_directory": "/work/hdd/bgzj/skumar4/text-jepa/probe-runs/expanded_corpus_1000_updates_horizon_mean_sigreg_50_probes/source",
+  "prior_run": "/work/hdd/bgzj/skumar4/text-jepa/probe-runs/linear_state_probes_holding_receptacle_sigreg_10_25_50",
+  "prior_dynamics": "/work/hdd/bgzj/skumar4/text-jepa/probe-runs/linear_state_probes_training_dynamics_sigreg_10_25_50",
+  "final_probe_run": "/work/hdd/bgzj/skumar4/text-jepa/probe-runs/linear_state_probes_expanded_corpus_sigreg_50",
+  "training_run": "/work/hdd/bgzj/skumar4/text-jepa/training-runs/expanded_corpus_1000_updates_horizon_mean_sigreg_50",
+  "training_dataset_sha256": "eda08a56f04ce52d73fcf600b9e2918f054977e467d247bde677cb03ae45f78f",
+  "backbone": "/work/hdd/bgzj/skumar4/text-jepa/hf-home/hub/models--FacebookAI--roberta-base/snapshots/e2da8e2f811d1448a5b465c236feacd80ffbac7b",
+  "dataset_sha256": "23c9d5cdc3e6f273232f5b7faea8b003c77168c7b3e11fa2ffc97ce782924756",
+  "seed": 42,
+  "candidates": {
+    "expanded_sigreg_50": {
+      "checkpoint": "/work/hdd/bgzj/skumar4/text-jepa/training-runs/expanded_corpus_1000_updates_sigreg_50/checkpoints/step_001000.pt"
+    }
+  },
+  "reference_examples_sha256": "dfcf824af40ee4cfcdd41ce185526f20bd7e8f3951e82c3b708c9a9276b5dfe7",
+  "initialization_references": {
+    "sigreg_10": {
+      "training_run": "/work/hdd/bgzj/skumar4/text-jepa/training-runs/full_corpus_1000_updates_20261106T173145Z/sigreg_10",
+      "config_sha256": "fc45b6c205d13d6a0140b03b3d055ec617a9c15277b65eddfbcf9b3651ced275",
+      "baseline_sha256": "01f0f921ff6c02538f0ff1189976046992d6f96f029d24d4107da285ab6b8e31",
+      "selection_sha256": "203a66a0d52469b2070102f5300a679186c2432e6f61c0a474b8f4791337fa1d"
+    },
+    "sigreg_25": {
+      "training_run": "/work/hdd/bgzj/skumar4/text-jepa/training-runs/full_corpus_sigreg_25_50_20261106T182007Z/sigreg_25",
+      "config_sha256": "16325418cced2ec0d2f90e51ea19cfa68d7e537a8bd07810024c487f0073173f",
+      "baseline_sha256": "01f0f921ff6c02538f0ff1189976046992d6f96f029d24d4107da285ab6b8e31",
+      "selection_sha256": "203a66a0d52469b2070102f5300a679186c2432e6f61c0a474b8f4791337fa1d"
+    },
+    "sigreg_50": {
+      "training_run": "/work/hdd/bgzj/skumar4/text-jepa/training-runs/full_corpus_sigreg_25_50_20261106T182007Z/sigreg_50",
+      "config_sha256": "06c5283a6c6cd1b047ad84d1f3f32f0924299b2dfa5d2ed326d8b611ee6cba94",
+      "baseline_sha256": "01f0f921ff6c02538f0ff1189976046992d6f96f029d24d4107da285ab6b8e31",
+      "selection_sha256": "203a66a0d52469b2070102f5300a679186c2432e6f61c0a474b8f4791337fa1d"
+    }
+  },
+  "new_points": {
+    "horizon_sigreg_50_step_000100": {
+      "encoder_updates": 100,
+      "encoder_processed_windows": 6400,
+      "sigreg_weight": 50,
+      "checkpoint": "/work/hdd/bgzj/skumar4/text-jepa/training-runs/expanded_corpus_1000_updates_horizon_mean_sigreg_50/checkpoints/step_000100.pt",
+      "checkpoint_sha256": "1f397a92402d43def17ffa90e34a36da6fecec87d02529336b9b3ba561d33716"
+    },
+    "horizon_sigreg_50_step_000300": {
+      "encoder_updates": 300,
+      "encoder_processed_windows": 19200,
+      "sigreg_weight": 50,
+      "checkpoint": "/work/hdd/bgzj/skumar4/text-jepa/training-runs/expanded_corpus_1000_updates_horizon_mean_sigreg_50/checkpoints/step_000300.pt",
+      "checkpoint_sha256": "0d7f9445b2b0463eec3db99fe77b5d7a73ff5ef32d0fd3e81237a038bee187ab"
+    },
+    "horizon_sigreg_50_step_000600": {
+      "encoder_updates": 600,
+      "encoder_processed_windows": 38400,
+      "sigreg_weight": 50,
+      "checkpoint": "/work/hdd/bgzj/skumar4/text-jepa/training-runs/expanded_corpus_1000_updates_horizon_mean_sigreg_50/checkpoints/step_000600.pt",
+      "checkpoint_sha256": "affd288d0352c3cc525fe4c1a85e283258fa5cd02ac032bd7486eded3d819427"
+    },
+    "horizon_sigreg_50_step_001000": {
+      "encoder_updates": 1000,
+      "encoder_processed_windows": 64000,
+      "sigreg_weight": 50,
+      "checkpoint": "/work/hdd/bgzj/skumar4/text-jepa/training-runs/expanded_corpus_1000_updates_horizon_mean_sigreg_50/checkpoints/step_001000.pt",
+      "checkpoint_sha256": "a9d185132623b5262e47f2ced258516e18736f23b745035a82f50c465a6effd9"
+    }
+  },
+  "points": {
+    "expanded_sigreg_50_step_000100": {
+      "encoder_optimizer_step": 100,
+      "cache_dir": "/work/hdd/bgzj/skumar4/text-jepa/probe-runs/linear_state_probes_training_dynamics_original_and_expanded_corpus/features",
+      "cache_candidate": "expanded_sigreg_50_step_000100",
+      "probe_dir": "/work/hdd/bgzj/skumar4/text-jepa/probe-runs/linear_state_probes_training_dynamics_original_and_expanded_corpus/points/expanded_sigreg_50_step_000100/probes",
+      "probe_candidate": "expanded_sigreg_50_step_000100",
+      "checkpoint": "/work/hdd/bgzj/skumar4/text-jepa/training-runs/expanded_corpus_1000_updates_sigreg_50/checkpoints/step_000100.pt",
+      "checkpoint_sha256": "b012e74f07adf30503ad1233e05bfce7f46367b0b72eefbaceb44a46f2a72475",
+      "training_dataset_sha256": "eda08a56f04ce52d73fcf600b9e2918f054977e467d247bde677cb03ae45f78f"
+    },
+    "expanded_sigreg_50_step_000300": {
+      "encoder_optimizer_step": 300,
+      "cache_dir": "/work/hdd/bgzj/skumar4/text-jepa/probe-runs/linear_state_probes_training_dynamics_original_and_expanded_corpus/features",
+      "cache_candidate": "expanded_sigreg_50_step_000300",
+      "probe_dir": "/work/hdd/bgzj/skumar4/text-jepa/probe-runs/linear_state_probes_training_dynamics_original_and_expanded_corpus/points/expanded_sigreg_50_step_000300/probes",
+      "probe_candidate": "expanded_sigreg_50_step_000300",
+      "checkpoint": "/work/hdd/bgzj/skumar4/text-jepa/training-runs/expanded_corpus_1000_updates_sigreg_50/checkpoints/step_000300.pt",
+      "checkpoint_sha256": "64bbb4092c5b69bf8d0026aff22c68ba3d3d1e8bda178f6857292b53ac68e673",
+      "training_dataset_sha256": "eda08a56f04ce52d73fcf600b9e2918f054977e467d247bde677cb03ae45f78f"
+    },
+    "expanded_sigreg_50_step_000600": {
+      "encoder_optimizer_step": 600,
+      "cache_dir": "/work/hdd/bgzj/skumar4/text-jepa/probe-runs/linear_state_probes_training_dynamics_original_and_expanded_corpus/features",
+      "cache_candidate": "expanded_sigreg_50_step_000600",
+      "probe_dir": "/work/hdd/bgzj/skumar4/text-jepa/probe-runs/linear_state_probes_training_dynamics_original_and_expanded_corpus/points/expanded_sigreg_50_step_000600/probes",
+      "probe_candidate": "expanded_sigreg_50_step_000600",
+      "checkpoint": "/work/hdd/bgzj/skumar4/text-jepa/training-runs/expanded_corpus_1000_updates_sigreg_50/checkpoints/step_000600.pt",
+      "checkpoint_sha256": "d5d9071bbec8d9a14749765a0f99e42ec2ccca44febd8ca1c2628c09520bf6e1",
+      "training_dataset_sha256": "eda08a56f04ce52d73fcf600b9e2918f054977e467d247bde677cb03ae45f78f"
+    },
+    "expanded_sigreg_50_step_001000": {
+      "encoder_optimizer_step": 1000,
+      "cache_dir": "/work/hdd/bgzj/skumar4/text-jepa/probe-runs/linear_state_probes_expanded_corpus_sigreg_50/features",
+      "cache_candidate": "expanded_sigreg_50",
+      "probe_dir": "/work/hdd/bgzj/skumar4/text-jepa/probe-runs/linear_state_probes_expanded_corpus_sigreg_50/probes",
+      "probe_candidate": "expanded_sigreg_50",
+      "checkpoint": "/work/hdd/bgzj/skumar4/text-jepa/training-runs/expanded_corpus_1000_updates_sigreg_50/checkpoints/step_001000.pt",
+      "checkpoint_sha256": "ba85e37394a219f84391f63dc9d29173fc36ef6e6454c5d2843218a9d2c4f079",
+      "training_dataset_sha256": "eda08a56f04ce52d73fcf600b9e2918f054977e467d247bde677cb03ae45f78f"
+    },
+    "original_sigreg_50_step_000100": {
+      "encoder_optimizer_step": 100,
+      "cache_dir": "/work/hdd/bgzj/skumar4/text-jepa/probe-runs/linear_state_probes_training_dynamics_sigreg_10_25_50/features",
+      "cache_candidate": "sigreg_50_step_000100",
+      "probe_dir": "/work/hdd/bgzj/skumar4/text-jepa/probe-runs/linear_state_probes_training_dynamics_sigreg_10_25_50/points/sigreg_50_step_000100/probes",
+      "probe_candidate": "sigreg_50_step_000100",
+      "checkpoint": "/work/hdd/bgzj/skumar4/text-jepa/training-runs/full_corpus_sigreg_25_50_20261106T182007Z/sigreg_50/checkpoints/step_000100.pt",
+      "checkpoint_sha256": "69605eef10c1e7b7a913eb0f550d9473766b71d68b2e0cebf931563a79ccd92a",
+      "training_dataset_sha256": "23c9d5cdc3e6f273232f5b7faea8b003c77168c7b3e11fa2ffc97ce782924756"
+    },
+    "original_sigreg_50_step_000300": {
+      "encoder_optimizer_step": 300,
+      "cache_dir": "/work/hdd/bgzj/skumar4/text-jepa/probe-runs/linear_state_probes_training_dynamics_sigreg_10_25_50/features",
+      "cache_candidate": "sigreg_50_step_000300",
+      "probe_dir": "/work/hdd/bgzj/skumar4/text-jepa/probe-runs/linear_state_probes_training_dynamics_sigreg_10_25_50/points/sigreg_50_step_000300/probes",
+      "probe_candidate": "sigreg_50_step_000300",
+      "checkpoint": "/work/hdd/bgzj/skumar4/text-jepa/training-runs/full_corpus_sigreg_25_50_20261106T182007Z/sigreg_50/checkpoints/step_000300.pt",
+      "checkpoint_sha256": "5f9c4016254b102b5d2430239629a54bdddfb4943ecd75f746ee5ff9fcb18a57",
+      "training_dataset_sha256": "23c9d5cdc3e6f273232f5b7faea8b003c77168c7b3e11fa2ffc97ce782924756"
+    },
+    "original_sigreg_50_step_000600": {
+      "encoder_optimizer_step": 600,
+      "cache_dir": "/work/hdd/bgzj/skumar4/text-jepa/probe-runs/linear_state_probes_training_dynamics_sigreg_10_25_50/features",
+      "cache_candidate": "sigreg_50_step_000600",
+      "probe_dir": "/work/hdd/bgzj/skumar4/text-jepa/probe-runs/linear_state_probes_training_dynamics_sigreg_10_25_50/points/sigreg_50_step_000600/probes",
+      "probe_candidate": "sigreg_50_step_000600",
+      "checkpoint": "/work/hdd/bgzj/skumar4/text-jepa/training-runs/full_corpus_sigreg_25_50_20261106T182007Z/sigreg_50/checkpoints/step_000600.pt",
+      "checkpoint_sha256": "8ca02d09031616b4ed4c59617b5d6e436fd3b69d43114132a85d43de1a31ecd2",
+      "training_dataset_sha256": "23c9d5cdc3e6f273232f5b7faea8b003c77168c7b3e11fa2ffc97ce782924756"
+    },
+    "original_sigreg_50_step_001000": {
+      "encoder_optimizer_step": 1000,
+      "cache_dir": "/work/hdd/bgzj/skumar4/text-jepa/probe-runs/linear_state_probes_holding_receptacle_sigreg_10_25_50/features",
+      "cache_candidate": "sigreg_50",
+      "probe_dir": "/work/hdd/bgzj/skumar4/text-jepa/probe-runs/linear_state_probes_holding_receptacle_sigreg_10_25_50/probes",
+      "probe_candidate": "sigreg_50",
+      "checkpoint": "/work/hdd/bgzj/skumar4/text-jepa/training-runs/full_corpus_sigreg_25_50_20261106T182007Z/sigreg_50/checkpoints/step_001000.pt",
+      "checkpoint_sha256": "45197f0d637fd545a93047e07ecd744c07b13962d3bdeff67b38b20c3b1cd868",
+      "training_dataset_sha256": "23c9d5cdc3e6f273232f5b7faea8b003c77168c7b3e11fa2ffc97ce782924756"
+    },
+    "shared_init_step_000000": {
+      "encoder_optimizer_step": 0,
+      "cache_dir": "/work/hdd/bgzj/skumar4/text-jepa/probe-runs/linear_state_probes_training_dynamics_sigreg_10_25_50/features",
+      "cache_candidate": "shared_init_step_000000",
+      "probe_dir": "/work/hdd/bgzj/skumar4/text-jepa/probe-runs/linear_state_probes_training_dynamics_sigreg_10_25_50/points/shared_init_step_000000/probes",
+      "probe_candidate": "shared_init_step_000000",
+      "reconstructed": true
+    },
+    "horizon_sigreg_50_step_000100": {
+      "encoder_optimizer_step": 100,
+      "cache_dir": "/work/hdd/bgzj/skumar4/text-jepa/probe-runs/expanded_corpus_1000_updates_horizon_mean_sigreg_50_probes/features",
+      "cache_candidate": "horizon_sigreg_50_step_000100",
+      "probe_dir": "/work/hdd/bgzj/skumar4/text-jepa/probe-runs/expanded_corpus_1000_updates_horizon_mean_sigreg_50_probes/points/horizon_sigreg_50_step_000100/probes",
+      "probe_candidate": "horizon_sigreg_50_step_000100",
+      "checkpoint": "/work/hdd/bgzj/skumar4/text-jepa/training-runs/expanded_corpus_1000_updates_horizon_mean_sigreg_50/checkpoints/step_000100.pt",
+      "checkpoint_sha256": "1f397a92402d43def17ffa90e34a36da6fecec87d02529336b9b3ba561d33716",
+      "training_dataset_sha256": "eda08a56f04ce52d73fcf600b9e2918f054977e467d247bde677cb03ae45f78f"
+    },
+    "horizon_sigreg_50_step_000300": {
+      "encoder_optimizer_step": 300,
+      "cache_dir": "/work/hdd/bgzj/skumar4/text-jepa/probe-runs/expanded_corpus_1000_updates_horizon_mean_sigreg_50_probes/features",
+      "cache_candidate": "horizon_sigreg_50_step_000300",
+      "probe_dir": "/work/hdd/bgzj/skumar4/text-jepa/probe-runs/expanded_corpus_1000_updates_horizon_mean_sigreg_50_probes/points/horizon_sigreg_50_step_000300/probes",
+      "probe_candidate": "horizon_sigreg_50_step_000300",
+      "checkpoint": "/work/hdd/bgzj/skumar4/text-jepa/training-runs/expanded_corpus_1000_updates_horizon_mean_sigreg_50/checkpoints/step_000300.pt",
+      "checkpoint_sha256": "0d7f9445b2b0463eec3db99fe77b5d7a73ff5ef32d0fd3e81237a038bee187ab",
+      "training_dataset_sha256": "eda08a56f04ce52d73fcf600b9e2918f054977e467d247bde677cb03ae45f78f"
+    },
+    "horizon_sigreg_50_step_000600": {
+      "encoder_optimizer_step": 600,
+      "cache_dir": "/work/hdd/bgzj/skumar4/text-jepa/probe-runs/expanded_corpus_1000_updates_horizon_mean_sigreg_50_probes/features",
+      "cache_candidate": "horizon_sigreg_50_step_000600",
+      "probe_dir": "/work/hdd/bgzj/skumar4/text-jepa/probe-runs/expanded_corpus_1000_updates_horizon_mean_sigreg_50_probes/points/horizon_sigreg_50_step_000600/probes",
+      "probe_candidate": "horizon_sigreg_50_step_000600",
+      "checkpoint": "/work/hdd/bgzj/skumar4/text-jepa/training-runs/expanded_corpus_1000_updates_horizon_mean_sigreg_50/checkpoints/step_000600.pt",
+      "checkpoint_sha256": "affd288d0352c3cc525fe4c1a85e283258fa5cd02ac032bd7486eded3d819427",
+      "training_dataset_sha256": "eda08a56f04ce52d73fcf600b9e2918f054977e467d247bde677cb03ae45f78f"
+    },
+    "horizon_sigreg_50_step_001000": {
+      "encoder_optimizer_step": 1000,
+      "cache_dir": "/work/hdd/bgzj/skumar4/text-jepa/probe-runs/expanded_corpus_1000_updates_horizon_mean_sigreg_50_probes/features",
+      "cache_candidate": "horizon_sigreg_50_step_001000",
+      "probe_dir": "/work/hdd/bgzj/skumar4/text-jepa/probe-runs/expanded_corpus_1000_updates_horizon_mean_sigreg_50_probes/points/horizon_sigreg_50_step_001000/probes",
+      "probe_candidate": "horizon_sigreg_50_step_001000",
+      "checkpoint": "/work/hdd/bgzj/skumar4/text-jepa/training-runs/expanded_corpus_1000_updates_horizon_mean_sigreg_50/checkpoints/step_001000.pt",
+      "checkpoint_sha256": "a9d185132623b5262e47f2ced258516e18736f23b745035a82f50c465a6effd9",
+      "training_dataset_sha256": "eda08a56f04ce52d73fcf600b9e2918f054977e467d247bde677cb03ae45f78f"
+    }
+  },
+  "curves": {
+    "original_sigreg_50": {
+      "label": "SIGReg 50 \u00b7 original",
+      "corpus": "original",
+      "sigreg_weight": 50,
+      "dataset_windows": 18042,
+      "points": {
+        "0": "shared_init_step_000000",
+        "100": "original_sigreg_50_step_000100",
+        "300": "original_sigreg_50_step_000300",
+        "600": "original_sigreg_50_step_000600",
+        "1000": "original_sigreg_50_step_001000"
+      }
+    },
+    "expanded_sigreg_50": {
+      "label": "SIGReg 50 \u00b7 expanded",
+      "corpus": "expanded",
+      "sigreg_weight": 50,
+      "dataset_windows": 42078,
+      "points": {
+        "0": "shared_init_step_000000",
+        "100": "expanded_sigreg_50_step_000100",
+        "300": "expanded_sigreg_50_step_000300",
+        "600": "expanded_sigreg_50_step_000600",
+        "1000": "expanded_sigreg_50_step_001000"
+      }
+    },
+    "horizon_sigreg_50": {
+      "label": "SIGReg 50 \u00b7 horizon mean (expanded)",
+      "corpus": "expanded",
+      "sigreg_weight": 50,
+      "dataset_windows": 42078,
+      "points": {
+        "0": "shared_init_step_000000",
+        "100": "horizon_sigreg_50_step_000100",
+        "300": "horizon_sigreg_50_step_000300",
+        "600": "horizon_sigreg_50_step_000600",
+        "1000": "horizon_sigreg_50_step_001000"
+      }
+    }
+  },
+  "reused_points": [
+    "expanded_sigreg_50_step_000100",
+    "expanded_sigreg_50_step_000300",
+    "expanded_sigreg_50_step_000600",
+    "expanded_sigreg_50_step_001000",
+    "original_sigreg_50_step_000100",
+    "original_sigreg_50_step_000300",
+    "original_sigreg_50_step_000600",
+    "original_sigreg_50_step_001000",
+    "shared_init_step_000000"
+  ],
+  "reused_next_run": "/work/hdd/bgzj/skumar4/text-jepa/probe-runs/linear_state_probes_next_state_dynamics_original_and_expanded_corpus",
+  "input_sha256": {
+    "split.json": "20a00f05e9a00a09195e1e852734128f5123d6f771236a5a36820262ba041a29",
+    "labelled_trajectories.jsonl": "4338caacf5184e2e90a5f579a0bc957235b98296f9a23fd13181cc8a324d63e8",
+    "labels_summary.json": "17a3fd2013d1de60a76407b05d1b56c6637f91272b89a989cdfdb8d82e3a7f7f",
+    "constant_random_baselines.json": "dd02fbe89b5b8ab5d3e294d9fec9ce639bd85f33d87762ba39858da0ebae93e1"
+  },
+  "reused_sha256": {
+    "/work/hdd/bgzj/skumar4/text-jepa/probe-runs/linear_state_probes_training_dynamics_sigreg_10_25_50/reconstructed_initial.pt": "4d084504800a6afd900c31cab337a43c892d36f6fcf3a41756ab0b9446843db8",
+    "/work/hdd/bgzj/skumar4/text-jepa/probe-runs/linear_state_probes_next_state_dynamics_original_and_expanded_corpus/publication_verified.json": "05119bc12a46acb454b00e058e7cbc27f667d2fee7bab54d3ef42f504d0704b9",
+    "/work/hdd/bgzj/skumar4/text-jepa/probe-runs/linear_state_probes_next_state_dynamics_original_and_expanded_corpus/run.json": "88a743fa937ea68f21a6fa90f3dd908d6df55945b22ac6c7b7e366d0606fff9a",
+    "/work/hdd/bgzj/skumar4/text-jepa/probe-runs/linear_state_probes_next_state_dynamics_original_and_expanded_corpus/action_backbone_features.npz": "639129a26b4e05f7ad2726a92f19324f3ff47d19a17c20eccc1c62670964cc00",
+    "/work/hdd/bgzj/skumar4/text-jepa/training-runs/expanded_corpus_1000_updates_horizon_mean_sigreg_50/baseline.json": "be17410faf1ac86e44c1988e8d4d7825fcd432fc5a996aced20926ee301a4b27",
+    "/work/hdd/bgzj/skumar4/text-jepa/training-runs/expanded_corpus_1000_updates_horizon_mean_sigreg_50/selection.json": "2d182b119dac0c19b91deb503a7e2c7f9e729b85299e3595f5362966b933e631"
+  },
+  "parent_results_dir": "/projects/bgzj/Text-JEPA/results/alfworld/text-jepa/expanded_corpus_1000_updates_horizon_mean_sigreg_50",
+  "results_dir": "/projects/bgzj/Text-JEPA/results/alfworld/text-jepa/expanded_corpus_1000_updates_horizon_mean_sigreg_50/probes",
+  "parent_artifact_sha256": {
+    "README.md": "12d4b823ccd8bae07e6583b46a500b4006cbc4a31131f1c8cd77c2506a6a8144",
+    "metrics.csv": "66b7648cf0a5295be7d2df0fc28f69b5df9334f4279d40f95f5c57e39475efb4",
+    "convergence.png": "a37ef2cdc01ba26a2c319bc3c1b8b2ebdb2682fc97d2d35606253b0a6dbd8b79"
+  },
+  "source_sha256": {
+    "evaluate.py": "14a4f32e4c85b72e05f8feb6062ff16a8ab8d18cdde0b1933a5ef014b74ac8c5",
+    "train.py": "2b3dc704f981634be02806a4614cd74deb49ed19ce79e25f0fbca10a8af57f87",
+    "scripts/verify_agentg2.py": "d88d3311f22ed4dcc4e3c0dd94db2932b464e227056f1f04848f996453ce50ec",
+    "scripts/publish_agenttraj_expansion.py": "5c7b9edfb4064d733ffa791c6128520bb1f2e4e112aaef71c552a72489f2238b",
+    "scripts/watch_agenttraj_expansion.py": "5a41ea88d1e97efaf8dfc98752e0a48443dc90dbaa80b050f3eea5a03001ef4e",
+    "scripts/train_state_probes.py": "ec252ab6386aad4ca3f941c46eef6284c88502fdcf4bf3207012e15da08bd46d",
+    "scripts/state_probe_common.py": "32cf874ccc719b28824467f42038bdd769637a8695629f4728a960adf0945ff2",
+    "scripts/launch_probe_dynamics.py": "a49ab4cbb941fee4bf57bb40e478246caf4f663ea17bd837f089605b37f23369",
+    "scripts/watch_training.py": "61098ad52876235a20c98b6df40741eefd183a501ac51532f12391d7c17c37f6",
+    "scripts/publish_corpus_training.py": "ec3ab4d66a8bd8520104e297218cfa5a2b0fd9804dc2742025688c9d08002b48",
+    "scripts/train_expanded_probe_dynamics.py": "227e7c06ba04e9f96e22c8ef3eb27372b87620ccf2dd2eb530866e3248ea3776",
+    "scripts/import_agenttraj_l.py": "66087bedec760f9c920cd2a8728e2fcae42dbefa111e5364cd31cf6010e42e6d",
+    "scripts/publish_training_pilot.py": "8f51fa964b49faaf95a2d3d3e206d0f04b519da81b2db6447f0f95ec6569f6d4",
+    "scripts/verify_corpus_checkpoint.py": "654f92e9b2f4da3b1715250631b80a2549380e024b14359801bc134e82542c2a",
+    "scripts/launch_agenttraj_expansion.py": "e6df9c9a0c0177b5339ec5b40ad5323a05395d760ffcdaade0de99b508d9d792",
+    "scripts/next_state_probe_common.py": "cf3a505de25b0ec735d96d174161402cd54ff0559ba554b1011140690453b650",
+    "scripts/watch_corpus_training.py": "62b5efff83359fc093b43da6f52c7c8e11d08dba9726e8884810228d7c84d10e",
+    "scripts/publish_expanded_probe_dynamics.py": "c7d8d020b514015b09e5585f5378d775628f231c7de1a059d31ad9a5a612fbb9",
+    "scripts/audit_public_trajectories.py": "6306ee660bc60bb9e75a0a99da273b1cb08813d301f45cc2b71f84b6e8994f9c",
+    "scripts/publish_probe_dynamics.py": "ebb67f4e348ed1e2318fd6d8a1c38cf3a9bbd94bf45168a53c42d5cddc45a5eb",
+    "scripts/publish_state_probes.py": "b773966b4189178aa564459c031d2ebe2896dcf591cb92a68d8c6d6d8f1b7a38",
+    "scripts/train_updates.py": "beb86fd934908b6dc0376ccd915bdf7d732ea6f81dfd766ca01c718f7e7d5d12",
+    "scripts/pilot_training.py": "a062ef133a138d375076fff3826a5d67008d9c028eb4b7c345b74244667dd30c",
+    "scripts/train_probe_dynamics.py": "f29327a2c2da8e339184cdb6f3a0f5f9761ab4355b3c25146930e21b57140e34",
+    "scripts/launch_update_training.py": "c3e04f26c9fec2405c0ff1e2ed784d7a9450c0a0ce829e8d80f2f63abe127b3a",
+    "scripts/state_probe_metrics.py": "e85e2dc0e71d085b263fb0bf91cfd50bc7b57472e13ace539de7e6cf621d48a5",
+    "scripts/launch_state_probes.py": "8a8c484d523c21c1f21979ec0c5f7b99c792aec82be40ae407a25ea4145abfb1",
+    "scripts/publish_expanded_state_probes.py": "3113ce964fb584114e13c3d938c49ef91f5967ec41d33dba89b7779dec668c6e",
+    "scripts/state_probe_baselines.py": "57adeb82f3ba8f77324be9b590f70b76d2f1157eaf6fcd94a1635e06cf26fa84",
+    "scripts/watch_state_probes.py": "d7e005b921c05b2aacb138ec12d6ad7fff4554985032e686c0c6053420ca5aa1",
+    "scripts/launch_expanded_state_probes.py": "242fb9b33a1c08c2252b110930841e91234a73e7f068dc7efce1d8eeae8dc07c",
+    "scripts/run_horizon_state_probes.py": "244ca625635eac582d1928b5df43cef77e9739835e2e6c1e2f21684bb5fdf2da",
+    "scripts/label_alfworld_states.py": "470a04575249259e74bdd5c8be7d085359efc66e99a5980dce17ab31bfcbc384",
+    "scripts/prepare_agenttraj_translation.py": "eabb890e5c1518ec3a756ed3a65792866141dcf1ebea7376dde17350cc7db908",
+    "scripts/verify_agenttraj_l.py": "001d4c1ad6c044a18eb67586a7540ce711696c4294a176ee0e76b9a4c4ab2bda",
+    "scripts/evaluate_next_state_probes.py": "2ad13f7ac0471f3d12080f6b72b252e42a66f4d43915d9223cf8988478a8564c",
+    "scripts/launch_training_pilot.py": "a7972547f47c023c4ec57c14258de38636827564b1e5c325059d5006efd33455",
+    "scripts/analyze_history_tokens.py": "ed6eabf1d93abae20aa73a92e26c161da00051bad0656497ffe8e42d5a3a56c4",
+    "scripts/launch_horizon_state_probes.py": "a67ce526880afa14b489c6aa2de867d75a2fbec250aa44342d3be7f794309675",
+    "scripts/prepare_alfworld.py": "d356cdd5d30bc380730c905e7f6c7cf9c36fa7536e1e984117f1c27faebea025",
+    "scripts/consolidate_probe_results.py": "4b4cf249f546428c193f94c2173f81190ee03fa8bfa893e569741544c5e22232",
+    "scripts/publish_next_state_probes.py": "9683b86282bd7f0c2b5dae9d096ce144e712b0e9e1a61b3eb6193449e036cf94",
+    "scripts/import_agentg2.py": "201d458070013d0f6446e03e559d172390ef1a6113677833043ffc14dde679c8",
+    "scripts/publish_translated_agenttraj.py": "3d750f0581d97816b3bd51c277e4bff59eb9f9bc33f087c96ce36f9f8bd858f3",
+    "scripts/launch_next_state_probes.py": "03929f56823ee87bb96f8b4b5bbf904ec0b853e6db3f45909c5558f0fbcebacb",
+    "scripts/probe_dynamics_common.py": "20ed7e29fc8e6333ca2026c337c956cc16f92787803cc2753413ad391966e4ee",
+    "scripts/watch_agentg2.py": "1e16d3f7586eccfbee7b48deb1de9660dc6aabd373dc4b5c212af3660e88e174",
+    "scripts/publish_horizon_state_probes.py": "d57b0a4241fa94633fdf86470d90d54a4d191d3f103d85b1b420a27558c3e8fc",
+    "scripts/publish_training_run.py": "b4016fbcaa47e1996c1ae73ec88335f60984bfe1cbd1608694ae6200cf8002df",
+    "data/tokenizer_utils.py": "e28742188eab35e54f82fa579d344ef2f0f05075ca8b4a37d67b2de7d0fa8b73",
+    "data/dataset.py": "98c9c4b186dcb57a36676f7ddd860feb5856feac29f62754c34923ad889ca5a1",
+    "data/__init__.py": "c20259bac4fe69c6cd3da94f271c8c6e6ff9125063e3791eae71941d00d7af5a",
+    "losses/lewm_sigreg.py": "85610c9b6d2e40ebf6c4db9dd4d5fb907bf88258379aa3083cbbce055b94fb0e",
+    "losses/prediction_loss.py": "4a902c70e10ecec60fe4e3752905f376c92062593e893daa7fc33c6ef43c6a55",
+    "losses/__init__.py": "d4010a08392c148d3aaec856940f192dddfbf57eb281ad552ae6a8e6222b0fa8",
+    "losses/sigreg.py": "5e9b16410cff2d7aeb0cd9711682966cc4a022de5ff65a051b54021aa7e1ac72",
+    "models/predictor.py": "dc9c6164cffd4c182b1e40d3b433a759fa59eb22e683e60a73ff31db7b043bc6",
+    "models/encoders.py": "5a574c653bc4bebdba70ba94c0d2c71946d9fc22fa01088bf378265b5a682118",
+    "models/text_jepa.py": "cf52f64a1c2804d11ade1765c8dcc7268f935c9c3f406353c9dc93aed95ba123",
+    "models/__init__.py": "1faa2de0bc7557b185ed34ded9b8b63f5c464a2108171d7ec74e5209f5e0b4c7",
+    "tests/test_sigreg.py": "56747462c29f6468904da211e392e3b398dd952a209090f4d79209ef001d5739",
+    "tests/test_encoders.py": "e979385e4f0b3c0f54883e2cf3fec0c8060cfc701bf80fbd1a677da6dcc4daf6",
+    "tests/test_probe_dynamics.py": "300c33d86e0603d03fc25b2b0d95914c887189cf1e61156c17dbe5ac2aeed013",
+    "tests/test_next_state_probes.py": "6f7a948b7bf1a486a4248c81df1db013e8bf77593e0ced4c137124cf8b5fa82c",
+    "tests/test_update_sampling.py": "5eec34c9fceebb2edc04fc6245fce91309f9e1f4153c32cd85606e142f687168",
+    "tests/test_predictor.py": "cdeeeae39ce76598101ccc54fd42d94e65f0a21d9eb741333377b986ef3b0b76",
+    "tests/test_dataset.py": "2f53b8f5faf91308610d8c8715c5c04d20b1763bce08755a89091bbe24d05fcf",
+    "tests/test_state_probes.py": "9d1caf38c3c1e21dabe424aaa58bff716e3babdb93daad601f541f00965b0a85",
+    "tests/test_linear_state_readout.py": "6f9ef071edb99151ef9582a0d4c72a4a2fb4b1fdabe80b08876b1fe8514dd6e7",
+    "tests/test_agentg2.py": "e2c0a22e7c36813629a9e6286bec4d0c9eb4d25f2400f142bc8430b1dbae394c",
+    "tests/test_sigreg_projection.py": "b767a385e1e6abbeeac4ff450567e3ee1d8f3db9e18853a706c0a700b0573f1e",
+    "tests/test_state_probe_baselines.py": "c7cd84bef741b8f245c111ecccdb7c83d4c33763a9e08f2f14db21aaf3371cfe",
+    "tests/test_text_jepa.py": "81e1558d87a9e874359633ba4b89400f2020b64af513e7fe293c1b58b8dcb157",
+    "tests/test_train_pipeline.py": "505275c24c836120a721d52f567b7de275bc156aca9e04852286b6e635ce58dd",
+    "tests/test_losses.py": "36d4542d5d6c682bc9f0e0decc9242b313ebe77fd8f93ece786ae3705ee1bce2",
+    "tests/test_alfworld_setup.py": "e93148eb866f4c8f5cf520b01dd27d42836b91a0f46ecbadc1b00dcebf23c03c"
+  },
+  "jobs": [
+    {
+      "job_id": "23831524",
+      "allocation_pid": 2953305,
+      "allocation_session_id": 2953305,
+      "phase": "preflight",
+      "command": [
+        "salloc",
+        "--account=bgzj-delta-gpu",
+        "--partition=gpuA40x4-interactive,gpuA100x4-interactive",
+        "--nodes=1",
+        "--ntasks=1",
+        "--cpus-per-task=8",
+        "--gpus-per-node=1",
+        "--mem=24G",
+        "--time=00:05:00",
+        "--job-name=tj-horizon-probes-preflight",
+        "srun",
+        "--ntasks=1",
+        "--cpu-bind=cores",
+        "bash",
+        "/work/hdd/bgzj/skumar4/text-jepa/probe-runs/expanded_corpus_1000_updates_horizon_mean_sigreg_50_probes/run_preflight.sh"
+      ],
+      "minutes": 5,
+      "log": "/work/hdd/bgzj/skumar4/text-jepa/probe-runs/expanded_corpus_1000_updates_horizon_mean_sigreg_50_probes/preflight_1_allocation.log",
+      "partitions": [
+        "gpuA40x4-interactive",
+        "gpuA100x4-interactive"
+      ],
+      "monitor_pid": 2953742,
+      "monitor_session_id": 2953742,
+      "completed": true,
+      "verified": true,
+      "handled": true,
+      "last_observed_state": "COMPLETED",
+      "notification_delivery": "queued",
+      "terminal_notification_delivery": "queued",
+      "monitor_host": "dt-login01.delta.ncsa.illinois.edu"
+    },
+    {
+      "job_id": "23831548",
+      "phase": "production",
+      "command": [
+        "sbatch",
+        "--parsable",
+        "--account=bgzj-delta-gpu",
+        "--partition=gpuA40x4,gpuA100x4",
+        "--nodes=1",
+        "--ntasks=1",
+        "--cpus-per-task=8",
+        "--gpus-per-node=1",
+        "--mem=24G",
+        "--time=00:10:00",
+        "--job-name=tj-horizon-probes-production",
+        "--output=/work/hdd/bgzj/skumar4/text-jepa/probe-runs/expanded_corpus_1000_updates_horizon_mean_sigreg_50_probes/production_2_allocation.log",
+        "/work/hdd/bgzj/skumar4/text-jepa/probe-runs/expanded_corpus_1000_updates_horizon_mean_sigreg_50_probes/run_production.sh"
+      ],
+      "minutes": 10,
+      "log": "/work/hdd/bgzj/skumar4/text-jepa/probe-runs/expanded_corpus_1000_updates_horizon_mean_sigreg_50_probes/production_2_allocation.log",
+      "partitions": [
+        "gpuA40x4",
+        "gpuA100x4"
+      ],
+      "monitor_pid": 2988372,
+      "monitor_session_id": 2988372,
+      "completed": true,
+      "verified": true,
+      "handled": true,
+      "last_observed_state": "COMPLETED",
+      "notification_delivery": "queued",
+      "terminal_notification_delivery": "queued",
+      "monitor_host": "dt-login01.delta.ncsa.illinois.edu"
+    }
+  ],
+  "completed": true,
+  "handled": true,
+  "production_command": [
+    "/usr/bin/python",
+    "/work/hdd/bgzj/skumar4/text-jepa/probe-runs/expanded_corpus_1000_updates_horizon_mean_sigreg_50_probes/source/scripts/launch_horizon_state_probes.py",
+    "--run-dir",
+    "/work/hdd/bgzj/skumar4/text-jepa/probe-runs/expanded_corpus_1000_updates_horizon_mean_sigreg_50_probes",
+    "--phase",
+    "production",
+    "--minutes",
+    "10"
+  ],
+  "publisher_command": [
+    "/tmp/text-jepa-results/bin/python",
+    "-B",
+    "/work/hdd/bgzj/skumar4/text-jepa/probe-runs/expanded_corpus_1000_updates_horizon_mean_sigreg_50_probes/source/scripts/publish_horizon_state_probes.py",
+    "--run-dir",
+    "/work/hdd/bgzj/skumar4/text-jepa/probe-runs/expanded_corpus_1000_updates_horizon_mean_sigreg_50_probes"
+  ],
+  "verified": true,
+  "publication_verified": true,
+  "independent_publication_verified": true,
+  "completed_utc": "2026-11-12T16:19:55.676802+00:00"
+}

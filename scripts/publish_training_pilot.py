@@ -121,7 +121,10 @@ def style_axes(axes, xmax):
 def plot_candidate(path, trial, records):
     rows = [row for row in records if row["record_type"] == "train_step"]
     x = [row["processed_windows"] for row in rows]
-    fig, axes = plt.subplots(2, 3, figsize=(15, 8.5))
+    probes = sorted((row for row in records if row["record_type"].startswith("probe")),
+                    key=lambda row: row["optimizer_step"])
+    has_rank = any(row.get("latent_effective_rank") not in (None, "") for row in probes)
+    fig, axes = plt.subplots(2, 4 if has_rank else 3, figsize=(20 if has_rank else 15, 8.5))
     ax = axes.flat
     ax[0].plot(x, [r["total_loss"] for r in rows], color="#222222")
     ax[0].set_title("Total training objective")
@@ -147,10 +150,30 @@ def plot_candidate(path, trial, records):
     ax[5].plot(x, [r["latent_mean_norm"] for r in rows], color=COLORS[2])
     ax[5].set_title("Training latent mean")
     ax[5].set_ylabel("Norm of the batch mean")
+    if has_rank:
+        rank = [row for row in probes if row.get("latent_effective_rank") not in (None, "")]
+        ax[6].plot([r["processed_windows"] for r in rank],
+                   [r["latent_effective_rank"] for r in rank], marker="o", color="#8452a0")
+        ax[6].set_title("Training-pool effective rank")
+        ax[6].set_ylabel("Initial-state effective rank (eval mode)")
+        ratios = [row for row in probes if row.get("prediction_over_identity") not in (None, "")]
+        ax[7].plot([r["processed_windows"] for r in ratios],
+                   [r["prediction_over_identity"] for r in ratios], marker="o", color=COLORS[0])
+        ax[7].axhline(1, color="gray", linestyle="--", linewidth=1, label="Identity baseline")
+        ax[7].set_title("Training-pool prediction / identity")
+        ax[7].set_ylabel("MSE ratio (eval mode; log scale)")
+        ax[7].legend(fontsize=8)
     style_axes(axes, trial["windows"])
+    if has_rank:
+        ax[7].set_yscale("log")
+        ratio_values = [1., *[r["prediction_over_identity"] for r in ratios]]
+        ax[7].set_ylim(min(ratio_values) * .8, max(ratio_values) * 1.2)
     fig.suptitle(f"LR {lr_name(trial['learning_rate'])}  |  Batch {trial['batch_size']}  |  SIGReg weight {trial['sigreg_weight']:g}\n"
                  f"{trial.get('display_scope', 'Training-only pilot')} · seed 42 · {trial['steps']} optimizer updates · {trial['windows']:,} windows", fontsize=15)
-    fig.text(.5, .015, "Raw batch measurements; no smoothing or uncertainty bands. Prediction targets and latent scale change during training.",
+    footer = ("Lines: unsmoothed training batches. Markers: recorded training-pool probes in evaluation mode. "
+              "Rank uses initial-state embeddings; SIGReg may cover additional horizons."
+              if has_rank else "Raw batch measurements; no smoothing or uncertainty bands. Prediction targets and latent scale change during training.")
+    fig.text(.5, .015, footer,
              ha="center", fontsize=10)
     fig.tight_layout(rect=(0,.05,1,.91))
     fig.savefig(path, dpi=180, bbox_inches="tight")

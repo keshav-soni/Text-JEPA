@@ -1,0 +1,18 @@
+{
+  "verified": true,
+  "verified_utc": "2026-11-12T16:18:59.672775+00:00",
+  "csv_rows": 20205,
+  "current_state_scores_checked": 90,
+  "next_state_scores_checked": 360,
+  "numeric_score_checks": 2250,
+  "compared_weights": [
+    50
+  ],
+  "displayed_points": 15,
+  "physical_points": 13,
+  "source_checkpoint_input_hashes_verified": true,
+  "all_reused_artifacts_unchanged": true,
+  "parent_training_csv_and_figure_unchanged": true,
+  "plot_data_matches_csv": true,
+  "independent_render_pixels_match_published": true
+}

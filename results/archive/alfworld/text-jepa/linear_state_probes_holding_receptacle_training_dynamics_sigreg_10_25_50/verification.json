@@ -1,0 +1,20 @@
+{
+  "verified": true,
+  "verified_utc": "2026-11-11T17:28:59.166385+00:00",
+  "unique_feature_points": 13,
+  "newly_fitted_unique_points": 10,
+  "displayed_points": 15,
+  "score_rows": 90,
+  "predictions_recomputed": true,
+  "fitting_normalization_only": true,
+  "game_overlap": 0,
+  "fit_trajectories": 2842,
+  "eval_trajectories": 711,
+  "step_zero_reconstructed_and_validated": true,
+  "original_final_results_reused": true,
+  "encoder_training_unchanged": true,
+  "official_validation_test_used": false,
+  "csv_rows": 13946,
+  "csv_values_match": true,
+  "png_decoded": true
+}

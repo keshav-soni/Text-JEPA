@@ -1,0 +1,17 @@
+{
+  "status": "passed",
+  "checks": {
+    "replay_candidates": 2156,
+    "agenttraj_l_records": 2420,
+    "agentinstruct_records": 336,
+    "unique_candidate_sequences": 2156,
+    "projected_windows": 24516,
+    "training_corpus_unchanged": 1,
+    "source_hashes": 2
+  },
+  "scope": "Independent line-based action extraction, every source record and candidate, exact baseline overlap, split allowlist, hashes, and CSV/report agreement. No environment replay.",
+  "implementation_sha256": {
+    "audit_public_trajectories.py": "6306ee660bc60bb9e75a0a99da273b1cb08813d301f45cc2b71f84b6e8994f9c",
+    "import_agentg2.py": "201d458070013d0f6446e03e559d172390ef1a6113677833043ffc14dde679c8"
+  }
+}

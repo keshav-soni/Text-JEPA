@@ -1,0 +1,29 @@
+{
+  "notifications": {
+    "23811840:monitor-ready": {
+      "delivery": "queued",
+      "attempts": 1,
+      "receipt": "Queued message 01a1cc5a-5cde-7f83-ac7c-e1d9a2a3e618 for thread 01a1cbca-c9f8-73a2-a8d8-25f9cd127f08.",
+      "queued_utc": "2026-11-11T20:43:56.521702+00:00"
+    },
+    "23811840:COMPLETED": {
+      "delivery": "queued",
+      "attempts": 1,
+      "receipt": "Queued message 01a1cc5f-f117-7430-9300-dff526d9a9eb for thread 01a1cbca-c9f8-73a2-a8d8-25f9cd127f08.",
+      "queued_utc": "2026-11-11T20:50:02.153101+00:00"
+    }
+  },
+  "pid": 57705,
+  "session_id": 57705,
+  "host": "dt-login01.delta.ncsa.illinois.edu",
+  "job_id": "23811840",
+  "phase": "production",
+  "job_state": "COMPLETED",
+  "exit_code": "0:0",
+  "updated_utc": "2026-11-11T20:51:04.124349+00:00",
+  "publication": "verified",
+  "resolved_publication_error": {
+    "message": "Command '['/tmp/text-jepa-results/bin/python', '-B', '/work/hdd/bgzj/skumar4/text-jepa/probe-runs/linear_state_probes_training_dynamics_original_and_expanded_corpus/publication_source/publish_expanded_probe_dynamics.py', '--run-dir', '/work/hdd/bgzj/skumar4/text-jepa/probe-runs/linear_state_probes_training_dynamics_original_and_expanded_corpus']' returned non-zero exit status 1.",
+    "resolution": "Copied missing state_probe_metrics helper from frozen source; automatic retry verified publication; no GPU work repeated."
+  }
+}

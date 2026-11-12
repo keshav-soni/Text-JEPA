@@ -1,0 +1,304 @@
+[
+  {
+    "source": "agenttraj_l",
+    "row_index": 805,
+    "source_id": "pick_and_place_simple-ToiletPaper-None-Toilet-429_trial_T20190907_215111_218053",
+    "error": "action_marker_count_0_at_13",
+    "record": {
+      "conversations": [
+        {
+          "from": "human",
+          "loss": null,
+          "value": "Interact with a household to solve a task. Imagine you are an intelligent agent in a household environment and your target is to perform actions to complete the task goal. At the beginning of your interactions, you will be given the detailed description of the current environment and your goal to accomplish. For each of your turn, you will be given a list of actions which you can choose one to perform in this turn. You should first think about the current condition and plan for your future actions, and then output your action in this turn. Your output must strictly follow this format:\"Thought: your thoughts.\nAction: your next action\n\"."
+        },
+        {
+          "from": "gpt",
+          "loss": false,
+          "value": "OK. I'll follow your instructions and try my best to solve the task."
+        },
+        {
+          "from": "human",
+          "loss": null,
+          "value": "You are in the middle of a room. Looking quickly around you, you see a bathtubbasin 1, a garbagecan 1, a handtowelholder 1, a shelf 3, a shelf 2, a shelf 1, a sinkbasin 1, a toilet 1, a toiletpaperhanger 1, and a towelholder 1.\nYour task is to: put some toiletpaper on toilet.\nAVAILABLE ACTIONS: go to bathtubbasin 1,go to garbagecan 1,go to handtowelholder 1,go to shelf 1,go to shelf 2,go to shelf 3,go to sinkbasin 1,go to toilet 1,go to toiletpaperhanger 1,go to towelholder 1,inventory,look"
+        },
+        {
+          "from": "gpt",
+          "loss": true,
+          "value": "Thought: I need to put some toiletpaper on the toilet. I should first check the toiletpaperhanger as it's the most likely place to find some.\nAction: go to toiletpaperhanger 1 "
+        },
+        {
+          "from": "human",
+          "loss": null,
+          "value": "On the toiletpaperhanger 1, you see nothing."
+        },
+        {
+          "from": "gpt",
+          "loss": true,
+          "value": "Thought: There's no toiletpaper on the hanger. Perhaps I can find some in the drawers.\nAction: go to shelf 1 "
+        },
+        {
+          "from": "human",
+          "loss": null,
+          "value": "On the shelf 1, you see a tissuebox 1."
+        },
+        {
+          "from": "gpt",
+          "loss": true,
+          "value": "Thought: The tissuebox is empty. I should try the next shelf.\nAction: go to shelf 2 "
+        },
+        {
+          "from": "human",
+          "loss": null,
+          "value": "On the shelf 2, you see a soapbottle 1, and a spraybottle 1."
+        },
+        {
+          "from": "gpt",
+          "loss": true,
+          "value": "Thought: There's no toiletpaper on this shelf either. I have another option left which is the shelf 3.\nAction: go to shelf 3 "
+        },
+        {
+          "from": "human",
+          "loss": null,
+          "value": "On the shelf 3, you see a candle 1, and a tissuebox 2."
+        },
+        {
+          "from": "gpt",
+          "loss": true,
+          "value": "Thought: I've examined all the shelves and the toiletpaperhanger and I still haven't found any toiletpaper. It's possible that there's no toiletpaper in this environment, which means I won't be able to complete the task.\nAction: inventory "
+        },
+        {
+          "from": "human",
+          "loss": null,
+          "value": "You are not carrying anything."
+        },
+        {
+          "from": "gpt",
+          "loss": true,
+          "value": "Thought: There's no toiletpaper in the environment, which means I can't complete the task.\nlook "
+        },
+        {
+          "from": "human",
+          "loss": null,
+          "value": "Nothing happens."
+        },
+        {
+          "from": "gpt",
+          "loss": true,
+          "value": "Thought: I've examined the entire environment and I still haven't found any toiletpaper. It seems that the environment is devoid of any toiletpaper.\nAction: look "
+        },
+        {
+          "from": "human",
+          "loss": null,
+          "value": "You are facing the shelf 3. Next to it, you see nothing."
+        },
+        {
+          "from": "gpt",
+          "loss": true,
+          "value": "Thought: I've looked at everything in the room and I still can't find any toiletpaper. It's very unusual as toiletpaper is common in all households. I might need to check the outside environment.\nAction: go to toilet 1 "
+        },
+        {
+          "from": "human",
+          "loss": null,
+          "value": "On the toilet 1, you see a spraybottle 2."
+        },
+        {
+          "from": "gpt",
+          "loss": true,
+          "value": "Thought: The toilet doesn't have any toiletpaper either. It seems that the entire environment is devoid of any toiletpaper.\nAction: go to sinkbasin 1 "
+        },
+        {
+          "from": "human",
+          "loss": null,
+          "value": "On the sinkbasin 1, you see nothing."
+        },
+        {
+          "from": "gpt",
+          "loss": true,
+          "value": "Thought: The sinkbasin also doesn't have any toiletpaper. It's possible that there's a toiletpaper roll outside the environment.\nAction: go to garbagecan 1 "
+        },
+        {
+          "from": "human",
+          "loss": null,
+          "value": "On the garbagecan 1, you see a toiletpaper 2."
+        },
+        {
+          "from": "gpt",
+          "loss": true,
+          "value": "Thought: There's a toiletpaper roll outside the garbagecan. I should take it and put it on the toilet.\nAction: take toiletpaper 2 from garbagecan 1 "
+        },
+        {
+          "from": "human",
+          "loss": null,
+          "value": "You pick up the toiletpaper 2 from the garbagecan 1."
+        },
+        {
+          "from": "gpt",
+          "loss": true,
+          "value": "Thought: I have the toiletpaper, now I should put it on the toilet.\nAction: go to toilet 1 "
+        },
+        {
+          "from": "human",
+          "loss": null,
+          "value": "On the toilet 1, you see a spraybottle 2."
+        },
+        {
+          "from": "gpt",
+          "loss": true,
+          "value": "Thought: The toilet doesn't have any other objects on it, just the spraybottle. I should put the toiletpaper roll on the toilet.\nAction: put toiletpaper 2 in/on toilet 1 "
+        }
+      ],
+      "item_id": "pick_and_place_simple-ToiletPaper-None-Toilet-429_trial_T20190907_215111_218053"
+    }
+  },
+  {
+    "source": "agenttraj_l",
+    "row_index": 1095,
+    "source_id": "pick_clean_then_place_in_recep-Lettuce-None-Fridge-13_trial_T20190908_203315_375450",
+    "error": "action_marker_count_0_at_9",
+    "record": {
+      "conversations": [
+        {
+          "from": "human",
+          "loss": null,
+          "value": "Interact with a household to solve a task. Imagine you are an intelligent agent in a household environment and your target is to perform actions to complete the task goal. At the beginning of your interactions, you will be given the detailed description of the current environment and your goal to accomplish. For each of your turn, you will be given a list of actions which you can choose one to perform in this turn. You should first think about the current condition and plan for your future actions, and then output your action in this turn. Your output must strictly follow this format:\"Thought: your thoughts.\nAction: your next action\n\"."
+        },
+        {
+          "from": "gpt",
+          "loss": false,
+          "value": "OK. I'll follow your instructions and try my best to solve the task."
+        },
+        {
+          "from": "human",
+          "loss": null,
+          "value": "You are in the middle of a room. Looking quickly around you, you see a cabinet 26, a cabinet 25, a cabinet 24, a cabinet 23, a cabinet 22, a cabinet 21, a cabinet 20, a cabinet 19, a cabinet 18, a cabinet 17, a cabinet 16, a cabinet 15, a cabinet 14, a cabinet 13, a cabinet 12, a cabinet 11, a cabinet 10, a cabinet 9, a cabinet 8, a cabinet 7, a cabinet 6, a cabinet 5, a cabinet 4, a cabinet 3, a cabinet 2, a cabinet 1, a coffeemachine 1, a countertop 3, a countertop 2, a countertop 1, a drawer 12, a drawer 11, a drawer 10, a drawer 9, a drawer 8, a drawer 7, a drawer 6, a drawer 5, a drawer 4, a drawer 3, a drawer 2, a drawer 1, a fridge 1, a garbagecan 1, a microwave 1, a sinkbasin 1, a stoveburner 4, a stoveburner 3, a stoveburner 2, a stoveburner 1, and a toaster 1.\nYour task is to: clean some lettuce and put it in fridge.\nAVAILABLE ACTIONS: go to cabinet 1,go to cabinet 10,go to cabinet 11,go to cabinet 12,go to cabinet 13,go to cabinet 14,go to cabinet 15,go to cabinet 16,go to cabinet 17,go to cabinet 18,go to cabinet 19,go to cabinet 2,go to cabinet 20,go to cabinet 21,go to cabinet 22,go to cabinet 23,go to cabinet 24,go to cabinet 25,go to cabinet 26,go to cabinet 3,go to cabinet 4,go to cabinet 5,go to cabinet 6,go to cabinet 7,go to cabinet 8,go to cabinet 9,go to coffeemachine 1,go to countertop 1,go to countertop 2,go to countertop 3,go to drawer 1,go to drawer 10,go to drawer 11,go to drawer 12,go to drawer 2,go to drawer 3,go to drawer 4,go to drawer 5,go to drawer 6,go to drawer 7,go to drawer 8,go to drawer 9,go to fridge 1,go to garbagecan 1,go to microwave 1,go to sinkbasin 1,go to stoveburner 1,go to stoveburner 2,go to stoveburner 3,go to stoveburner 4,go to toaster 1,inventory,look"
+        },
+        {
+          "from": "gpt",
+          "loss": true,
+          "value": "Thought: The task is to clean some lettuce and put it in fridge. The lettuce might be in the fridge or in a cabinet. The fridge seems more likely, so I will start there.\nAction: go to fridge 1 "
+        },
+        {
+          "from": "human",
+          "loss": null,
+          "value": "The fridge 1 is closed."
+        },
+        {
+          "from": "gpt",
+          "loss": true,
+          "value": "Action: open fridge 1 "
+        },
+        {
+          "from": "human",
+          "loss": null,
+          "value": "You open the fridge 1. The fridge 1 is open. In it, you see a bowl 1, a cup 1, a egg 3, a egg 2, a tomato 2, and a tomato 1."
+        },
+        {
+          "from": "gpt",
+          "loss": true,
+          "value": "Thought: The lettuce is not in the fridge. My next bet is to check the cabinets.\nAction: close fridge 1 "
+        },
+        {
+          "from": "human",
+          "loss": null,
+          "value": "You close the fridge 1."
+        },
+        {
+          "from": "gpt",
+          "loss": true,
+          "value": "AVAILABLE ACTIONS: go to cabinet 1,go to cabinet 10,go to cabinet 11,go to cabinet 12,go to cabinet 13,go to cabinet 14,go to cabinet 15,go to cabinet 16,go to cabinet 17,go to cabinet 18,go to cabinet 19,go to cabinet 2,go to cabinet 20,go to cabinet 21,go to cabinet 22,go to cabinet 23,go to cabinet 24,go to cabinet 25,go to cabinet 26,go to cabinet 3,go to cabinet 4,go to cabinet 5,go to cabinet 6,go to cabinet 7,go to cabinet 8,go to cabinet 9,go to coffeemachine 1,go to countertop 1,go to countertop 2,go to countertop 3,go to drawer 1,go to drawer 10,go to drawer 11,go to drawer 12,go to drawer 2,go to drawer 3,go to drawer 4,go to drawer 5,go to drawer 6,go to drawer 7,go to drawer 8,go to drawer 9 "
+        },
+        {
+          "from": "human",
+          "loss": null,
+          "value": "Nothing happens."
+        },
+        {
+          "from": "gpt",
+          "loss": true,
+          "value": "Thought: The lettuce is not in the cabinets either. I will check the countertop next.\nAction: go to countertop 1 "
+        },
+        {
+          "from": "human",
+          "loss": null,
+          "value": "On the countertop 1, you see a apple 1, a bread 1, a butterknife 1, a egg 1, a fork 1, a knife 1, a peppershaker 1, a potato 1, a saltshaker 1, a soapbottle 1, a spatula 1, and a winebottle 1."
+        },
+        {
+          "from": "gpt",
+          "loss": true,
+          "value": "Thought: The lettuce is not on the countertop 1. I will check the next countertop.\nAction: go to countertop 2 "
+        },
+        {
+          "from": "human",
+          "loss": null,
+          "value": "On the countertop 2, you see a fork 3, a fork 2, a potato 2, and a spatula 2."
+        },
+        {
+          "from": "gpt",
+          "loss": true,
+          "value": "Thought: The lettuce is not on the countertop 2 either. I will check the last countertop.\nAction: go to countertop 3 "
+        },
+        {
+          "from": "human",
+          "loss": null,
+          "value": "On the countertop 3, you see a bowl 2, a knife 2, a lettuce 2, a papertowelroll 1, a soapbottle 2, a spoon 1, and a winebottle 2."
+        },
+        {
+          "from": "gpt",
+          "loss": true,
+          "value": "Action: take lettuce 2 from countertop 3 "
+        },
+        {
+          "from": "human",
+          "loss": null,
+          "value": "You pick up the lettuce 2 from the countertop 3."
+        },
+        {
+          "from": "gpt",
+          "loss": true,
+          "value": "Action: go to sinkbasin 1 "
+        },
+        {
+          "from": "human",
+          "loss": null,
+          "value": "On the sinkbasin 1, you see nothing."
+        },
+        {
+          "from": "gpt",
+          "loss": true,
+          "value": "Action: clean lettuce 2 with sinkbasin 1 "
+        },
+        {
+          "from": "human",
+          "loss": null,
+          "value": "You clean the lettuce 2 using the sinkbasin 1."
+        },
+        {
+          "from": "gpt",
+          "loss": true,
+          "value": "Action: go to fridge 1 "
+        },
+        {
+          "from": "human",
+          "loss": null,
+          "value": "The fridge 1 is closed."
+        },
+        {
+          "from": "gpt",
+          "loss": true,
+          "value": "Action: open fridge 1 "
+        },
+        {
+          "from": "human",
+          "loss": null,
+          "value": "You open the fridge 1. The fridge 1 is open. In it, you see a bowl 1, a cup 1, a egg 3, a egg 2, a tomato 2, and a tomato 1."
+        },
+        {
+          "from": "gpt",
+          "loss": true,
+          "value": "Action: put lettuce 2 in/on fridge 1 "
+        }
+      ],
+      "item_id": "pick_clean_then_place_in_recep-Lettuce-None-Fridge-13_trial_T20190908_203315_375450"
+    }
+  }
+]

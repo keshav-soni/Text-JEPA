@@ -3,8 +3,8 @@
 The adapted routine uses 17 trapezoidal knots over [0, 3],
 reflects the integral to negative frequencies, and averages the discrepancy
 without any multiplication by batch size. Random directions are
-normalized; input embeddings are not. Only the current observation batch is
-regularized here, represented as one time slice for the upstream [T, B, D] API.
+normalized; input embeddings are not. Each time slice is regularized across
+its batch independently, then discrepancies are averaged over time slices.
 """
 
 from typing import Dict, Tuple
@@ -26,19 +26,24 @@ class SIGRegLoss(nn.Module):
         self.regularizer = SIGReg(knots=knots, num_proj=num_projections)
 
     def forward(self, z: torch.Tensor) -> Tuple[torch.Tensor, Dict[str, float]]:
-        """Regularize unnormalized observation latents of shape [B, D]."""
-        if z.ndim != 2 or not z.shape[0] or not z.shape[1]:
-            raise ValueError("SIGReg expects a nonempty [B, D] tensor")
+        """Accept [B, D] or [T, B, D]; diagnostics also average over time.
 
-        loss = self.regularizer(z.unsqueeze(0))
+        The time axis contains encoded observations, including the initial
+        state and future horizons. Samples are never pooled across time.
+        """
+        if z.ndim not in (2, 3) or any(size == 0 for size in z.shape):
+            raise ValueError("SIGReg expects a nonempty [B, D] or [T, B, D] tensor")
+        states = z.unsqueeze(0) if z.ndim == 2 else z
+
+        loss = self.regularizer(states)
 
         with torch.no_grad():
-            std_per_dim = z.std(dim=0, unbiased=False)
+            std_per_dim = states.std(dim=1, unbiased=False)
             diagnostics = {
                 "sigreg_loss": loss.item(),
-                "latent_mean_norm": z.mean(dim=0).norm().item(),
+                "latent_mean_norm": states.mean(dim=1).norm(dim=-1).mean().item(),
                 "latent_avg_std": std_per_dim.mean().item(),
-                "latent_min_std": std_per_dim.min().item(),
-                "latent_max_std": std_per_dim.max().item(),
+                "latent_min_std": std_per_dim.min(dim=-1).values.mean().item(),
+                "latent_max_std": std_per_dim.max(dim=-1).values.mean().item(),
             }
         return loss, diagnostics

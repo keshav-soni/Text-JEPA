@@ -1,0 +1,18 @@
+{
+  "identity": {
+    "run": "/work/hdd/bgzj/skumar4/text-jepa/probe-runs/linear_state_probes_expanded_corpus_sigreg_50",
+    "prior_run": "/work/hdd/bgzj/skumar4/text-jepa/probe-runs/linear_state_probes_holding_receptacle_sigreg_10_25_50",
+    "created_utc": "2026-11-11T20:12:35.217669+00:00",
+    "split_sha256": "20a00f05e9a00a09195e1e852734128f5123d6f771236a5a36820262ba041a29",
+    "examples_sha256": "dfcf824af40ee4cfcdd41ce185526f20bd7e8f3951e82c3b708c9a9276b5dfe7",
+    "checkpoint_hashes": {
+      "expanded_sigreg_50": "ba85e37394a219f84391f63dc9d29173fc36ef6e6454c5d2843218a9d2c4f079",
+      "sigreg_50": "45197f0d637fd545a93047e07ecd744c07b13962d3bdeff67b38b20c3b1cd868"
+    }
+  },
+  "published_sha256": {
+    "metrics.csv": "e16902ecf02883223ef6f7594d7e19f8159e375ca1cd7bdd50f50e967c155ac9",
+    "README.md": "d495907bb15f1f9610b8f0d4c5ca99af516dbb83ed1b2e1a5967500033771788",
+    "convergence.png": "a136a3cd566aeb2262ca05f3956ca4a0100fe23812c6168459d3f0f3427f778c"
+  }
+}

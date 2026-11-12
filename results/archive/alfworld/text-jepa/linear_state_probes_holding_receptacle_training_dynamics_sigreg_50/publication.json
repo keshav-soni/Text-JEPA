@@ -1,0 +1,24 @@
+{
+  "identity": {
+    "run": "/work/hdd/bgzj/skumar4/text-jepa/probe-runs/linear_state_probes_training_dynamics_sigreg_10_25_50",
+    "created_utc": "2026-11-11T17:17:44.399795+00:00",
+    "prior_run": "/work/hdd/bgzj/skumar4/text-jepa/probe-runs/linear_state_probes_holding_receptacle_sigreg_10_25_50",
+    "dataset_sha256": "23c9d5cdc3e6f273232f5b7faea8b003c77168c7b3e11fa2ffc97ce782924756",
+    "split_sha256": "20a00f05e9a00a09195e1e852734128f5123d6f771236a5a36820262ba041a29",
+    "steps": [
+      0,
+      100,
+      300,
+      600,
+      1000
+    ],
+    "weights": [
+      50
+    ]
+  },
+  "published_sha256": {
+    "metrics.csv": "73f355b4e8de14c6750bdc9df874ead5d8abeba668be2959a9dcd9dcf4fa42dd",
+    "README.md": "0ff24ccec81304a689940b913ebb57c62566fdbe459a8b970191cdd7cfbdfde6",
+    "convergence.png": "9511093cb6852e8359e236f506591b3bf47f197fca40c630902b1150f13f2c22"
+  }
+}

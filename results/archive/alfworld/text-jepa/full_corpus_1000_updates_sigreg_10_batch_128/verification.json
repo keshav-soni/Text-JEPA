@@ -1,0 +1,30 @@
+{
+  "verified_utc": "2026-11-06T19:51:26.936525+00:00",
+  "csv_rows": 1011,
+  "row_counts": {
+    "probe_initial": 1,
+    "train_step": 1000,
+    "probe_final": 1,
+    "probe_checkpoint": 9
+  },
+  "numeric_values_match_logs": true,
+  "png_decoded": true,
+  "sigreg_batch_scaling": false,
+  "job_id": "23609618",
+  "training_steps": 1000,
+  "probe_rows": 11,
+  "processed_windows": 128000,
+  "unique_windows_seen": 18042,
+  "training_trajectories": 3553,
+  "valid_seen_overlap": 0,
+  "valid_unseen_overlap": 0,
+  "real_noop_transitions_retained": 66,
+  "source_hashes_verified": true,
+  "all_batch_index_hashes_verified": true,
+  "applied_learning_rate_schedule_verified": true,
+  "checkpoint_optimizer_and_4000_batchnorm_updates_verified": true,
+  "resumed_at_update4_without_duplicates": true,
+  "all_csv_values_match_source_logs": true,
+  "figure_visually_inspected": true,
+  "final_checkpoint_sha256": "3a423e7e673961f95ccf66595ae3a1c988c34357c2bc292b002b30db8cc4e4d7"
+}

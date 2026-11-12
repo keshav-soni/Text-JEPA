@@ -1,0 +1,9 @@
+{
+  "canonical": "/projects/bgzj/Text-JEPA/results/alfworld/text-jepa/linear_state_probes_holding_receptacle_sigreg_25",
+  "preserved_export": "/projects/bgzj/Text-JEPA/results/archive/alfworld/text-jepa/linear_state_probes_holding_receptacle_training_dynamics_sigreg_25/superseded_export",
+  "source_sha256": {
+    "metrics.csv": "ff8cef16ea578cefc363bd5f41a82874b9cf0ba0f23ac246bbe3f03febf13639",
+    "README.md": "7b948f2bbf8b92d41eccd25944242035fe2fa3b2f1cbcd786700917737f3475e",
+    "convergence.png": "0a9c0ec78c89d55d7ba0b6871ea609500d4d42896a4128baf390e7667205adea"
+  }
+}
