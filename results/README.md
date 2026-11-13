@@ -27,3 +27,4 @@
   - [SIGReg 10 · original, SIGReg 25 · original, SIGReg 50 · original](alfworld/text-jepa/linear_state_probes_holding_receptacle_sigreg_10_25_50/README.md)
   - [SIGReg 50 · original, SIGReg 50 · expanded](alfworld/text-jepa/linear_state_probes_original_vs_expanded_corpus_sigreg_50/README.md)
   - [SIGReg 10 · original, SIGReg 25 · original, SIGReg 50 · original, SIGReg 50 · expanded](alfworld/text-jepa/linear_state_probes_original_and_expanded_corpus/README.md)
+- [ALFWorld / Text-JEPA: expanded_corpus_3000_updates_horizon_mean_sigreg_50](alfworld/text-jepa/expanded_corpus_3000_updates_horizon_mean_sigreg_50/README.md) — full-corpus, 3,000 updates per setting.

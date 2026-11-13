@@ -153,7 +153,8 @@ def main():
         event(run,'checkpoint_evaluated',point=key,transitions=count,numpy_transition_max_abs_error=error)
     save(run/('preflight.json' if args.preflight else 'summary.json'),dict(complete=True,unique_points=len(m['points']),
         displayed_points=sum(len(curve['points']) for curve in m['curves'].values()),
-        transitions=len(transitions),methods=list(METHODS),encoder_updates=[0,100,300,600,1000],
+        transitions=len(transitions),methods=list(METHODS),
+        encoder_updates=sorted({int(step) for curve in m['curves'].values() for step in curve['points']}),
         probe_training_performed=False,encoder_training_performed=False,numpy_transition_max_abs_error=max_neural_error,
         action_backbone_features_sha256=digest(action_path),elapsed_seconds=time.monotonic()-start_time,
         peak_allocated_gib=torch.cuda.max_memory_allocated()/2**30,gpu=torch.cuda.get_device_name(),

@@ -106,8 +106,9 @@ def main():
         fit_and_score(out,cache)
         print(json.dumps(dict(stage='point_complete',point=key)),flush=True)
     save(run/'summary.json',dict(complete=True,newly_fitted_points=len(m['new_points']),reused_initial_points=1,
-        reused_final_points=int(not any(p['encoder_updates']==1000 for p in m['new_points'].values())),
-        steps=[0,100,300,600,1000],official_validation_test_used=False,world_model_training_performed=False))
+        reused_final_points=int(not any(p['encoder_updates']==m.get('training_updates',1000) for p in m['new_points'].values())),
+        steps=sorted({0,*[p['encoder_updates'] for p in m['new_points'].values()]}),
+        official_validation_test_used=False,world_model_training_performed=False))
 
 
 if __name__=='__main__':main()

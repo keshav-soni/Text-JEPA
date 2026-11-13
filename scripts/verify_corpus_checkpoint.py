@@ -8,6 +8,14 @@ import random
 import torch
 
 
+def expected_learning_rate(step, peak_lr, warmup, updates):
+    """LR applied at zero-based optimizer step, independently of Transformers."""
+    if step < warmup:
+        return peak_lr * step / max(1, warmup)
+    progress = (step - warmup) / max(1, updates - warmup)
+    return peak_lr * max(0., .5 * (1. + math.cos(math.pi * progress)))
+
+
 def main():
     parser=argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--run-dir',type=Path,required=True)
@@ -15,10 +23,13 @@ def main():
     run=args.run_dir
     manifest=json.loads((run/'run.json').read_text())
     config=json.loads((run/'config.yaml').read_text())
+    updates=config['updates']
+    warmup=config.get('warmup_updates',int(updates*.1))
+    assert updates==manifest['updates']
     saved=torch.load(run/'checkpoints/latest.pt',map_location='cpu',weights_only=False)
-    assert saved['completed_updates']==1000 and saved['config']==config
+    assert saved['completed_updates']==updates and saved['config']==config
     assert saved['dataset_sha256']==manifest['dataset_sha256']
-    assert saved['scheduler']['last_epoch']==1000
+    assert saved['scheduler']['last_epoch']==updates
     if manifest.get('sigreg_scope')=='initial_and_future_horizon_mean':
         assert config['sigreg_scope']==manifest['sigreg_scope']
         for name,digest in manifest['source_sha256'].items():
@@ -42,7 +53,7 @@ def main():
                 orders[epoch]=order
             indices=orders[epoch][offset*config['batch_size']:(offset+1)*config['batch_size']]
             assert hashlib.sha256(json.dumps(indices).encode()).hexdigest()==row['batch_indices_sha256']
-            expected_lr=config['learning_rate']*(step/100 if step<100 else .5*(1+math.cos(math.pi*(step-100)/900)))
+            expected_lr=expected_learning_rate(step,config['learning_rate'],warmup,updates)
             assert math.isclose(row['applied_learning_rate'],expected_lr,abs_tol=1e-12)
             assert math.isclose(row['train/total_loss'],row['train/pred_loss']+config['sigreg_weight']*row['train/sigreg_loss'],rel_tol=1e-5,abs_tol=1e-6)
     assert set(saved['modules'])=={'observation','action','predictor'}
@@ -53,12 +64,12 @@ def main():
                 assert torch.isfinite(value).all()
                 tensors+=1
     assert saved['optimizer']['state'] and all(group['lr']==0 for group in saved['optimizer']['param_groups'])
-    final=torch.load(run/'checkpoints/step_001000.pt',map_location='cpu',weights_only=False)
+    final=torch.load(run/'checkpoints'/f'step_{updates:06d}.pt',map_location='cpu',weights_only=False)
     assert final['completed_updates']==saved['completed_updates'] and final['config']==config
     for name,state in saved['modules'].items():
         assert all(torch.equal(value,final['modules'][name][key]) for key,value in state.items())
-    result=dict(verified=True,completed_updates=1000,config_matches=True,dataset_matches=True,
-                scheduler_last_epoch=1000,finite_module_tensors=tensors,
+    result=dict(verified=True,completed_updates=updates,config_matches=True,dataset_matches=True,
+                scheduler_last_epoch=updates,finite_module_tensors=tensors,
                 final_checkpoint_sha256=hashlib.sha256((run/'checkpoints/latest.pt').read_bytes()).hexdigest())
     if manifest.get('sigreg_scope')=='initial_and_future_horizon_mean':
         result.update(sigreg_scope=manifest['sigreg_scope'],source_and_dataset_hashes_verified=True,

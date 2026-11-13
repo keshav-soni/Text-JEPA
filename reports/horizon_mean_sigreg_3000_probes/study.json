@@ -1,0 +1,266 @@
+{
+  "status": "complete",
+  "workflow_complete": true,
+  "thread_id": "01a1cc55-3990-75e1-82bc-c34b10a59ec3",
+  "probe_run": "/work/hdd/bgzj/skumar4/text-jepa/probe-runs/expanded_corpus_3000_updates_horizon_mean_sigreg_50_probes",
+  "results": "/projects/bgzj/Text-JEPA/results/alfworld/text-jepa/expanded_corpus_3000_updates_horizon_mean_sigreg_50/probes",
+  "training_results": "/projects/bgzj/Text-JEPA/results/alfworld/text-jepa/expanded_corpus_3000_updates_horizon_mean_sigreg_50",
+  "new_probe_steps": [
+    0,
+    100,
+    300,
+    600,
+    1000,
+    2000,
+    3000
+  ],
+  "curves": {
+    "original_sigreg_50": {
+      "label": "SIGReg 50 \u00b7 original",
+      "corpus": "original",
+      "sigreg_weight": 50,
+      "dataset_windows": 18042,
+      "points": {
+        "0": "shared_init_step_000000",
+        "100": "original_sigreg_50_step_000100",
+        "300": "original_sigreg_50_step_000300",
+        "600": "original_sigreg_50_step_000600",
+        "1000": "original_sigreg_50_step_001000"
+      },
+      "training_updates": 1000,
+      "warmup_updates": 100,
+      "sigreg_scope": "initial_only"
+    },
+    "expanded_sigreg_50": {
+      "label": "SIGReg 50 \u00b7 expanded",
+      "corpus": "expanded",
+      "sigreg_weight": 50,
+      "dataset_windows": 42078,
+      "points": {
+        "0": "shared_init_step_000000",
+        "100": "expanded_sigreg_50_step_000100",
+        "300": "expanded_sigreg_50_step_000300",
+        "600": "expanded_sigreg_50_step_000600",
+        "1000": "expanded_sigreg_50_step_001000"
+      },
+      "training_updates": 1000,
+      "warmup_updates": 100,
+      "sigreg_scope": "initial_only"
+    },
+    "horizon_sigreg_50": {
+      "label": "SIGReg 50 \u00b7 horizon mean \u00b7 1k budget",
+      "corpus": "expanded",
+      "sigreg_weight": 50,
+      "dataset_windows": 42078,
+      "points": {
+        "0": "shared_init_step_000000",
+        "100": "horizon_sigreg_50_step_000100",
+        "300": "horizon_sigreg_50_step_000300",
+        "600": "horizon_sigreg_50_step_000600",
+        "1000": "horizon_sigreg_50_step_001000"
+      },
+      "training_updates": 1000,
+      "warmup_updates": 100,
+      "sigreg_scope": "initial_and_future_horizon_mean"
+    },
+    "horizon_sigreg_50_3000": {
+      "label": "SIGReg 50 \u00b7 horizon mean \u00b7 3k budget",
+      "corpus": "expanded",
+      "sigreg_weight": 50,
+      "dataset_windows": 42078,
+      "points": {
+        "0": "shared_init_step_000000",
+        "100": "horizon_sigreg_50_3000_step_000100",
+        "300": "horizon_sigreg_50_3000_step_000300",
+        "600": "horizon_sigreg_50_3000_step_000600",
+        "1000": "horizon_sigreg_50_3000_step_001000",
+        "2000": "horizon_sigreg_50_3000_step_002000",
+        "3000": "horizon_sigreg_50_3000_step_003000"
+      },
+      "training_updates": 3000,
+      "warmup_updates": 300,
+      "sigreg_scope": "initial_and_future_horizon_mean"
+    }
+  },
+  "compared_weights": [
+    50
+  ],
+  "new_checkpoint_readout_pairs": 6,
+  "reused_checkpoint_readout_pairs": 13,
+  "displayed_points": 22,
+  "seed": 42,
+  "unchanged_original_training_game_split": true,
+  "world_model_training_performed": false,
+  "offline_probe_tests_passed": 13,
+  "mixed_curve_plot_test_passed": true,
+  "last_verified_utc": "2026-11-12T23:19:32.200688+00:00",
+  "preflight_job": {
+    "job_id": "23837200",
+    "allocation_pid": 1418407,
+    "allocation_session_id": 1418407,
+    "phase": "preflight",
+    "command": [
+      "salloc",
+      "--account=bgzj-delta-gpu",
+      "--partition=gpuA40x4-interactive,gpuA100x4-interactive",
+      "--nodes=1",
+      "--ntasks=1",
+      "--cpus-per-task=8",
+      "--gpus-per-node=1",
+      "--mem=24G",
+      "--time=00:05:00",
+      "--job-name=tj-horizon-probes-preflight",
+      "srun",
+      "--ntasks=1",
+      "--cpu-bind=cores",
+      "bash",
+      "/work/hdd/bgzj/skumar4/text-jepa/probe-runs/expanded_corpus_3000_updates_horizon_mean_sigreg_50_probes/run_preflight.sh"
+    ],
+    "minutes": 5,
+    "log": "/work/hdd/bgzj/skumar4/text-jepa/probe-runs/expanded_corpus_3000_updates_horizon_mean_sigreg_50_probes/preflight_1_allocation.log",
+    "partitions": [
+      "gpuA40x4-interactive",
+      "gpuA100x4-interactive"
+    ],
+    "monitor_pid": 1418661,
+    "monitor_session_id": 1418661,
+    "notification_delivery": "queued",
+    "monitor_host": "dt-login01.delta.ncsa.illinois.edu",
+    "monitor_status_path": "/work/hdd/bgzj/skumar4/text-jepa/probe-runs/expanded_corpus_3000_updates_horizon_mean_sigreg_50_probes/monitor_23837200.json"
+  },
+  "preflight_verified": {
+    "complete": true,
+    "initialization_verified": true,
+    "initial_and_final_features_reproduced": true,
+    "new_checkpoint_heads": 6,
+    "common_first_512_inputs_verified": true,
+    "first_shard_reused": true
+  },
+  "production_job": {
+    "job_id": "23837242",
+    "phase": "production",
+    "command": [
+      "sbatch",
+      "--parsable",
+      "--account=bgzj-delta-gpu",
+      "--partition=gpuA40x4,gpuA100x4",
+      "--nodes=1",
+      "--ntasks=1",
+      "--cpus-per-task=8",
+      "--gpus-per-node=1",
+      "--mem=24G",
+      "--time=00:08:00",
+      "--job-name=tj-horizon-probes-production",
+      "--output=/work/hdd/bgzj/skumar4/text-jepa/probe-runs/expanded_corpus_3000_updates_horizon_mean_sigreg_50_probes/production_2_allocation.log",
+      "/work/hdd/bgzj/skumar4/text-jepa/probe-runs/expanded_corpus_3000_updates_horizon_mean_sigreg_50_probes/run_production.sh"
+    ],
+    "minutes": 8,
+    "log": "/work/hdd/bgzj/skumar4/text-jepa/probe-runs/expanded_corpus_3000_updates_horizon_mean_sigreg_50_probes/production_2_allocation.log",
+    "partitions": [
+      "gpuA40x4",
+      "gpuA100x4"
+    ],
+    "monitor_pid": 1461303,
+    "monitor_session_id": 1461303,
+    "notification_delivery": "queued",
+    "monitor_host": "dt-login01.delta.ncsa.illinois.edu",
+    "monitor_status_path": "/work/hdd/bgzj/skumar4/text-jepa/probe-runs/expanded_corpus_3000_updates_horizon_mean_sigreg_50_probes/monitor_23837242.json"
+  },
+  "completed_utc": "2026-11-12T23:19:32.200688+00:00",
+  "verification": {
+    "verified": true,
+    "verified_utc": "2026-11-12T23:18:24.679899+00:00",
+    "csv_rows": 29423,
+    "current_state_scores_checked": 132,
+    "next_state_scores_checked": 528,
+    "numeric_score_checks": 3300,
+    "compared_weights": [
+      50
+    ],
+    "displayed_points": 22,
+    "physical_points": 19,
+    "source_checkpoint_input_hashes_verified": true,
+    "reused_artifacts_unchanged": true,
+    "parent_training_csv_and_figure_unchanged": true,
+    "plot_data_matches_csv": true,
+    "each_curve_ends_at_its_measured_checkpoint": true,
+    "reference_curve_maximum_update": 1000,
+    "new_curve_maximum_update": 3000,
+    "independent_render_pixels_match_published": true
+  },
+  "analysis_file": "/work/hdd/bgzj/skumar4/text-jepa/probe-runs/expanded_corpus_3000_updates_horizon_mean_sigreg_50_probes/analysis.json",
+  "jobs": [
+    {
+      "job_id": "23837200",
+      "allocation_pid": 1418407,
+      "allocation_session_id": 1418407,
+      "phase": "preflight",
+      "command": [
+        "salloc",
+        "--account=bgzj-delta-gpu",
+        "--partition=gpuA40x4-interactive,gpuA100x4-interactive",
+        "--nodes=1",
+        "--ntasks=1",
+        "--cpus-per-task=8",
+        "--gpus-per-node=1",
+        "--mem=24G",
+        "--time=00:05:00",
+        "--job-name=tj-horizon-probes-preflight",
+        "srun",
+        "--ntasks=1",
+        "--cpu-bind=cores",
+        "bash",
+        "/work/hdd/bgzj/skumar4/text-jepa/probe-runs/expanded_corpus_3000_updates_horizon_mean_sigreg_50_probes/run_preflight.sh"
+      ],
+      "minutes": 5,
+      "log": "/work/hdd/bgzj/skumar4/text-jepa/probe-runs/expanded_corpus_3000_updates_horizon_mean_sigreg_50_probes/preflight_1_allocation.log",
+      "partitions": [
+        "gpuA40x4-interactive",
+        "gpuA100x4-interactive"
+      ],
+      "monitor_pid": 1418661,
+      "monitor_session_id": 1418661,
+      "completed": true,
+      "handled": true,
+      "verified": true,
+      "last_observed_state": "COMPLETED",
+      "notification_delivery": "queued",
+      "terminal_notification_delivery": "queued",
+      "monitor_host": "dt-login01.delta.ncsa.illinois.edu"
+    },
+    {
+      "job_id": "23837242",
+      "phase": "production",
+      "command": [
+        "sbatch",
+        "--parsable",
+        "--account=bgzj-delta-gpu",
+        "--partition=gpuA40x4,gpuA100x4",
+        "--nodes=1",
+        "--ntasks=1",
+        "--cpus-per-task=8",
+        "--gpus-per-node=1",
+        "--mem=24G",
+        "--time=00:08:00",
+        "--job-name=tj-horizon-probes-production",
+        "--output=/work/hdd/bgzj/skumar4/text-jepa/probe-runs/expanded_corpus_3000_updates_horizon_mean_sigreg_50_probes/production_2_allocation.log",
+        "/work/hdd/bgzj/skumar4/text-jepa/probe-runs/expanded_corpus_3000_updates_horizon_mean_sigreg_50_probes/run_production.sh"
+      ],
+      "minutes": 8,
+      "log": "/work/hdd/bgzj/skumar4/text-jepa/probe-runs/expanded_corpus_3000_updates_horizon_mean_sigreg_50_probes/production_2_allocation.log",
+      "partitions": [
+        "gpuA40x4",
+        "gpuA100x4"
+      ],
+      "monitor_pid": 1461303,
+      "monitor_session_id": 1461303,
+      "completed": true,
+      "handled": true,
+      "verified": true,
+      "last_observed_state": "COMPLETED",
+      "notification_delivery": "queued",
+      "terminal_notification_delivery": "queued",
+      "monitor_host": "dt-login01.delta.ncsa.illinois.edu"
+    }
+  ]
+}

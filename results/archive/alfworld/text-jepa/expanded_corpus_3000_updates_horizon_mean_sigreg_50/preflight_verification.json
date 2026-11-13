@@ -1,0 +1,9 @@
+{
+  "verified": true,
+  "completed_updates": 10,
+  "finite_steps": true,
+  "measured_seconds_per_update": 1.9124758079415187,
+  "production_minutes": 109,
+  "source_job": "23833288",
+  "checkpoint": "/work/hdd/bgzj/skumar4/text-jepa/training-runs/expanded_corpus_3000_updates_horizon_mean_sigreg_50/checkpoints/latest.pt"
+}

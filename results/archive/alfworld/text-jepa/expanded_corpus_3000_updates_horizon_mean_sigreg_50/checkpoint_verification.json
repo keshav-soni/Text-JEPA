@@ -1,0 +1,13 @@
+{
+  "verified": true,
+  "completed_updates": 3000,
+  "config_matches": true,
+  "dataset_matches": true,
+  "scheduler_last_epoch": 3000,
+  "finite_module_tensors": 22,
+  "final_checkpoint_sha256": "6eb9c52cdcd1190814e1205800a0a709a94a58c04c0bbab2d3cf946abec01bc4",
+  "sigreg_scope": "initial_and_future_horizon_mean",
+  "source_and_dataset_hashes_verified": true,
+  "training_episode_isolation_verified": true,
+  "sampler_and_lr_schedule_verified": true
+}

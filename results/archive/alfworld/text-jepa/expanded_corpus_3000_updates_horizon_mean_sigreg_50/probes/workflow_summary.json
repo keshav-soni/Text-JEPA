@@ -1,0 +1,18 @@
+{
+  "complete": true,
+  "new_current_state_points": 6,
+  "reused_current_state_points": 13,
+  "displayed_points": 22,
+  "curves": [
+    "original_sigreg_50",
+    "expanded_sigreg_50",
+    "horizon_sigreg_50",
+    "horizon_sigreg_50_3000"
+  ],
+  "weights": [
+    50
+  ],
+  "probe_split_unchanged": true,
+  "world_model_training_performed": false,
+  "official_validation_test_used": false
+}

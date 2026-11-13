@@ -1,0 +1,26 @@
+{
+  "notifications": {
+    "23837200:monitor-ready": {
+      "delivery": "queued",
+      "attempts": 1,
+      "receipt": "Queued message 01a1d16e-9c94-7e23-8074-eb3b32c177f7 for thread 01a1cc55-3990-75e1-82bc-c34b10a59ec3.",
+      "queued_utc": "2026-11-12T20:24:09.635207+00:00"
+    },
+    "23837200:COMPLETED": {
+      "delivery": "queued",
+      "attempts": 1,
+      "receipt": "Queued message 01a1d170-f161-79a2-b4d8-c2632a7f8626 for thread 01a1cc55-3990-75e1-82bc-c34b10a59ec3.",
+      "queued_utc": "2026-11-12T20:26:42.494513+00:00"
+    }
+  },
+  "pid": 1418661,
+  "session_id": 1418661,
+  "host": "dt-login01.delta.ncsa.illinois.edu",
+  "job_id": "23837200",
+  "phase": "preflight",
+  "job_state": "COMPLETED",
+  "exit_code": "0:0",
+  "updated_utc": "2026-11-12T20:26:40.498273+00:00",
+  "production_submitted": true,
+  "production_receipt": "{\"job_id\": \"23837242\", \"phase\": \"production\", \"command\": [\"sbatch\", \"--parsable\", \"--account=bgzj-delta-gpu\", \"--partition=gpuA40x4,gpuA100x4\", \"--nodes=1\", \"--ntasks=1\", \"--cpus-per-task=8\", \"--gpus-per-node=1\", \"--mem=24G\", \"--time=00:08:00\", \"--job-name=tj-horizon-probes-production\", \"--output=/work/hdd/bgzj/skumar4/text-jepa/probe-runs/expanded_corpus_3000_updates_horizon_mean_sigreg_50_probes/production_2_allocation.log\", \"/work/hdd/bgzj/skumar4/text-jepa/probe-runs/expanded_corpus_3000_updates_horizon_mean_sigreg_50_probes/run_production.sh\"], \"minutes\": 8, \"log\": \"/work/hdd/bgzj/skumar4/text-jepa/probe-runs/expanded_corpus_3000_updates_horizon_mean_sigreg_50_probes/production_2_allocation.log\", \"partitions\": [\"gpuA40x4\", \"gpuA100x4\"], \"monitor_pid\": 1461303, \"monitor_session_id\": 1461303}"
+}

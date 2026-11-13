@@ -1,0 +1,119 @@
+{
+  "study": "expanded_corpus_3000_updates_horizon_mean_sigreg_50",
+  "status": "complete",
+  "workflow_complete": true,
+  "thread_id": "01a1cc55-3990-75e1-82bc-c34b10a59ec3",
+  "run_directories": [
+    "/work/hdd/bgzj/skumar4/text-jepa/training-runs/expanded_corpus_3000_updates_horizon_mean_sigreg_50"
+  ],
+  "new_run_directories": [
+    "/work/hdd/bgzj/skumar4/text-jepa/training-runs/expanded_corpus_3000_updates_horizon_mean_sigreg_50"
+  ],
+  "reference_run": "/work/hdd/bgzj/skumar4/text-jepa/training-runs/expanded_corpus_1000_updates_horizon_mean_sigreg_50",
+  "results_root": "/projects/bgzj/Text-JEPA/results",
+  "new_experiment": "expanded_corpus_3000_updates_horizon_mean_sigreg_50",
+  "sigreg_scope": "initial_and_future_horizon_mean",
+  "sigreg_weight": 50,
+  "batch_size": 64,
+  "learning_rate": 0.001,
+  "updates": 3000,
+  "warmup_updates": 300,
+  "seed": 42,
+  "processed_windows_per_run": 192000,
+  "dataset_windows": 42078,
+  "trajectories": 5567,
+  "training_only": true,
+  "held_out": false,
+  "sigreg_batch_scaling": false,
+  "initialization": "fresh seed42 initialization, own interactive preflight checkpoint resumed for production",
+  "schedule": "10% linear warmup (300 updates), cosine decay through update 3000; no continuation of the completed 1000-update schedule",
+  "scientific_source_matches_reference": true,
+  "reference_dataset_sha256": "eda08a56f04ce52d73fcf600b9e2918f054977e467d247bde677cb03ae45f78f",
+  "offline_tests_passed": 42,
+  "checkpoint_verifier_command": [
+    "/usr/bin/python",
+    "-c",
+    "import json; from pathlib import Path; v=json.loads(Path('/work/hdd/bgzj/skumar4/text-jepa/training-runs/expanded_corpus_3000_updates_horizon_mean_sigreg_50/checkpoint_verification.json').read_text()); assert v[\"verified\"] and v[\"completed_updates\"]==3000 and v[\"sigreg_scope\"]==\"initial_and_future_horizon_mean\" and v[\"source_and_dataset_hashes_verified\"] and v[\"sampler_and_lr_schedule_verified\"]; print(\"3000-update compute-node checkpoint verification passed\")"
+  ],
+  "publisher_command": [
+    "/tmp/text-jepa-results/bin/python",
+    "-B",
+    "/work/hdd/bgzj/skumar4/text-jepa/training-runs/expanded_corpus_3000_updates_horizon_mean_sigreg_50/source/scripts/publish_training_run.py",
+    "--run-dir",
+    "/work/hdd/bgzj/skumar4/text-jepa/training-runs/expanded_corpus_3000_updates_horizon_mean_sigreg_50",
+    "--results-root",
+    "/projects/bgzj/Text-JEPA/results",
+    "--experiment",
+    "expanded_corpus_3000_updates_horizon_mean_sigreg_50"
+  ],
+  "last_verified_utc": "2026-11-12T19:44:06.641535+00:00",
+  "preflight_job": {
+    "job_id": "23833288",
+    "allocation_pid": 1985750,
+    "allocation_session_id": 1985750,
+    "monitor_pid": 1986157,
+    "monitor_session_id": 1986157,
+    "walltime_minutes": 5,
+    "notification_delivery": "queued",
+    "monitor_host": "dt-login01.delta.ncsa.illinois.edu"
+  },
+  "preflight": {
+    "verified": true,
+    "completed_updates": 10,
+    "finite_steps": true,
+    "measured_seconds_per_update": 1.9124758079415187,
+    "production_minutes": 109,
+    "source_job": "23833288",
+    "checkpoint": "/work/hdd/bgzj/skumar4/text-jepa/training-runs/expanded_corpus_3000_updates_horizon_mean_sigreg_50/checkpoints/latest.pt"
+  },
+  "preflight_loss_and_schedule_independently_verified": true,
+  "initial_diagnostics_exactly_match_reference": true,
+  "production_job": {
+    "job_id": "23833398",
+    "monitor_pid": 2005288,
+    "monitor_session_id": 2005288,
+    "walltime_minutes": 109,
+    "partitions": [
+      "gpuA40x4",
+      "gpuA100x4"
+    ],
+    "notification_delivery": "queued",
+    "monitor_host": "dt-login01.delta.ncsa.illinois.edu",
+    "monitor_status_path": "/work/hdd/bgzj/skumar4/text-jepa/training-runs/expanded_corpus_3000_updates_horizon_mean_sigreg_50/monitor_23833398.json",
+    "terminal_notification_delivery": "queued"
+  },
+  "resume_verified": {
+    "event": "resumed",
+    "utc": "2026-11-12T17:54:32.731360+00:00",
+    "completed_updates": 10
+  },
+  "observed_completed_updates": 3000,
+  "completed_utc": "2026-11-12T19:44:06.641535+00:00",
+  "independent_publication_verified": true,
+  "verification": {
+    "verified": true,
+    "verified_utc": "2026-11-12T19:43:05.979175+00:00",
+    "csv_rows": 3031,
+    "row_counts": {
+      "probe_initial": 1,
+      "train_step": 3000,
+      "probe_final": 1,
+      "probe_checkpoint": 29
+    },
+    "numeric_field_checks": 69811,
+    "all_csv_scores_match_source_logs": true,
+    "all_3000_step_samplers_and_learning_rates_verified": true,
+    "complete_exposure_192000_windows": true,
+    "checkpoint_digest_matches_verification": true,
+    "source_and_data_hashes_verified": true,
+    "initial_diagnostics_and_probe_windows_match_reference": true,
+    "reference_recipe_matches_except_updates_and_warmup": true,
+    "rank_plot_points_match_csv": true,
+    "rank_probe_points": 31,
+    "independent_render_pixels_match_published": true,
+    "published_artifact_hashes_match": true,
+    "rendered_convergence_visually_inspected": true
+  },
+  "results": "/projects/bgzj/Text-JEPA/results/alfworld/text-jepa/expanded_corpus_3000_updates_horizon_mean_sigreg_50",
+  "analysis_file": "/work/hdd/bgzj/skumar4/text-jepa/training-runs/expanded_corpus_3000_updates_horizon_mean_sigreg_50/analysis.json"
+}

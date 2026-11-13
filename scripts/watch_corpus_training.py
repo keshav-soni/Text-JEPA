@@ -51,7 +51,7 @@ def main():
                 assert steps and all(math.isfinite(v) for row in steps for v in row.values() if isinstance(v,(int,float)))
                 measured=statistics.median(s['compute_seconds']+s['collation_seconds'] for s in steps[3:] or steps)
                 estimate=max(measured,1.915) # The production allocation may land on an A40.
-                minutes=max(10,math.ceil(((1000-progress['completed_updates'])*estimate*1.12+90)/60))
+                minutes=min(120,max(10,math.ceil(((run['updates']-progress['completed_updates'])*estimate*1.12+90)/60)))
                 command=list(run['resume_command'])
                 command[command.index('--minutes')+1]=str(minutes)
                 save(run_dir/'preflight_verification.json',dict(verified=True,completed_updates=progress['completed_updates'],

@@ -39,6 +39,14 @@ def batch_indices(population, batch_size, step, seed=42):
     return order[offset * batch_size:(offset + 1) * batch_size]
 
 
+def make_scheduler(optimizer, config):
+    """Keep the configured warmup/cosine schedule intact across restart jobs."""
+    updates = config['updates']
+    warmup = config.get('warmup_updates', int(updates * .1))
+    assert 0 <= warmup < updates
+    return get_cosine_schedule_with_warmup(optimizer, warmup, updates)
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--run-dir', type=Path, required=True)
@@ -73,6 +81,7 @@ def main():
                     tf32_matmul=torch.backends.cuda.matmul.allow_tf32)
     save(run / 'hardware.json', hardware)
     config = yaml.safe_load((run / 'config.yaml').read_text())
+    assert config['updates'] == manifest['updates']
     model_name = os.environ['TEXT_JEPA_BACKBONE']
     tokenizer = AutoTokenizer.from_pretrained(model_name, local_files_only=True)
     dataset_path = Path(manifest['dataset'])
@@ -112,7 +121,7 @@ def main():
     modules = dict(observation=model.encoders.obs_head, action=model.encoders.action_head, predictor=model.predictor)
     parameters = [p for p in model.parameters() if p.requires_grad]
     opt = torch.optim.AdamW(parameters, lr=lr, weight_decay=0.01)
-    scheduler = get_cosine_schedule_with_warmup(opt, int(updates * .1), updates)
+    scheduler = make_scheduler(opt, config)
     pred = MultiStepPredictionLoss(gamma=1.)
     sigreg = SIGRegLoss(num_projections=1024, knots=17).to(device)
     def probe():

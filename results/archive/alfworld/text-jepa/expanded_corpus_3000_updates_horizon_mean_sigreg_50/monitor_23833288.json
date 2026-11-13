@@ -1,0 +1,25 @@
+{
+  "notifications": {
+    "23833288:monitor-ready": {
+      "delivery": "queued",
+      "attempts": 1,
+      "receipt": "Queued message 01a1d0e4-674a-7970-84f4-7fd73c4b735d for thread 01a1cc55-3990-75e1-82bc-c34b10a59ec3.",
+      "queued_utc": "2026-11-12T17:53:12.040711+00:00"
+    },
+    "23833288:FAILED": {
+      "delivery": "queued",
+      "attempts": 1,
+      "receipt": "Queued message 01a1d0e5-5535-7fb1-8acb-d6332f00426a for thread 01a1cc55-3990-75e1-82bc-c34b10a59ec3.",
+      "queued_utc": "2026-11-12T17:54:12.937293+00:00"
+    }
+  },
+  "pid": 1986157,
+  "session_id": 1986157,
+  "host": "dt-login01.delta.ncsa.illinois.edu",
+  "job_id": "23833288",
+  "updated_utc": "2026-11-12T17:54:12.205237+00:00",
+  "job_state": "FAILED",
+  "exit_code": "75:0",
+  "replacement_submitted": true,
+  "replacement_receipt": "{\"run_dir\": \"/work/hdd/bgzj/skumar4/text-jepa/training-runs/expanded_corpus_3000_updates_horizon_mean_sigreg_50\", \"job_id\": \"23833398\", \"monitor_pid\": 2005288}"
+}

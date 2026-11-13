@@ -59,6 +59,8 @@ def main():
     parser.add_argument('--run-dir', type=Path, nargs='+', required=True)
     parser.add_argument('--results-root', type=Path, required=True)
     parser.add_argument('--experiment', required=True)
+    parser.add_argument('--no-run-receipt', action='store_true',
+                        help='Render to a separate destination without changing the source publication receipt')
     parser.add_argument('--plot-sigreg-weights', type=float, nargs='+',
                         help='Filter plotted candidates only; preserve every supplied run in CSV and report')
     args = parser.parse_args()
@@ -70,9 +72,14 @@ def main():
     scope=next(iter(scopes))
     averaged=scope=='initial_and_future_horizon_mean'
     recipe=[]
+    warmups=[]
     for run,(manifest,_,_) in zip(runs,loaded):
         selection=json.loads((run/'selection.json').read_text())
+        config=json.loads((run/'config.yaml').read_text())
+        warmups.append(config.get('warmup_updates',int(manifest['updates']*.1)))
         recipe.append(f"{selection['dataset_windows']:,} windows / {selection['population_trajectories']:,} trajectories")
+    update_label='/'.join(f"{u:,}" for u in sorted({m['updates'] for m,_,_ in loaded}))
+    warmup_label='/'.join(str(u) for u in sorted(set(warmups)))
     scope_note=('SIGReg independently matches the batch at each of the four encoded observation positions '
                 '(initial plus horizons 1–3), then averages the discrepancies. Future encodings receive SIGReg gradients; '
                 'prediction targets remain detached. Training latent diagnostics average within-horizon statistics across '
@@ -155,11 +162,11 @@ def main():
         p=t['probe']
         table.append(f"| {m['sigreg_weight']:g} | {m['batch_size']} | {t['steps']:,} | {t['windows']:,} | {p['prediction_over_identity']:.4f} | {p['latent_avg_std']:.4f} | {p['effective_rank']:.2f} | {100*(sum(p['scramble_mse_per_step'])/sum(p['model_mse_per_step'])-1):.2f}% |")
     sources='\n'.join(f'- [Job {m["job_id"]}: logs and checkpoints]({run})' for run,(m,_,_) in zip(runs,loaded))
-    (folder/'README.md').write_text(f'''# Text-JEPA: 1,000-update SIGReg comparison
+    (folder/'README.md').write_text(f'''# Text-JEPA: {update_label}-update SIGReg training
 
 Completed full-corpus training: batches {', '.join(str(b) for b in sorted({m['batch_size'] for m,_,_ in loaded}))}, peak LR 1e-3, SIGReg weights {', '.join(str(w) for w in sorted({m['sigreg_weight'] for m,_,_ in loaded}))}, seed 42. Exposure: {exposure_label}. Corpus per supplied run: {'; '.join(recipe)}. Candidates shuffle all real ALFWorld K=3 windows in each epoch and drop the final incomplete batch. All trajectories belong to official training episodes; real no-op transitions are retained. No validation/test data or held-out split. Equal updates with different batch sizes do not imply equal data exposure.
 
-Frozen RoBERTa-base; learned attention pooling; observation projection 768→1024→BatchNorm→GELU→64; action projection 768→1024→LayerNorm→GELU→64; residual next-state MLP 128→512→512→64; detached targets, no EMA. AdamW, weight decay .01, clip norm 1.0, 100-update linear warmup followed by cosine decay. FP32. Text budget 510 (512 with special tokens), action budget 32. SIGReg uses 1,024 random projections and 17 knots, with **no batch multiplier**. Raw discrepancy and its weighted contribution are separate CSV columns.
+Frozen RoBERTa-base; learned attention pooling; observation projection 768→1024→BatchNorm→GELU→64; action projection 768→1024→LayerNorm→GELU→64; residual next-state MLP 128→512→512→64; detached targets, no EMA. AdamW, weight decay .01, clip norm 1.0, {warmup_label}-update linear warmup followed by cosine decay. FP32. Text budget 510 (512 with special tokens), action budget 32. SIGReg uses 1,024 random projections and 17 knots, with **no batch multiplier**. Raw discrepancy and its weighted contribution are separate CSV columns.
 
 {scope_note}
 
@@ -184,7 +191,7 @@ The figure displays SIGReg weights {', '.join(f"{m['sigreg_weight']:g}" for m,_,
                       row_counts=dict(Counter(r['record_type'] for r in rows)),
                       numeric_values_match_logs=True,png_decoded=True,sigreg_batch_scaling=False)
     (archive/'verification.json').write_text(json.dumps(verification,indent=2)+'\n')
-    published={str(p.relative_to(args.results_root)):pilot.digest(p) for p in folder.iterdir()}
+    published={str(p.relative_to(args.results_root)):pilot.digest(p) for p in folder.iterdir() if p.is_file()}
     record=dict(identity=identity, published_sha256=published,
                 sigreg_scope=scope,
                 plotted_sigreg_weights=[m['sigreg_weight'] for m,_,_ in plotted],
@@ -194,10 +201,10 @@ The figure displays SIGReg weights {', '.join(f"{m['sigreg_weight']:g}" for m,_,
     publication.write_text(json.dumps(record,indent=2)+'\n')
     index=args.results_root/'README.md'
     text=index.read_text()
-    entry=f'- [ALFWorld / Text-JEPA: {args.experiment}](alfworld/text-jepa/{args.experiment}/README.md) — full-corpus, 1,000 updates per setting.\n'
+    entry=f'- [ALFWorld / Text-JEPA: {args.experiment}](alfworld/text-jepa/{args.experiment}/README.md) — full-corpus, {update_label} updates per setting.\n'
     if entry not in text:
         index.write_text(text+entry)
-    if averaged and len(runs)==1:
+    if averaged and len(runs)==1 and not args.no_run_receipt:
         (runs[0]/'publication_verified.json').write_text(json.dumps(dict(
             verified=True,experiment=args.experiment,results=str(folder),sigreg_scope=scope,
             csv_rows=len(rows),png_decoded=True,all_metrics_match_source_logs=True),indent=2)+'\n')

@@ -23,6 +23,7 @@ def main():
     parser.add_argument('--study-file',type=Path)
     parser.add_argument('--sigreg-weight',type=float,choices=[1.,10.,25.,50.])
     parser.add_argument('--batch-size',type=int,choices=[64,128],default=64)
+    parser.add_argument('--updates',type=int,default=1000)
     parser.add_argument('--experiment')
     parser.add_argument('--minutes',type=int,default=40)
     parser.add_argument('--interactive',action='store_true')
@@ -36,8 +37,9 @@ def main():
                         choices=['watch_training.py','watch_corpus_training.py'])
     args=parser.parse_args()
     assert 5<=args.minutes<=(60 if args.interactive else 120)
+    assert args.updates>=100 and args.updates%100==0
     if args.stop_after is not None:
-        assert 1<=args.stop_after<=1000 and not args.debug_resume
+        assert 1<=args.stop_after<=args.updates and not args.debug_resume
     project=Path(__file__).resolve().parents[1]
     runtime=Path('/work/hdd/bgzj/skumar4/text-jepa')
     run=args.run_dir.resolve()
@@ -80,8 +82,8 @@ def main():
         assert all(ep['split']==ep['official_split']=='train' and ep['task_id'] in ids and ep['source']['manifest_sha256']['train']==train_digest for ep in episodes)
         save(run/'training_ids.json',ids)
         config={'model':{'latent_dim':64,'action_dim':64,'hidden_dim':512,'use_layer_norm':True},
-                'batch_size':args.batch_size,'learning_rate':.001,'sigreg_weight':args.sigreg_weight,'updates':1000,
-                'warmup_updates':100,'scheduler':'linear_warmup_cosine','weight_decay':.01,
+                'batch_size':args.batch_size,'learning_rate':.001,'sigreg_weight':args.sigreg_weight,'updates':args.updates,
+                'warmup_updates':int(args.updates*.1),'scheduler':'linear_warmup_cosine','weight_decay':.01,
                 'max_grad_norm':1.,'seed':42,'horizon_k':3,'max_history_tokens':510,
                 'sigreg_scope':'initial_and_future_horizon_mean',
                 'sigreg_batch_scaling':False,'full_training_corpus':True}
@@ -92,9 +94,10 @@ def main():
                       source_git_head=subprocess.check_output(['git','rev-parse','HEAD'],cwd=project,text=True).strip(),
                       dataset=str(dataset),dataset_sha256=hashlib.sha256(dataset.read_bytes()).hexdigest(),
                       training_manifest_sha256=train_digest,training_only=True,held_out=False,
-                      batch_size=args.batch_size,learning_rate=.001,sigreg_weight=args.sigreg_weight,updates=1000,
+                      batch_size=args.batch_size,learning_rate=.001,sigreg_weight=args.sigreg_weight,updates=args.updates,
                       sigreg_batch_scaling=False,full_training_authorized=True,
                       sigreg_scope=config['sigreg_scope'],
+                      warmup_updates=config['warmup_updates'],
                       experiment=args.experiment,study_file=str(args.study_file.resolve()),handled=False,
                       runtime_archive=str(runtime/'training-env-cu128.tar'))
         manifest['publisher_command']=['/tmp/text-jepa-results/bin/python',str(source/'scripts/publish_training_run.py'),
@@ -140,7 +143,7 @@ def main():
         lines += [f'exec {invocation} --max-seconds "$(({budget} - SECONDS))"{stop_args}']
     worker.write_text('\n'.join(lines)+'\n')
     partitions='gpuA40x4-interactive,gpuA100x4-interactive' if args.interactive else 'gpuA40x4,gpuA100x4'
-    name=f"tj-1000-b{manifest['batch_size']}-sig{manifest['sigreg_weight']:g}"
+    name=f"tj-{manifest['updates']}-b{manifest['batch_size']}-sig{manifest['sigreg_weight']:g}"
     flags=['--account=bgzj-delta-gpu',f'--partition={partitions}','--nodes=1','--ntasks=1',
            '--cpus-per-task=8','--gpus-per-node=1','--mem=32G',f'--time={args.minutes//60:02d}:{args.minutes%60:02d}:00','--job-name='+name]
     manifest.update(interactive=args.interactive,partitions=partitions.split(','),walltime_minutes=args.minutes)

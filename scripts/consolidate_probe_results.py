@@ -84,15 +84,18 @@ def plot(folder, curves, m, current, nxt, baselines):
     ns = {(r['candidate'], r['encoder_optimizer_step'], r['probe'], r['method'], r['split']): r for r in nxt}
     population = m['curves'][curves[0]]['dataset_windows']
     same_population = len({m['curves'][c]['dataset_windows'] for c in curves}) == 1
-    xx = [step * 64 / population if same_population else step for step in STEPS]
+    all_steps = sorted({int(step) for curve in curves for step in m['curves'][curve]['points']})
+    tick_steps = all_steps if len(all_steps) <= 5 else sorted({0, *range(1000,max(all_steps)+1,1000),max(all_steps)})
     fig, axes = plt.subplots(4, 3, figsize=(17, 17))
     for col, (probe, field, title) in enumerate(SPECS):
         for curve in curves:
+            steps = sorted(int(step) for step in m['curves'][curve]['points'])
+            xx = [step * 64 / population if same_population else step for step in steps]
             split = 'probe_eval' if probe == 'holding_anything' else 'probe_eval_at_receptacle'
-            actual = [cs[(curve, step, probe, split)][field] * 100 for step in STEPS]
+            actual = [cs[(curve, step, probe, split)][field] * 100 for step in steps]
             axes[0, col].plot(xx, actual, color=COLORS[curve], marker='o', label=m['curves'][curve]['label'])
             def values(method, scope):
-                return [ns[(curve, step, probe, method, scope)][field] * 100 for step in STEPS]
+                return [ns[(curve, step, probe, method, scope)][field] * 100 for step in steps]
             pred, encoded = values('predicted_next', 'probe_eval'), values('encoded_next', 'probe_eval')
             axes[1, col].plot(xx, pred, color=COLORS[curve], marker='o')
             axes[1, col].plot(xx, encoded, color=COLORS[curve], marker='x', linestyle='--', alpha=.7)
@@ -132,12 +135,12 @@ def plot(folder, curves, m, current, nxt, baselines):
             if same_population:
                 ax.set_xlabel(f'World-model effective epochs (windows / {population:,})')
                 secondary = ax.secondary_xaxis('top', functions=(lambda e:e*population/64, lambda s:s*64/population))
-                secondary.set_xticks(STEPS)
+                secondary.set_xticks(tick_steps)
                 secondary.set_xlabel('World-model optimizer updates', fontsize=8)
             else:
                 ax.set_xlabel('World-model optimizer updates')
                 secondary = ax.secondary_xaxis('top', functions=(lambda s:s*64, lambda w:w/64))
-                secondary.set_xticks([s*64 for s in STEPS])
+                secondary.set_xticks([s*64 for s in tick_steps])
                 secondary.set_xlabel('Processed training windows', fontsize=8)
     fig.suptitle('Linear state probes: current state and one-step predicted next state\n' +
                  ', '.join(m['curves'][c]['label'] for c in curves), fontsize=15)

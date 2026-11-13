@@ -74,9 +74,11 @@ def verify(run,m):
         unique[key]=summary['scores']
     metrics=[];rows=[]
     for curve,config in m['curves'].items():
-        for step in STEPS:
+        for step in sorted(int(s) for s in config['points']):
             key=config['points'][str(step)];point=m['points'][key]
             metadata=dict(candidate=curve,curve_label=config['label'],corpus=config['corpus'],sigreg_weight=config['sigreg_weight'],
+                configured_training_updates=config.get('training_updates',max(int(s) for s in config['points'])),
+                configured_warmup_updates=config.get('warmup_updates',max(int(s) for s in config['points'])//10),
                 dataset_windows=config['dataset_windows'],encoder_optimizer_step=step,encoder_processed_windows=64*step,
                 effective_data_epochs=64*step/config['dataset_windows'],point_id=key,shared_initialization=step==0,
                 probe_dir=point['probe_dir'],source_probe_candidate=point['probe_candidate'])

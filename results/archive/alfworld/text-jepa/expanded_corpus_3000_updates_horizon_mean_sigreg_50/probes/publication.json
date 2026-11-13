@@ -1,0 +1,90 @@
+{
+  "identity": {
+    "run": "/work/hdd/bgzj/skumar4/text-jepa/probe-runs/expanded_corpus_3000_updates_horizon_mean_sigreg_50_probes",
+    "created_utc": "2026-11-12T20:24:03.678513+00:00",
+    "curves": {
+      "original_sigreg_50": {
+        "label": "SIGReg 50 \u00b7 original",
+        "corpus": "original",
+        "sigreg_weight": 50,
+        "dataset_windows": 18042,
+        "points": {
+          "0": "shared_init_step_000000",
+          "100": "original_sigreg_50_step_000100",
+          "300": "original_sigreg_50_step_000300",
+          "600": "original_sigreg_50_step_000600",
+          "1000": "original_sigreg_50_step_001000"
+        },
+        "training_updates": 1000,
+        "warmup_updates": 100,
+        "sigreg_scope": "initial_only"
+      },
+      "expanded_sigreg_50": {
+        "label": "SIGReg 50 \u00b7 expanded",
+        "corpus": "expanded",
+        "sigreg_weight": 50,
+        "dataset_windows": 42078,
+        "points": {
+          "0": "shared_init_step_000000",
+          "100": "expanded_sigreg_50_step_000100",
+          "300": "expanded_sigreg_50_step_000300",
+          "600": "expanded_sigreg_50_step_000600",
+          "1000": "expanded_sigreg_50_step_001000"
+        },
+        "training_updates": 1000,
+        "warmup_updates": 100,
+        "sigreg_scope": "initial_only"
+      },
+      "horizon_sigreg_50": {
+        "label": "SIGReg 50 \u00b7 horizon mean \u00b7 1k budget",
+        "corpus": "expanded",
+        "sigreg_weight": 50,
+        "dataset_windows": 42078,
+        "points": {
+          "0": "shared_init_step_000000",
+          "100": "horizon_sigreg_50_step_000100",
+          "300": "horizon_sigreg_50_step_000300",
+          "600": "horizon_sigreg_50_step_000600",
+          "1000": "horizon_sigreg_50_step_001000"
+        },
+        "training_updates": 1000,
+        "warmup_updates": 100,
+        "sigreg_scope": "initial_and_future_horizon_mean"
+      },
+      "horizon_sigreg_50_3000": {
+        "label": "SIGReg 50 \u00b7 horizon mean \u00b7 3k budget",
+        "corpus": "expanded",
+        "sigreg_weight": 50,
+        "dataset_windows": 42078,
+        "points": {
+          "0": "shared_init_step_000000",
+          "100": "horizon_sigreg_50_3000_step_000100",
+          "300": "horizon_sigreg_50_3000_step_000300",
+          "600": "horizon_sigreg_50_3000_step_000600",
+          "1000": "horizon_sigreg_50_3000_step_001000",
+          "2000": "horizon_sigreg_50_3000_step_002000",
+          "3000": "horizon_sigreg_50_3000_step_003000"
+        },
+        "training_updates": 3000,
+        "warmup_updates": 300,
+        "sigreg_scope": "initial_and_future_horizon_mean"
+      }
+    },
+    "checkpoints": {
+      "horizon_sigreg_50_3000_step_000100": "6959bfb69e95a11976b58ba77efdc09b3255f717051a49e3e612e376aa7e3771",
+      "horizon_sigreg_50_3000_step_000300": "9adeb5905d2e6c0ea05eb46e52c3447854991f694cd43dc5bb2a1efa7d274895",
+      "horizon_sigreg_50_3000_step_000600": "8194cb22f2e2e61b2cdfcb4c479d1ef63d09f14ec1c60a8cad951eaa60f30dd6",
+      "horizon_sigreg_50_3000_step_001000": "0d0355f36cc78e4b915033a95ce420ad39e7cfa3c1b475a39b945b195df9f3bb",
+      "horizon_sigreg_50_3000_step_002000": "6194cfc2b264ec475fdd20da5598321f7aba791dd69e26b8f498e455242638e9",
+      "horizon_sigreg_50_3000_step_003000": "6eb9c52cdcd1190814e1205800a0a709a94a58c04c0bbab2d3cf946abec01bc4"
+    },
+    "split_sha256": "20a00f05e9a00a09195e1e852734128f5123d6f771236a5a36820262ba041a29"
+  },
+  "published_sha256": {
+    "metrics.csv": "2461761ab79a2788b857390ec996c86cb010b5910cc643be593871960b6bca8b",
+    "README.md": "b7dfbc68ee0a0bd3d08407452c1ecbf8e192ce0efb76bc01a4a74f71268ee157",
+    "convergence.png": "00dfad9e7f23d5f17dcfefac6392246dda30de06b9e3fa8b7b5a517471cfb4aa"
+  },
+  "analysis_file": "/work/hdd/bgzj/skumar4/text-jepa/probe-runs/expanded_corpus_3000_updates_horizon_mean_sigreg_50_probes/analysis.json",
+  "independent_verification_file": "/projects/bgzj/Text-JEPA/results/archive/alfworld/text-jepa/expanded_corpus_3000_updates_horizon_mean_sigreg_50/probes/independent_verification.json"
+}
