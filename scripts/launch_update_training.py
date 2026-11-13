@@ -21,7 +21,7 @@ def main():
     parser=argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--run-dir',type=Path,required=True)
     parser.add_argument('--study-file',type=Path)
-    parser.add_argument('--sigreg-weight',type=float,choices=[1.,10.,25.,50.])
+    parser.add_argument('--sigreg-weight',type=float,choices=[1.,10.,25.,50.,75.,100.])
     parser.add_argument('--batch-size',type=int,choices=[64,128],default=64)
     parser.add_argument('--updates',type=int,default=1000)
     parser.add_argument('--experiment')
@@ -102,6 +102,9 @@ def main():
                       runtime_archive=str(runtime/'training-env-cu128.tar'))
         manifest['publisher_command']=['/tmp/text-jepa-results/bin/python',str(source/'scripts/publish_training_run.py'),
                   '--run-dir',str(run),'--results-root',str(project/'results'),'--experiment',args.experiment]
+        study=json.loads(args.study_file.read_text())
+        if study.get('publisher_command'):
+            manifest['publisher_command']=study['publisher_command']
         manifest['resume_command']=[sys.executable,str(source/'scripts/launch_update_training.py'),'--run-dir',str(run),'--resume','--minutes',str(args.resume_minutes or args.minutes)]
         manifest['preflight_only']=args.stop_after is not None
         manifest['preflight_updates']=args.stop_after

@@ -34,7 +34,7 @@ def current_scores(run, m):
     verified = {}
     metrics, rows = [], []
     for curve, config in m['curves'].items():
-        assert config['sigreg_weight'] == 50
+        assert config['sigreg_weight'] >= 1
         for step_text, key in config['points'].items():
             step = int(step_text)
             point = m['points'][key]
@@ -44,7 +44,7 @@ def current_scores(run, m):
             if key not in verified:
                 verified[key] = verify_point(directory, cache, raw, examples, train, canonical)
             metadata = dict(candidate=curve, configuration=curve, curve_label=config['label'],
-                sigreg_weight=50, corpus=config['corpus'], dataset_windows=config['dataset_windows'],
+                sigreg_weight=config['sigreg_weight'], corpus=config['corpus'], dataset_windows=config['dataset_windows'],
                 configured_training_updates=config.get('training_updates',max(int(s) for s in config['points'])),
                 configured_warmup_updates=config.get('warmup_updates',max(int(s) for s in config['points'])//10),
                 encoder_optimizer_step=step, encoder_processed_windows=64*step,

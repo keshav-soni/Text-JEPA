@@ -1,0 +1,19 @@
+{
+  "global_study_file": "/projects/bgzj/Text-JEPA/reports/horizon_mean_sigreg_3000_weights_75_100/study.json",
+  "run_directory": "/work/hdd/bgzj/skumar4/text-jepa/training-runs/expanded_corpus_3000_updates_horizon_mean_sigreg_75",
+  "sigreg_weight": 75,
+  "checkpoint_verifier_command": [
+    "/usr/bin/python",
+    "-c",
+    "import json; from pathlib import Path; v=json.loads(Path('/work/hdd/bgzj/skumar4/text-jepa/training-runs/expanded_corpus_3000_updates_horizon_mean_sigreg_75/checkpoint_verification.json').read_text()); assert v['verified'] and v['completed_updates']==3000 and v['sigreg_scope']=='initial_and_future_horizon_mean' and v['source_and_dataset_hashes_verified'] and v['sampler_and_lr_schedule_verified'] and v['training_episode_isolation_verified']; print('3000-update compute-node checkpoint verification passed')"
+  ],
+  "publisher_command": [
+    "/tmp/text-jepa-results/bin/python",
+    "-B",
+    "/work/hdd/bgzj/skumar4/text-jepa/training-runs/expanded_corpus_3000_updates_horizon_mean_sigreg_75/source/scripts/publish_sigreg_weight_sweep.py",
+    "--run-dir",
+    "/work/hdd/bgzj/skumar4/text-jepa/training-runs/expanded_corpus_3000_updates_horizon_mean_sigreg_75",
+    "--study-file",
+    "/projects/bgzj/Text-JEPA/reports/horizon_mean_sigreg_3000_weights_75_100/study.json"
+  ]
+}

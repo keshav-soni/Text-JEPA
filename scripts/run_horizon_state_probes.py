@@ -74,7 +74,8 @@ def main():
                         '--run-dir', str(nxt), *(['--preflight'] if preflight else [])], check=True)
     save(run/'workflow_summary.json', dict(complete=True, new_current_state_points=len(m['new_points']),
         reused_current_state_points=len(m['reused_points']),
-        displayed_points=sum(len(c['points']) for c in m['curves'].values()),curves=list(m['curves']), weights=[50], probe_split_unchanged=True,
+        displayed_points=sum(len(c['points']) for c in m['curves'].values()),curves=list(m['curves']),
+        weights=sorted({c['sigreg_weight'] for c in m['curves'].values()}), probe_split_unchanged=True,
         world_model_training_performed=False, official_validation_test_used=False))
 
 

@@ -1,0 +1,42 @@
+{
+  "identity": {
+    "run": "/work/hdd/bgzj/skumar4/text-jepa/probe-runs/expanded_corpus_3000_updates_horizon_mean_sigreg_50_75_100_probes",
+    "created_utc": "2026-11-13T05:57:31.814039+00:00",
+    "curves": {
+      "horizon_sigreg_75_3000": {
+        "label": "SIGReg 75 \u00b7 horizon mean \u00b7 3k",
+        "corpus": "expanded",
+        "sigreg_weight": 75,
+        "dataset_windows": 42078,
+        "points": {
+          "0": "shared_init_step_000000",
+          "100": "horizon_sigreg_75_3000_step_000100",
+          "300": "horizon_sigreg_75_3000_step_000300",
+          "600": "horizon_sigreg_75_3000_step_000600",
+          "1000": "horizon_sigreg_75_3000_step_001000",
+          "2000": "horizon_sigreg_75_3000_step_002000",
+          "3000": "horizon_sigreg_75_3000_step_003000"
+        },
+        "training_updates": 3000,
+        "warmup_updates": 300,
+        "sigreg_scope": "initial_and_future_horizon_mean"
+      }
+    },
+    "split_sha256": "20a00f05e9a00a09195e1e852734128f5123d6f771236a5a36820262ba041a29",
+    "checkpoints": {
+      "shared_init_step_000000": "shared_init",
+      "horizon_sigreg_75_3000_step_000100": "bd9cb58ad94053eb6db000b19c67c7cb951673641f51f4bdafa523715b69d90f",
+      "horizon_sigreg_75_3000_step_000300": "bbd20083c5ca9ee0d74083c77728f8d4c02026e2d91b5f087bbcfed81141bf21",
+      "horizon_sigreg_75_3000_step_000600": "f7e9709f80ea585ab5e56e7cd214ea5251a4619665364df17d39d045878c18c9",
+      "horizon_sigreg_75_3000_step_001000": "bc62d754ddf14b816c9931a13bc773b076d84ae7c7f5fe972b4b207817881cac",
+      "horizon_sigreg_75_3000_step_002000": "49bf9309646e591ce0342af0231a633d2139f360c65c4d553c9e9d09fd70699c",
+      "horizon_sigreg_75_3000_step_003000": "ad4cc34daf4069165670c83708c9b11ca5c937550912439c491bce13a0a76e3e"
+    }
+  },
+  "state": "published",
+  "published_sha256": {
+    "metrics.csv": "73f9a890e6349358871991a7d336b4428df5e34d843eab8dc38022f8faafc47d",
+    "README.md": "4958007e15dcfc90311d7a33d56c892d9a9258c6a1cbef919b39b09dfe97f73b",
+    "convergence.png": "818a0952811050f7353825af7f7659b479724eff22375ee5f92401f1e405473a"
+  }
+}

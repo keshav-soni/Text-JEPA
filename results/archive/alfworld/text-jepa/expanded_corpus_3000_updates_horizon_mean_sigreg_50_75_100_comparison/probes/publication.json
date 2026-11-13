@@ -1,0 +1,90 @@
+{
+  "identity": {
+    "run": "/work/hdd/bgzj/skumar4/text-jepa/probe-runs/expanded_corpus_3000_updates_horizon_mean_sigreg_50_75_100_probes",
+    "created_utc": "2026-11-13T05:57:31.814039+00:00",
+    "curves": {
+      "horizon_sigreg_50_3000": {
+        "label": "SIGReg 50 \u00b7 horizon mean \u00b7 3k",
+        "corpus": "expanded",
+        "sigreg_weight": 50,
+        "dataset_windows": 42078,
+        "points": {
+          "0": "shared_init_step_000000",
+          "100": "horizon_sigreg_50_3000_step_000100",
+          "300": "horizon_sigreg_50_3000_step_000300",
+          "600": "horizon_sigreg_50_3000_step_000600",
+          "1000": "horizon_sigreg_50_3000_step_001000",
+          "2000": "horizon_sigreg_50_3000_step_002000",
+          "3000": "horizon_sigreg_50_3000_step_003000"
+        },
+        "training_updates": 3000,
+        "warmup_updates": 300,
+        "sigreg_scope": "initial_and_future_horizon_mean"
+      },
+      "horizon_sigreg_75_3000": {
+        "label": "SIGReg 75 \u00b7 horizon mean \u00b7 3k",
+        "corpus": "expanded",
+        "sigreg_weight": 75,
+        "dataset_windows": 42078,
+        "points": {
+          "0": "shared_init_step_000000",
+          "100": "horizon_sigreg_75_3000_step_000100",
+          "300": "horizon_sigreg_75_3000_step_000300",
+          "600": "horizon_sigreg_75_3000_step_000600",
+          "1000": "horizon_sigreg_75_3000_step_001000",
+          "2000": "horizon_sigreg_75_3000_step_002000",
+          "3000": "horizon_sigreg_75_3000_step_003000"
+        },
+        "training_updates": 3000,
+        "warmup_updates": 300,
+        "sigreg_scope": "initial_and_future_horizon_mean"
+      },
+      "horizon_sigreg_100_3000": {
+        "label": "SIGReg 100 \u00b7 horizon mean \u00b7 3k",
+        "corpus": "expanded",
+        "sigreg_weight": 100,
+        "dataset_windows": 42078,
+        "points": {
+          "0": "shared_init_step_000000",
+          "100": "horizon_sigreg_100_3000_step_000100",
+          "300": "horizon_sigreg_100_3000_step_000300",
+          "600": "horizon_sigreg_100_3000_step_000600",
+          "1000": "horizon_sigreg_100_3000_step_001000",
+          "2000": "horizon_sigreg_100_3000_step_002000",
+          "3000": "horizon_sigreg_100_3000_step_003000"
+        },
+        "training_updates": 3000,
+        "warmup_updates": 300,
+        "sigreg_scope": "initial_and_future_horizon_mean"
+      }
+    },
+    "split_sha256": "20a00f05e9a00a09195e1e852734128f5123d6f771236a5a36820262ba041a29",
+    "checkpoints": {
+      "horizon_sigreg_50_3000_step_000100": "6959bfb69e95a11976b58ba77efdc09b3255f717051a49e3e612e376aa7e3771",
+      "horizon_sigreg_50_3000_step_000300": "9adeb5905d2e6c0ea05eb46e52c3447854991f694cd43dc5bb2a1efa7d274895",
+      "horizon_sigreg_50_3000_step_000600": "8194cb22f2e2e61b2cdfcb4c479d1ef63d09f14ec1c60a8cad951eaa60f30dd6",
+      "horizon_sigreg_50_3000_step_001000": "0d0355f36cc78e4b915033a95ce420ad39e7cfa3c1b475a39b945b195df9f3bb",
+      "horizon_sigreg_50_3000_step_002000": "6194cfc2b264ec475fdd20da5598321f7aba791dd69e26b8f498e455242638e9",
+      "horizon_sigreg_50_3000_step_003000": "6eb9c52cdcd1190814e1205800a0a709a94a58c04c0bbab2d3cf946abec01bc4",
+      "shared_init_step_000000": "shared_init",
+      "horizon_sigreg_75_3000_step_000100": "bd9cb58ad94053eb6db000b19c67c7cb951673641f51f4bdafa523715b69d90f",
+      "horizon_sigreg_75_3000_step_000300": "bbd20083c5ca9ee0d74083c77728f8d4c02026e2d91b5f087bbcfed81141bf21",
+      "horizon_sigreg_75_3000_step_000600": "f7e9709f80ea585ab5e56e7cd214ea5251a4619665364df17d39d045878c18c9",
+      "horizon_sigreg_75_3000_step_001000": "bc62d754ddf14b816c9931a13bc773b076d84ae7c7f5fe972b4b207817881cac",
+      "horizon_sigreg_75_3000_step_002000": "49bf9309646e591ce0342af0231a633d2139f360c65c4d553c9e9d09fd70699c",
+      "horizon_sigreg_75_3000_step_003000": "ad4cc34daf4069165670c83708c9b11ca5c937550912439c491bce13a0a76e3e",
+      "horizon_sigreg_100_3000_step_000100": "cf6df69da20c3be31f17e7072cc488fb190785459de8993ce1da9af45ddc50e5",
+      "horizon_sigreg_100_3000_step_000300": "99424d2f15580567acb29f285e4ce4c5b1809c552ddf9651355d454236e5ace5",
+      "horizon_sigreg_100_3000_step_000600": "c9bbe085ab923f75017d0b7f60d9582cef09763bcf61593e5eefb850cf86f0e4",
+      "horizon_sigreg_100_3000_step_001000": "83232d95c3f0f21c84d09fe7b1c3b5e66cdeb4085037123f25f70d38994f0152",
+      "horizon_sigreg_100_3000_step_002000": "9ba319a6bb70fb474ab6be8859dacd81ed041cb90fce8f08df0f09dfb82e24ad",
+      "horizon_sigreg_100_3000_step_003000": "5ff330c7055262a80537f81406d6fa1ad8ebaa757bc0ae6aa3160737dfcc1ecb"
+    }
+  },
+  "state": "published",
+  "published_sha256": {
+    "metrics.csv": "8a88ddcd7d3795c31e356fa8ae208b94c63c3c9fca37ef42fac7e9034b946a4c",
+    "README.md": "4a3847f0995b7b08240c18180a43ef16020f2633d88bccd08e02058dee537575",
+    "convergence.png": "020d775d55d35bd4462fa601ab1012bdafd0cc50fe259fe770a41459a3ab5b41"
+  }
+}

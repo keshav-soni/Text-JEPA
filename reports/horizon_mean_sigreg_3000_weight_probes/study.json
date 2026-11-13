@@ -1,0 +1,180 @@
+{
+  "study": "horizon_mean_sigreg_3000_weight_probes",
+  "status": "complete",
+  "workflow_complete": true,
+  "created_utc": "2026-11-13T05:56:17.111269+00:00",
+  "thread_id": "01a1cc55-3990-75e1-82bc-c34b10a59ec3",
+  "run_directory": "/work/hdd/bgzj/skumar4/text-jepa/probe-runs/expanded_corpus_3000_updates_horizon_mean_sigreg_50_75_100_probes",
+  "training_weights": [
+    50,
+    75,
+    100
+  ],
+  "new_probe_weights": [
+    75,
+    100
+  ],
+  "reused_weight50": true,
+  "checkpoint_updates": [
+    0,
+    100,
+    300,
+    600,
+    1000,
+    2000,
+    3000
+  ],
+  "new_checkpoint_readout_pairs": 12,
+  "reused_readout_pairs": 7,
+  "physical_points": 19,
+  "displayed_points": 21,
+  "data_scope": "original 3553 official-training trajectories; exact prior labels/histories/split",
+  "seed": 42,
+  "fit_games": 2842,
+  "eval_games": 711,
+  "fit_states": 22946,
+  "eval_states": 5755,
+  "eval_location_states": 5044,
+  "fit_transitions": 20104,
+  "eval_transitions": 5044,
+  "changed_holding_eval": 1679,
+  "changed_location_eval": 2337,
+  "world_model_training_performed": false,
+  "new_labels": false,
+  "official_validation_test_used": false,
+  "comparison_results": "/projects/bgzj/Text-JEPA/results/alfworld/text-jepa/expanded_corpus_3000_updates_horizon_mean_sigreg_50_75_100_comparison/probes",
+  "individual_result_weights": [
+    75,
+    100
+  ],
+  "independent_review_complete": true,
+  "offline_tests_passed": 17,
+  "shared_initial_configuration_metadata_verified": true,
+  "jobs": [
+    {
+      "job_id": "23849719",
+      "allocation_pid": 4062609,
+      "allocation_session_id": 4062609,
+      "phase": "preflight",
+      "command": [
+        "salloc",
+        "--account=bgzj-delta-gpu",
+        "--partition=gpuA40x4-interactive,gpuA100x4-interactive",
+        "--nodes=1",
+        "--ntasks=1",
+        "--cpus-per-task=8",
+        "--gpus-per-node=1",
+        "--mem=24G",
+        "--time=00:05:00",
+        "--job-name=tj-horizon-probes-preflight",
+        "srun",
+        "--ntasks=1",
+        "--cpu-bind=cores",
+        "bash",
+        "/work/hdd/bgzj/skumar4/text-jepa/probe-runs/expanded_corpus_3000_updates_horizon_mean_sigreg_50_75_100_probes/run_preflight.sh"
+      ],
+      "minutes": 5,
+      "log": "/work/hdd/bgzj/skumar4/text-jepa/probe-runs/expanded_corpus_3000_updates_horizon_mean_sigreg_50_75_100_probes/preflight_1_allocation.log",
+      "partitions": [
+        "gpuA40x4-interactive",
+        "gpuA100x4-interactive"
+      ],
+      "monitor_pid": 4062977,
+      "monitor_session_id": 4062977,
+      "completed": true,
+      "handled": true,
+      "verified": true,
+      "last_observed_state": "COMPLETED",
+      "notification_delivery": "queued",
+      "terminal_notification_delivery": "queued",
+      "monitor_host": "dt-login01.delta.ncsa.illinois.edu"
+    },
+    {
+      "job_id": "23849747",
+      "phase": "production",
+      "command": [
+        "sbatch",
+        "--parsable",
+        "--account=bgzj-delta-gpu",
+        "--partition=gpuA40x4,gpuA100x4",
+        "--nodes=1",
+        "--ntasks=1",
+        "--cpus-per-task=8",
+        "--gpus-per-node=1",
+        "--mem=24G",
+        "--time=00:10:00",
+        "--job-name=tj-horizon-probes-production",
+        "--output=/work/hdd/bgzj/skumar4/text-jepa/probe-runs/expanded_corpus_3000_updates_horizon_mean_sigreg_50_75_100_probes/production_2_allocation.log",
+        "/work/hdd/bgzj/skumar4/text-jepa/probe-runs/expanded_corpus_3000_updates_horizon_mean_sigreg_50_75_100_probes/run_production.sh"
+      ],
+      "minutes": 10,
+      "log": "/work/hdd/bgzj/skumar4/text-jepa/probe-runs/expanded_corpus_3000_updates_horizon_mean_sigreg_50_75_100_probes/production_2_allocation.log",
+      "partitions": [
+        "gpuA40x4",
+        "gpuA100x4"
+      ],
+      "monitor_pid": 4092842,
+      "monitor_session_id": 4092842,
+      "completed": true,
+      "handled": true,
+      "verified": true,
+      "last_observed_state": "COMPLETED",
+      "notification_delivery": "queued",
+      "terminal_notification_delivery": "queued",
+      "monitor_host": "dt-login01.delta.ncsa.illinois.edu"
+    }
+  ],
+  "updated_utc": "2026-11-13T12:49:27.210132+00:00",
+  "preflight": {
+    "complete": true,
+    "initialization_verified": true,
+    "initial_and_final_features_reproduced": true,
+    "new_checkpoint_heads": 12,
+    "common_first_512_inputs_verified": true,
+    "first_shard_reused": true
+  },
+  "initialization_verified": true,
+  "production_monitor": {
+    "pid": 4092842,
+    "session_id": 4092842,
+    "host": "dt-login01.delta.ncsa.illinois.edu",
+    "notification_delivery": "queued",
+    "alive": false,
+    "job_state": "COMPLETED",
+    "terminal_notification_delivery": "queued",
+    "publication": "independently_verified"
+  },
+  "publication_complete": true,
+  "independent_publication_verified": true,
+  "completed_utc": "2026-11-13T12:49:27.210132+00:00",
+  "verified_exports": [
+    {
+      "results": "/projects/bgzj/Text-JEPA/results/alfworld/text-jepa/expanded_corpus_3000_updates_horizon_mean_sigreg_50_75_100_comparison/probes",
+      "csv_rows": 30052,
+      "weights": [
+        50,
+        75,
+        100
+      ],
+      "independent_verification": "/projects/bgzj/Text-JEPA/results/archive/alfworld/text-jepa/expanded_corpus_3000_updates_horizon_mean_sigreg_50_75_100_comparison/probes/independent_verification.json"
+    },
+    {
+      "results": "/projects/bgzj/Text-JEPA/results/alfworld/text-jepa/expanded_corpus_3000_updates_horizon_mean_sigreg_75/probes",
+      "csv_rows": 11223,
+      "weights": [
+        75
+      ],
+      "independent_verification": "/projects/bgzj/Text-JEPA/results/archive/alfworld/text-jepa/expanded_corpus_3000_updates_horizon_mean_sigreg_75/probes/independent_verification.json"
+    },
+    {
+      "results": "/projects/bgzj/Text-JEPA/results/alfworld/text-jepa/expanded_corpus_3000_updates_horizon_mean_sigreg_100/probes",
+      "csv_rows": 11031,
+      "weights": [
+        100
+      ],
+      "independent_verification": "/projects/bgzj/Text-JEPA/results/archive/alfworld/text-jepa/expanded_corpus_3000_updates_horizon_mean_sigreg_100/probes/independent_verification.json"
+    }
+  ],
+  "analysis_file": "/work/hdd/bgzj/skumar4/text-jepa/probe-runs/expanded_corpus_3000_updates_horizon_mean_sigreg_50_75_100_probes/comparison_analysis.json",
+  "interpretation": "No uniform winner:75 gives highest final location exact-set accuracy,100 highest location macro F1,50 highest predicted-next holding accuracy. Same original-dataset probe split; single seed, training-corpus readout evaluation."
+}

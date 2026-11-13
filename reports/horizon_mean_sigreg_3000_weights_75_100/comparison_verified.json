@@ -1,0 +1,16 @@
+{
+  "verified": true,
+  "comparison": "/projects/bgzj/Text-JEPA/results/alfworld/text-jepa/expanded_corpus_3000_updates_horizon_mean_sigreg_50_75_100_comparison",
+  "weights": [
+    50,
+    75,
+    100
+  ],
+  "run_directories": [
+    "/work/hdd/bgzj/skumar4/text-jepa/training-runs/expanded_corpus_3000_updates_horizon_mean_sigreg_50",
+    "/work/hdd/bgzj/skumar4/text-jepa/training-runs/expanded_corpus_3000_updates_horizon_mean_sigreg_75",
+    "/work/hdd/bgzj/skumar4/text-jepa/training-runs/expanded_corpus_3000_updates_horizon_mean_sigreg_100"
+  ],
+  "training_only": true,
+  "completed_utc": "2026-11-13T05:38:09.494543+00:00"
+}

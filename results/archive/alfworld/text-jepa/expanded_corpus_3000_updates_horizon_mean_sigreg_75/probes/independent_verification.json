@@ -1,0 +1,26 @@
+{
+  "verified": true,
+  "verified_utc": "2026-11-13T12:46:57.023217+00:00",
+  "csv_rows": 11223,
+  "compared_weights": [
+    75
+  ],
+  "physical_points_rescored": 19,
+  "displayed_points": 7,
+  "current_scores_checked": 42,
+  "next_scores_checked": 168,
+  "csv_numeric_score_checks": 35392,
+  "independent_prediction_rescore_checks": 97204,
+  "all_saved_predictions_and_scores_recomputed": true,
+  "fitting_only_normalization_verified": true,
+  "current_next_and_per_type_csv_scores_match_saved_predictions": true,
+  "independent_numpy_transition_max_abs_error": 6.510028298656323e-07,
+  "training_data_game_split_and_labels_unchanged": true,
+  "all_prior_weight50_artifacts_preserved": true,
+  "plot_data_matches_verified_csv": true,
+  "independent_render_pixels_match_published": true,
+  "rendered_convergence_visually_inspected": true,
+  "visual_inspection_utc": "2026-11-13T12:48:28.614590+00:00",
+  "independent_verifier_script": "/projects/bgzj/Text-JEPA/reports/horizon_mean_sigreg_3000_weight_probes/verify_publication_independent.py",
+  "independent_verifier_sha256": "266de8b0899dc869d95da22fd2d1100b6623ac0317f773d6744337189062941c"
+}

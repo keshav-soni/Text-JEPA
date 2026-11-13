@@ -1,0 +1,12 @@
+{
+  "verified": true,
+  "weights": [
+    50,
+    75,
+    100
+  ],
+  "score_rows": 18,
+  "shared_initial_scores_recomputed": true,
+  "configuration_weights_correct": true,
+  "new_readout_fitting": false
+}

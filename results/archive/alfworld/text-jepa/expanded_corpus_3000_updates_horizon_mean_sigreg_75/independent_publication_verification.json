@@ -1,0 +1,25 @@
+{
+  "verified": true,
+  "verified_utc": "2026-11-13T05:37:58.954038+00:00",
+  "csv_rows": 3031,
+  "row_counts": {
+    "probe_initial": 1,
+    "train_step": 3000,
+    "probe_final": 1,
+    "probe_checkpoint": 29
+  },
+  "numeric_field_checks": 69811,
+  "all_csv_scores_match_source_logs": true,
+  "all_3000_step_samplers_and_learning_rates_verified": true,
+  "complete_exposure_192000_windows": true,
+  "checkpoint_digest_matches_verification": true,
+  "source_and_data_hashes_verified": true,
+  "initial_diagnostics_and_probe_windows_match_reference": true,
+  "reference_recipe_matches_except_sigreg_weight": true,
+  "rank_plot_points_match_csv": true,
+  "rank_probe_points": 31,
+  "independent_render_pixels_match_published": true,
+  "published_artifact_hashes_match": true,
+  "rendered_convergence_visually_inspected": true,
+  "visual_inspection_utc": "2026-11-13T05:41:59.725117+00:00"
+}

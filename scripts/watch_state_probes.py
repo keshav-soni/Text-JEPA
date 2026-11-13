@@ -167,6 +167,26 @@ def main():
                     'Independently rescore saved predictions and inspect the figure before marking handled. '
                     f'Monitor PID {os.getpid()}, session {os.getsid(0)}, host {socket.gethostname()}. '
                     'A monitor-ready receipt requires no duplicate action; continue current work.')
+            if manifest.get('comparison_weights') == [50, 75, 100]:
+                message=(f'[Automatic horizon-SIGReg 50/75/100 probe event] {args.phase} job {args.job}: {status}. '
+                    f'Read {args.run}/run.json and {path} first; check current jobs and handled status. '
+                    'User authorized current-state and one-step next-state linear probes for expanded-corpus '
+                    'horizon-mean SIGReg75/100 at updates0/100/300/600/1000/2000/3000, compared ONLY with the '
+                    'completed 3000-update horizon-mean SIGReg50 probes. Reuse the exact original-dataset labels, '
+                    'histories and seed42 80/20 game-disjoint split; shared step0 and all weight50 readouts/scores '
+                    'are reused. Fit only12 new checkpoint-specific readout pairs. No JEPA training, new labels, '
+                    'split changes, official validation/test data or commits. Apply each current-state readout '
+                    'with its fitting-only normalization to predicted_next, encoded_next and latent_persistence; '
+                    'score identical t+1 targets and variable-changing transitions. This monitor automatically '
+                    'launches production after preflight and retries publisher_command through verified individual '
+                    '75/100 and aggregate50/75/100 CSV/README/rendered figures in their parent probes folders. '
+                    'Do not duplicate submissions. Mechanical failures/timeouts: preserve completed shards, '
+                    'readouts and predictions, resume production_command with a measured budget and verify '
+                    'replacement monitor PID/session/notification delivery. Discuss conceptual failures. '
+                    'Independently rescore saved predictions and view all figures before marking handled; '
+                    'preserve training CSVs/figures/checkpoints and all prior weight50 probe artifacts. '
+                    f'Monitor PID {os.getpid()}, session {os.getsid(0)}, host {socket.gethostname()}. '
+                    'A monitor-ready receipt requires no duplicate action; continue current work.')
             try:
                 command=['codex','queue','--thread',manifest['thread_id'],'--message',message]
                 result=subprocess.run(command,

@@ -114,6 +114,14 @@ def main():
                     'in the new project experiment folder; independently verify CSV against logs and view the figure before marking handled. '
                     f'Monitor PID {os.getpid()}, session {os.getsid(0)}, host {socket.gethostname()}. '
                     'A monitor-ready receipt requires no duplicate action; continue current work.')
+                if study.get('global_study_file'):
+                    message += (f' This candidate belongs to the SIGReg-75/100 study at {study["global_study_file"]}. '
+                        'Reuse the completed 3000-update weight50 reference. The workflow publisher creates each candidate report '
+                        'and, once both new runs finish, a separate 50/75/100 aggregate comparison. Continue through aggregate '
+                        'CSV/README/rendered curves and selection rationale before marking the whole study complete. '
+                        'Weights, data, seed, batch64, 300-update warmup and horizon averaging are fixed in the manifests. '
+                        'No new supervised readouts were authorized by this training task. Do not compare differently weighted '
+                        'total objectives as the same metric. Do not overwrite the reference or earlier experiments.')
             try:
                 result=subprocess.run(['codex','queue','--thread',run['thread_id'],'--message',message],text=True,capture_output=True,check=True,timeout=30)
                 receipt.update(delivery='queued',receipt=result.stdout.strip(),queued_utc=datetime.now(timezone.utc).isoformat())

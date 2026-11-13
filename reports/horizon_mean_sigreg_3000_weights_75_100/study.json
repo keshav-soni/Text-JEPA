@@ -1,0 +1,154 @@
+{
+  "study": "expanded_corpus_3000_updates_horizon_mean_sigreg_75_100",
+  "created_utc": "2026-11-13T03:50:40.798819+00:00",
+  "thread_id": "01a1cc55-3990-75e1-82bc-c34b10a59ec3",
+  "status": "complete",
+  "workflow_complete": true,
+  "publication_complete": true,
+  "run_directories": [
+    "/work/hdd/bgzj/skumar4/text-jepa/training-runs/expanded_corpus_3000_updates_horizon_mean_sigreg_50",
+    "/work/hdd/bgzj/skumar4/text-jepa/training-runs/expanded_corpus_3000_updates_horizon_mean_sigreg_75",
+    "/work/hdd/bgzj/skumar4/text-jepa/training-runs/expanded_corpus_3000_updates_horizon_mean_sigreg_100"
+  ],
+  "new_run_directories": [
+    "/work/hdd/bgzj/skumar4/text-jepa/training-runs/expanded_corpus_3000_updates_horizon_mean_sigreg_75",
+    "/work/hdd/bgzj/skumar4/text-jepa/training-runs/expanded_corpus_3000_updates_horizon_mean_sigreg_100"
+  ],
+  "reference_run": "/work/hdd/bgzj/skumar4/text-jepa/training-runs/expanded_corpus_3000_updates_horizon_mean_sigreg_50",
+  "comparison_experiment": "expanded_corpus_3000_updates_horizon_mean_sigreg_50_75_100_comparison",
+  "results_root": "/projects/bgzj/Text-JEPA/results",
+  "results_python": "/tmp/text-jepa-results/bin/python",
+  "weights": [
+    50,
+    75,
+    100
+  ],
+  "new_weights": [
+    75,
+    100
+  ],
+  "sigreg_scope": "initial_and_future_horizon_mean",
+  "batch_size": 64,
+  "learning_rate": 0.001,
+  "updates": 3000,
+  "warmup_updates": 300,
+  "seed": 42,
+  "processed_windows_per_run": 192000,
+  "dataset_windows": 42078,
+  "trajectories": 5567,
+  "training_only": true,
+  "held_out": false,
+  "sigreg_batch_scaling": false,
+  "scientific_source_matches_reference": true,
+  "scientific_source_files": [
+    "train.py",
+    "evaluate.py",
+    "models/encoders.py",
+    "models/predictor.py",
+    "models/text_jepa.py",
+    "losses/lewm_sigreg.py",
+    "losses/sigreg.py",
+    "losses/prediction_loss.py",
+    "data/dataset.py",
+    "data/tokenizer_utils.py",
+    "scripts/train_updates.py"
+  ],
+  "reference_dataset_sha256": "eda08a56f04ce52d73fcf600b9e2918f054977e467d247bde677cb03ae45f78f",
+  "initialization": "fresh seed42 initialization per new weight; own preflight checkpoint resumed for production",
+  "schedule": "300-update linear warmup then cosine decay through update 3000",
+  "supervised_probes_authorized": false,
+  "independent_review_complete": true,
+  "offline_tests_passed": 45,
+  "jobs": {
+    "75": {
+      "job_id": "23847523",
+      "monitor_pid": 861658,
+      "monitor_session_id": 861658,
+      "partitions": [
+        "gpuA40x4",
+        "gpuA100x4"
+      ],
+      "walltime_minutes": 109,
+      "monitor_alive": false,
+      "monitor_host": "dt-login01.delta.ncsa.illinois.edu",
+      "notification_delivery": "queued",
+      "status_path": "/work/hdd/bgzj/skumar4/text-jepa/training-runs/expanded_corpus_3000_updates_horizon_mean_sigreg_75/monitor_23847523.json",
+      "verified_utc": "2026-11-13T05:42:40.800495+00:00",
+      "job_state": "COMPLETED",
+      "preflight_loss_and_schedule_independently_verified": true,
+      "initial_diagnostics_exactly_match_reference": true,
+      "recorded_updates": 3000,
+      "preflight_job": "23847489",
+      "preflight": {
+        "verified": true,
+        "completed_updates": 10,
+        "finite_steps": true,
+        "measured_seconds_per_update": 1.9174557538935915,
+        "production_minutes": 109,
+        "source_job": "23847489",
+        "checkpoint": "/work/hdd/bgzj/skumar4/text-jepa/training-runs/expanded_corpus_3000_updates_horizon_mean_sigreg_75/checkpoints/latest.pt"
+      },
+      "resume_verified": {
+        "event": "resumed",
+        "utc": "2026-11-13T03:53:59.982538+00:00",
+        "completed_updates": 10
+      },
+      "exit_code": "0:0",
+      "handled": true,
+      "terminal_notification_delivery": "queued",
+      "independent_verification_file": "/projects/bgzj/Text-JEPA/results/archive/alfworld/text-jepa/expanded_corpus_3000_updates_horizon_mean_sigreg_75/independent_publication_verification.json"
+    },
+    "100": {
+      "job_id": "23847546",
+      "monitor_pid": 890497,
+      "monitor_session_id": 890497,
+      "partitions": [
+        "gpuA40x4",
+        "gpuA100x4"
+      ],
+      "walltime_minutes": 109,
+      "monitor_alive": false,
+      "monitor_host": "dt-login01.delta.ncsa.illinois.edu",
+      "notification_delivery": "queued",
+      "status_path": "/work/hdd/bgzj/skumar4/text-jepa/training-runs/expanded_corpus_3000_updates_horizon_mean_sigreg_100/monitor_23847546.json",
+      "verified_utc": "2026-11-13T05:42:40.800495+00:00",
+      "job_state": "COMPLETED",
+      "preflight_loss_and_schedule_independently_verified": true,
+      "initial_diagnostics_exactly_match_reference": true,
+      "recorded_updates": 3000,
+      "preflight_job": "23847534",
+      "preflight": {
+        "verified": true,
+        "completed_updates": 10,
+        "finite_steps": true,
+        "measured_seconds_per_update": 1.910860731964931,
+        "production_minutes": 109,
+        "source_job": "23847534",
+        "checkpoint": "/work/hdd/bgzj/skumar4/text-jepa/training-runs/expanded_corpus_3000_updates_horizon_mean_sigreg_100/checkpoints/latest.pt"
+      },
+      "resume_verified": {
+        "event": "resumed",
+        "utc": "2026-11-13T03:55:34.996567+00:00",
+        "completed_updates": 10
+      },
+      "exit_code": "0:0",
+      "handled": true,
+      "terminal_notification_delivery": "queued",
+      "independent_verification_file": "/projects/bgzj/Text-JEPA/results/archive/alfworld/text-jepa/expanded_corpus_3000_updates_horizon_mean_sigreg_100/independent_publication_verification.json"
+    }
+  },
+  "updated_utc": "2026-11-13T05:42:40.800495+00:00",
+  "candidate_publication": {
+    "/work/hdd/bgzj/skumar4/text-jepa/training-runs/expanded_corpus_3000_updates_horizon_mean_sigreg_50": true,
+    "/work/hdd/bgzj/skumar4/text-jepa/training-runs/expanded_corpus_3000_updates_horizon_mean_sigreg_75": true,
+    "/work/hdd/bgzj/skumar4/text-jepa/training-runs/expanded_corpus_3000_updates_horizon_mean_sigreg_100": true
+  },
+  "independent_publication_verified": true,
+  "completed_utc": "2026-11-13T05:42:40.800495+00:00",
+  "comparison_results": "/projects/bgzj/Text-JEPA/results/alfworld/text-jepa/expanded_corpus_3000_updates_horizon_mean_sigreg_50_75_100_comparison",
+  "comparison_verification_file": "/projects/bgzj/Text-JEPA/results/archive/alfworld/text-jepa/expanded_corpus_3000_updates_horizon_mean_sigreg_50_75_100_comparison/independent_publication_verification.json",
+  "scientific_interpretation": "Higher weights modestly increase measured initial-state effective rank; weight75 prediction/identity is essentially unchanged from50 and weight100 is slightly higher. Training-only single-seed diagnostics; no new best weight selected and no supervised probes run.",
+  "subsequent_probe_run": "/work/hdd/bgzj/skumar4/text-jepa/probe-runs/expanded_corpus_3000_updates_horizon_mean_sigreg_50_75_100_probes",
+  "subsequent_probe_results": "/projects/bgzj/Text-JEPA/results/alfworld/text-jepa/expanded_corpus_3000_updates_horizon_mean_sigreg_50_75_100_comparison/probes",
+  "subsequent_probe_comparison_complete": true
+}
