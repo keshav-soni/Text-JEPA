@@ -7,6 +7,14 @@
 
 ## Overview
 
+For migration or fresh training on another server, the repository now bundles
+the original and expanded trajectory corpora, verified oracle probe labels,
+the unchanged probe split, game manifests, and provenance. See
+[portable training data and commands](data/README.md). These inputs are actual
+repository files, with no dependency on `/work` symlinks. Checkpoints are not
+bundled. The portable preparation script supports fresh world-model training
+and probes without Delta or Slurm.
+
 Text-JEPA explores Joint-Embedding Predictive Architectures (JEPA) for text-based interactive environments. Traditional generative world models (e.g., Word2World) predict future observations token-by-token in natural language space, incurring heavy computational cost and forcing the model to reconstruct unpredictable, irrelevant rendering details. 
 
 Text-JEPA learns action-conditioned dynamics directly in a compact abstract latent space ($\mathbb{R}^{64}$), predicting future latent states $\hat{z}_{t+1}$ conditioned on action representations $a_t$.

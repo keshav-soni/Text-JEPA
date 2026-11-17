@@ -1,0 +1,275 @@
+{
+  "description": "Portable training inputs; original files preserved byte-for-byte, except lossless gzip packaging.",
+  "files": [
+    {
+      "path": "data/trajectories/alfworld_agentg2_train.jsonl",
+      "source": "/work/hdd/bgzj/skumar4/text-jepa/datasets/agentg2/b7df19d08971/alfworld_train.jsonl",
+      "sha256": "23c9d5cdc3e6f273232f5b7faea8b003c77168c7b3e11fa2ffc97ce782924756",
+      "bytes": 15096704,
+      "uncompressed_sha256": "23c9d5cdc3e6f273232f5b7faea8b003c77168c7b3e11fa2ffc97ce782924756",
+      "uncompressed_bytes": 15096704,
+      "gzip": false
+    },
+    {
+      "path": "data/trajectories/alfworld_agenttraj_l_train.jsonl",
+      "source": "/work/hdd/bgzj/skumar4/text-jepa/datasets/agentg2_agenttraj_l_placement_translation_expansion/added_agenttraj_l.jsonl",
+      "sha256": "6856ad9f4ab0a75906a8827dc4c1c3470cabe8f88953d9d222087d9efbb94f80",
+      "bytes": 15311809,
+      "uncompressed_sha256": "6856ad9f4ab0a75906a8827dc4c1c3470cabe8f88953d9d222087d9efbb94f80",
+      "uncompressed_bytes": 15311809,
+      "gzip": false
+    },
+    {
+      "path": "data/trajectories/alfworld_agenttraj_l_translated_train.jsonl",
+      "source": "/work/hdd/bgzj/skumar4/text-jepa/datasets/agentg2_agenttraj_l_placement_translation_expansion/added_translated_agenttraj_l.jsonl",
+      "sha256": "39a26bed5f54c41ef98ee3adf94deabec9a6b72747d5fbb83a61e21dff5c1b3a",
+      "bytes": 14012167,
+      "uncompressed_sha256": "39a26bed5f54c41ef98ee3adf94deabec9a6b72747d5fbb83a61e21dff5c1b3a",
+      "uncompressed_bytes": 14012167,
+      "gzip": false
+    },
+    {
+      "path": "data/trajectories/alfworld_agenttraj_l_unchanged_train.jsonl",
+      "source": "/work/hdd/bgzj/skumar4/text-jepa/datasets/agentg2_agenttraj_l_training_expansion/added_agenttraj_l.jsonl",
+      "sha256": "e4ffbf5935fa5049119a4240920144bf481555efc786c2272a87033842fffd4e",
+      "bytes": 1299642,
+      "uncompressed_sha256": "e4ffbf5935fa5049119a4240920144bf481555efc786c2272a87033842fffd4e",
+      "uncompressed_bytes": 1299642,
+      "gzip": false
+    },
+    {
+      "path": "data/trajectories/alfworld_train.jsonl",
+      "source": "/work/hdd/bgzj/skumar4/text-jepa/datasets/agentg2_agenttraj_l_placement_translation_expansion/alfworld_train.jsonl",
+      "sha256": "eda08a56f04ce52d73fcf600b9e2918f054977e467d247bde677cb03ae45f78f",
+      "bytes": 30408513,
+      "uncompressed_sha256": "eda08a56f04ce52d73fcf600b9e2918f054977e467d247bde677cb03ae45f78f",
+      "uncompressed_bytes": 30408513,
+      "gzip": false
+    },
+    {
+      "path": "data/manifests/alfworld/summary.json",
+      "source": "/work/hdd/bgzj/skumar4/text-jepa/alfworld/manifests/summary.json",
+      "sha256": "70556d215abae0b2b71e9a57178ca710b1274068349ce0b2bce93c718a8ac30e",
+      "bytes": 1356,
+      "uncompressed_sha256": "70556d215abae0b2b71e9a57178ca710b1274068349ce0b2bce93c718a8ac30e",
+      "uncompressed_bytes": 1356,
+      "gzip": false
+    },
+    {
+      "path": "data/manifests/alfworld/train.json",
+      "source": "/work/hdd/bgzj/skumar4/text-jepa/alfworld/manifests/train.json",
+      "sha256": "ba7c91daae27085d21c8e4af59329cd88e5f22d09f5a88cbcdd087fdf4cc5162",
+      "bytes": 1043278,
+      "uncompressed_sha256": "ba7c91daae27085d21c8e4af59329cd88e5f22d09f5a88cbcdd087fdf4cc5162",
+      "uncompressed_bytes": 1043278,
+      "gzip": false
+    },
+    {
+      "path": "data/manifests/alfworld/valid_seen.json",
+      "source": "/work/hdd/bgzj/skumar4/text-jepa/alfworld/manifests/valid_seen.json",
+      "sha256": "6275be8f7cec39f41b11ea247f426bd74b69d3b662c7fda11b86754dc2b658f9",
+      "bytes": 41931,
+      "uncompressed_sha256": "6275be8f7cec39f41b11ea247f426bd74b69d3b662c7fda11b86754dc2b658f9",
+      "uncompressed_bytes": 41931,
+      "gzip": false
+    },
+    {
+      "path": "data/manifests/alfworld/valid_unseen.json",
+      "source": "/work/hdd/bgzj/skumar4/text-jepa/alfworld/manifests/valid_unseen.json",
+      "sha256": "2d3f857db1d9592b49301b20272da8874c4fda321b37c631263ec1e5e1ab8bb0",
+      "bytes": 40377,
+      "uncompressed_sha256": "2d3f857db1d9592b49301b20272da8874c4fda321b37c631263ec1e5e1ab8bb0",
+      "uncompressed_bytes": 40377,
+      "gzip": false
+    },
+    {
+      "path": "data/probes/holding_receptacle/split.json",
+      "source": "/work/hdd/bgzj/skumar4/text-jepa/probe-runs/linear_state_probes_holding_receptacle_sigreg_10_25_50/split.json",
+      "sha256": "20a00f05e9a00a09195e1e852734128f5123d6f771236a5a36820262ba041a29",
+      "bytes": 621169,
+      "uncompressed_sha256": "20a00f05e9a00a09195e1e852734128f5123d6f771236a5a36820262ba041a29",
+      "uncompressed_bytes": 621169,
+      "gzip": false
+    },
+    {
+      "path": "data/probes/holding_receptacle/labels_summary.json",
+      "source": "/work/hdd/bgzj/skumar4/text-jepa/probe-runs/linear_state_probes_holding_receptacle_sigreg_10_25_50/labels_summary.json",
+      "sha256": "17a3fd2013d1de60a76407b05d1b56c6637f91272b89a989cdfdb8d82e3a7f7f",
+      "bytes": 1437,
+      "uncompressed_sha256": "17a3fd2013d1de60a76407b05d1b56c6637f91272b89a989cdfdb8d82e3a7f7f",
+      "uncompressed_bytes": 1437,
+      "gzip": false
+    },
+    {
+      "path": "data/probes/holding_receptacle/labelled_trajectories.jsonl.gz",
+      "source": "/work/hdd/bgzj/skumar4/text-jepa/probe-runs/linear_state_probes_holding_receptacle_sigreg_10_25_50/labelled_trajectories.jsonl",
+      "sha256": "7a3a9e5e0eef01a75e3992a026c968054779efb838c62f8accdec70ff66a843c",
+      "bytes": 8057314,
+      "uncompressed_sha256": "4338caacf5184e2e90a5f579a0bc957235b98296f9a23fd13181cc8a324d63e8",
+      "uncompressed_bytes": 203661383,
+      "gzip": true
+    },
+    {
+      "path": "data/probes/holding_receptacle/examples.jsonl.gz",
+      "source": "/work/hdd/bgzj/skumar4/text-jepa/probe-runs/linear_state_probes_holding_receptacle_sigreg_10_25_50/features/examples.jsonl",
+      "sha256": "1c621d18725fd9452748618de8e76038a93ad4a57ef0c684f3b9f5482a663c27",
+      "bytes": 1663776,
+      "uncompressed_sha256": "dfcf824af40ee4cfcdd41ce185526f20bd7e8f3951e82c3b708c9a9276b5dfe7",
+      "uncompressed_bytes": 12919472,
+      "gzip": true
+    },
+    {
+      "path": "data/provenance/agentg2/provenance.json",
+      "source": "/work/hdd/bgzj/skumar4/text-jepa/datasets/agentg2/b7df19d08971/provenance.json",
+      "sha256": "f87ef4c7b93945009b24db0a06ae5fee4d6fead3bc859a784516501b2da4fdf0",
+      "bytes": 1366,
+      "uncompressed_sha256": "f87ef4c7b93945009b24db0a06ae5fee4d6fead3bc859a784516501b2da4fdf0",
+      "uncompressed_bytes": 1366,
+      "gzip": false
+    },
+    {
+      "path": "data/provenance/agentg2/audit.json",
+      "source": "/work/hdd/bgzj/skumar4/text-jepa/datasets/agentg2/b7df19d08971/audit.json",
+      "sha256": "3903684c396ce5b65a4aa6b163aee9dcf639a3a27749d3a69bff8f749be6c9ea",
+      "bytes": 1809,
+      "uncompressed_sha256": "3903684c396ce5b65a4aa6b163aee9dcf639a3a27749d3a69bff8f749be6c9ea",
+      "uncompressed_bytes": 1809,
+      "gzip": false
+    },
+    {
+      "path": "data/provenance/agentg2/report.json",
+      "source": "/work/hdd/bgzj/skumar4/text-jepa/datasets/agentg2/b7df19d08971/report.json",
+      "sha256": "64636452b33d0bb4d40e5c6f6ab75fccb2d7e84a8f2d04ec22ca9050f80c1b4c",
+      "bytes": 2549,
+      "uncompressed_sha256": "64636452b33d0bb4d40e5c6f6ab75fccb2d7e84a8f2d04ec22ca9050f80c1b4c",
+      "uncompressed_bytes": 2549,
+      "gzip": false
+    },
+    {
+      "path": "data/provenance/agentg2/verification.json",
+      "source": "/work/hdd/bgzj/skumar4/text-jepa/datasets/agentg2/b7df19d08971/verification.json",
+      "sha256": "4a87ceed4ece622a38311d2e09d7069edbcbd50db8d39a69a538b9b88ee574f7",
+      "bytes": 812,
+      "uncompressed_sha256": "4a87ceed4ece622a38311d2e09d7069edbcbd50db8d39a69a538b9b88ee574f7",
+      "uncompressed_bytes": 812,
+      "gzip": false
+    },
+    {
+      "path": "data/provenance/agenttraj_l_unchanged/provenance.json",
+      "source": "/work/hdd/bgzj/skumar4/text-jepa/datasets/agentg2_agenttraj_l_training_expansion/provenance.json",
+      "sha256": "c6c8212de5f991639937a91b6e71d0ecc67f99f4ab6b9c1cf729a65f439502dd",
+      "bytes": 2042,
+      "uncompressed_sha256": "c6c8212de5f991639937a91b6e71d0ecc67f99f4ab6b9c1cf729a65f439502dd",
+      "uncompressed_bytes": 2042,
+      "gzip": false
+    },
+    {
+      "path": "data/provenance/agenttraj_l_unchanged/merge_report.json",
+      "source": "/work/hdd/bgzj/skumar4/text-jepa/datasets/agentg2_agenttraj_l_training_expansion/merge_report.json",
+      "sha256": "82cc3ec77ddbd11aea2d640efddd3962ec8298f1a05fd34a01753154f7292a1f",
+      "bytes": 1764,
+      "uncompressed_sha256": "82cc3ec77ddbd11aea2d640efddd3962ec8298f1a05fd34a01753154f7292a1f",
+      "uncompressed_bytes": 1764,
+      "gzip": false
+    },
+    {
+      "path": "data/provenance/agenttraj_l_unchanged/replay_report.json",
+      "source": "/work/hdd/bgzj/skumar4/text-jepa/datasets/agentg2_agenttraj_l_training_expansion/replay_report.json",
+      "sha256": "1a28f618d421428a839f4037faa0bd12861fa7153f75a3863777770ce1dc2151",
+      "bytes": 1160,
+      "uncompressed_sha256": "1a28f618d421428a839f4037faa0bd12861fa7153f75a3863777770ce1dc2151",
+      "uncompressed_bytes": 1160,
+      "gzip": false
+    },
+    {
+      "path": "data/provenance/agenttraj_l_unchanged/replay_verification.json",
+      "source": "/work/hdd/bgzj/skumar4/text-jepa/datasets/agentg2_agenttraj_l_training_expansion/replay_verification.json",
+      "sha256": "13db87aef7c906100b2c8a454d702cc75447aa36364c34694e81e60e8affe1a0",
+      "bytes": 841,
+      "uncompressed_sha256": "13db87aef7c906100b2c8a454d702cc75447aa36364c34694e81e60e8affe1a0",
+      "uncompressed_bytes": 841,
+      "gzip": false
+    },
+    {
+      "path": "data/provenance/agenttraj_l_translated/provenance.json",
+      "source": "/work/hdd/bgzj/skumar4/text-jepa/datasets/agentg2_agenttraj_l_placement_translation_expansion/provenance.json",
+      "sha256": "723a6bdf0843a6b1e7149d60b3086d59d579e99a3cc6104a7978cd2e42dea881",
+      "bytes": 2504,
+      "uncompressed_sha256": "723a6bdf0843a6b1e7149d60b3086d59d579e99a3cc6104a7978cd2e42dea881",
+      "uncompressed_bytes": 2504,
+      "gzip": false
+    },
+    {
+      "path": "data/provenance/agenttraj_l_translated/merge_report.json",
+      "source": "/work/hdd/bgzj/skumar4/text-jepa/datasets/agentg2_agenttraj_l_placement_translation_expansion/merge_report.json",
+      "sha256": "77b8b83aa3fd59876f951d54310caf9517ac1bb56595cf708ef5e9cd86aaa9bc",
+      "bytes": 2344,
+      "uncompressed_sha256": "77b8b83aa3fd59876f951d54310caf9517ac1bb56595cf708ef5e9cd86aaa9bc",
+      "uncompressed_bytes": 2344,
+      "gzip": false
+    },
+    {
+      "path": "data/provenance/agenttraj_l_translated/replay_report.json",
+      "source": "/work/hdd/bgzj/skumar4/text-jepa/datasets/agentg2_agenttraj_l_placement_translation_expansion/replay_report.json",
+      "sha256": "ba9ee39b9d0d1b3bab13b38e40ad871916390a59407dad487a3076a1f6320400",
+      "bytes": 1055,
+      "uncompressed_sha256": "ba9ee39b9d0d1b3bab13b38e40ad871916390a59407dad487a3076a1f6320400",
+      "uncompressed_bytes": 1055,
+      "gzip": false
+    },
+    {
+      "path": "data/provenance/agenttraj_l_translated/replay_verification.json",
+      "source": "/work/hdd/bgzj/skumar4/text-jepa/datasets/agentg2_agenttraj_l_placement_translation_expansion/replay_verification.json",
+      "sha256": "b9cf5ffdebbfa0b4acf59b39ddad76d12bc14f2f1fb0e3a9abb31f660102df6e",
+      "bytes": 881,
+      "uncompressed_sha256": "b9cf5ffdebbfa0b4acf59b39ddad76d12bc14f2f1fb0e3a9abb31f660102df6e",
+      "uncompressed_bytes": 881,
+      "gzip": false
+    },
+    {
+      "path": "data/provenance/agenttraj_l_translated/translation_audit.json",
+      "source": "/work/hdd/bgzj/skumar4/text-jepa/datasets/agentg2_agenttraj_l_placement_translation_expansion/translation_audit.json",
+      "sha256": "6d8075e5f527da895e79a97a87c3d9773d7f619217606b255d378313a5fd22b0",
+      "bytes": 1085,
+      "uncompressed_sha256": "6d8075e5f527da895e79a97a87c3d9773d7f619217606b255d378313a5fd22b0",
+      "uncompressed_bytes": 1085,
+      "gzip": false
+    },
+    {
+      "path": "data/provenance/agenttraj_l_translated/translation_ledger.csv",
+      "source": "/work/hdd/bgzj/skumar4/text-jepa/datasets/agentg2_agenttraj_l_placement_translation_expansion/translation_ledger.csv",
+      "sha256": "b7bc17d385ab0bb8e1e7cc05a7f22ea66fa83cb25257e01a5b8b40d59ea04be5",
+      "bytes": 449822,
+      "uncompressed_sha256": "b7bc17d385ab0bb8e1e7cc05a7f22ea66fa83cb25257e01a5b8b40d59ea04be5",
+      "uncompressed_bytes": 449822,
+      "gzip": false
+    },
+    {
+      "path": "data/provenance/agenttraj_l_translated/independent_translation_audit.json",
+      "source": "/work/hdd/bgzj/skumar4/text-jepa/datasets/agentg2_agenttraj_l_placement_translation_expansion/independent_translation_audit.json",
+      "sha256": "3f58e9b5437719c60f438a4b36f89ece741b7e5fdd292f294c3659b77a61fb69",
+      "bytes": 293,
+      "uncompressed_sha256": "3f58e9b5437719c60f438a4b36f89ece741b7e5fdd292f294c3659b77a61fb69",
+      "uncompressed_bytes": 293,
+      "gzip": false
+    },
+    {
+      "path": "configs/full_corpus_horizon_mean_sigreg_50.json",
+      "source": "/work/hdd/bgzj/skumar4/text-jepa/training-runs/expanded_corpus_3000_updates_horizon_mean_sigreg_50/config.yaml",
+      "sha256": "2c0d0ce84130f6566eebf5735ef62a54e0e0204f239243a3bd31c70550fbff89",
+      "bytes": 496,
+      "uncompressed_sha256": "2c0d0ce84130f6566eebf5735ef62a54e0e0204f239243a3bd31c70550fbff89",
+      "uncompressed_bytes": 496,
+      "gzip": false
+    },
+    {
+      "path": "configs/full_corpus_state_768_sigreg_50.json",
+      "source": "/work/hdd/bgzj/skumar4/text-jepa/training-runs/expanded_corpus_3000_updates_state_768_action_64_predictor_1024_sigreg_50/config.yaml",
+      "sha256": "5d4d3cac5f12b885e00f63a80bbc98d1525a91db5a28c5bc7bd9e28e4c68a059",
+      "bytes": 498,
+      "uncompressed_sha256": "5d4d3cac5f12b885e00f63a80bbc98d1525a91db5a28c5bc7bd9e28e4c68a059",
+      "uncompressed_bytes": 498,
+      "gzip": false
+    }
+  ]
+}

@@ -46,9 +46,11 @@ runs/
 # Testing
 .pytest_cache/
 
-# Trajectories cache (large files)
-data/trajectories/*.jsonl
+# Portable training trajectories are intentionally included in the repository.
 !data/trajectories/.gitkeep
+
+# Machine-local environments and model downloads
+.runtime/
 
 # Downloaded ALFWorld game assets
 data/alfworld/

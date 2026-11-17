@@ -66,11 +66,15 @@ def extract(run, preflight=False, batch_size=32):
     reference_key=prefix+'reference_examples_sha256'
     if reference_key in manifest:
         assert digest(metadata)==manifest[reference_key], 'Probe states, split or tokenized inputs differ from reference'
-    encoders = TextJEPAEncoders(model_name=manifest['backbone']).to('cuda').eval()
+    model_config = manifest.get('model', {})
+    latent_dim = model_config.get('latent_dim', 64)
+    encoders = TextJEPAEncoders(model_name=manifest['backbone'], latent_dim=latent_dim,
+        action_dim=model_config.get('action_dim', latent_dim),
+        use_layer_norm=model_config.get('use_layer_norm', True)).to('cuda').eval()
     heads = {}
     for name, candidate in manifest['candidates'].items():
         checkpoint = torch.load(candidate['checkpoint'], map_location='cpu', weights_only=False)
-        assert checkpoint['completed_updates'] == 1000
+        assert checkpoint['completed_updates'] == candidate.get('encoder_updates', 1000)
         assert checkpoint['dataset_sha256'] == candidate.get('training_dataset_sha256', manifest['dataset_sha256'])
         head = copy.deepcopy(encoders.obs_head)
         head.load_state_dict(checkpoint['modules']['observation'], strict=True)
@@ -90,7 +94,7 @@ def extract(run, preflight=False, batch_size=32):
         if path.exists():
             with np.load(path) as values:
                 assert set(values.files) == set(heads)
-                assert all(values[key].shape == (stop-start, 64) and np.isfinite(values[key]).all() for key in heads)
+                assert all(values[key].shape == (stop-start, latent_dim) and np.isfinite(values[key]).all() for key in heads)
             continue
         result = {name: [] for name in heads}
         with torch.inference_mode():
@@ -194,7 +198,7 @@ def fit_and_score(run, cache):
                 with np.load(cache/name) as values:
                     pieces.append(values[candidate])
             x = np.concatenate(pieces)
-            assert x.shape == (len(examples),64)
+            assert x.shape == (len(examples), manifest.get('model', {}).get('latent_dim', 64))
             mean = x[train].astype(np.float64).mean(axis=0)
             std = x[train].astype(np.float64).std(axis=0)
             std = np.maximum(std,1e-8)

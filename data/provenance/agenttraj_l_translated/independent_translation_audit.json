@@ -1,0 +1,8 @@
+{
+  "verified": true,
+  "source_records_checked": 1784,
+  "translated_commands": 2196,
+  "full_sequence_duplicates_excluded": 142,
+  "projected_windows": 21983,
+  "scope": "Independent source-message extraction and split-based placement translation, CSV accounting and frozen-source hashes"
+}

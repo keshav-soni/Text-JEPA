@@ -82,7 +82,9 @@ def main():
     save(run / 'hardware.json', hardware)
     config = yaml.safe_load((run / 'config.yaml').read_text())
     assert config['updates'] == manifest['updates']
-    model_name = os.environ['TEXT_JEPA_BACKBONE']
+    model_name = os.environ.get('TEXT_JEPA_BACKBONE') or manifest.get('backbone')
+    if not model_name:
+        raise ValueError('Set TEXT_JEPA_BACKBONE or include a local backbone path in run.json')
     tokenizer = AutoTokenizer.from_pretrained(model_name, local_files_only=True)
     dataset_path = Path(manifest['dataset'])
     assert hashlib.sha256(dataset_path.read_bytes()).hexdigest() == manifest['dataset_sha256']
