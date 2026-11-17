@@ -1,5 +1,5 @@
 # Source this file to stage and activate the separate CUDA training environment.
-source /projects/bgzj/Text-JEPA/env.sh
+source "$(dirname -- "${BASH_SOURCE[0]}")/env.sh"
 text_jepa_stage="${TMPDIR:-/tmp}/text-jepa-train-cu128"
 if [ ! -f "$text_jepa_stage/.ready" ]; then
     mkdir -p "$text_jepa_stage"

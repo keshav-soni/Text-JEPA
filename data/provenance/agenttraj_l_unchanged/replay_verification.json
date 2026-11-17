@@ -1,0 +1,27 @@
+{
+  "verified": true,
+  "attempted_trajectories": 2156,
+  "successful_trajectories": 230,
+  "failed_trajectories": 1926,
+  "successful_transitions": 2513,
+  "successful_no_op_transitions": 120,
+  "three_step_windows": 2053,
+  "training_only": true,
+  "source_task_types": {
+    "look_at_obj_in_light": 176,
+    "pick_clean_then_place_in_recep": 15,
+    "pick_cool_then_place_in_recep": 20,
+    "pick_heat_then_place_in_recep": 19
+  },
+  "journal_sha256": "4a67ecc680fd674de9b87bd4b1d3d6eda7fc372d1e867e3d135c43d92d9eda29",
+  "successful_export_sha256": "e4ffbf5935fa5049119a4240920144bf481555efc786c2272a87033842fffd4e",
+  "observation_spot_checks": {
+    "matched": true,
+    "trajectories": 6,
+    "transitions": 71,
+    "task_types": 4,
+    "api": "upstream AlfredTWEnv Gym",
+    "includes_failure": true,
+    "includes_noop": true
+  }
+}

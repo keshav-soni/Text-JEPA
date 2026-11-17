@@ -1,0 +1,88 @@
+{
+  "rows": [
+    {
+      "source": "agentg2",
+      "scope": "original_training",
+      "trajectories": 3553,
+      "unique_games": 3553,
+      "transitions": 25148,
+      "three_step_windows": 18042,
+      "no_op_transitions": 66
+    },
+    {
+      "source": "agenttraj_l",
+      "scope": "reused_unchanged_training",
+      "trajectories": 230,
+      "unique_games": 230,
+      "transitions": 2513,
+      "three_step_windows": 2053,
+      "no_op_transitions": 120
+    },
+    {
+      "source": "agenttraj_l_translated",
+      "scope": "candidate_replays",
+      "trajectories": 1784,
+      "unique_games": 1784,
+      "transitions": 25551,
+      "three_step_windows": 21983,
+      "no_op_transitions": 944
+    },
+    {
+      "source": "agenttraj_l_translated",
+      "scope": "successful_replays_before_dedup",
+      "trajectories": 1784,
+      "unique_games": 1784,
+      "transitions": 25551,
+      "three_step_windows": 21983,
+      "no_op_transitions": 944
+    },
+    {
+      "source": "agenttraj_l_translated",
+      "scope": "failed_replays_excluded",
+      "trajectories": 0,
+      "unique_games": 0,
+      "transitions": 0,
+      "three_step_windows": 0,
+      "no_op_transitions": 0
+    },
+    {
+      "source": "agenttraj_l_translated",
+      "scope": "added_training_after_dedup",
+      "trajectories": 1784,
+      "unique_games": 1784,
+      "transitions": 25551,
+      "three_step_windows": 21983,
+      "no_op_transitions": 944
+    },
+    {
+      "source": "agenttraj_l_all",
+      "scope": "all_added_training",
+      "trajectories": 2014,
+      "unique_games": 2014,
+      "transitions": 28064,
+      "three_step_windows": 24036,
+      "no_op_transitions": 1064
+    },
+    {
+      "source": "agentg2+agenttraj_l",
+      "scope": "combined_training",
+      "trajectories": 5567,
+      "unique_games": 3553,
+      "transitions": 53212,
+      "three_step_windows": 42078,
+      "no_op_transitions": 1130
+    }
+  ],
+  "duplicate_executed_trajectory_ids": [],
+  "duplicate_successful_replays_removed": 0,
+  "added_task_types": {
+    "look_at_obj_in_light": 176,
+    "pick_clean_then_place_in_recep": 355,
+    "pick_cool_then_place_in_recep": 324,
+    "pick_heat_then_place_in_recep": 283,
+    "pick_and_place_simple": 535,
+    "pick_two_obj_and_place": 341
+  },
+  "failed_terminations": {},
+  "executed_translated_commands": 2196
+}

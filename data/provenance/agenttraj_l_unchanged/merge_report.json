@@ -1,0 +1,69 @@
+{
+  "rows": [
+    {
+      "source": "agentg2",
+      "scope": "original_training",
+      "trajectories": 3553,
+      "unique_games": 3553,
+      "transitions": 25148,
+      "three_step_windows": 18042,
+      "no_op_transitions": 66
+    },
+    {
+      "source": "agenttraj_l",
+      "scope": "all_candidate_replays",
+      "trajectories": 2156,
+      "unique_games": 2156,
+      "transitions": 28823,
+      "three_step_windows": 24511,
+      "no_op_transitions": 3694
+    },
+    {
+      "source": "agenttraj_l",
+      "scope": "successful_replays_before_dedup",
+      "trajectories": 230,
+      "unique_games": 230,
+      "transitions": 2513,
+      "three_step_windows": 2053,
+      "no_op_transitions": 120
+    },
+    {
+      "source": "agenttraj_l",
+      "scope": "failed_replays_excluded",
+      "trajectories": 1926,
+      "unique_games": 1926,
+      "transitions": 26310,
+      "three_step_windows": 22458,
+      "no_op_transitions": 3574
+    },
+    {
+      "source": "agenttraj_l",
+      "scope": "added_training_after_dedup",
+      "trajectories": 230,
+      "unique_games": 230,
+      "transitions": 2513,
+      "three_step_windows": 2053,
+      "no_op_transitions": 120
+    },
+    {
+      "source": "agentg2+agenttraj_l",
+      "scope": "combined_training",
+      "trajectories": 3783,
+      "unique_games": 3553,
+      "transitions": 27661,
+      "three_step_windows": 20095,
+      "no_op_transitions": 186
+    }
+  ],
+  "duplicate_executed_trajectory_ids": [],
+  "duplicate_successful_replays_removed": 0,
+  "added_task_types": {
+    "look_at_obj_in_light": 176,
+    "pick_clean_then_place_in_recep": 15,
+    "pick_cool_then_place_in_recep": 20,
+    "pick_heat_then_place_in_recep": 19
+  },
+  "failed_terminations": {
+    "actions_exhausted": 1926
+  }
+}

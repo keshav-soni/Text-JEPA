@@ -1,0 +1,52 @@
+{
+  "complete": true,
+  "trajectories": 3553,
+  "frames": 28701,
+  "transitions": 25148,
+  "holding_counts": {
+    "False": 15212,
+    "True": 13489
+  },
+  "receptacle_positive_counts": {
+    "toiletpaperhanger": 190,
+    "toilet": 1080,
+    "fridge": 2305,
+    "sinkbasin": 1851,
+    "microwave": 2123,
+    "sofa": 653,
+    "shelf": 1663,
+    "tvstand": 57,
+    "coffeetable": 579,
+    "toaster": 325,
+    "stoveburner": 866,
+    "sidetable": 1903,
+    "ottoman": 97,
+    "dresser": 898,
+    "diningtable": 1776,
+    "armchair": 533,
+    "bed": 526,
+    "garbagecan": 1103,
+    "drawer": 1844,
+    "desk": 901,
+    "countertop": 2664,
+    "cart": 114,
+    "coffeemachine": 474,
+    "safe": 107,
+    "cabinet": 1512,
+    "handtowelholder": 128,
+    "bathtubbasin": 37
+  },
+  "no_receptacle_frames": 3553,
+  "colocated_multiple_type_frames": 1108,
+  "location_label_policy": "all_colocated_types_true",
+  "dataset_sha256": "23c9d5cdc3e6f273232f5b7faea8b003c77168c7b3e11fa2ffc97ce782924756",
+  "labelled_sha256": "4338caacf5184e2e90a5f579a0bc957235b98296f9a23fd13181cc8a324d63e8",
+  "split_sha256": "20a00f05e9a00a09195e1e852734128f5123d6f771236a5a36820262ba041a29",
+  "training_manifest_sha256": "ba7c91daae27085d21c8e4af59329cd88e5f22d09f5a88cbcdd087fdf4cc5162",
+  "observation_and_transition_matches": true,
+  "label_time": "after observation t; before action t",
+  "packages": {
+    "alfworld": "0.4.2",
+    "textworld": "1.7.0"
+  }
+}

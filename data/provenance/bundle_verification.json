@@ -1,0 +1,49 @@
+{
+  "verified": true,
+  "bundled_files": 30,
+  "stored_bytes": 88070794,
+  "all_trajectory_files_regular": true,
+  "data_sha256_verified": true,
+  "probe_labels_match_original_trajectories": true,
+  "probe_split_matches_original_seed42_assignment": true,
+  "official_splits_disjoint": true,
+  "probe_frames": {
+    "probe_train": 22946,
+    "probe_eval": 5755
+  },
+  "no_checkpoints_bundled": true,
+  "corpora": {
+    "alfworld_agentg2_train.jsonl": {
+      "trajectories": 3553,
+      "frames": 28701,
+      "windows_k3": 18042,
+      "sha256": "23c9d5cdc3e6f273232f5b7faea8b003c77168c7b3e11fa2ffc97ce782924756"
+    },
+    "alfworld_agenttraj_l_train.jsonl": {
+      "trajectories": 2014,
+      "frames": 30078,
+      "windows_k3": 24036,
+      "sha256": "6856ad9f4ab0a75906a8827dc4c1c3470cabe8f88953d9d222087d9efbb94f80"
+    },
+    "alfworld_agenttraj_l_translated_train.jsonl": {
+      "trajectories": 1784,
+      "frames": 27335,
+      "windows_k3": 21983,
+      "sha256": "39a26bed5f54c41ef98ee3adf94deabec9a6b72747d5fbb83a61e21dff5c1b3a"
+    },
+    "alfworld_agenttraj_l_unchanged_train.jsonl": {
+      "trajectories": 230,
+      "frames": 2743,
+      "windows_k3": 2053,
+      "sha256": "e4ffbf5935fa5049119a4240920144bf481555efc786c2272a87033842fffd4e"
+    },
+    "alfworld_train.jsonl": {
+      "trajectories": 5567,
+      "frames": 58779,
+      "windows_k3": 42078,
+      "sha256": "eda08a56f04ce52d73fcf600b9e2918f054977e467d247bde677cb03ae45f78f"
+    }
+  },
+  "relocated_cli_preparation_verified": true,
+  "gpu_training_started": false
+}
