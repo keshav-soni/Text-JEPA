@@ -11,7 +11,7 @@ import sys
 import time
 
 from import_agentg2 import load_manifests, staged_games
-from state_probe_common import decode_state, digest, make_split, records, save
+from state_probe_common import decode_state, digest, make_split, rollout_split, records, save
 
 
 def replay_one(arguments):
@@ -75,7 +75,7 @@ def main():
     for ep in episodes:
         if ep['task_id'] not in manifests['train'] or ep['split'] != ep['official_split'] or ep['split'] != 'train':
             raise ValueError('Nontraining episode')
-    split = make_split(episodes, seed=manifest['seed'])
+    split = (rollout_split if manifest.get('workflow') == 'rollout_probes' else make_split)(episodes, seed=manifest['seed'])
     if (run/'split.json').exists():
         assert json.loads((run/'split.json').read_text()) == split
     else:

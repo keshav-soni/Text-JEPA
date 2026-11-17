@@ -1,41 +1,26 @@
 # Portable training inputs
 
-This directory contains the data needed to train a new Text-JEPA world model
-and fit the existing holding/receptacle state probes on another server. None
-of the trajectory files is an external symlink. No trained model checkpoints,
-probe weights, feature tensors, Python environments, or pretrained model weights
-are bundled. Install the dependencies and download the pinned RoBERTa backbone
-once on the destination server.
+The active dataset is `trajectories/alfworld_train.jsonl`. All trajectories of a
+game share one partition, stratified by task type. The portable trainer and probe
+suite use a common seed-42 split. Other exports below provide source provenance
+and historical labels.
 
 ## Included data
 
 | Path | Purpose |
 | --- | --- |
 | `trajectories/alfworld_train.jsonl` | Active expanded corpus: 5,567 trajectories and 42,078 K=3 windows. |
-| `trajectories/alfworld_agentg2_train.jsonl` | Original corpus: 3,553 trajectories and 18,042 K=3 windows. Also the fixed probe corpus. |
+| `trajectories/alfworld_agentg2_train.jsonl` | Original corpus: 3,553 trajectories and 18,042 K=3 windows. Source component of the active corpus. |
 | `trajectories/alfworld_agenttraj_l_train.jsonl` | All added AgentTraj-L trajectories, including explicitly translated placement commands. |
 | `trajectories/alfworld_agenttraj_l_unchanged_train.jsonl` | Added trajectories whose original commands replay unchanged. |
 | `trajectories/alfworld_agenttraj_l_translated_train.jsonl` | Added trajectories with the documented placement-command translation. |
-| `probes/holding_receptacle/labelled_trajectories.jsonl.gz` | Oracle labels from verified ALFWorld replay of the original corpus. Lossless gzip, expanded automatically into a new probe run. |
+| `probes/holding_receptacle/labelled_trajectories.jsonl.gz` | Oracle labels from verified ALFWorld replay of the original corpus. Historical lossless gzip export. |
 | `probes/holding_receptacle/split.json` | Original seed-42, task-ID-disjoint probe fitting/evaluation assignment. |
 | `probes/holding_receptacle/labels_summary.json` | Label policy, source hashes, and counts. |
 | `probes/holding_receptacle/examples.jsonl.gz` | Original example ordering, labels, and tokenized-input hashes; no embeddings. |
 | `manifests/alfworld/` | Original official game manifests, with relative game paths and unchanged hashes. |
 | `provenance/` | Source revisions, admission/replay audits, and translation ledger. Original paths here are historical provenance, not runtime dependencies. |
 | `training_inputs.json` | SHA-256 hashes, sizes, and original locations for every bundled input. |
-
-All world-model trajectories belong to the official ALFWorld training split.
-World-model training uses the whole selected corpus, with **no held-out split**.
-The probes retain their existing separate fitting/evaluation assignment within
-the original training corpus, even when the world model is trained on the
-expanded corpus. Probe evaluation is not official held-out-game evaluation.
-Location labels are multilabel: every colocated receptacle type is true; no
-receptacle gives the all-zero target. Labels never enter the model's text input.
-
-The ALFWorld executable games and replay journals are unnecessary for training
-from these inputs. To collect or relabel data later, use `scripts/setup_env.sh`
-and `scripts/prepare_alfworld.py --download`; the original complete replay records
-remain at the source locations recorded in the input manifest.
 
 ## Set up a fresh server
 
@@ -77,39 +62,35 @@ preparation refuses existing directories. The training command uses the existing
 fixed-update trainer, including restart checkpoints and saved measurements. If
 interrupted, rerun the training command to resume its latest checkpoint.
 
-The default recipe is `configs/full_corpus_horizon_mean_sigreg_50.json`: seed 42,
-batch 64, peak LR 1e-3, 3,000 updates, 300-update warmup/cosine, state/action
-dimensions 64/64, predictor width 512, and horizon-mean SIGReg weight 50 with no
-batch multiplier. This is 192,000 processed windows. The 768-dimensional-state,
-64-dimensional-action, predictor-width-1024 recipe is available with
-`--config configs/full_corpus_state_768_sigreg_50.json`. To use the original
-corpus, pass `--dataset data/trajectories/alfworld_agentg2_train.jsonl` and use
-a distinct experiment name. Such a new run uses the current horizon-mean SIGReg
-implementation, not the historical initial-state-only objective.
+The locked recipe in `configs/rollout_probes.json` uses 128 windows per update,
+3,000 updates, a peak LR of 0.001, and a 300-update warmup followed by cosine
+decay. Weight-50 SIGReg pools the four encoded state positions into one batch of
+512 vectors. The 64-dimensional residual predictor rolls forward three steps.
+The sampler shuffles windows from training games only. Each checkpoint records
+the split checksum. The recurring 64-window diagnostic uses training examples.
 
-## Fit probes after training
+## Evaluate the four checkpoints
+
+Install the simulator assets with `scripts/setup_conda_env.sh` and source
+`env-train.sh` to set `ALFWORLD_DATA`. After training, run:
 
 ```bash
 python scripts/prepare_portable_training.py probes \
-  --checkpoint runs/my_new_world_model/checkpoints/latest.pt \
-  --run-dir runs/my_new_state_probes
-
-python -u runs/my_new_state_probes/source/scripts/train_state_probes.py \
-  --run-dir runs/my_new_state_probes
+  --training-run runs/my_new_world_model --run-dir runs/my_probes
+python -u runs/my_probes/source/scripts/run_rollout_probes.py --run-dir runs/my_probes
 ```
 
-The checkpoint here is produced by your new training run. No old checkpoint is
-required. Preparation copies the original split and decompresses the saved
-labels, checking their hashes. The probe trainer freezes the supplied encoder,
-verifies the original tokenized-input hashes, extracts new features on the GPU,
-then fits the same CPU float64 regularized linear readouts. Both supplied model
-widths and their recorded checkpoint update counts are supported. Normalization
-and label vocabulary use probe-fitting frames only; labels and splits are not
-regenerated. The output directory contains readouts, predictions, learning
-records, and scores. Existing next-state evaluation scripts remain available
-for later analyses of the newly trained models.
+Replay verifies observations and transition outcomes against the active corpus.
+At each checkpoint, fit two standardized affine readouts on current training
+states. On validation games, encode each starting history once and advance the
+latent with recorded actions. At horizon zero every validation state is eligible,
+including terminal states. Each later horizon includes only starts with enough
+remaining actions. Compare rollout, actual future encoding and copied starting
+state on identical targets. Changed subsets compare the endpoint label with the
+start label for each probe. Scores pool eligible starts, and macro F1 averages
+over the training label vocabulary with zero for undefined F1.
 
-The `runs/` and `.runtime/` directories are ignored by Git. The bundled data and
-recipes are eligible for Git inclusion; nothing has been committed. A clone
-contains them only after you add and commit them yourself. Copy the current
-working directory if migrating before that.
+Local runs contain restart checkpoints, replay journals, feature shards and
+readouts. The probe directory also contains `rollout_all.png`,
+`rollout_changed.png`, `rollout_metrics.csv` (including sample/game counts), and
+`rollout_metrics.json` (including per-label supports and scores).

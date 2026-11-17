@@ -1,27 +1,12 @@
-"""Evaluation and diagnostic suite for Text-JEPA baseline.
+"""Held-out rollout probe CLI and training-pool diagnostic helpers."""
 
-Evaluates:
-1. Multi-Step Prediction Loss (k=1, 2, 3) of the trained model.
-2. Identity Baseline (z_hat_{t+k} = z_0): checks if model beats the trivial shortcut
-   of simply copying the current state.
-3. Action-Scramble Test: randomly permutes actions across the batch to mathematically
-   verify whether the predictor genuinely conditions on actions or is action-blind.
-4. Latent Space Health: measures standard deviation and condition number to confirm non-collapse.
-"""
-
-from typing import Any, Dict, List, Tuple
-import argparse
-import os
+from typing import Any, Dict, List
 import torch
 import torch.nn.functional as F
 from torch.utils.data import DataLoader
-from transformers import AutoTokenizer
-import yaml
 from tqdm import tqdm
 
 from models.text_jepa import TextJEPA
-from data.dataset import TrajectoryDataset, TextJEPACollator
-from losses.prediction_loss import MultiStepPredictionLoss
 
 
 @torch.no_grad()
@@ -153,57 +138,10 @@ def print_diagnostic_report(results: Dict[str, Any]) -> None:
     print("=" * 65 + "\n")
 
 
-def main():
-    parser = argparse.ArgumentParser(description="Evaluate Text-JEPA Model")
-    parser.add_argument("--config", type=str, default="configs/baseline_alfworld.yaml")
-    parser.add_argument("--checkpoint", type=str, default="checkpoints/best_model.pt")
-    args = parser.parse_args()
-
-    with open(args.config, "r", encoding="utf-8") as f:
-        cfg = yaml.safe_load(f)
-
-    device = torch.device("cuda" if torch.cuda.is_available() else "mps" if hasattr(torch.backends, "mps") and torch.backends.mps.is_available() else "cpu")
-    print(f"[Text-JEPA] Evaluation device: {device}")
-
-    # Load model
-    model = TextJEPA(
-        model_name=cfg["model"]["backbone_name"],
-        latent_dim=cfg["model"]["latent_dim"],
-        action_dim=cfg["model"]["action_dim"],
-        hidden_dim=cfg["model"]["hidden_dim"],
-        use_layer_norm=cfg["model"].get("use_layer_norm", True),
-    ).to(device)
-
-    if os.path.exists(args.checkpoint):
-        ckpt = torch.load(args.checkpoint, map_location=device)
-        model.load_state_dict(ckpt["model_state_dict"])
-        print(f"[Text-JEPA] Loaded weights from {args.checkpoint} (Epoch {ckpt.get('epoch', '?')})")
-    else:
-        print(f"[Text-JEPA] Warning: Checkpoint {args.checkpoint} not found. Running on initialized weights.")
-
-    tokenizer = AutoTokenizer.from_pretrained(cfg["model"]["backbone_name"])
-    collator = TextJEPACollator(
-        tokenizer=tokenizer,
-        max_obs_length=cfg["data"]["max_obs_length"],
-        max_action_length=cfg["data"]["max_action_length"],
-    )
-
-    val_dataset = TrajectoryDataset(
-        cfg["data"]["val_path"],
-        horizon_k=cfg["loss"]["horizon_k"],
-        max_tokens=cfg["data"]["max_history_tokens"],
-        tokenizer=tokenizer,
-    )
-    val_loader = DataLoader(val_dataset, batch_size=cfg["training"]["batch_size"], shuffle=False, collate_fn=collator)
-
-    results = run_diagnostics(
-        model=model,
-        dataloader=val_loader,
-        horizon_k=cfg["loss"]["horizon_k"],
-        device=device,
-    )
-    print_diagnostic_report(results)
-
-
-if __name__ == "__main__":
+if __name__ == '__main__':
+    # Use the same evaluation entry point as the portable snapshot.
+    from pathlib import Path
+    import sys
+    sys.path.insert(0, str(Path(__file__).resolve().parent / 'scripts'))
+    from run_rollout_probes import main
     main()

@@ -25,3 +25,11 @@ def test_restart_reproduces_batch_order_across_epoch_boundary(batch):
     resumed = [batch_indices(18042, batch, step) for step in range(boundary, boundary+5)]
     assert continuous[3:] == resumed
     assert batch_indices(18042, batch, 0) != batch_indices(18042, batch, boundary)
+
+
+def test_matched_half_batches_preserve_reference_order_after_epoch_boundary():
+    # There would be one extra 64-window batch per epoch with the usual size-64 sampler.
+    for step in range(6):
+        ref = batch_indices(330, 128, step)
+        halves = [batch_indices(330, 64, step*2 + k, group_size=128) for k in [0, 1]]
+        assert halves[0] + halves[1] == ref

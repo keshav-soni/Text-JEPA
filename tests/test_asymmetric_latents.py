@@ -28,7 +28,6 @@ def offline_backbone(monkeypatch):
 
 @pytest.mark.parametrize("state,hidden,counts", [
     (64, 512, (855872, 855872, 361536)),
-    (768, 1024, (1577472, 855872, 2689792)),
 ])
 def test_state_action_dimensions_through_encoding_rollout_and_backward(offline_backbone, state, hidden, counts):
     torch.manual_seed(42)

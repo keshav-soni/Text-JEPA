@@ -1,4 +1,4 @@
-"""Monitor a corpus comparison through preflight, resume and verified publication."""
+"""Monitor training through preflight, resume and verified publication."""
 import argparse
 from datetime import datetime,timezone
 import fcntl
@@ -82,23 +82,8 @@ def main():
         save(path,state)
         if receipt['delivery']!='queued':
             receipt['attempts']+=1
-            message=(f'[Automatic Text-JEPA corpus comparison event] Job {job}: {status}. '
-                f'Read {args.manifest} and {path} first; check current job and handled status before acting. '
-                'User authorized a fresh 1000-update batch64 LR1e-3 SIGReg50 seed42 run on the expanded '
-                '5567-trajectory/42078-window corpus, matching the completed original 3553-trajectory/18042-window '
-                'SIGReg50 run. No batch multiplier or held-out split. The model/loss/data/training implementation '
-                'and config match the old frozen source. Preserve old results/checkpoints. '
-                'This monitor automatically resumes a checkpointed interactive preflight and attempts final '
-                'checkpoint verification and publisher_command from study_file. Do not duplicate its replacement job. '
-                'Inspect progress, step logs, summary, checkpoint_verification.json and publication.log. '
-                'Mechanical failures/timeouts: preserve checkpoint and frozen source, use resume_command and '
-                'verify replacement monitor PID/session/notification delivery. Discuss conceptual nonfinite/collapse issues. '
-                'Continue through compact CSV, README and rendered convergence.png for the new run and separate '
-                'original-versus-expanded corpus comparison. Independently verify the saved curves/CSV and view '
-                'the figures before marking handled. Probe sets differ by corpus; no held-out generalization claim. '
-                'Both runs see 64000 windows but 3.547 versus 1.521 corpus passes. No additional experiments or commits. '
-                f'Monitor PID {os.getpid()}, session {os.getsid(0)}, host {socket.gethostname()}. '
-                'A monitor-ready receipt requires no duplicate action; continue current work.')
+            message=(f'Text-JEPA training job {job}: {status}. '
+                     f'See {args.manifest} and {path} for the run and monitor records.')
             if run.get('sigreg_scope')=='initial_and_future_horizon_mean':
                 message=(f'[Automatic Text-JEPA horizon-averaged SIGReg event] Job {job}: {status}, exit={state.get("exit_code")}. '
                     f'Read {args.manifest}, {path} and {run["study_file"]} before acting; check current job identity and handled status. '

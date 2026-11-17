@@ -71,39 +71,46 @@ def train_epoch(
     for batch in tqdm(dataloader, desc="Training", leave=False):
         optimizer.zero_grad()
 
-        # Move tensors to device
-        obs_0_ids = batch["obs_0_input_ids"].to(device)
-        obs_0_mask = batch["obs_0_attention_mask"].to(device)
-        act_ids = batch["action_input_ids"].to(device)         # [B, K, L_a]
-        act_mask = batch["action_attention_mask"].to(device)   # [B, K, L_a]
-        targ_ids = batch["target_obs_input_ids"].to(device)    # [B, K, L_o]
-        targ_mask = batch["target_obs_attention_mask"].to(device) # [B, K, L_o]
+        if 'cached_states' in batch:
+            z_0, *targ_latents_list = [model.encoders.obs_head(x, mask) for x, mask in batch['cached_states']]
+            action_latents = torch.stack([model.encoders.action_head(x, mask)
+                                          for x, mask in batch['cached_actions']], dim=1)
+            predicted_latents = model.rollout(z_0, action_latents)
+            target_latents = torch.stack(targ_latents_list, dim=1)
+        else:
+            # Move tensors to device
+            obs_0_ids = batch["obs_0_input_ids"].to(device)
+            obs_0_mask = batch["obs_0_attention_mask"].to(device)
+            act_ids = batch["action_input_ids"].to(device)         # [B, K, L_a]
+            act_mask = batch["action_attention_mask"].to(device)   # [B, K, L_a]
+            targ_ids = batch["target_obs_input_ids"].to(device)    # [B, K, L_o]
+            targ_mask = batch["target_obs_attention_mask"].to(device) # [B, K, L_o]
 
-        batch_size, horizon_k, _ = act_ids.shape
+            batch_size, horizon_k, _ = act_ids.shape
 
-        # 1. Encode initial state z_0
-        z_0 = model.encoders.encode_observation(obs_0_ids, obs_0_mask)
+            # 1. Encode initial state z_0
+            z_0 = model.encoders.encode_observation(obs_0_ids, obs_0_mask)
 
-        # 2. Encode action sequence [a_0, ..., a_{K-1}]
-        act_latents_list = []
-        for k in range(horizon_k):
-            a_k = model.encoders.encode_action(act_ids[:, k, :], act_mask[:, k, :])
-            act_latents_list.append(a_k)
-        action_latents = torch.stack(act_latents_list, dim=1)  # [B, K, D]
+            # 2. Encode action sequence [a_0, ..., a_{K-1}]
+            act_latents_list = []
+            for k in range(horizon_k):
+                a_k = model.encoders.encode_action(act_ids[:, k, :], act_mask[:, k, :])
+                act_latents_list.append(a_k)
+            action_latents = torch.stack(act_latents_list, dim=1)  # [B, K, D]
 
-        # 3. Rollout in latent space
-        predicted_latents = model.rollout(z_0, action_latents)  # [B, K, D]
+            # 3. Rollout in latent space
+            predicted_latents = model.rollout(z_0, action_latents)  # [B, K, D]
 
-        # 4. Encode future observations with gradients for SIGReg only.
-        targ_latents_list = [
-            model.encoders.encode_observation(targ_ids[:, k, :], targ_mask[:, k, :])
-            for k in range(horizon_k)
-        ]
-        target_latents = torch.stack(targ_latents_list, dim=1)  # [B, K, D]
+            # 4. Encode future observations with gradients for SIGReg only.
+            targ_latents_list = [
+                model.encoders.encode_observation(targ_ids[:, k, :], targ_mask[:, k, :])
+                for k in range(horizon_k)
+            ]
+            target_latents = torch.stack(targ_latents_list, dim=1)  # [B, K, D]
 
         # 5. Compute losses
         l_pred, pred_metrics = pred_loss_fn(predicted_latents, target_latents.detach())
-        # [K+1, B, D]: match each horizon's batch, then average horizons.
+        # The configured regularizer pools all encoded positions for this recipe.
         encoded_states = torch.stack([z_0, *targ_latents_list], dim=0)
         l_sigreg, sig_metrics = sigreg_loss_fn(encoded_states)
         loss = l_pred + lambda_sigreg * l_sigreg
@@ -355,10 +362,8 @@ def train(config: Dict[str, Any]) -> None:
 
 
 if __name__ == "__main__":
-    parser = argparse.ArgumentParser(description="Train Text-JEPA Baseline")
-    parser.add_argument("--config", type=str, default="configs/baseline_alfworld.yaml", help="Path to config yaml")
-    args = parser.parse_args()
-
-    with open(args.config, "r", encoding="utf-8") as f:
-        cfg = yaml.safe_load(f)
-    train(cfg)
+    from pathlib import Path
+    import sys
+    sys.path.insert(0, str(Path(__file__).resolve().parent / 'scripts'))
+    from train_updates import main
+    sys.exit(main())

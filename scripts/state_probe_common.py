@@ -94,3 +94,36 @@ def make_split(episodes, seed=42, fraction=.2):
                 eval_game_ids=sorted(heldout), train_game_ids=sorted(groups.keys()-heldout),
                 task_type_counts={kind: dict(Counter(assignment[ep['trajectory_id']]
                      for game in games for ep in groups[game])) for kind, games in strata.items()})
+
+
+def rollout_split(episodes, seed=42):
+    """Sample games within task types, targeting 10% of episodes in each type."""
+    groups = defaultdict(list)
+    for episode in episodes:
+        groups[episode['task_id']].append(episode)
+    strata = defaultdict(list)
+    for game, rows in groups.items():
+        if len({row['task_type'] for row in rows}) != 1:
+            raise ValueError(f'Inconsistent task type for {game}')
+        strata[rows[0]['task_type']].append(game)
+    rng = random.Random(seed)
+    validation = set()
+    for games in strata.values():
+        games.sort()
+        rng.shuffle(games)
+        target = round(sum(len(groups[g]) for g in games) * .1)
+        selected = 0
+        for game in games:
+            size = len(groups[game])
+            if selected + size <= target:
+                validation.add(game)
+                selected += size
+            if selected == target:
+                break
+    assignment = {ep['trajectory_id']: 'probe_eval' if ep['task_id'] in validation else 'probe_train'
+                  for ep in episodes}
+    if len(assignment) != len(episodes) or not validation or len(validation) == len(groups):
+        raise ValueError('Expected unique episodes and two nonempty game partitions')
+    return dict(seed=seed, grouping='task_id', stratification='task_type', requested_eval_fraction=.1,
+                train_game_ids=sorted(groups.keys()-validation), eval_game_ids=sorted(validation),
+                assignment=assignment, counts=dict(Counter(assignment.values())))

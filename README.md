@@ -5,15 +5,14 @@
 
 ---
 
-## Overview
+## Current training and evaluation
 
-For migration or fresh training on another server, the repository now bundles
-the original and expanded trajectory corpora, verified oracle probe labels,
-the unchanged probe split, game manifests, and provenance. See
-[portable training data and commands](data/README.md). These inputs are actual
-repository files, with no dependency on `/work` symlinks. Checkpoints are not
-bundled. The portable preparation script supports fresh world-model training
-and probes without Delta or Slurm.
+Train on a fixed, game-disjoint 90/10 split of the combined ALFWorld corpus. The
+default model uses batch 128, LR 0.001 and 3,000 updates. SIGReg has weight 50 and
+pools encoded observations at all four window positions. Validation uses frozen
+holding and location probes at updates 0, 1,000, 2,000 and 3,000, rolled forward
+0–10 environment steps. See [training and probe commands](data/README.md).
+The experiment descriptions below document earlier configurations.
 
 Text-JEPA explores Joint-Embedding Predictive Architectures (JEPA) for text-based interactive environments. Traditional generative world models (e.g., Word2World) predict future observations token-by-token in natural language space, incurring heavy computational cost and forcing the model to reconstruct unpredictable, irrelevant rendering details. 
 
@@ -21,7 +20,7 @@ Text-JEPA learns action-conditioned dynamics directly in a compact abstract late
 
 ---
 
-## Phase 1: Baseline Architecture
+## Model architecture
 
 - **Observation Encoder ($\psi_O$):** Frozen `roberta-base` ($D' = 768$) $\to$ Learned Attention Pooling $\to$ Linear ($768 \to 1024$) $\to$ BatchNorm1d $\to$ GELU $\to$ Linear ($1024 \to 64$) $\to$ unnormalized $z_t \in \mathbb{R}^{64}$.
 - **Action Encoder ($\psi_A$):** Shared frozen `roberta-base` $\to$ separate Learned Attention Pooling $\to$ Linear ($768 \to 1024$) $\to$ LayerNorm $\to$ GELU $\to$ Linear ($1024 \to 64$) $\to$ unnormalized $a_t \in \mathbb{R}^{64}$.
@@ -78,7 +77,7 @@ to the prediction loss. Prediction gradients pass through the initial state,
 action heads, and all predictor steps; they do not pass through future targets.
 Stop-gradient alone does not prevent collapsed representations.
 
-SIGReg is applied across the batch separately at the initial observation and
+In earlier horizon-mean runs, SIGReg was applied across the batch separately at the initial observation and
 each encoded future horizon, then averaged over all `K+1` time positions:
 `L = L_pred + lambda_sigreg * mean_k(SIGReg(z_{t+k}))`, for `k = 0, ..., K`.
 For `K=3`, all four observation positions have equal weight. Predicted rollout
@@ -126,7 +125,7 @@ applies GELU, and projects down to 64 dimensions. It has no analogous structural
 centered output can have rank 64. This permits, but does not guarantee, learning
 a suitable Gaussian distribution.
 
-The model predicts continuous embeddings. There is no observation decoder,
+The model predicts continuous embeddings. The current evaluation reads holding and location from predicted states at horizons 0–10. There is no observation decoder,
 reward/value head, action policy, or implemented latent planner. Evaluation
 provides prediction MSE, an identity baseline, action scrambling, and latent
 spread/effective-rank diagnostics; these do not themselves measure ALFWorld task
@@ -588,23 +587,3 @@ The preserved unchanged-command expansion contains **3,783 trajectories, 27,661 
 ## AgentTraj-L placement-translation expansion
 
 The active dataset is now **5,567 trajectories, 53,212 transitions and 42,078 K=3 windows**. It reuses verified unchanged AgentTraj-L trajectories and adds separately labeled placement-command translations. Original corpora, checkpoints and historical reports are preserved. [Recipe, measured counts and verification](results/alfworld/text-jepa/dataset_preparation/placement_translation/README.md).
-
-## Expanded-corpus SIGReg-50 training comparison
-
-Completed 1,000 updates on the expanded 42,078-window corpus with the original batch-64, LR-1e-3, unscaled-SIGReg-50, seed-42 recipe. Both runs process 64,000 windows. Final-100 mean prediction loss is 0.1840 versus 0.1688 originally; SIGReg discrepancy is similar and latent variance remains healthy. Distinct training-pool probes prevent a common-evaluation claim. [Loss curves, metrics, interpretation and verification](results/alfworld/text-jepa/original_vs_expanded_corpus/comparison/README.md). Original experiment identities and checkpoints are preserved.
-
-## Matched linear probes after corpus expansion
-
-Completed linear holding and multi-label co-located-receptacle probes of the expanded SIGReg-50 encoder on the original 28,701 labeled states and fixed 80/20 game split, reusing original readouts for comparison. Holding accuracy increases **76.32% → 78.14%**; at-receptacle location macro F1 decreases **55.59% → 53.23%**. This is a variable-specific tradeoff within games seen during JEPA training, not an unseen-game evaluation. [Matched scores, readout convergence, recipe and verification](results/alfworld/text-jepa/original_vs_expanded_corpus/comparison/probes/README.md). No new encoder training or labels.
-
-## Expanded-corpus checkpoint probe curve
-
-Added expanded-corpus SIGReg-50 linear state probes at updates 0/100/300/600/1000 to the original SIGReg-10/25/50 figure in a separate experiment. Only updates 100/300/600 needed new fits; step-zero head equality and original initialization diagnostics were verified, and matched final probes were reused. The axes use common optimizer updates and processed windows; own-corpus effective passes remain in the CSV. [Four-curve checkpoint comparison](results/alfworld/text-jepa/original_vs_expanded_corpus/comparison/probes/with_original_sigreg_sweep/README.md).
-
-<!-- consolidated-state-probes -->
-
-## Consolidated current-state and next-state probes
-
-Final-checkpoint scores, current-state dynamics and frozen one-step next-state evaluation now share each configuration's original probe folder, with one CSV, README and comparison plot. The superseded separate exports are archived with source hashes. [Original SIGReg 10/25/50 comparison](results/alfworld/text-jepa/sigreg_sweep_original_corpus/comparisons/weights_1_10_25_50/probes/README.md) · [Original and expanded corpus comparison](results/alfworld/text-jepa/original_vs_expanded_corpus/comparison/probes/with_original_sigreg_sweep/README.md).
-
-At 1,000 updates, predicted-next holding accuracy is **66.73% / 69.47% / 69.53%** for original SIGReg 10/25/50 and **73.43%** for expanded SIGReg 50. Predicted-next location exact-set accuracy is **38.24% / 43.10% / 45.20%** and **42.62%**, respectively. All use the same 5,044 held-out-probe transitions within the original training corpus, unchanged readouts/normalization, and a common fixed split. No new world-model training or probe fitting was performed for next-state evaluation. Independent NumPy predictor checks and rescoring passed at all checkpoints.

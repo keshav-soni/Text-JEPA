@@ -1,4 +1,4 @@
-"""Resumable, fixed-update training on the complete real ALFWorld training set."""
+"""Resumable, fixed-update training on the allowed ALFWorld game partition."""
 import argparse
 from datetime import datetime, timezone
 import hashlib
@@ -28,9 +28,13 @@ import evaluate as evaluation
 from pilot_training import append, records, save
 
 
-def batch_indices(population, batch_size, step, seed=42):
+def batch_indices(population, batch_size, step, seed=42, group_size=None):
     """Deterministic shuffled epochs; a different remainder is dropped each epoch."""
-    batches = population // batch_size
+    # Partition the same shuffled reference groups for matched-exposure comparisons.
+    group_size = batch_size if group_size is None else group_size
+    if group_size < batch_size or group_size % batch_size:
+        raise ValueError('Sampler group size must be a positive multiple of batch size')
+    batches = (population // group_size) * (group_size // batch_size)
     if not batches:
         raise ValueError("Dataset must contain at least one complete batch")
     epoch, offset = divmod(step, batches)
@@ -55,7 +59,7 @@ def main():
     args = parser.parse_args()
     run = args.run_dir.resolve()
     manifest = json.loads((run / 'run.json').read_text())
-    assert manifest['training_only'] and not manifest['held_out'] and not manifest['sigreg_batch_scaling']
+    assert not manifest['sigreg_batch_scaling']
     started = time.monotonic()
     stop = False
     def request_stop(*_):
@@ -92,6 +96,12 @@ def main():
     assert episodes and all(ep['split'] == ep['official_split'] == 'train' for ep in episodes)
     # The importer verified official training IDs; also recheck the frozen allowlist here.
     allowed = set(json.loads((run / 'training_ids.json').read_text()))
+    split_hash = manifest.get('split_sha256')
+    if split_hash:
+        assert hashlib.sha256((run / 'split.json').read_bytes()).hexdigest() == split_hash
+        split = json.loads((run / 'split.json').read_text())
+        assert allowed == set(split['train_game_ids']) and allowed.isdisjoint(split['eval_game_ids'])
+        episodes = [ep for ep in episodes if ep['task_id'] in allowed]
     assert {ep['task_id'] for ep in episodes} <= allowed
     cache = run / 'dataset_cache.pt'
     if cache.exists():
@@ -102,16 +112,20 @@ def main():
         pool = dataset.samples
         torch.save(pool, cache.with_suffix('.tmp'))
         cache.with_suffix('.tmp').replace(cache)
+    assert all(row['task_id'] in allowed for row in pool)
     population = len(pool)
     batch_size, lr, weight = manifest['batch_size'], manifest['learning_rate'], manifest['sigreg_weight']
     updates = manifest['updates']
     trial_id = f'lr{lr:g}_b{batch_size}_sig{weight:g}'
     probe_indices = random.Random(123).sample(range(population), 64)
-    selection = dict(training_only=True, held_out=False, population_trajectories=len(episodes),
+    selection = dict(training_only=True, held_out=bool(split_hash), population_trajectories=len(episodes),
                      dataset_windows=population, probe_indices_in_training_pool=probe_indices,
                      probe_windows=64, updates=updates, windows_per_trial=updates * batch_size,
                      trajectory_ids=[ep['trajectory_id'] for ep in episodes],
                      sampler='shuffle each epoch with Python Random(42 + epoch); drop incomplete batch')
+    if 'sampler_group_size' in config:
+        selection['sampler_group_size'] = config['sampler_group_size']
+        selection['sampler'] = 'shuffle each epoch; drop incomplete reference group, then split into batches'
     if (run / 'selection.json').exists():
         assert json.loads((run / 'selection.json').read_text()) == selection
     else:
@@ -135,7 +149,7 @@ def main():
     opt = torch.optim.AdamW(parameters, lr=lr, weight_decay=0.01)
     scheduler = make_scheduler(opt, config)
     pred = MultiStepPredictionLoss(gamma=1.)
-    sigreg = SIGRegLoss(num_projections=1024, knots=17).to(device)
+    sigreg = SIGRegLoss(num_projections=1024, knots=17, pool_over_time=config.get('sigreg_scope') == 'pooled_encoded_states').to(device)
     def probe():
         with torch.random.fork_rng(devices=[torch.cuda.current_device()]):
             torch.manual_seed(123)
@@ -155,6 +169,7 @@ def main():
     checkpoint.parent.mkdir(exist_ok=True)
     if checkpoint.exists():
         saved = torch.load(checkpoint, map_location=device, weights_only=False)
+        assert saved.get('split_sha256') == split_hash
         assert saved['dataset_sha256'] == manifest['dataset_sha256'] and saved['config'] == config
         for name, module in modules.items():
             module.load_state_dict(saved['modules'][name])
@@ -173,24 +188,35 @@ def main():
     def save_checkpoint():
         value = dict(completed_updates=step, modules={name: module.state_dict() for name, module in modules.items()},
                      optimizer=opt.state_dict(), scheduler=scheduler.state_dict(), config=config,
-                     dataset_sha256=manifest['dataset_sha256'], backbone=model_name,
+                     split_sha256=split_hash, dataset_sha256=manifest['dataset_sha256'], backbone=model_name,
                      python_rng=random.getstate(), numpy_rng=np.random.get_state(),
                      torch_rng=torch.get_rng_state(), cuda_rng=torch.cuda.get_rng_state_all())
         temporary = checkpoint.with_suffix('.tmp')
         torch.save(value, temporary)
         temporary.replace(checkpoint)
+    if step == 0 and split_hash:
+        import shutil
+        save_checkpoint()
+        shutil.copyfile(checkpoint, checkpoint.with_name('step_000000.pt'))
     if not (run / 'baseline.json').exists():
         save(run / 'baseline.json', probe())
     torch.cuda.reset_peak_memory_stats()
     event('training', completed_updates=step, planned_updates=updates)
+    frozen_cache = None
+    unique_histories = {text for row in pool for text in [row['h_0_text'], *row['target_histories']]}
+    estimated_bytes = len(unique_histories) * 512 * model.encoders.backbone.config.hidden_size * 4
+    if split_hash and estimated_bytes + 8 * 2**30 < torch.cuda.mem_get_info()[0]:
+        from frozen_token_cache import FrozenTokenCache
+        event('caching_frozen_training_features', histories=len(unique_histories))
+        frozen_cache = FrozenTokenCache(pool, tokenizer, model.encoders, device)
     while step < updates:
         if stop or time.monotonic() - started > args.max_seconds - 30 or (args.stop_after is not None and step >= args.stop_after):
             save_checkpoint()
             event('checkpointed_partial', completed_updates=step, planned_updates=updates)
             return 75
         begin = time.perf_counter()
-        indices = batch_indices(population, batch_size, step)
-        sample = collator([pool[index] for index in indices])
+        indices = batch_indices(population, batch_size, step, group_size=config.get('sampler_group_size'))
+        sample = frozen_cache.batch(indices) if frozen_cache else collator([pool[index] for index in indices])
         collation = time.perf_counter() - begin
         torch.cuda.synchronize()
         begin = time.perf_counter()
@@ -208,7 +234,7 @@ def main():
                peak_allocated_gib=torch.cuda.max_memory_allocated()/2**30,
                peak_reserved_gib=torch.cuda.max_memory_reserved()/2**30, **metrics))
         step += 1
-        if step % 100 == 0 or step == updates:
+        if step in config.get('probe_updates', range(100, updates+1, 100)) or step == updates:
             result = probe()
             append(run / 'probes.jsonl', dict(optimizer_step=step, processed_windows=step*batch_size, probe=result))
             event('diagnostic_probe', completed_updates=step, **result)
@@ -234,7 +260,7 @@ def main():
                final_training_sigreg_loss=logs[-1]['train/sigreg_loss'])
     (run / 'trials.jsonl').write_text(json.dumps(row) + '\n')
     save(run / 'summary.json', dict(complete=True, planned_trials=1, successful_trials=1,
-         hardware=hardware, training_only=True, held_out=False, sigreg_batch_scaling=False,
+         hardware=hardware, training_only=True, held_out=bool(split_hash), sigreg_batch_scaling=False,
          updates=updates, dataset_windows=population, processed_windows=updates*batch_size, final=row))
     save_checkpoint()
     event('training_complete', completed_updates=step, summary=str(run / 'summary.json'))

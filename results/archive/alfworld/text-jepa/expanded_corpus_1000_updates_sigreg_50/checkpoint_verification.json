@@ -1,9 +1,0 @@
-{
-  "verified": true,
-  "completed_updates": 1000,
-  "config_matches": true,
-  "dataset_matches": true,
-  "scheduler_last_epoch": 1000,
-  "finite_module_tensors": 22,
-  "final_checkpoint_sha256": "ba85e37394a219f84391f63dc9d29173fc36ef6e6454c5d2843218a9d2c4f079"
-}

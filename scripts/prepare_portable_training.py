@@ -73,26 +73,37 @@ def check_dataset(dataset, root=ROOT):
     return sorted(allowed), manifest_hash
 
 
-def prepare_world_model(run, config_path, dataset, backbone, root=ROOT):
+def prepare_world_model(run, config_path, dataset, backbone, root=ROOT, *, horizon_mean=False,
+                        matched_batch_64=False, matched_batch_32=False, batch_128_6k=False,
+                        batch_64_12k=False):
     config = load(config_path)
-    if (config['seed'] != 42 or config['horizon_k'] != 3
-            or config['max_history_tokens'] != 510
-            or config['sigreg_batch_scaling']
-            or config['sigreg_scope'] != 'initial_and_future_horizon_mean'
-            or not config['full_training_corpus']
-            or config['batch_size'] not in (32, 64)
-            or config['sigreg_weight'] < 1
-            or config['updates'] < 100 or config['updates'] % 100):
-        raise ValueError('Config must retain the supported full-corpus, unscaled SIGReg recipe')
-    allowed, manifest_hash = check_dataset(dataset, root)
+    from state_probe_common import records, rollout_split
+    if config != load(ROOT / 'configs/rollout_probes.json') or config['sigreg_batch_scaling']:
+        raise ValueError('Use the locked pooled, unscaled SIGReg recipe')
+    if horizon_mean:
+        config['sigreg_scope'] = 'initial_and_future_horizon_mean'
+    if batch_128_6k:
+        config.update(updates=6000, probe_updates=[0, 2000, 3000, 6000])
+    if matched_batch_64 or matched_batch_32 or batch_64_12k:
+        batch = 32 if matched_batch_32 else 64
+        factor = config['batch_size'] // batch
+        config.update(batch_size=batch, updates=config['updates'] * factor,
+                      warmup_updates=config['warmup_updates'] * factor, sampler_group_size=128,
+                      probe_updates=[step * factor for step in config['probe_updates']])
+        if batch_64_12k:
+            config.update(updates=12000, probe_updates=[0, 4000, 6000, 12000])
+    _, manifest_hash = check_dataset(dataset, root)
+    split = rollout_split(records(dataset), config['seed'])
+    allowed = split['train_game_ids']
     run.mkdir(parents=True, exist_ok=False)
     sources = freeze_source(run, root)
     save(run / 'config.yaml', config)  # JSON is valid YAML.
     save(run / 'training_ids.json', allowed)
+    save(run / 'split.json', split)
     manifest = dict(workflow='fixed_update_training', experiment=run.name,
         dataset=str(dataset.resolve()), dataset_sha256=digest(dataset),
         backbone=str(backbone.resolve()), training_manifest_sha256=manifest_hash,
-        training_only=True, held_out=False, full_training_authorized=True,
+        held_out=True, split_sha256=digest(run / 'split.json'),
         source_sha256=sources, portable_training_inputs_sha256=digest(root / 'data/training_inputs.json'))
     for key in ['batch_size', 'learning_rate', 'sigreg_weight', 'updates', 'model',
                 'warmup_updates', 'sigreg_scope', 'sigreg_batch_scaling']:
@@ -102,72 +113,72 @@ def prepare_world_model(run, config_path, dataset, backbone, root=ROOT):
             '--run-dir', str(run), '--max-seconds', '2147483647']
 
 
-def prepare_probes(run, checkpoint_path, backbone, root=ROOT):
+def prepare_probes(run, training_run, data_root, root=ROOT):
     import torch
-    # This is a checkpoint produced by this project's own training code.
-    checkpoint = torch.load(checkpoint_path, map_location='cpu', weights_only=False)
-    if 'observation' not in checkpoint.get('modules', {}):
-        raise ValueError('Use a train_updates.py checkpoint with an observation module')
-    model = checkpoint['config']['model']
-    dataset = root / 'data/trajectories/alfworld_agentg2_train.jsonl'
-    source = root / 'data/probes/holding_receptacle'
-    summary = load(source / 'labels_summary.json')
-    if digest(dataset) != summary['dataset_sha256']:
-        raise ValueError('Probe dataset differs from the original labelled corpus')
-    known_corpora = {digest(root / 'data/trajectories' / name) for name in
-                    ['alfworld_agentg2_train.jsonl', 'alfworld_train.jsonl']}
-    if checkpoint['dataset_sha256'] not in known_corpora:
-        raise ValueError('Checkpoint was trained on a different corpus')
+    training = load(training_run / 'run.json')
+    split = training_run / 'split.json'
+    dataset = root / 'data/trajectories/alfworld_train.jsonl'
+    if (not training.get('held_out') or digest(split) != training['split_sha256']
+            or digest(dataset) != training['dataset_sha256']):
+        raise ValueError('Training run does not match the corpus and held-out split')
+    candidates = {}
+    for step in load(training_run / 'config.yaml')['probe_updates']:
+        path = training_run / 'checkpoints' / f'step_{step:06d}.pt'
+        checkpoint = torch.load(path, map_location='cpu', weights_only=False)
+        if (checkpoint['completed_updates'] != step or checkpoint['split_sha256'] != digest(split)
+                or checkpoint['dataset_sha256'] != digest(dataset)):
+            raise ValueError(f'Checkpoint identity mismatch at update {step}')
+        candidates[f'step_{step:06d}'] = dict(checkpoint=str(path.resolve()),
+            checkpoint_sha256=digest(path), encoder_updates=step)
     run.mkdir(parents=True, exist_ok=False)
     sources = freeze_source(run, root)
-    for name in ['labels_summary.json', 'split.json']:
-        shutil.copyfile(source / name, run / name)
-    labelled = run / 'labelled_trajectories.jsonl'
-    with gzip.open(source / (labelled.name + '.gz'), 'rb') as inp, labelled.open('wb') as out:
-        shutil.copyfileobj(inp, out)
-    if (digest(labelled) != summary['labelled_sha256']
-            or digest(run / 'split.json') != summary['split_sha256']):
-        raise ValueError('Probe labels or episode split differ')
-    save(run / 'run.json', dict(workflow='portable_linear_state_probes',
-        experiment=run.name, seed=42, dataset=str(dataset.resolve()),
-        dataset_sha256=digest(dataset), backbone=str(backbone.resolve()), model=model,
-        source_sha256=sources, location_label_policy='all_colocated_types_true',
-        reference_examples_sha256=digest(source / 'examples.jsonl.gz', compressed=True),
-        candidates={'world_model': dict(checkpoint=str(checkpoint_path.resolve()),
-            checkpoint_sha256=digest(checkpoint_path),
-            encoder_updates=checkpoint['completed_updates'],
-            training_dataset_sha256=checkpoint['dataset_sha256'])}))
-    return [sys.executable, '-u', str(run / 'source/scripts/train_state_probes.py'),
-            '--run-dir', str(run)]
+    shutil.copyfile(split, run / 'split.json')
+    save(run / 'run.json', dict(workflow='rollout_probes', seed=42, dataset=str(dataset),
+        dataset_sha256=digest(dataset), split_sha256=digest(split), data_root=str(data_root.resolve()),
+        backbone=training['backbone'], model=training['model'], candidates=candidates, source_sha256=sources))
+    return [sys.executable, '-u', str(run / 'source/scripts/run_rollout_probes.py'), '--run-dir', str(run)]
 
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     commands = parser.add_subparsers(dest='kind', required=True)
     commands.add_parser('verify-data', help='Check all bundled inputs without a GPU or dependencies')
-    world = commands.add_parser('world-model', help='Prepare a new full-corpus training run')
-    world.add_argument('--config', type=Path,
-                       default=ROOT / 'configs/full_corpus_horizon_mean_sigreg_50.json')
-    world.add_argument('--dataset', type=Path, default=ROOT / 'data/trajectories/alfworld_train.jsonl')
+    world = commands.add_parser('world-model', help='Prepare training on the game-grouped 90% partition')
+    variants = world.add_mutually_exclusive_group()
+    variants.add_argument('--batch-64-12k', action='store_true',
+                          help='Train batch 64 for 12,000 updates with a 600-update warmup')
+    variants.add_argument('--batch-128-6k', action='store_true',
+                          help='Train batch 128 for 6,000 updates with a 300-update warmup')
+    variants.add_argument('--matched-batch-32', action='store_true',
+                          help='Split each reference batch into quarters and train for 12,000 updates')
+    variants.add_argument('--matched-batch-64', action='store_true',
+                          help='Split each reference batch in half and train for 6,000 updates')
+    variants.add_argument('--horizon-mean', action='store_true',
+                       help='Compute SIGReg per encoded horizon and average the four losses')
+    world.add_argument('--backbone', type=Path, default=os.environ.get('TEXT_JEPA_BACKBONE'))
     probes = commands.add_parser('probes', help='Prepare probes for a newly trained world model')
-    probes.add_argument('--checkpoint', type=Path, required=True)
+    probes.add_argument('--training-run', type=Path, required=True)
+    probes.add_argument('--data-root', type=Path, default=os.environ.get('ALFWORLD_DATA', ROOT / '.cache/runtime/alfworld'))
     for command in [world, probes]:
         command.add_argument('--run-dir', type=Path, required=True)
-        command.add_argument('--backbone', type=Path, default=os.environ.get('TEXT_JEPA_BACKBONE'))
+
     args = parser.parse_args()
     bundle = verify_inputs()
     if args.kind == 'verify-data':
         print(f"Verified {len(bundle['files'])} bundled files, including decompressed probe labels.")
         return
-    if args.backbone is None or not args.backbone.is_dir():
+    if args.kind == 'world-model' and (args.backbone is None or not args.backbone.is_dir()):
         parser.error('Set TEXT_JEPA_BACKBONE or --backbone to the pinned local RoBERTa snapshot')
     run = args.run_dir.resolve()
     if (run / 'run.json').exists() or run.exists():
         parser.error('Choose a new run directory; existing experiments are never overwritten')
     if args.kind == 'world-model':
-        command = prepare_world_model(run, args.config, args.dataset, args.backbone)
+        command = prepare_world_model(run, ROOT / 'configs/rollout_probes.json', ROOT / 'data/trajectories/alfworld_train.jsonl', args.backbone,
+                                      horizon_mean=args.horizon_mean, matched_batch_64=args.matched_batch_64,
+                                      matched_batch_32=args.matched_batch_32, batch_128_6k=args.batch_128_6k,
+                                      batch_64_12k=args.batch_64_12k)
     else:
-        command = prepare_probes(run, args.checkpoint, args.backbone)
+        command = prepare_probes(run, args.training_run.resolve(), args.data_root)
     import shlex
     print('Prepared a fresh run; no training was started. Run on a GPU:')
     print(shlex.join(command))

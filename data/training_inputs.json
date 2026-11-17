@@ -254,21 +254,12 @@
       "gzip": false
     },
     {
-      "path": "configs/full_corpus_horizon_mean_sigreg_50.json",
-      "source": "/work/hdd/bgzj/skumar4/text-jepa/training-runs/expanded_corpus_3000_updates_horizon_mean_sigreg_50/config.yaml",
-      "sha256": "2c0d0ce84130f6566eebf5735ef62a54e0e0204f239243a3bd31c70550fbff89",
-      "bytes": 496,
-      "uncompressed_sha256": "2c0d0ce84130f6566eebf5735ef62a54e0e0204f239243a3bd31c70550fbff89",
-      "uncompressed_bytes": 496,
-      "gzip": false
-    },
-    {
-      "path": "configs/full_corpus_state_768_sigreg_50.json",
-      "source": "/work/hdd/bgzj/skumar4/text-jepa/training-runs/expanded_corpus_3000_updates_state_768_action_64_predictor_1024_sigreg_50/config.yaml",
-      "sha256": "5d4d3cac5f12b885e00f63a80bbc98d1525a91db5a28c5bc7bd9e28e4c68a059",
-      "bytes": 498,
-      "uncompressed_sha256": "5d4d3cac5f12b885e00f63a80bbc98d1525a91db5a28c5bc7bd9e28e4c68a059",
-      "uncompressed_bytes": 498,
+      "path": "configs/rollout_probes.json",
+      "source": "local training recipe",
+      "sha256": "80335b7a86312cfa238584da21e9a017bfc68203aa5928ebee82533af7e8d8de",
+      "bytes": 550,
+      "uncompressed_sha256": "80335b7a86312cfa238584da21e9a017bfc68203aa5928ebee82533af7e8d8de",
+      "uncompressed_bytes": 550,
       "gzip": false
     }
   ]

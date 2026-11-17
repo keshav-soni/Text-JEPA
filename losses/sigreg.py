@@ -18,10 +18,11 @@ from losses.lewm_sigreg import SIGReg
 class SIGRegLoss(nn.Module):
     """Unscaled characteristic-function discrepancy and latent diagnostics."""
 
-    def __init__(self, num_projections: int = 1024, knots: int = 17):
+    def __init__(self, num_projections: int = 1024, knots: int = 17, pool_over_time: bool = False):
         super().__init__()
         if num_projections < 1 or knots < 2:
             raise ValueError("num_projections must be positive and knots at least 2")
+        self.pool_over_time = pool_over_time
         self.num_projections = num_projections
         self.regularizer = SIGReg(knots=knots, num_proj=num_projections)
 
@@ -29,12 +30,14 @@ class SIGRegLoss(nn.Module):
         """Accept [B, D] or [T, B, D]; diagnostics also average over time.
 
         The time axis contains encoded observations, including the initial
-        state and future horizons. Samples are never pooled across time.
+        state and future horizons. With pool_over_time, all time positions enter one empirical distribution.
         """
         if z.ndim not in (2, 3) or any(size == 0 for size in z.shape):
             raise ValueError("SIGReg expects a nonempty [B, D] or [T, B, D] tensor")
         states = z.unsqueeze(0) if z.ndim == 2 else z
 
+        if self.pool_over_time:
+            states = states.flatten(0, 1).unsqueeze(0)
         loss = self.regularizer(states)
 
         with torch.no_grad():
