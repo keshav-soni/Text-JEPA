@@ -2,7 +2,13 @@
 
 Requires Matplotlib; reads existing CPU-side logs and never starts training.
 """
+try:
+    from results_paths import result_path
+except ModuleNotFoundError:
+    from scripts.results_paths import result_path
+
 import argparse
+import os
 from collections import defaultdict
 import csv
 from datetime import datetime, timezone
@@ -294,6 +300,10 @@ def main():
         for row in selected:
             assert math.isclose(row["train/total_loss"],row["train/pred_loss"]+trial["sigreg_weight"]*row["train/sigreg_loss"],rel_tol=1e-5,abs_tol=1e-6)
     base=args.results_root/args.environment/args.method
+    def report_folder(name):
+        if (args.environment, args.method) == ('alfworld', 'text-jepa'):
+            return result_path(args.results_root, name)
+        return base/name
     archive=args.results_root/"archive"/args.environment/args.method/args.experiment
     publication=archive/"publication.json"
     names={trial["trial_id"]:f"{args.experiment}_lr_{lr_name(trial['learning_rate'])}_batch_{trial['batch_size']}_sigreg_{trial['sigreg_weight']:g}".replace(".","p") for trial in trials}
@@ -303,13 +313,13 @@ def main():
     if existing and (existing["source_run"]!=str(run) or existing.get("source_identity")!=identity):
         raise FileExistsError("Experiment name belongs to a different run; choose a new name")
     for name in [args.experiment,*names.values()]:
-        folder=base/name
+        folder=report_folder(name)
         if folder.exists() and not existing:
             raise FileExistsError(f"Unregistered existing experiment: {folder}")
     archive.mkdir(parents=True,exist_ok=True)
     # Preserve previous published artifacts before a same-run refresh.
     for name in [args.experiment,*names.values()]:
-        for path in (base/name).glob("*"):
+        for path in (report_folder(name)).glob("*"):
             if path.is_file():
                 backup=archive/"previous"/name/digest(path)/path.name
                 backup.parent.mkdir(parents=True,exist_ok=True)
@@ -318,7 +328,7 @@ def main():
     bytrial={}
     published=[]
     for trial in sorted(trials,key=lambda r:(r["learning_rate"],r["batch_size"],r["sigreg_weight"])):
-        folder=base/names[trial["trial_id"]]
+        folder=report_folder(names[trial["trial_id"]])
         folder.mkdir(parents=True,exist_ok=True)
         records=csv_records(trial,steps[trial["trial_id"]],baseline)
         bytrial[trial["trial_id"]]=records
@@ -343,7 +353,7 @@ Completed training-only pilot (**{"historical batch-scaled SIGReg" if scaled els
 
 ![Training convergence](convergence.png)
 
-[All step/probe metrics](metrics.csv) · [Sweep comparison](../{args.experiment}/README.md)
+[All step/probe metrics](metrics.csv) · [Sweep comparison]({os.path.relpath(report_folder(args.experiment)/'README.md', folder)})
 
 {NOTES}
 Original run and frozen source: [{run}]({run}). [Source step logs]({run}/steps.jsonl) · [Final trial records]({run}/trials.jsonl) · [Verification]({run}/verification.json).
@@ -351,14 +361,14 @@ Original run and frozen source: [{run}]({run}). [Source step logs]({run}/steps.j
         (folder/"README.md").write_text(readme)
         published.append({"trial_id":trial["trial_id"],"experiment":names[trial["trial_id"]],"train_steps":trial["steps"],"csv_rows":len(records)})
         print(f"Published {trial['trial_id']}",flush=True)
-    folder=base/args.experiment
+    folder=report_folder(args.experiment)
     folder.mkdir(parents=True,exist_ok=True)
     write_csv(folder/"metrics.csv",aggregate)
     plot_aggregate(folder/"convergence.png",trials,bytrial)
     table=[]
     for trial in sorted(trials,key=lambda r:r['probe']['prediction_over_identity']):
         p=trial['probe']
-        table.append(f"| [{lr_name(trial['learning_rate'])}](../{names[trial['trial_id']]}/README.md) | {trial['batch_size']} | {trial['sigreg_weight']:g} | {p['prediction_over_identity']:.3f} | {p['latent_avg_std']:.3f} | {p['effective_rank']:.2f} | {100*(sum(p['scramble_mse_per_step'])/sum(p['model_mse_per_step'])-1):.2f}% |")
+        table.append(f"| [{lr_name(trial['learning_rate'])}]({os.path.relpath(report_folder(names[trial['trial_id']])/'README.md', folder)}) | {trial['batch_size']} | {trial['sigreg_weight']:g} | {p['prediction_over_identity']:.3f} | {p['latent_avg_std']:.3f} | {p['effective_rank']:.2f} | {100*(sum(p['scramble_mse_per_step'])/sum(p['model_mse_per_step'])-1):.2f}% |")
     (folder/'README.md').write_text(f"""# Text-JEPA learning-rate / batch-size / SIGReg sweep
 
 **{len(trials)} completed training-only candidates** ({"historical batch-scaled SIGReg" if scaled else "unscaled SIGReg"}), seed 42, job {manifest['job_id']}. Each candidate saw the same 1,024 windows drawn from 256 official training trajectories; 64 of these windows form the diagnostic probe. No validation/test episodes or held-out split were used. There are **{len(rawsteps):,} optimizer updates** in the original logs.
@@ -379,12 +389,13 @@ Original run: [{run}]({run}). [Source logs]({run}/steps.jsonl) · [Final analysi
 """)
     index=args.results_root/'README.md'
     convention="historical batch-scaled" if scaled else "unscaled SIGReg"
-    entry=f"- [ALFWorld / Text-JEPA: {convention} sweep]({args.environment}/{args.method}/{args.experiment}/README.md) — {len(trials)} candidates, batches {sorted(selected_batches)}, with per-candidate curves and raw metrics.\n"
+    entry=f"- [ALFWorld / Text-JEPA: {convention} sweep]({report_folder(args.experiment).relative_to(args.results_root).as_posix()}/README.md) — {len(trials)} candidates, batches {sorted(selected_batches)}, with per-candidate curves and raw metrics.\n"
     current=index.read_text() if index.exists() else '# Experiment results\n\n'
-    target=f"({args.environment}/{args.method}/{args.experiment}/README.md)"
+    target=f"({report_folder(args.experiment).relative_to(args.results_root).as_posix()}/README.md)"
     current="\n".join(line for line in current.splitlines() if target not in line)+"\n"
     index.write_text(current+entry)
     shutil.copy2(Path(__file__),archive/'publish_training_pilot.py')
+    shutil.copy2(Path(__file__).with_name('results_paths.py'), archive/'results_paths.py')
     shutil.copy2(PROJECT/"requirements-results.txt",archive/"requirements-results.txt")
     record={"published_utc":datetime.now(timezone.utc).isoformat(),"source_run":str(run),"source_identity":identity,"job_id":manifest['job_id'],
             "sigreg_batch_scaling":scaled,"batch_sizes":sorted(selected_batches),
@@ -393,7 +404,7 @@ Original run: [{run}]({run}). [Source logs]({run}/steps.jsonl) · [Final analysi
             "excluded_trial_count":source_trial_count-len(trials),"matplotlib_version":matplotlib.__version__,"source_sha256":{name:digest(run/name) for name in ('run.json','summary.json','steps.jsonl','trials.jsonl','baseline.json','verification.json')},
             "candidates":published,"training_step_rows":len(rawsteps),"probe_rows":2*len(trials),"aggregate_csv_rows":len(aggregate),
             "optimizer_step_base":1,"source_step_index_base":0,"smoothing":"none","x_axis":"processed training windows",
-            "script_sha256":digest(Path(__file__)),"published_sha256":{str(path.relative_to(args.results_root)):digest(path) for name in [args.experiment,*names.values()] for path in (base/name).iterdir() if path.is_file()}}
+            "script_sha256":digest(Path(__file__)),"published_sha256":{str(path.relative_to(args.results_root)):digest(path) for name in [args.experiment,*names.values()] for path in (report_folder(name)).iterdir() if path.is_file()}}
     publication.write_text(json.dumps(record,indent=2)+'\n')
     print(f"Published {len(trials)} candidate figures and aggregate comparison: {folder}")
 

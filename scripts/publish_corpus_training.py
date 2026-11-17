@@ -1,5 +1,11 @@
 """Publish equal-config loss curves for original and expanded ALFWorld corpora."""
 
+try:
+    from results_paths import result_path, result_relative_path
+except ModuleNotFoundError:
+    from scripts.results_paths import result_path, result_relative_path
+
+
 import argparse
 from collections import Counter
 import csv
@@ -104,7 +110,7 @@ def main():
     assert all(loaded[0]['manifest']['source_sha256'][n] == loaded[1]['manifest']['source_sha256'][n] for n in code)
     root = Path(study['results_root'])
     for experiment, selected in [(study['new_experiment'], [loaded[1]]), (study['comparison_experiment'], loaded)]:
-        folder = root/'alfworld/text-jepa'/experiment
+        folder = result_path(root, experiment)
         archive = root/'archive/alfworld/text-jepa'/experiment
         identity = [dict(run=str(i['path']), dataset_sha256=i['manifest']['dataset_sha256'],
                          created_utc=i['manifest']['created_utc']) for i in selected]
@@ -141,7 +147,7 @@ Completed **1,000 updates at batch 64, peak LR 1e-3, SIGReg weight 50, seed 42**
 
 ![Convergence curves](convergence.png)
 
-[All recorded metrics](metrics.csv). The curves are unsmoothed. Axes retain optimizer updates and processed windows. Both runs process 64,000 windows, representing 3.547 original-corpus data passes versus 1.521 expanded-corpus passes; these are exposure ratios, not literal complete epochs, since the sampler drops incomplete batches. Each epoch shuffles with `Random(42 + epoch)`. The expanded corpus mixes original Agent-G2 trajectories, unchanged AgentTraj-L trajectories and explicitly labeled placement-command translations; see the [dataset recipe](/projects/bgzj/Text-JEPA/results/alfworld/text-jepa/agentg2_agenttraj_l_placement_translation_expansion/README.md).
+[All recorded metrics](metrics.csv). The curves are unsmoothed. Axes retain optimizer updates and processed windows. Both runs process 64,000 windows, representing 3.547 original-corpus data passes versus 1.521 expanded-corpus passes; these are exposure ratios, not literal complete epochs, since the sampler drops incomplete batches. Each epoch shuffles with `Random(42 + epoch)`. The expanded corpus mixes original Agent-G2 trajectories, unchanged AgentTraj-L trajectories and explicitly labeled placement-command translations; see the [dataset recipe](/projects/bgzj/Text-JEPA/results/alfworld/text-jepa/dataset_preparation/placement_translation/README.md).
 
 Frozen RoBERTa-base (pinned `e2da8e2f811d1448a5b465c236feacd80ffbac7b`); separate learned pooling heads; observation projection 768→1024→BatchNorm→GELU→64; action projection 768→1024→LayerNorm→GELU→64; residual 128→512→512→64 predictor. Detached targets; no EMA. AdamW, weight decay .01, gradient clip 1, FP32, 100-update linear warmup followed by cosine decay, three-step prediction summed with discount 1, 510-token history budget, observation/action limits 512/32. SIGReg: 1,024 directions, 17 knots, no batch multiplier. Its figure panel shows the unweighted discrepancy; CSV retains total, prediction, raw/weighted SIGReg, per-horizon losses, health, timing and memory measurements.
 
@@ -170,7 +176,7 @@ Verification checks every source/config/data hash, all 1,000 optimizer steps and
         (archive/'study.json').write_bytes(args.study_file.read_bytes())
         record.write_text(json.dumps(dict(identity=identity, published_sha256={p.name:digest(p) for p in folder.iterdir()},
             renderer=dict(path=str(Path(__file__).resolve()),sha256=digest(Path(__file__)))), indent=2)+'\n')
-        entry=f'- [ALFWorld / Text-JEPA: {experiment}](alfworld/text-jepa/{experiment}/README.md) — identical SIGReg-50 recipe; original versus expanded trajectory corpus.\n'
+        entry=f'- [ALFWorld / Text-JEPA: {experiment}](alfworld/text-jepa/{result_relative_path(experiment)}/README.md) — identical SIGReg-50 recipe; original versus expanded trajectory corpus.\n'
         index=root/'README.md'
         if entry not in index.read_text():
             with index.open('a') as stream:

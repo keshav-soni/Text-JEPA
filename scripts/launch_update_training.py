@@ -1,4 +1,10 @@
 """Freeze a fixed-update experiment, launch it on A40/A100, and attach notifications."""
+
+try:
+    from results_paths import result_path
+except ModuleNotFoundError:
+    from scripts.results_paths import result_path
+
 import argparse
 from datetime import datetime, timezone
 import hashlib
@@ -63,7 +69,7 @@ def main():
     else:
         assert args.sigreg_weight is not None and args.experiment and args.study_file
         assert args.experiment.replace('_','').replace('-','').isalnum()
-        assert not (project/'results/alfworld/text-jepa'/args.experiment).exists()
+        assert not (result_path(project / 'results', args.experiment)).exists()
         run.mkdir(parents=True,exist_ok=False)
         source=run/'source'
         files=[project/name for name in ['train.py','evaluate.py','requirements-training.lock.txt','requirements-results.txt','LICENSES/lewm-MIT.txt']]

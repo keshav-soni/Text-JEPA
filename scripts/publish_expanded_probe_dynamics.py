@@ -1,4 +1,10 @@
 """Add expanded-corpus checkpoint probes to the original six-panel comparison."""
+
+try:
+    from results_paths import result_path, result_relative_path
+except ModuleNotFoundError:
+    from scripts.results_paths import result_path, result_relative_path
+
 import argparse
 import csv
 from datetime import datetime,timezone
@@ -85,7 +91,7 @@ def main():
             scope='three_missing_checkpoint_heads',shared_measurement=True,elapsed_seconds=feature['extraction_seconds'],
             peak_allocated_gib=feature['peak_allocated_gib'],gpu=feature['gpu']))
     baselines=json.loads((run/'constant_random_baselines.json').read_text())
-    root=PROJECT/'results';folder=root/'alfworld/text-jepa'/m['experiment'];archive=root/'archive/alfworld/text-jepa'/m['experiment']
+    root=PROJECT/'results';folder=result_path(root, m['experiment']);archive=root/'archive/alfworld/text-jepa'/m['experiment']
     identity=dict(run=str(run),created_utc=m['created_utc'],original_dynamics=str(old),final_probes=str(final),
                   checkpoints={k:v['checkpoint_sha256'] for k,v in m['new_points'].items()},
                   reused_sha256=m['reused_sha256'],split_sha256=m['input_sha256']['split.json'])
@@ -166,7 +172,7 @@ The new checkpoint predictions are reconstructed from saved features and readout
         official_validation_test_used=False,encoder_training_performed=False,csv_rows=len(rows),csv_values_match=True,png_decoded=True)
     save(archive/'verification.json',verification);save(archive/'publication.json',dict(identity=identity,published_sha256={p.name:digest(p) for p in folder.iterdir()},renderer=dict(path=str(Path(__file__).resolve()),sha256=digest(__file__))))
     save(run/'publication_verified.json',dict(verification,results=str(folder),completed_utc=datetime.now(timezone.utc).isoformat()))
-    index=root/'README.md';entry=f'- [ALFWorld / Text-JEPA: original and expanded corpus checkpoint probes](alfworld/text-jepa/{m["experiment"]}/README.md) — adds expanded SIGReg-50 at updates 0/100/300/600/1000.\n'
+    index=root/'README.md';entry=f'- [ALFWorld / Text-JEPA: original and expanded corpus checkpoint probes](alfworld/text-jepa/{result_relative_path(m["experiment"])}/README.md) — adds expanded SIGReg-50 at updates 0/100/300/600/1000.\n'
     if entry not in index.read_text():
         with index.open('a') as stream:stream.write(entry)
     print(json.dumps(dict(verified=True,results=str(folder))))

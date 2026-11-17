@@ -1,4 +1,10 @@
 """Export the single-token pilot after all scheduled diagnostics exist."""
+
+try:
+    from results_paths import result_path
+except ModuleNotFoundError:
+    from scripts.results_paths import result_path
+
 import csv
 import json
 from pathlib import Path
@@ -26,7 +32,7 @@ def main(run):
                         np.testing.assert_allclose(r[key],np.mean([e[key] for e in examples]),rtol=0,atol=1e-12)
                     assert all(e['exact_match']==float(e['generated']==e['target']) for e in examples)
                 evaluations.append(r)
-    project=Path('/projects/bgzj/Text-JEPA/results');dest=project/'alfworld/text-jepa'/m['experiment'];dest.mkdir(parents=True,exist_ok=True)
+    project=Path('/projects/bgzj/Text-JEPA/results');dest=result_path(project, m['experiment']);dest.mkdir(parents=True,exist_ok=True)
     archive=project/'archive/alfworld/text-jepa'/m['experiment'];archive.mkdir(parents=True,exist_ok=True)
     rows=[dict(record_type='optimizer',**r) for r in train]+[dict(record_type='panel',**r) for r in evaluations]
     fields=sorted(set().union(*(r.keys() for r in rows)))

@@ -1,4 +1,10 @@
 """Publish current-only frozen-backbone reconstruction and descriptive WM comparison."""
+
+try:
+    from results_paths import result_path, result_relative_path, result_experiment
+except ModuleNotFoundError:
+    from scripts.results_paths import result_path, result_relative_path, result_experiment
+
 from collections import Counter
 import csv
 import json
@@ -76,7 +82,7 @@ def main(run):
         old=json.loads((reference/f'eval_001000_0_{mode}.json').read_text())['examples']
         assert identities(current)==identities(old)
     finals={r['control']:r for r in evals if r['step']==1000};oldfinal={r['control']:r for r in oldevals if r['step']==1000}
-    base=PROJECT/'alfworld/text-jepa';dest=base/m['experiment'];compare=base/COMPARISON
+    dest=result_path(PROJECT, m['experiment']);compare=result_path(PROJECT, COMPARISON)
     dest.mkdir(parents=True,exist_ok=True);compare.mkdir(parents=True,exist_ok=True)
     export_csv(dest/'metrics.csv',[dict(record_type='optimizer',**r) for r in train]+[dict(record_type='panel',**r) for r in evals])
     rows=[]
@@ -117,7 +123,7 @@ Fixed-panel CE is measured at initialization and every100 updates. Free generati
 
 Compare the new current-only frozen-RoBERTa adapter with the preserved mixed-supervision WM pilot. This is intentionally not a matched current-only WM-adapter experiment; the user selected reuse of the existing reference.
 
-[Comparison metrics](metrics.csv) · [Comparison figure](convergence.png) · [Baseline]({dest}/README.md) · [Original WM pilot]({base}/single_token_qwen3_4b_observation_reconstruction_sigreg_50_pilot/README.md)
+[Comparison metrics](metrics.csv) · [Comparison figure](convergence.png) · [Baseline]({dest}/README.md) · [Original WM pilot]({result_path(PROJECT, 'single_token_qwen3_4b_observation_reconstruction_sigreg_50_pilot')}/README.md)
 
 ![Comparison](convergence.png)
 
@@ -126,11 +132,11 @@ Training curves compare current-state CE, not mixed total objectives. Axes retai
 '''+common)
     verification=dict(complete=True,training_rows=1000,panel_rows=len(evals),baseline_examples_rescored=768,matched_target_identities=True,comparison_experiment=COMPARISON)
     for folder in [dest,compare]:
-        archive=PROJECT/'archive/alfworld/text-jepa'/folder.name;archive.mkdir(parents=True,exist_ok=True)
+        archive=PROJECT/'archive/alfworld/text-jepa'/result_experiment(folder);archive.mkdir(parents=True,exist_ok=True)
         save(archive/'verification.json',dict(**verification,csv_sha256=digest(folder/'metrics.csv'),figure_sha256=digest(folder/'convergence.png')))
     index=PROJECT/'README.md';text=index.read_text()
     for folder in [dest,compare]:
-        entry=f'- [ALFWorld / Text-JEPA: {folder.name}](alfworld/text-jepa/{folder.name}/README.md) — current-state reconstruction; training diagnostics only.\n'
+        entry=f'- [ALFWorld / Text-JEPA: {folder.name}](alfworld/text-jepa/{result_relative_path(result_experiment(folder))}/README.md) — current-state reconstruction; training diagnostics only.\n'
         if entry not in text:text+='\n'+entry
     index.write_text(text)
     save(run/'publication_verified.json',verification)

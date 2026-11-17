@@ -1,4 +1,10 @@
 """Independently verify multilabel readouts and publish compact comparison artifacts."""
+
+try:
+    from results_paths import result_path, result_relative_path
+except ModuleNotFoundError:
+    from scripts.results_paths import result_path, result_relative_path
+
 import argparse
 from collections import defaultdict
 import csv
@@ -159,7 +165,7 @@ def csv_rows(manifest,metrics,learning):
 
 
 def publish_folder(run,manifest,summary,metrics,learning,rows,verification,selected,experiment,baselines):
-    folder=PROJECT/'results/alfworld/text-jepa'/experiment
+    folder=result_path(PROJECT / 'results', experiment)
     archive=PROJECT/'results/archive/alfworld/text-jepa'/experiment
     identity=dict(run=str(run),created_utc=manifest['created_utc'],dataset_sha256=manifest['dataset_sha256'],
                   location_label_policy=manifest['location_label_policy'],split_sha256=digest(run/'split.json'),
@@ -277,7 +283,7 @@ def main():
         folders.append(publish_folder(run,manifest,summary,metrics,learning,rows,verification,[key],name,baselines))
     folders.append(publish_folder(run,manifest,summary,metrics,learning,rows,verification,selected,manifest['experiment'],baselines))
     index=PROJECT/'results/README.md';text=index.read_text()
-    entry=f'- [ALFWorld / Text-JEPA: linear state probes, SIGReg 10/25/50](alfworld/text-jepa/{manifest["experiment"]}/README.md) — holding anything and all co-located receptacle types; 80/20 within training trajectories.\n'
+    entry=f'- [ALFWorld / Text-JEPA: linear state probes, SIGReg 10/25/50](alfworld/text-jepa/{result_relative_path(manifest["experiment"])}/README.md) — holding anything and all co-located receptacle types; 80/20 within training trajectories.\n'
     if entry not in text:index.write_text(text+entry)
     save(run/'publication_verified.json',dict(verification,results=folders[-1],candidate_results=folders[:-1],csv_values_match=True,png_decoded=True))
     print(json.dumps(dict(results=folders,verification=verification)))

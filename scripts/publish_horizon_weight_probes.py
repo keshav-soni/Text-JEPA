@@ -1,4 +1,9 @@
 """Rescore and publish the matched horizon-mean SIGReg50/75/100 probes."""
+try:
+    from results_paths import result_archive_path
+except ModuleNotFoundError:
+    from scripts.results_paths import result_archive_path
+
 import argparse
 import csv
 from datetime import datetime, timezone
@@ -80,7 +85,7 @@ def publish(run):
     exports = []
     for target in m['results_targets']:
         parent = Path(target['parent']);curves = target['curves'];folder = parent/'probes'
-        archive = PROJECT/'results/archive/alfworld/text-jepa'/parent.name/'probes'
+        archive = result_archive_path(parent)/'probes'
         identity = dict(run=str(run),created_utc=m['created_utc'],
             curves={key:m['curves'][key] for key in curves},split_sha256=m['input_sha256']['split.json'],
             checkpoints={key:point.get('checkpoint_sha256','shared_init') for key,point in m['points'].items()

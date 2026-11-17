@@ -42,7 +42,7 @@ def main():
     run.mkdir(parents=True,exist_ok=False)
     source=run/'source'
     source.mkdir()
-    files=[project/'requirements-training.lock.txt',project/'requirements-results.txt',project/'LICENSES/lewm-MIT.txt',project/'train.py',project/'evaluate.py',project/'scripts/pilot_training.py',project/'scripts/watch_training.py',project/'scripts/publish_training_pilot.py']
+    files=[project/'requirements-training.lock.txt',project/'requirements-results.txt',project/'LICENSES/lewm-MIT.txt',project/'train.py',project/'evaluate.py',project/'scripts/pilot_training.py',project/'scripts/watch_training.py',project/'scripts/publish_training_pilot.py',project/'scripts/results_paths.py']
     for directory,pattern in [('models','*.py'),('losses','*.py'),('data','*.py'),('configs','*.yaml')]:
         files.extend((project/directory).glob(pattern))
     hashes={}

@@ -1,4 +1,10 @@
 """Publish each new weight and finish the shared comparison under one file lock."""
+
+try:
+    from results_paths import result_path
+except ModuleNotFoundError:
+    from scripts.results_paths import result_path
+
 import argparse
 from datetime import datetime, timezone
 import fcntl
@@ -65,7 +71,7 @@ def publish(run, study_file):
                 aggregate=[study['results_python'],'-B',str(renderer),'--run-dir',*[str(path) for path in runs],
                     '--results-root',str(root),'--experiment',study['comparison_experiment'],'--no-run-receipt']
                 subprocess.run(aggregate,check=True)
-                comparison=root/'alfworld/text-jepa'/study['comparison_experiment']
+                comparison=result_path(root, study['comparison_experiment'])
                 archive=root/'archive/alfworld/text-jepa'/study['comparison_experiment']
                 record=read(archive/'publication.json')
                 assert len(record['identity'])==3 and record['plotted_sigreg_weights']==[50.0,75.0,100.0]
@@ -88,7 +94,7 @@ def publish(run, study_file):
                     run_directories=[str(path) for path in runs],training_only=True,
                     completed_utc=datetime.now(timezone.utc).isoformat()))
             comparison_done=True
-        save(run/'publication_verified.json',dict(verified=True,results=str(root/'alfworld/text-jepa'/manifest['experiment']),
+        save(run/'publication_verified.json',dict(verified=True,results=str(result_path(root, manifest['experiment'])),
             csv_rows=candidate_verification['csv_rows'],png_decoded=True,all_metrics_match_source_logs=True,
             global_study_file=str(study_file),comparison_published=comparison_done))
         study=read(study_file)

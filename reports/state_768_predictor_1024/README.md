@@ -4,11 +4,11 @@ Job **23912407** completed all **3,000 updates / 192,000 windows**, exit **0:0**
 
 Prediction/identity improved from **0.29114 to 0.27395** (5.9% lower). Effective rank decreased from **46.94 to 44.71**; evaluation-mode SIGReg discrepancy increased from **0.03856 to 0.04317**. This is a modest training-diagnostic improvement, not evidence of better semantic readouts or held-out generalization. The fixed 64-state rank probe has centered ceiling63 and cannot measure the full rank of a768-dimensional state.
 
-- [Candidate report](/projects/bgzj/Text-JEPA/results/alfworld/text-jepa/expanded_corpus_3000_updates_state_768_action_64_predictor_1024_sigreg_50/README.md)
-- [Matched architecture comparison](/projects/bgzj/Text-JEPA/results/alfworld/text-jepa/expanded_corpus_3000_updates_state_64_768_predictor_capacity_comparison/README.md)
-- [Comparison figure](/projects/bgzj/Text-JEPA/results/alfworld/text-jepa/expanded_corpus_3000_updates_state_64_768_predictor_capacity_comparison/convergence.png)
-- [All comparison metrics](/projects/bgzj/Text-JEPA/results/alfworld/text-jepa/expanded_corpus_3000_updates_state_64_768_predictor_capacity_comparison/metrics.csv)
-- [Independent verification](/projects/bgzj/Text-JEPA/results/archive/alfworld/text-jepa/expanded_corpus_3000_updates_state_64_768_predictor_capacity_comparison/independent_publication_verification.json)
+- [Candidate report](../../results/alfworld/text-jepa/state_dimension_predictor_capacity/runs/state_768_predictor_1024/README.md)
+- [Matched architecture comparison](../../results/alfworld/text-jepa/state_dimension_predictor_capacity/comparison/README.md)
+- [Comparison figure](../../results/alfworld/text-jepa/state_dimension_predictor_capacity/comparison/convergence.png)
+- [All comparison metrics](../../results/alfworld/text-jepa/state_dimension_predictor_capacity/comparison/metrics.csv)
+- [Independent verification](../../results/archive/alfworld/text-jepa/expanded_corpus_3000_updates_state_64_768_predictor_capacity_comparison/independent_publication_verification.json)
 - [Work run, config, raw logs and checkpoints](/work/hdd/bgzj/skumar4/text-jepa/training-runs/expanded_corpus_3000_updates_state_768_action_64_predictor_1024_sigreg_50)
 - [Study and monitor records](study.json)
 

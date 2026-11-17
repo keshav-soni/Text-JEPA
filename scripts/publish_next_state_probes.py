@@ -1,4 +1,10 @@
 """Verify frozen next-state readouts and publish matched encoder/predictor comparisons."""
+
+try:
+    from results_paths import result_path, result_relative_path
+except ModuleNotFoundError:
+    from scripts.results_paths import result_path, result_relative_path
+
 import argparse
 import csv
 from datetime import datetime,timezone
@@ -124,7 +130,7 @@ def verify(run,m):
 
 
 def publish(run,m,metrics,rows,baselines,verification,curves,experiment,parents):
-    root=PROJECT/'results';folder=root/'alfworld/text-jepa'/experiment;archive=root/'archive/alfworld/text-jepa'/experiment
+    root=PROJECT/'results';folder=result_path(root, experiment);archive=root/'archive/alfworld/text-jepa'/experiment
     identity=dict(run=str(run),created_utc=m['created_utc'],curves=curves,steps=list(STEPS),
         source_readout_sha256={path:sha for path,sha in m['source_artifact_sha256'].items() if '__' in Path(path).name},
         common_transitions_sha256=digest(run/'transitions.jsonl'))
@@ -188,7 +194,7 @@ def publish(run,m,metrics,rows,baselines,verification,curves,experiment,parents)
         changed_table.append(f'| {label} | '+' | '.join(f'{v:.2%}' for v in values)+' |')
     baseline_h=next(row for row in baselines['scores'] if row['probe']=='holding_anything' and row['split']=='probe_eval' and row['baseline']=='constant_majority_bits')
     baseline_l=next(row for row in baselines['scores'] if row['probe']=='current_receptacle_types' and row['split']=='probe_eval' and row['baseline']=='constant_modal_set')
-    reports='\n'.join(f'- [Parent current-state study]({root/"alfworld/text-jepa"/parent/"README.md"})' for parent in parents)
+    reports='\n'.join(f'- [Parent current-state study]({result_path(root, parent)/"README.md"})' for parent in parents)
     (folder/'README.md').write_text(f'''# One-step next-state probes over world-model training
 
 Evaluate the same published frozen readouts at **0, 100, 300, 600 and 1,000 updates** for **{', '.join(m['curves'][curve]['label'] for curve in curves)}**. Both the observation/action encoders and predictor are frozen. **No probe or world-model training, new normalization, data relabeling or split change.** Existing current-state reports retain their identities and scores.
@@ -253,7 +259,7 @@ def main():
     folders.append(publish(run,m,metrics,rows,baselines,verification,originals,original_name,[m['parent_experiments'][0]]))
     folders.append(publish(run,m,metrics,rows,baselines,verification,list(m['curves']),m['experiment'],m['parent_experiments']))
     for parent,new_name in zip(m['parent_experiments'],[original_name,m['experiment']]):
-        root=PROJECT/'results';folder=root/'alfworld/text-jepa'/parent;archive=root/'archive/alfworld/text-jepa'/parent
+        root=PROJECT/'results';folder=result_path(root, parent);archive=root/'archive/alfworld/text-jepa'/parent
         link=f'\n\n[Matched one-step predicted-next-state evaluation and persistence comparison](../{new_name}/README.md). The current-state results above are preserved.\n'
         text=(folder/'README.md').read_text()
         if link not in text:
@@ -261,7 +267,7 @@ def main():
             if not (backup/'README.md').exists():shutil.copy2(folder/'README.md',backup/'README.md')
             (folder/'README.md').write_text(text+link)
             record=json.loads((archive/'publication.json').read_text());record['published_sha256']['README.md']=digest(folder/'README.md');save(archive/'publication.json',record)
-    index=PROJECT/'results/README.md';entry=f"- [ALFWorld: frozen one-step next-state probes](alfworld/text-jepa/{m['experiment']}/README.md) — predicted vs encoded next states and latent persistence, original/expanded checkpoints.\n"
+    index=PROJECT/'results/README.md';entry=f"- [ALFWorld: frozen one-step next-state probes](alfworld/text-jepa/{result_relative_path(m['experiment'])}/README.md) — predicted vs encoded next states and latent persistence, original/expanded checkpoints.\n"
     if entry not in index.read_text():index.write_text(index.read_text()+entry)
     save(run/'publication_verified.json',dict(verification,results=folders[-1],original_comparison=folders[-2],candidate_results=folders[:-2],csv_values_match=True,png_decoded=True))
     print(json.dumps(dict(results=folders,verification=verification)))

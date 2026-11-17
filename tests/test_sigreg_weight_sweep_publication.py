@@ -47,9 +47,9 @@ class PublicationLifecycle(unittest.TestCase):
         experiment = command[command.index("--experiment") + 1]
         archive = self.results / "archive/alfworld/text-jepa" / experiment
         archive.mkdir(parents=True, exist_ok=True)
-        folder = self.results / "alfworld/text-jepa" / experiment
+        folder = sweep.result_path(self.results, experiment)
         folder.mkdir(parents=True, exist_ok=True)
-        if experiment == "comparison":
+        if experiment == sweep.read(self.study)["comparison_experiment"]:
             self.aggregate_calls += 1
             if self.fail_comparison:
                 raise sweep.subprocess.CalledProcessError(1, command)
@@ -82,6 +82,26 @@ class PublicationLifecycle(unittest.TestCase):
             self.fail_comparison = False
             sweep.publish(self.runs[2], self.study)
         self.assertTrue(sweep.read(self.runs[2] / "publication_verified.json")["comparison_published"])
+
+    def test_organized_reports_keep_original_archive_identities(self):
+        experiment = "expanded_corpus_3000_updates_horizon_mean_sigreg_75"
+        comparison = "expanded_corpus_3000_updates_horizon_mean_sigreg_50_75_100_comparison"
+        manifest = sweep.read(self.runs[1] / "run.json")
+        manifest["experiment"] = experiment
+        sweep.save(self.runs[1] / "run.json", manifest)
+        study = sweep.read(self.study)
+        study["comparison_experiment"] = comparison
+        sweep.save(self.study, study)
+        sweep.save(self.runs[2] / "summary.json", dict(complete=True))
+        with patch.object(sweep.subprocess, "run", side_effect=self.exporter):
+            sweep.publish(self.runs[1], self.study)
+        base = self.results / "alfworld/text-jepa/sigreg_sweep_expanded_corpus_horizon_mean"
+        self.assertTrue((base / "runs/updates_3000_weight_75").is_dir())
+        self.assertTrue((base / "comparison/README.md").is_file())
+        self.assertFalse((self.results / "alfworld/text-jepa" / experiment).exists())
+        self.assertTrue((self.results / "archive/alfworld/text-jepa" / experiment / "verification.json").is_file())
+        self.assertTrue((self.results / "archive/alfworld/text-jepa" / comparison / "publication.json").is_file())
+        self.assertEqual(sweep.read(self.runs[0] / "publication_verified.json"), dict(original_reference_receipt=True))
 
     def test_checkpoint_mismatch_blocks_export(self):
         (self.runs[1] / "checkpoints/latest.pt").write_bytes(b"changed")

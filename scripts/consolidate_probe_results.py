@@ -1,4 +1,10 @@
 """Consolidate verified current/next-state probe exports without changing measurements."""
+
+try:
+    from results_paths import result_path, result_relative_path
+except ModuleNotFoundError:
+    from scripts.results_paths import result_path, result_relative_path
+
 import argparse
 import csv
 from datetime import datetime, timezone
@@ -239,12 +245,12 @@ def main():
     for name in sources:
         target = snapshot / name
         if not target.exists():
-            shutil.copytree(BASE / name, target)
+            shutil.copytree(result_path(PROJECT / 'results', name), target)
         hashes[name] = {p.name:digest(p) for p in target.iterdir() if p.is_file()}
     save(state / 'source_exports.json', hashes)
     counts = {}
     for name, (curves, components) in reports.items():
-        folder = BASE / name; folder.mkdir(exist_ok=True)
+        folder = result_path(PROJECT / 'results', name); folder.mkdir(parents=True,exist_ok=True)
         rows = collect(snapshot, components, curves)
         with (folder / 'metrics.csv').open('w', newline='') as stream:
             writer = csv.DictWriter(stream, fieldnames=sorted({k for row in rows for k in row}))
@@ -303,16 +309,16 @@ def main():
         else: destination = FINAL + name.rsplit('_', 1)[-1]
         destinations[name] = destination
         superseded = ARCHIVE / name / 'superseded_export'
-        if (BASE / name).exists():
+        if (result_path(PROJECT / 'results', name)).exists():
             assert not superseded.exists()
-            shutil.move(str(BASE / name), superseded)
-        save(ARCHIVE / name / 'canonical_results.json', dict(canonical=str(BASE / destination),
+            shutil.move(str(result_path(PROJECT / 'results', name)), superseded)
+        save(ARCHIVE / name / 'canonical_results.json', dict(canonical=str(result_path(PROJECT / 'results', destination)),
              preserved_export=str(superseded), source_sha256=hashes[name]))
     # Rewrite live documentation only; original archive text is historical evidence.
     for path in [PROJECT / 'README.md', PROJECT / 'results/README.md', *BASE.glob('*/README.md')]:
         content = path.read_text()
         for old, new in sorted(destinations.items(), key=lambda item:-len(item[0])):
-            content = content.replace(str(BASE / old) + '/', str(BASE / new) + '/')
+            content = content.replace(str(result_path(PROJECT / 'results', old)) + '/', str(result_path(PROJECT / 'results', new)) + '/')
             content = content.replace('results/alfworld/text-jepa/' + old + '/', 'results/alfworld/text-jepa/' + new + '/')
             content = content.replace('(alfworld/text-jepa/' + old + '/', '(alfworld/text-jepa/' + new + '/')
         path.write_text(content)
@@ -320,7 +326,7 @@ def main():
     lines = [line for line in index.read_text().splitlines() if 'linear_state_probes_' not in line]
     lines += ['', '- Linear state probes: consolidated current-state, next-state, and checkpoint dynamics (training trajectories only):']
     for name, (curves, _) in reports.items():
-        lines.append(f"  - [{', '.join(m['curves'][c]['label'] for c in curves)}](alfworld/text-jepa/{name}/README.md)")
+        lines.append(f"  - [{', '.join(m['curves'][c]['label'] for c in curves)}](alfworld/text-jepa/{result_relative_path(name)}/README.md)")
     index.write_text('\n'.join(lines) + '\n')
     # Source snapshots and predictions remain unchanged; only human-facing export paths move.
     for name, values in hashes.items():
@@ -328,14 +334,14 @@ def main():
     # Every original source row survives in at least one canonical report.
     coverage = {name:set() for name in sources}
     for name in reports:
-        with (BASE / name / 'metrics.csv').open() as stream:
+        with (result_path(PROJECT / 'results', name) / 'metrics.csv').open() as stream:
             for row in csv.DictReader(stream): coverage[row['source_experiment']].add(int(row['source_csv_row']))
     for name in sources:
         with (snapshot / name / 'metrics.csv').open() as stream: count = sum(1 for _ in csv.DictReader(stream))
         assert coverage[name] == set(range(2, count + 2))
     import re
     for name in reports:
-        folder = BASE / name
+        folder = result_path(PROJECT / 'results', name)
         for link in re.findall(r'\]\(([^)]+)\)', (folder / 'README.md').read_text()):
             if link.startswith(('http:', 'https:', '#')): continue
             assert (Path(link) if link.startswith('/') else folder / link).exists(), link
@@ -347,7 +353,7 @@ def main():
     if marker not in content:
         content += f'''\n{marker}
 \n## Consolidated current-state and next-state probes
-\nFinal-checkpoint scores, current-state dynamics and frozen one-step next-state evaluation now share each configuration's original probe folder, with one CSV, README and comparison plot. The superseded separate exports are archived with source hashes. [Original SIGReg 10/25/50 comparison](results/alfworld/text-jepa/{FINAL}10_25_50/README.md) · [Original and expanded corpus comparison](results/alfworld/text-jepa/{FOUR}/README.md).
+\nFinal-checkpoint scores, current-state dynamics and frozen one-step next-state evaluation now share each configuration's original probe folder, with one CSV, README and comparison plot. The superseded separate exports are archived with source hashes. [Original SIGReg 10/25/50 comparison](results/alfworld/text-jepa/{result_relative_path(FINAL + '10_25_50')}/README.md) · [Original and expanded corpus comparison](results/alfworld/text-jepa/{result_relative_path(FOUR)}/README.md).
 \nAt 1,000 updates, predicted-next holding accuracy is **66.73% / 69.47% / 69.53%** for original SIGReg 10/25/50 and **73.43%** for expanded SIGReg 50. Predicted-next location exact-set accuracy is **38.24% / 43.10% / 45.20%** and **42.62%**, respectively. All use the same 5,044 held-out-probe transitions within the original training corpus, unchanged readouts/normalization, and a common fixed split. No new world-model training or probe fitting was performed for next-state evaluation. Independent NumPy predictor checks and rescoring passed at all checkpoints.
 '''
     root_readme.write_text(content)
@@ -364,7 +370,7 @@ def main():
     manifest = json.loads((run / 'run.json').read_text())
     manifest.setdefault('pre_consolidation_publisher_command', manifest['publisher_command'])
     manifest['publisher_command'] = ['/tmp/text-jepa-results/bin/python', str(run / 'source/scripts/consolidate_probe_results.py'), '--run-dir', str(run)]
-    manifest['canonical_results'] = [str(BASE / name) for name in reports]
+    manifest['canonical_results'] = [str(result_path(PROJECT / 'results', name)) for name in reports]
     manifest['source_sha256']['scripts/consolidate_probe_results.py'] = digest(__file__)
     manifest['consolidation_verification'] = str(state / 'verification.json')
     manifest['handled'] = True
@@ -383,13 +389,13 @@ def main():
         path = Path(path) / 'run.json'; old = json.loads(path.read_text())
         old.setdefault('pre_consolidation_publisher_command', old.get('publisher_command'))
         old['publisher_command'] = manifest['publisher_command']
-        old['canonical_results'] = [str(BASE / name) for name in destinations_for_run]
+        old['canonical_results'] = [str(result_path(PROJECT / 'results', name)) for name in destinations_for_run]
         old['consolidation_verification'] = str(state / 'verification.json')
         save(path, old)
     published = json.loads((run / 'publication_verified.json').read_text())
     published.setdefault('pre_consolidation_results', {k:published[k] for k in ['results', 'original_comparison', 'candidate_results']})
-    published.update(results=str(BASE / FOUR), original_comparison=str(BASE / (FINAL + '10_25_50')),
-                     candidate_results=[str(BASE / name) for name in list(reports)[:4]],
+    published.update(results=str(result_path(PROJECT / 'results', FOUR)), original_comparison=str(result_path(PROJECT / 'results', FINAL + '10_25_50')),
+                     candidate_results=[str(result_path(PROJECT / 'results', name)) for name in list(reports)[:4]],
                      consolidated=True, consolidation_verified=str(state / 'verification.json'))
     save(run / 'publication_verified.json', published)
     print(json.dumps(dict(verified=True, reports=counts, archived_exports=len(sources), superseded_folders=len(destinations))))

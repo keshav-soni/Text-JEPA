@@ -1,4 +1,10 @@
 """Verify and publish fixed-update training logs, probes, and loss curves."""
+
+try:
+    from results_paths import result_path, result_relative_path
+except ModuleNotFoundError:
+    from scripts.results_paths import result_path, result_relative_path
+
 import argparse
 from collections import Counter
 import csv
@@ -101,7 +107,7 @@ def main():
     varying_batches=len(batches)>1
     batch_label='/'.join(map(str,batches))
     exposure_label='; '.join(f"batch {m['batch_size']}: {t['steps']:,} updates / {t['windows']:,} windows" for m,t,_ in plotted)
-    folder = args.results_root/'alfworld/text-jepa'/args.experiment
+    folder = result_path(args.results_root, args.experiment)
     archive = args.results_root/'archive/alfworld/text-jepa'/args.experiment
     publication = archive/'publication.json'
     identity = [dict(run=str(run), created_utc=m['created_utc'], source_sha256=m['source_sha256'],
@@ -209,7 +215,7 @@ The figure displays SIGReg weights {', '.join(f"{m['sigreg_weight']:g}" for m,_,
     publication.write_text(json.dumps(record,indent=2)+'\n')
     index=args.results_root/'README.md'
     text=index.read_text()
-    entry=f'- [ALFWorld / Text-JEPA: {args.experiment}](alfworld/text-jepa/{args.experiment}/README.md) — full-corpus, {update_label} updates per setting.\n'
+    entry=f'- [ALFWorld / Text-JEPA: {args.experiment}](alfworld/text-jepa/{result_relative_path(args.experiment)}/README.md) — full-corpus, {update_label} updates per setting.\n'
     if entry not in text:
         index.write_text(text+entry)
     if averaged and len(runs)==1 and not args.no_run_receipt:

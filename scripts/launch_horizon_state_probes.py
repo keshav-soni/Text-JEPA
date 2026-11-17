@@ -1,4 +1,10 @@
 """Launch matched weight-50 current/next-state probes without retraining encoders."""
+
+try:
+    from results_paths import result_path
+except ModuleNotFoundError:
+    from scripts.results_paths import result_path
+
 import argparse
 from datetime import datetime, timezone
 import json
@@ -96,7 +102,7 @@ def prepare(run, experiment=EXPERIMENT):
         training_updates=training_updates, warmup_updates=training_updates//10,
         sigreg_scope='initial_and_future_horizon_mean')
     assert all(c['sigreg_weight'] == 50 for c in curves.values())
-    parent = PROJECT/'results/alfworld/text-jepa'/experiment
+    parent = result_path(PROJECT / 'results', experiment)
     manifest = dict(workflow='horizon_sigreg_probe_comparison', experiment=experiment+'_probes',
         created_utc=datetime.now(timezone.utc).isoformat(), thread_id=os.environ['CODEX_THREAD_ID'],
         source_directory=str(source), prior_run=str(prior), prior_dynamics=str(old), final_probe_run=str(final),

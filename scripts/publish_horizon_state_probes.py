@@ -1,4 +1,9 @@
 """Verify matched current/next-state readouts and attach a weight-50 probe report."""
+try:
+    from results_paths import result_archive_path
+except ModuleNotFoundError:
+    from scripts.results_paths import result_archive_path
+
 import argparse
 import csv
 from datetime import datetime, timezone
@@ -138,7 +143,7 @@ def main():
         rows.append(dict(candidate='shared', record_type='feature_extraction_'+filename.removesuffix('.json'),
             scope=f"{len(m['new_points'])}_new_horizon_mean_checkpoint_heads", elapsed_seconds=f['extraction_seconds'], peak_allocated_gib=f['peak_allocated_gib'], gpu=f['gpu']))
     folder = Path(m['results_dir'])
-    archive = parent.parents[2]/'archive/alfworld/text-jepa'/parent.name/'probes'
+    archive = result_archive_path(parent)/'probes'
     identity = dict(run=str(run), created_utc=m['created_utc'], curves=m['curves'],
                     checkpoints={key:point['checkpoint_sha256'] for key, point in m['new_points'].items()},
                     split_sha256=m['input_sha256']['split.json'])

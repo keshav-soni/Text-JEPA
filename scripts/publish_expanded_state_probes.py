@@ -1,4 +1,10 @@
 """Verify and publish matched original/expanded-encoder linear state probes."""
+
+try:
+    from results_paths import result_path, result_relative_path
+except ModuleNotFoundError:
+    from scripts.results_paths import result_path, result_relative_path
+
 import argparse
 import csv
 from datetime import datetime,timezone
@@ -33,7 +39,7 @@ def main():
     old_verification=verify(prior,original,old_summary,old_metrics)
     old_metrics=[row for row in old_metrics if row['candidate']=='sigreg_50']
     old_learning=[row for row in json.loads((prior/'probe_learning.json').read_text()) if row['candidate']=='sigreg_50']
-    old_folder=PROJECT/'results/alfworld/text-jepa/linear_state_probes_holding_receptacle_sigreg_50'
+    old_folder=PROJECT/'results/alfworld/text-jepa/sigreg_sweep_original_corpus/runs/weight_50/probes'
     old_rows=[row for row in csv.DictReader((old_folder/'metrics.csv').open()) if row['candidate']=='sigreg_50']
     new_rows=csv_rows(m,metrics,learning)
     for row in new_rows:
@@ -50,7 +56,7 @@ def main():
         checkpoint_hashes={**{k:c['checkpoint_sha256'] for k,c in m['candidates'].items()},'sigreg_50':m['reference_checkpoint_sha256']})
     for experiment,selected in [(m['experiment'],['expanded_sigreg_50']),
                                  (m['comparison_experiment'],['sigreg_50','expanded_sigreg_50'])]:
-        folder=PROJECT/'results/alfworld/text-jepa'/experiment;archive=PROJECT/'results/archive/alfworld/text-jepa'/experiment
+        folder=result_path(PROJECT / 'results', experiment);archive=PROJECT/'results/archive/alfworld/text-jepa'/experiment
         publication=archive/'publication.json'
         if publication.exists():assert json.loads(publication.read_text())['identity']==identity
         else:assert not folder.exists(),'Never replace another experiment identity'
@@ -115,7 +121,7 @@ Verification independently rejoins saved oracle facts, reconstructs predictions 
         save(archive/'probe_metrics.json',old_metrics+metrics)
         shutil.copyfile(run/'constant_random_baselines.json',archive/'constant_random_baselines.json')
         save(archive/'publication.json',dict(identity=identity,published_sha256={p.name:digest(p) for p in folder.iterdir()}))
-        index=PROJECT/'results/README.md';entry=f'- [ALFWorld / Text-JEPA: {experiment}](alfworld/text-jepa/{experiment}/README.md) — original labeled histories and fixed probe split; SIGReg-50 original versus expanded encoder.\n'
+        index=PROJECT/'results/README.md';entry=f'- [ALFWorld / Text-JEPA: {experiment}](alfworld/text-jepa/{result_relative_path(experiment)}/README.md) — original labeled histories and fixed probe split; SIGReg-50 original versus expanded encoder.\n'
         if entry not in index.read_text():
             with index.open('a') as stream:stream.write(entry)
     save(run/'publication_verified.json',dict(verified=True,completed_utc=datetime.now(timezone.utc).isoformat(),

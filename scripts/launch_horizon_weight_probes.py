@@ -1,4 +1,10 @@
 """Prepare a matched 3,000-update SIGReg50/75/100 readout comparison."""
+
+try:
+    from results_paths import result_path
+except ModuleNotFoundError:
+    from scripts.results_paths import result_path
+
 import argparse
 import copy
 from datetime import datetime, timezone
@@ -64,10 +70,10 @@ def prepare(run):
         assert m['dataset_sha256'] == manifests[50]['dataset_sha256']
         assert {k:v for k,v in configs[w].items() if k != 'sigreg_weight'} == expected
         assert (training_runs[w]/'baseline.json').read_bytes() == (training_runs[50]/'baseline.json').read_bytes()
-    parent = PROJECT/'results/alfworld/text-jepa'/COMPARISON
+    parent = result_path(PROJECT / 'results', COMPARISON)
     assert not (parent/'probes').exists()
     for w in [75, 100]:
-        assert not (PROJECT/'results/alfworld/text-jepa'/training_runs[w].name/'probes').exists()
+        assert not (result_path(PROJECT / 'results', training_runs[w].name)/'probes').exists()
     run.mkdir(parents=True, exist_ok=False)
     source = run/'source'
     for folder in ['models', 'data', 'losses']:
@@ -95,7 +101,7 @@ def prepare(run):
         (run/name).symlink_to(prior/name)
     curves, points, new_points, reused = build_grid(run, training_runs, manifests, reference)
     protected = {}
-    parents = [parent, *(PROJECT/'results/alfworld/text-jepa'/training_runs[w].name for w in [75, 100])]
+    parents = [parent, *(result_path(PROJECT / 'results', training_runs[w].name) for w in [75, 100])]
     reference_results = Path(reference['results_dir'])
     for folder in [*parents, reference_results, reference_results.parent]:
         for name in ['README.md', 'metrics.csv', 'convergence.png']:
@@ -120,7 +126,7 @@ def prepare(run):
         reused_sha256={str(path):digest(path) for path in reused_paths},
         protected_artifact_sha256=protected, parent_results_dir=str(parent), results_dir=str(parent/'probes'),
         results_targets=[dict(parent=str(parent),curves=list(curves)),
-            *[dict(parent=str(PROJECT/'results/alfworld/text-jepa'/training_runs[w].name),
+            *[dict(parent=str(result_path(PROJECT / 'results', training_runs[w].name)),
                    curves=[f'horizon_sigreg_{w}_3000']) for w in [75,100]]],
         parent_artifact_sha256={name:digest(parent/name) for name in ['README.md','metrics.csv','convergence.png']},
         source_sha256={str(p.relative_to(source)):digest(p) for p in source.rglob('*.py')},

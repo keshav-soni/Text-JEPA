@@ -1,4 +1,10 @@
 """Publish a larger-state run and its matched, reused 64-dimensional baseline."""
+
+try:
+    from results_paths import result_path, result_relative_path
+except ModuleNotFoundError:
+    from scripts.results_paths import result_path, result_relative_path
+
 import argparse
 import csv
 from datetime import datetime, timezone
@@ -60,9 +66,9 @@ def main():
     subprocess.run([sys.executable,str(Path(__file__).with_name('publish_training_run.py')),
         '--run-dir',str(run),'--results-root',str(results),'--experiment',study['new_experiment'],
         '--no-run-receipt'],check=True)
-    candidate=results/'alfworld/text-jepa'/study['new_experiment']
+    candidate=result_path(results, study['new_experiment'])
     candidate_archive=results/'archive/alfworld/text-jepa'/study['new_experiment']
-    comparison=results/'alfworld/text-jepa'/study['comparison_experiment']
+    comparison=result_path(results, study['comparison_experiment'])
     archive=results/'archive/alfworld/text-jepa'/study['comparison_experiment']
     identity=[dict(run=str(p),created_utc=m['created_utc'],dataset_sha256=m['dataset_sha256'],
                    source_sha256=m['source_sha256']) for p,(m,_,_) in zip([baseline,run],loaded)]
@@ -150,7 +156,7 @@ These are single-seed training diagnostics, not held-out performance. The fixed 
 - [New run, config, raw logs and checkpoints]({run})
 - [New candidate report]({candidate}/README.md)
 - [Reused baseline run]({baseline})
-- [Reused baseline report]({results}/alfworld/text-jepa/{baseline.name}/README.md)
+- [Reused baseline report]({results}/alfworld/text-jepa/{result_relative_path(baseline.name)}/README.md)
 - [Verification and provenance]({archive}/verification.json)
 '''
     (comparison/'README.md').write_text(README)
@@ -183,7 +189,7 @@ The fixed 64-window initial-state effective-rank diagnostic has ceiling 63, even
     provenance['published_sha256']={str(p.relative_to(results)):digest(p) for p in candidate.iterdir()}
     save(candidate_archive/'publication.json',provenance)
     index=results/'README.md'
-    entry=f'- [ALFWorld / Text-JEPA: {study["comparison_experiment"]}](alfworld/text-jepa/{study["comparison_experiment"]}/README.md) — matched state/predictor capacity comparison.\n'
+    entry=f'- [ALFWorld / Text-JEPA: {study["comparison_experiment"]}](alfworld/text-jepa/{result_relative_path(study["comparison_experiment"])}/README.md) — matched state/predictor capacity comparison.\n'
     if entry not in index.read_text():
         index.write_text(index.read_text()+entry)
     study.update(status='complete',workflow_complete=True,publication_complete=True,

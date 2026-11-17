@@ -25,7 +25,7 @@ def main():
         run_dir.mkdir(parents=True, exist_ok=False)
         source = run_dir / "source"
         source.mkdir()
-        names = ["import_agentg2.py", "audit_public_trajectories.py", "import_agenttraj_l.py",
+        names = ['results_paths.py', "import_agentg2.py", "audit_public_trajectories.py", "import_agenttraj_l.py",
                  "verify_agenttraj_l.py", "publish_agenttraj_expansion.py", "watch_agenttraj_expansion.py",
                  "launch_agenttraj_expansion.py", "watch_agentg2.py"]
         for name in names:

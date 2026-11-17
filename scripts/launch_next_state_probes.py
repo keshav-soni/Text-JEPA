@@ -33,7 +33,7 @@ def prepare(run):
             target=source/path.relative_to(frozen);target.parent.mkdir(parents=True,exist_ok=True);shutil.copy2(path,target)
     for name in ['train.py','evaluate.py','scripts/train_probe_dynamics.py','scripts/train_state_probes.py']:
         target=source/name;target.parent.mkdir(parents=True,exist_ok=True);shutil.copy2(frozen/name,target)
-    names=['next_state_probe_common.py','evaluate_next_state_probes.py','launch_next_state_probes.py',
+    names=['results_paths.py', 'next_state_probe_common.py','evaluate_next_state_probes.py','launch_next_state_probes.py',
         'publish_next_state_probes.py','state_probe_common.py','state_probe_metrics.py','state_probe_baselines.py',
         'publish_state_probes.py','watch_state_probes.py','watch_training.py']
     for name in names:

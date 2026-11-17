@@ -1,4 +1,10 @@
 """Verify checkpoint readouts and publish accuracy against world-model training exposure."""
+
+try:
+    from results_paths import result_path, result_relative_path
+except ModuleNotFoundError:
+    from scripts.results_paths import result_path, result_relative_path
+
 import argparse
 from collections import defaultdict
 import csv
@@ -147,7 +153,7 @@ def baseline(baselines,target,split,name,field):
 
 
 def publish(run,manifest,metrics,rows,baselines,verification,weights,experiment):
-    root=PROJECT/'results';folder=root/'alfworld/text-jepa'/experiment;archive=root/'archive/alfworld/text-jepa'/experiment
+    root=PROJECT/'results';folder=result_path(root, experiment);archive=root/'archive/alfworld/text-jepa'/experiment
     identity=dict(run=str(run),created_utc=manifest['created_utc'],prior_run=manifest['prior_run'],
         dataset_sha256=manifest['dataset_sha256'],split_sha256=manifest['split_sha256'],steps=list(STEPS),weights=list(weights))
     if (archive/'publication.json').exists():assert json.loads((archive/'publication.json').read_text())['identity']==identity
@@ -263,7 +269,7 @@ def main():
         name=manifest['experiment'].removesuffix('10_25_50')+str(weight)
         folders.append(publish(run,manifest,metrics,rows,baselines,verification,[weight],name))
     folders.append(publish(run,manifest,metrics,rows,baselines,verification,WEIGHTS,manifest['experiment']))
-    parent=PROJECT/'results/alfworld/text-jepa'/manifest['parent_experiment']
+    parent=result_path(PROJECT / 'results', manifest['parent_experiment'])
     link=f"\n\n[Five-checkpoint probe training dynamics: updates 0/100/300/600/1000](../{manifest['experiment']}/README.md). The final-checkpoint results above are preserved.\n"
     text=(parent/'README.md').read_text()
     if link not in text:
@@ -274,7 +280,7 @@ def main():
         publication=json.loads((archive/'publication.json').read_text())
         publication['published_sha256']['README.md']=digest(parent/'README.md')
         save(archive/'publication.json',publication)
-    index=PROJECT/'results/README.md';entry=f"- [ALFWorld / Text-JEPA: probe training dynamics](alfworld/text-jepa/{manifest['experiment']}/README.md) — steps 0/100/300/600/1000, SIGReg 10/25/50.\n"
+    index=PROJECT/'results/README.md';entry=f"- [ALFWorld / Text-JEPA: probe training dynamics](alfworld/text-jepa/{result_relative_path(manifest['experiment'])}/README.md) — steps 0/100/300/600/1000, SIGReg 10/25/50.\n"
     if entry not in index.read_text():index.write_text(index.read_text()+entry)
     save(run/'publication_verified.json',dict(verification,results=folders[-1],candidate_results=folders[:-1],csv_values_match=True,png_decoded=True))
     print(json.dumps(dict(results=folders,verification=verification)))
