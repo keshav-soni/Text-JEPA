@@ -153,34 +153,31 @@ Text-JEPA/
 
 ## Setup & Quickstart
 
+For a standalone GPU machine, install the combined conda runtime and official
+ALFWorld game assets (no model checkpoints or collected trajectories):
+
 ```bash
-# 1. Install the text-only ALFWorld runtime (Python 3.10, managed by uv)
-bash scripts/setup_env.sh
-source env.sh
-
-# Fetch only official game definitions, build split manifests, and check reset/step
-python scripts/prepare_alfworld.py --download --stage-local --smoke-test
-
-# Check setup and split isolation (no model download or trajectory collection)
-python -m pytest tests/test_alfworld_setup.py
-
-# 2. Build the separate pinned CUDA training runtime on local disk
-bash scripts/setup_training_env.sh
+bash scripts/setup_conda_env.sh
 source env-train.sh
-
-# 3. Run unit tests
-pytest tests/
 ```
 
-On Delta, `env.sh` follows the `belief_lewm` setup: the virtualenv lives in
-`.venv`, while ALFWorld assets and Hugging Face/uv caches live under
-`/work/hdd/bgzj/skumar4/text-jepa`. Source it after `~/.bashrc` to override the
-home shell's cache paths. No changes to `~/.bashrc` are required. Set
-`TEXT_JEPA_RUNTIME_ROOT` before sourcing it to select another runtime location.
+The local environment lives at `.conda/envs/text-jepa` (Python 3.10,
+PyTorch 2.8.0 with CUDA 12.8, ALFWorld 0.4.2 and TextWorld 1.7.0).
+Both `env.sh` and `env-train.sh` activate it. Runtime assets and caches default to
+`.cache/runtime`; set `TEXT_JEPA_RUNTIME_ROOT` before sourcing to override this.
+No shell startup files are modified. The setup command verifies a real game
+reset/step and records game split manifests in `$ALFWORLD_DATA/manifests`.
 
-`requirements-alfworld.txt` records direct dependency constraints;
-`requirements-alfworld.lock.txt` pins the complete verified runtime installed by
-`setup_env.sh`. Training dependencies remain separate in `requirements.txt`.
+Verify the runtime without fetching model weights:
+
+```bash
+source env-train.sh
+python -m pip check
+python -m pytest tests/
+```
+
+`requirements-local.lock.txt` combines the pinned training, simulator, and
+reporting packages, using the training lock’s tqdm 4.67.1 for the shared runtime. The older uv setup scripts remain available for cluster builds.
 
 `prepare_alfworld.py` downloads only official JSON metadata and compiled TextWorld
 games, plus the package's PDDL/grammar logic. It records asset URLs/checksums in

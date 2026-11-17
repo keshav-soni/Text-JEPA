@@ -52,3 +52,8 @@ data/trajectories/*.jsonl
 
 # Downloaded ALFWorld game assets
 data/alfworld/
+
+AGENTS.md
+
+# Local conda installation and runtime caches
+.conda/
