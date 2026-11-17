@@ -1,0 +1,13 @@
+{
+  "verified_utc": "2026-11-14T18:34:19.369288+00:00",
+  "csv_rows": 3031,
+  "row_counts": {
+    "probe_initial": 1,
+    "train_step": 3000,
+    "probe_final": 1,
+    "probe_checkpoint": 29
+  },
+  "numeric_values_match_logs": true,
+  "png_decoded": true,
+  "sigreg_batch_scaling": false
+}

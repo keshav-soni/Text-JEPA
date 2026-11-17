@@ -72,10 +72,18 @@ def main():
     scope=next(iter(scopes))
     averaged=scope=='initial_and_future_horizon_mean'
     recipe=[]
+    architectures=[]
     warmups=[]
     for run,(manifest,_,_) in zip(runs,loaded):
         selection=json.loads((run/'selection.json').read_text())
         config=json.loads((run/'config.yaml').read_text())
+        model=config['model']
+        state,action,hidden=model['latent_dim'],model['action_dim'],model['hidden_dim']
+        description=(f"observation projection 768→1024→BatchNorm→GELU→{state}; "
+                     f"action projection 768→1024→LayerNorm→GELU→{action}; "
+                     f"residual next-state MLP {state+action}→{hidden}→{hidden}→{state}")
+        if description not in architectures:
+            architectures.append(description)
         warmups.append(config.get('warmup_updates',int(manifest['updates']*.1)))
         recipe.append(f"{selection['dataset_windows']:,} windows / {selection['population_trajectories']:,} trajectories")
     update_label='/'.join(f"{u:,}" for u in sorted({m['updates'] for m,_,_ in loaded}))
@@ -166,7 +174,7 @@ def main():
 
 Completed full-corpus training: batches {', '.join(str(b) for b in sorted({m['batch_size'] for m,_,_ in loaded}))}, peak LR 1e-3, SIGReg weights {', '.join(str(w) for w in sorted({m['sigreg_weight'] for m,_,_ in loaded}))}, seed 42. Exposure: {exposure_label}. Corpus per supplied run: {'; '.join(recipe)}. Candidates shuffle all real ALFWorld K=3 windows in each epoch and drop the final incomplete batch. All trajectories belong to official training episodes; real no-op transitions are retained. No validation/test data or held-out split. Equal updates with different batch sizes do not imply equal data exposure.
 
-Frozen RoBERTa-base; learned attention pooling; observation projection 768→1024→BatchNorm→GELU→64; action projection 768→1024→LayerNorm→GELU→64; residual next-state MLP 128→512→512→64; detached targets, no EMA. AdamW, weight decay .01, clip norm 1.0, {warmup_label}-update linear warmup followed by cosine decay. FP32. Text budget 510 (512 with special tokens), action budget 32. SIGReg uses 1,024 random projections and 17 knots, with **no batch multiplier**. Raw discrepancy and its weighted contribution are separate CSV columns.
+Frozen RoBERTa-base; learned attention pooling; {'; '.join(architectures)}; detached targets, no EMA. AdamW, weight decay .01, clip norm 1.0, {warmup_label}-update linear warmup followed by cosine decay. FP32. Text budget 510 (512 with special tokens), action budget 32. SIGReg uses 1,024 random projections and 17 knots, with **no batch multiplier**. Raw discrepancy and its weighted contribution are separate CSV columns.
 
 {scope_note}
 

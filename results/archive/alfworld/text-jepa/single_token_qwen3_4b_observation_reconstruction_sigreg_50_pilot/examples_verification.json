@@ -1,0 +1,78 @@
+{
+  "source_run": "/work/hdd/bgzj/skumar4/text-jepa/decoder-runs/single_token_qwen3_4b_observation_reconstruction_sigreg_50_pilot",
+  "adapter_step": 1000,
+  "wm_step": 3000,
+  "scope": "training_diagnostic",
+  "selected_targets": 24,
+  "exported_generations": 108,
+  "checked_source_generations": 4608,
+  "panel_indices_zero_based": {
+    "0": {
+      "0": "first four in saved panel order",
+      "1": "first four in saved panel order",
+      "2": "first four in saved panel order",
+      "3": "first four in saved panel order",
+      "8": "first additional exact reconstruction",
+      "31": "highest-word-F1 additional non-exact reconstruction"
+    },
+    "1": {
+      "0": "first four in saved panel order",
+      "1": "first four in saved panel order",
+      "2": "first four in saved panel order",
+      "3": "first four in saved panel order",
+      "4": "first additional exact reconstruction",
+      "67": "highest-word-F1 additional non-exact reconstruction"
+    },
+    "2": {
+      "0": "first four in saved panel order",
+      "1": "first four in saved panel order",
+      "2": "first four in saved panel order",
+      "3": "first four in saved panel order",
+      "7": "first additional exact reconstruction",
+      "183": "highest-word-F1 additional non-exact reconstruction"
+    },
+    "3": {
+      "0": "first four in saved panel order",
+      "1": "first four in saved panel order",
+      "2": "first four in saved panel order",
+      "3": "first four in saved panel order",
+      "4": "first additional exact reconstruction",
+      "108": "highest-word-F1 additional non-exact reconstruction"
+    }
+  },
+  "source_sha256": {
+    "/work/hdd/bgzj/skumar4/text-jepa/decoder-runs/single_token_qwen3_4b_observation_reconstruction_sigreg_50_pilot/eval_001000_0_correct.json": "968c056414bfde6c626a59ab09c112ac2faa0c67522567711e1200e4b135f4a4",
+    "/work/hdd/bgzj/skumar4/text-jepa/decoder-runs/single_token_qwen3_4b_observation_reconstruction_sigreg_50_pilot/eval_001000_0_shuffled.json": "a6c0f88b7434afe5cd1a8be56bed2fe10d8df97cb9479aaa21f99e05f59d22f5",
+    "/work/hdd/bgzj/skumar4/text-jepa/decoder-runs/single_token_qwen3_4b_observation_reconstruction_sigreg_50_pilot/eval_001000_0_constant.json": "4b1547ef7668e938ab9214b29078e054e5a0e071eadabfe0440a9c13e8d7b305",
+    "/work/hdd/bgzj/skumar4/text-jepa/decoder-runs/single_token_qwen3_4b_observation_reconstruction_sigreg_50_pilot/eval_001000_1_correct.json": "710b919614087f584ff2e49c570191ab8968593d06c3dcf8897a90ac39346a9e",
+    "/work/hdd/bgzj/skumar4/text-jepa/decoder-runs/single_token_qwen3_4b_observation_reconstruction_sigreg_50_pilot/eval_001000_1_shuffled.json": "f49c13ce246b4b5028c70a48cafb462b433d1278b8d11b6c651e48a861c0e4df",
+    "/work/hdd/bgzj/skumar4/text-jepa/decoder-runs/single_token_qwen3_4b_observation_reconstruction_sigreg_50_pilot/eval_001000_1_constant.json": "6380932c21a63551964381412642b2b92abb299376ac97215f8ddee50a9286c9",
+    "/work/hdd/bgzj/skumar4/text-jepa/decoder-runs/single_token_qwen3_4b_observation_reconstruction_sigreg_50_pilot/eval_001000_1_encoded_target.json": "738d7b52c5a591105b670a54d131fefafd254d7963d517ace6563e210b1c96d5",
+    "/work/hdd/bgzj/skumar4/text-jepa/decoder-runs/single_token_qwen3_4b_observation_reconstruction_sigreg_50_pilot/eval_001000_1_persistence.json": "38b6f090232ef23fb1ef8b2bbb19cc80ed9b9f4b5088b1c2f067ff8ae36dacda",
+    "/work/hdd/bgzj/skumar4/text-jepa/decoder-runs/single_token_qwen3_4b_observation_reconstruction_sigreg_50_pilot/eval_001000_2_correct.json": "67a3dd7146a182b851890e0db9f3943bea432e1c0120fccbf0b70f73622c97f8",
+    "/work/hdd/bgzj/skumar4/text-jepa/decoder-runs/single_token_qwen3_4b_observation_reconstruction_sigreg_50_pilot/eval_001000_2_shuffled.json": "542ccea750bbfc9104f628c0333c90349a5e84476ebc1624bb4119c510d34c0f",
+    "/work/hdd/bgzj/skumar4/text-jepa/decoder-runs/single_token_qwen3_4b_observation_reconstruction_sigreg_50_pilot/eval_001000_2_constant.json": "6e22b9dfba8617a360bc9af53dd075023e939fcd7be60678e01c9426d6c8080a",
+    "/work/hdd/bgzj/skumar4/text-jepa/decoder-runs/single_token_qwen3_4b_observation_reconstruction_sigreg_50_pilot/eval_001000_2_encoded_target.json": "2f9a4e3ffee262e9c3573049c034d71f9aab0070b8b46f1b4cb489e0fd1eccfa",
+    "/work/hdd/bgzj/skumar4/text-jepa/decoder-runs/single_token_qwen3_4b_observation_reconstruction_sigreg_50_pilot/eval_001000_2_persistence.json": "309c6c0d7b5db6f4fd43f04171375767b66608de0cdee304f57055b69f59a4be",
+    "/work/hdd/bgzj/skumar4/text-jepa/decoder-runs/single_token_qwen3_4b_observation_reconstruction_sigreg_50_pilot/eval_001000_3_correct.json": "97839bb401d438e7453b3833df423e4894db05012cf7fcc8831c66583f773200",
+    "/work/hdd/bgzj/skumar4/text-jepa/decoder-runs/single_token_qwen3_4b_observation_reconstruction_sigreg_50_pilot/eval_001000_3_shuffled.json": "09f8f3ab2b48268ac38e47a1328830d8310121ba857fb017aecf95b59e414314",
+    "/work/hdd/bgzj/skumar4/text-jepa/decoder-runs/single_token_qwen3_4b_observation_reconstruction_sigreg_50_pilot/eval_001000_3_constant.json": "41d40e890d041629165340eded3738dff3f6112e3ed914442ec54a50a3b30601",
+    "/work/hdd/bgzj/skumar4/text-jepa/decoder-runs/single_token_qwen3_4b_observation_reconstruction_sigreg_50_pilot/eval_001000_3_encoded_target.json": "f98dff15bda9d4eb7b47d13ebb00991dda4340076aeed8d22551d8b0ca3be5a9",
+    "/work/hdd/bgzj/skumar4/text-jepa/decoder-runs/single_token_qwen3_4b_observation_reconstruction_sigreg_50_pilot/eval_001000_3_persistence.json": "5a1e747ff95b1c2cb9b91c80cc8c34e79ced7679351675032c03bf05b64737a5"
+  },
+  "dataset_sha256": "eda08a56f04ce52d73fcf600b9e2918f054977e467d247bde677cb03ae45f78f",
+  "outputs": {
+    "examples.csv": {
+      "sha256": "5dd4f30246b39ee3720191d203e39568f73e9532584b53c0311328b7df43bbb4",
+      "bytes": 119270
+    },
+    "examples.md": {
+      "sha256": "22d9914b047eba737bbd00b459c7863dd1b16bd843c293a208316c8088a9089e",
+      "bytes": 42280
+    }
+  },
+  "source_scores_and_target_identities_verified": true,
+  "full_generated_text_preserved": true,
+  "csv_roundtrip_verified": true,
+  "constant_mean_not_random": true
+}

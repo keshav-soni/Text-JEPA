@@ -1,0 +1,10 @@
+{
+  "complete": true,
+  "training_rows": 1000,
+  "panel_rows": 13,
+  "baseline_examples_rescored": 768,
+  "matched_target_identities": true,
+  "comparison_experiment": "single_token_qwen3_4b_frozen_roberta_vs_wm_current_reconstruction",
+  "csv_sha256": "804974cfcaae86b2ece0047b9ce8dd2e4a6f5b96f4382f6735b18e8357739c0d",
+  "figure_sha256": "789466c179b30a34db3349365a6d506da9ca4c2d68d3b9e783a54d3e628363c0"
+}

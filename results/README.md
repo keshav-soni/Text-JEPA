@@ -31,3 +31,11 @@
 - [ALFWorld / Text-JEPA: expanded_corpus_3000_updates_horizon_mean_sigreg_75](alfworld/text-jepa/expanded_corpus_3000_updates_horizon_mean_sigreg_75/README.md) — full-corpus, 3,000 updates per setting.
 - [ALFWorld / Text-JEPA: expanded_corpus_3000_updates_horizon_mean_sigreg_100](alfworld/text-jepa/expanded_corpus_3000_updates_horizon_mean_sigreg_100/README.md) — full-corpus, 3,000 updates per setting.
 - [ALFWorld / Text-JEPA: expanded_corpus_3000_updates_horizon_mean_sigreg_50_75_100_comparison](alfworld/text-jepa/expanded_corpus_3000_updates_horizon_mean_sigreg_50_75_100_comparison/README.md) — full-corpus, 3,000 updates per setting.
+
+- [ALFWorld / Text-JEPA: single-token frozen Qwen3-4B observation reconstruction](alfworld/text-jepa/single_token_qwen3_4b_observation_reconstruction_sigreg_50_pilot/README.md) — completed 1,000-update adapter pilot; current/future reconstruction and shuffled, constant, and persistence controls; training diagnostics only.
+
+- [ALFWorld / Text-JEPA: single_token_qwen3_4b_frozen_roberta_current_only_pilot](alfworld/text-jepa/single_token_qwen3_4b_frozen_roberta_current_only_pilot/README.md) — current-state reconstruction; training diagnostics only.
+
+- [ALFWorld / Text-JEPA: single_token_qwen3_4b_frozen_roberta_vs_wm_current_reconstruction](alfworld/text-jepa/single_token_qwen3_4b_frozen_roberta_vs_wm_current_reconstruction/README.md) — current-state reconstruction; training diagnostics only.
+- [ALFWorld / Text-JEPA: expanded_corpus_3000_updates_state_768_action_64_predictor_1024_sigreg_50](alfworld/text-jepa/expanded_corpus_3000_updates_state_768_action_64_predictor_1024_sigreg_50/README.md) — full-corpus, 3,000 updates per setting.
+- [ALFWorld / Text-JEPA: expanded_corpus_3000_updates_state_64_768_predictor_capacity_comparison](alfworld/text-jepa/expanded_corpus_3000_updates_state_64_768_predictor_capacity_comparison/README.md) — matched state/predictor capacity comparison.

@@ -130,7 +130,7 @@ def print_diagnostic_report(results: Dict[str, Any]) -> None:
     print("           TEXT-JEPA EVALUATION & DIAGNOSTIC REPORT")
     print("=" * 65)
     print(f"Evaluated Samples: {results.get('num_evaluated_samples', 0)}")
-    print(f"Latent Effective Rank (out of 64): {results.get('latent_effective_rank', 0.0):.2f}")
+    print(f"Latent Effective Rank (sample-limited): {results.get('latent_effective_rank', 0.0):.2f}")
     print(f"Latent Dimension Avg Std: {results.get('latent_avg_std', 0.0):.3f} (Min Std: {results.get('latent_min_std', 0.0):.3f})")
     print("-" * 65)
     print(f"{'Horizon':<10} | {'Model MSE':<12} | {'Identity Baseline':<18} | {'Scramble MSE':<12}")

@@ -128,10 +128,12 @@ class TextJEPAEncoders(nn.Module):
         model_name: str = "roberta-base",
         latent_dim: int = 64,
         use_layer_norm: bool = True,
+        action_dim: Optional[int] = None,
     ):
         super().__init__()
         self.model_name = model_name
         self.latent_dim = latent_dim
+        self.action_dim = latent_dim if action_dim is None else action_dim
 
         # Load backbone and strictly freeze all parameters
         self.backbone = AutoModel.from_pretrained(model_name)
@@ -150,7 +152,7 @@ class TextJEPAEncoders(nn.Module):
         # Action Head (psi_A)
         self.action_head = ProjectionHead(
             embed_dim=embed_dim,
-            latent_dim=latent_dim,
+            latent_dim=self.action_dim,
             use_layer_norm=use_layer_norm,
         )
 
@@ -189,7 +191,7 @@ class TextJEPAEncoders(nn.Module):
         """Encodes textual action a_t into action latent vector a_t.
 
         Returns:
-            a_t: [B, latent_dim]
+            a_t: [B, action_dim]
         """
         feats = self.extract_features(input_ids, attention_mask)
         return self.action_head(feats, attention_mask=attention_mask)

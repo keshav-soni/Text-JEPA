@@ -57,6 +57,12 @@ def main():
             assert math.isclose(row['applied_learning_rate'],expected_lr,abs_tol=1e-12)
             assert math.isclose(row['train/total_loss'],row['train/pred_loss']+config['sigreg_weight']*row['train/sigreg_loss'],rel_tol=1e-5,abs_tol=1e-6)
     assert set(saved['modules'])=={'observation','action','predictor'}
+    state,action,hidden=(config['model'][key] for key in ['latent_dim','action_dim','hidden_dim'])
+    assert saved['modules']['observation']['output_proj.weight'].shape==(state,1024)
+    assert saved['modules']['action']['output_proj.weight'].shape==(action,1024)
+    assert saved['modules']['predictor']['net.0.weight'].shape==(hidden,state+action)
+    assert saved['modules']['predictor']['net.2.weight'].shape==(hidden,hidden)
+    assert saved['modules']['predictor']['net.4.weight'].shape==(state,hidden)
     tensors=0
     for state in saved['modules'].values():
         for value in state.values():
@@ -69,7 +75,7 @@ def main():
     for name,state in saved['modules'].items():
         assert all(torch.equal(value,final['modules'][name][key]) for key,value in state.items())
     result=dict(verified=True,completed_updates=updates,config_matches=True,dataset_matches=True,
-                scheduler_last_epoch=updates,finite_module_tensors=tensors,
+                scheduler_last_epoch=updates,finite_module_tensors=tensors,model_dimensions_verified=config['model'],
                 final_checkpoint_sha256=hashlib.sha256((run/'checkpoints/latest.pt').read_bytes()).hexdigest())
     if manifest.get('sigreg_scope')=='initial_and_future_horizon_mean':
         result.update(sigreg_scope=manifest['sigreg_scope'],source_and_dataset_hashes_verified=True,

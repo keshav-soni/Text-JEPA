@@ -119,6 +119,16 @@ def main():
     event('data_ready', windows=population, episodes=len(episodes), **hardware)
     model = TextJEPA(model_name=model_name, **config['model']).to(device)
     modules = dict(observation=model.encoders.obs_head, action=model.encoders.action_head, predictor=model.predictor)
+    architecture = dict(model=config['model'],
+        trainable_parameters={name:sum(p.numel() for p in module.parameters() if p.requires_grad)
+                              for name,module in modules.items()},
+        frozen_backbone_parameters=sum(p.numel() for p in model.encoders.backbone.parameters()),
+        backbone_frozen=all(not p.requires_grad for p in model.encoders.backbone.parameters()))
+    assert architecture['backbone_frozen']
+    assert model.encoders.obs_head.output_proj.out_features == config['model']['latent_dim']
+    assert model.encoders.action_head.output_proj.out_features == config['model']['action_dim']
+    architecture['total_trainable_parameters']=sum(architecture['trainable_parameters'].values())
+    save(run/'architecture.json',architecture)
     parameters = [p for p in model.parameters() if p.requires_grad]
     opt = torch.optim.AdamW(parameters, lr=lr, weight_decay=0.01)
     scheduler = make_scheduler(opt, config)

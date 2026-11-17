@@ -122,6 +122,14 @@ def main():
                         'Weights, data, seed, batch64, 300-update warmup and horizon averaging are fixed in the manifests. '
                         'No new supervised readouts were authorized by this training task. Do not compare differently weighted '
                         'total objectives as the same metric. Do not overwrite the reference or earlier experiments.')
+                if study.get('architecture_comparison'):
+                    message += (f' This is the authorized architecture experiment: {study["model"]}. '
+                        f'Reuse baseline {study["reference_run"]}; never retrain or overwrite it. '
+                        'The workflow publisher must export the new candidate and a separate architecture comparison. '
+                        'Keep actions at 64, state at 768, predictor hidden width 1024. '
+                        'The fixed 64-example effective-rank probe has a centered rank ceiling of 63, '
+                        'so it cannot measure the full rank of a 768-dimensional representation. '
+                        'No supervised readouts are authorized. Mark the study complete only after both reports are verified.')
             try:
                 result=subprocess.run(['codex','queue','--thread',run['thread_id'],'--message',message],text=True,capture_output=True,check=True,timeout=30)
                 receipt.update(delivery='queued',receipt=result.stdout.strip(),queued_utc=datetime.now(timezone.utc).isoformat())

@@ -1,0 +1,10 @@
+{
+  "complete": true,
+  "training_rows": 1000,
+  "evaluation_rows": 58,
+  "csv_sha256": "1de30b8549e1db40af26d4821621174930c53d647f3e74fbe4134156dbb2f73c",
+  "figure_sha256": "fecd125630564fa95c1b05d8cdb33fdb2978a8c5d5ee6983fce6f8ee1f95fe1d",
+  "scores_recomputed": true,
+  "figure_rendered": true,
+  "source_run": "/work/hdd/bgzj/skumar4/text-jepa/decoder-runs/single_token_qwen3_4b_observation_reconstruction_sigreg_50_pilot"
+}

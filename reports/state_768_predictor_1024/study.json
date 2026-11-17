@@ -1,0 +1,110 @@
+{
+  "study": "expanded_corpus_3000_updates_state_768_action_64_predictor_1024_sigreg_50",
+  "created_utc": "2026-11-13T23:00:03.513425+00:00",
+  "thread_id": "01a1d719-2f7e-74f0-800a-73f629534ee0",
+  "status": "complete",
+  "workflow_complete": true,
+  "architecture_comparison": true,
+  "model": {
+    "latent_dim": 768,
+    "action_dim": 64,
+    "hidden_dim": 1024,
+    "use_layer_norm": true
+  },
+  "new_run": "/work/hdd/bgzj/skumar4/text-jepa/training-runs/expanded_corpus_3000_updates_state_768_action_64_predictor_1024_sigreg_50",
+  "reference_run": "/work/hdd/bgzj/skumar4/text-jepa/training-runs/expanded_corpus_3000_updates_horizon_mean_sigreg_50",
+  "run_directories": [
+    "/work/hdd/bgzj/skumar4/text-jepa/training-runs/expanded_corpus_3000_updates_horizon_mean_sigreg_50",
+    "/work/hdd/bgzj/skumar4/text-jepa/training-runs/expanded_corpus_3000_updates_state_768_action_64_predictor_1024_sigreg_50"
+  ],
+  "new_run_directories": [
+    "/work/hdd/bgzj/skumar4/text-jepa/training-runs/expanded_corpus_3000_updates_state_768_action_64_predictor_1024_sigreg_50"
+  ],
+  "new_experiment": "expanded_corpus_3000_updates_state_768_action_64_predictor_1024_sigreg_50",
+  "comparison_experiment": "expanded_corpus_3000_updates_state_64_768_predictor_capacity_comparison",
+  "results_root": "/projects/bgzj/Text-JEPA/results",
+  "sigreg_weight": 50,
+  "batch_size": 64,
+  "learning_rate": 0.001,
+  "updates": 3000,
+  "warmup_updates": 300,
+  "seed": 42,
+  "processed_windows_per_run": 192000,
+  "dataset_windows": 42078,
+  "trajectories": 5567,
+  "training_only": true,
+  "held_out": false,
+  "sigreg_batch_scaling": false,
+  "sigreg_scope": "initial_and_future_horizon_mean",
+  "supervised_probes_authorized": false,
+  "offline_tests_passed": 55,
+  "expected_trainable_parameters": 5123136,
+  "checkpoint_verifier_command": [
+    "/usr/bin/python",
+    "-c",
+    "import json; from pathlib import Path; v=json.loads(Path('/work/hdd/bgzj/skumar4/text-jepa/training-runs/expanded_corpus_3000_updates_state_768_action_64_predictor_1024_sigreg_50/checkpoint_verification.json').read_text()); assert v[\"verified\"] and v[\"completed_updates\"]==3000 and v[\"model_dimensions_verified\"]=={'latent_dim': 768, 'action_dim': 64, 'hidden_dim': 1024, 'use_layer_norm': True}; print(\"Compute-node checkpoint and architecture verification passed\")"
+  ],
+  "publisher_command": [
+    "/tmp/text-jepa-results/bin/python",
+    "-B",
+    "/work/hdd/bgzj/skumar4/text-jepa/training-runs/expanded_corpus_3000_updates_state_768_action_64_predictor_1024_sigreg_50/source/scripts/publish_architecture_training.py",
+    "--study-file",
+    "/projects/bgzj/Text-JEPA/reports/state_768_predictor_1024/study.json"
+  ],
+  "preflight_job": {
+    "job_id": "23912299",
+    "monitor_pid": 1765334,
+    "monitor_session_id": 1765334,
+    "allocation_pid": 1765032,
+    "allocation_session_id": 1765032,
+    "monitor_host": "dt-login01.delta.ncsa.illinois.edu",
+    "notification_delivery": "queued",
+    "monitor_status_path": "/work/hdd/bgzj/skumar4/text-jepa/training-runs/expanded_corpus_3000_updates_state_768_action_64_predictor_1024_sigreg_50/monitor_23912299.json"
+  },
+  "last_verified_utc": "2026-11-14T18:38:21.095055+00:00",
+  "preflight": {
+    "verified": true,
+    "completed_updates": 10,
+    "finite_steps": true,
+    "checkpoint_shapes_verified": true,
+    "trainable_parameters": 5123136,
+    "frozen_backbone_parameters": 124645632,
+    "exact_baseline_sampling_and_lr_verified": true,
+    "prediction_sigreg_weighting_verified": true,
+    "checkpoint_sha256": "9c1196dd0b935dcc0af79c76ef1de2aeaaf8d35383c0d94e063bb85a69d17b04",
+    "verified_utc": "2026-11-13T23:02:33.048700+00:00"
+  },
+  "production_job": {
+    "job_id": "23912407",
+    "monitor_pid": 1811720,
+    "monitor_session_id": 1811720,
+    "monitor_host": "dt-login01.delta.ncsa.illinois.edu",
+    "notification_delivery": "queued",
+    "status_path": "/work/hdd/bgzj/skumar4/text-jepa/training-runs/expanded_corpus_3000_updates_state_768_action_64_predictor_1024_sigreg_50/monitor_23912407.json",
+    "partitions": [
+      "gpuA40x4",
+      "gpuA100x4"
+    ],
+    "walltime_minutes": 109,
+    "job_state": "COMPLETED",
+    "exit_code": "0:0",
+    "terminal_notification_delivery": "queued",
+    "monitor_alive": false
+  },
+  "publication_complete": true,
+  "comparison_results": "/projects/bgzj/Text-JEPA/results/alfworld/text-jepa/expanded_corpus_3000_updates_state_64_768_predictor_capacity_comparison",
+  "candidate_results": "/projects/bgzj/Text-JEPA/results/alfworld/text-jepa/expanded_corpus_3000_updates_state_768_action_64_predictor_1024_sigreg_50",
+  "verification": "/projects/bgzj/Text-JEPA/results/archive/alfworld/text-jepa/expanded_corpus_3000_updates_state_64_768_predictor_capacity_comparison/verification.json",
+  "independent_publication_verified": true,
+  "independent_verification": "/projects/bgzj/Text-JEPA/results/archive/alfworld/text-jepa/expanded_corpus_3000_updates_state_64_768_predictor_capacity_comparison/independent_publication_verification.json",
+  "rendered_figures_visually_inspected": true,
+  "handled": true,
+  "completed_utc": "2026-11-14T18:38:21.095055+00:00",
+  "analysis_file": "/work/hdd/bgzj/skumar4/text-jepa/training-runs/expanded_corpus_3000_updates_state_768_action_64_predictor_1024_sigreg_50/analysis.json",
+  "comparison_metrics": {
+    "prediction_loss_relative_reduction_percent": 8.442388284610768,
+    "prediction_over_identity_relative_reduction_percent": 5.904078917591771,
+    "effective_rank_change": -2.232372283935547,
+    "probe_sigreg_relative_increase_percent": 11.947120407771106
+  }
+}

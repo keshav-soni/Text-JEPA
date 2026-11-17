@@ -1,0 +1,11 @@
+{
+  "complete": true,
+  "checkpoint_updates": 1000,
+  "csv_rows": 1058,
+  "generated_examples_independently_rescored": 6656,
+  "target_identities_verified": true,
+  "normalization_verified": true,
+  "shuffle_generation_equivalence_verified": true,
+  "figure_visually_inspected": true,
+  "checked_at": 1794600887.069646
+}

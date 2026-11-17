@@ -24,6 +24,9 @@ def main():
     parser.add_argument('--sigreg-weight',type=float,choices=[1.,10.,25.,50.,75.,100.])
     parser.add_argument('--batch-size',type=int,choices=[64,128],default=64)
     parser.add_argument('--updates',type=int,default=1000)
+    parser.add_argument('--latent-dim',type=int,default=64)
+    parser.add_argument('--action-dim',type=int,default=64)
+    parser.add_argument('--hidden-dim',type=int,default=512)
     parser.add_argument('--experiment')
     parser.add_argument('--minutes',type=int,default=40)
     parser.add_argument('--interactive',action='store_true')
@@ -38,6 +41,7 @@ def main():
     args=parser.parse_args()
     assert 5<=args.minutes<=(60 if args.interactive else 120)
     assert args.updates>=100 and args.updates%100==0
+    assert min(args.latent_dim,args.action_dim,args.hidden_dim)>0
     if args.stop_after is not None:
         assert 1<=args.stop_after<=args.updates and not args.debug_resume
     project=Path(__file__).resolve().parents[1]
@@ -81,7 +85,7 @@ def main():
         episodes=[json.loads(line) for line in dataset.read_text().splitlines()]
         assert all(ep['split']==ep['official_split']=='train' and ep['task_id'] in ids and ep['source']['manifest_sha256']['train']==train_digest for ep in episodes)
         save(run/'training_ids.json',ids)
-        config={'model':{'latent_dim':64,'action_dim':64,'hidden_dim':512,'use_layer_norm':True},
+        config={'model':{'latent_dim':args.latent_dim,'action_dim':args.action_dim,'hidden_dim':args.hidden_dim,'use_layer_norm':True},
                 'batch_size':args.batch_size,'learning_rate':.001,'sigreg_weight':args.sigreg_weight,'updates':args.updates,
                 'warmup_updates':int(args.updates*.1),'scheduler':'linear_warmup_cosine','weight_decay':.01,
                 'max_grad_norm':1.,'seed':42,'horizon_k':3,'max_history_tokens':510,
@@ -97,6 +101,7 @@ def main():
                       batch_size=args.batch_size,learning_rate=.001,sigreg_weight=args.sigreg_weight,updates=args.updates,
                       sigreg_batch_scaling=False,full_training_authorized=True,
                       sigreg_scope=config['sigreg_scope'],
+                      model=config['model'],
                       warmup_updates=config['warmup_updates'],
                       experiment=args.experiment,study_file=str(args.study_file.resolve()),handled=False,
                       runtime_archive=str(runtime/'training-env-cu128.tar'))

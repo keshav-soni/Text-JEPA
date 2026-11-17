@@ -35,6 +35,7 @@ class TextJEPA(nn.Module):
             model_name=model_name,
             latent_dim=latent_dim,
             use_layer_norm=use_layer_norm,
+            action_dim=action_dim,
         )
 
         # Residual transition: z_hat_{t+1} = z_t + MLP([z_t; a_t])

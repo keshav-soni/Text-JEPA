@@ -1,0 +1,16 @@
+{
+  "complete": true,
+  "training_updates": 1000,
+  "baseline_csv_rows": 1013,
+  "comparison_csv_rows": 2026,
+  "examples_independently_rescored": 768,
+  "feature_shape": [
+    58779,
+    768
+  ],
+  "normalization_verified": true,
+  "comparison_target_identities_verified": true,
+  "no_predicted_state_features": true,
+  "figures_visually_inspected": true,
+  "checked_at": 1794609702.0454338
+}
