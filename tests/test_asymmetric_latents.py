@@ -64,3 +64,21 @@ def test_standalone_encoder_preserves_implicit_shared_dimension(offline_backbone
     encoders = TextJEPAEncoders(model_name="offline", latent_dim=24)
     assert encoders.obs_head.output_proj.out_features == 24
     assert encoders.action_head.output_proj.out_features == 24
+
+
+def test_fixed_mean_uses_nonpadding_backbone_features_for_dynamics(offline_backbone):
+    model = TextJEPA(model_name="offline", latent_dim=768, observation_pooling="masked_mean")
+    encoders = model.encoders
+    ids = torch.tensor([[1, 2, 3], [4, 5, 0]])
+    mask = torch.tensor([[1, 1, 1], [1, 1, 0]])
+    tokens = encoders.extract_features(ids, mask)
+    expected = torch.stack([tokens[0].mean(0), tokens[1, :2].mean(0)])
+    state, action, _ = model(ids, mask, ids, mask)
+    torch.testing.assert_close(state, expected)
+    assert not state.requires_grad and not list(encoders.obs_head.parameters())
+    predicted = model.rollout(state, action[:, None].expand(-1, 3, -1))
+    targets = encoders.encode_observation(ids.flip(0), mask.flip(0))
+    loss, _ = MultiStepPredictionLoss()(predicted, targets[:, None].expand_as(predicted))
+    loss.backward()
+    for module in (encoders.action_head, model.predictor):
+        assert all(p.grad is not None and p.grad.isfinite().all() for p in module.parameters())

@@ -8,9 +8,9 @@
 ## Current training and evaluation
 
 Train on a fixed, game-disjoint 90/10 split of the combined ALFWorld corpus. The
-default model uses batch 128, LR 0.001 and 3,000 updates. SIGReg has weight 50 and
+default model uses batch 64, peak LR 0.001 and 6,000 updates. SIGReg has weight 50 and
 pools encoded observations at all four window positions. Validation uses frozen
-holding and location probes at updates 0, 1,000, 2,000 and 3,000, rolled forward
+holding and location probes at updates 0, 2,000, 4,000 and 6,000, rolled forward
 0–10 environment steps. See [training and probe commands](data/README.md).
 The experiment descriptions below document earlier configurations.
 
@@ -125,8 +125,7 @@ applies GELU, and projects down to 64 dimensions. It has no analogous structural
 centered output can have rank 64. This permits, but does not guarantee, learning
 a suitable Gaussian distribution.
 
-The model predicts continuous embeddings. The current evaluation reads holding and location from predicted states at horizons 0–10. There is no observation decoder,
-reward/value head, action policy, or implemented latent planner. Evaluation
+The model predicts continuous embeddings. The rollout probes read holding and location from predicted states at horizons 0–10. A separate [observation reconstruction experiment](results/alfworld/text-jepa/observation_reconstruction/README.md) trains a projection from a frozen encoder state into Qwen3-4B to recover the current observation. The world model has no reward/value head, action policy, or implemented latent planner. Evaluation
 provides prediction MSE, an identity baseline, action scrambling, and latent
 spread/effective-rank diagnostics; these do not themselves measure ALFWorld task
 success. The encoder/predictor setup also differs from LeWM's fully trainable,

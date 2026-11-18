@@ -24,17 +24,19 @@ class TextJEPA(nn.Module):
         action_dim: int = 64,
         hidden_dim: int = 512,
         use_layer_norm: bool = True,
+        observation_pooling: str = "learned",
     ):
         super().__init__()
         self.latent_dim = latent_dim
         self.action_dim = action_dim
 
-        # Observation MLP: 1024-wide BatchNorm/GELU, then unnormalized state output.
+        # Observation state uses the configured pooling head.
         # Action MLP: 1024-wide optional LayerNorm/GELU, then unnormalized output.
         self.encoders = TextJEPAEncoders(
             model_name=model_name,
             latent_dim=latent_dim,
             use_layer_norm=use_layer_norm,
+            observation_pooling=observation_pooling,
             action_dim=action_dim,
         )
 

@@ -86,10 +86,12 @@ def main():
     save(run / 'hardware.json', hardware)
     config = yaml.safe_load((run / 'config.yaml').read_text())
     assert config['updates'] == manifest['updates']
-    model_name = os.environ.get('TEXT_JEPA_BACKBONE') or manifest.get('backbone')
+    model_name = manifest.get('backbone') or os.environ.get('TEXT_JEPA_BACKBONE')
     if not model_name:
         raise ValueError('Set TEXT_JEPA_BACKBONE or include a local backbone path in run.json')
     tokenizer = AutoTokenizer.from_pretrained(model_name, local_files_only=True)
+    history_budget = config.get('max_history_tokens', 510)
+    context = history_budget + tokenizer.num_special_tokens_to_add(pair=False)
     dataset_path = Path(manifest['dataset'])
     assert hashlib.sha256(dataset_path.read_bytes()).hexdigest() == manifest['dataset_sha256']
     episodes = [json.loads(line) for line in dataset_path.read_text().splitlines() if line]
@@ -108,7 +110,7 @@ def main():
         pool = torch.load(cache, map_location='cpu', weights_only=False)
     else:
         event('building_full_dataset', episodes=len(episodes))
-        dataset = TrajectoryDataset(episodes, horizon_k=3, max_tokens=510, tokenizer=tokenizer)
+        dataset = TrajectoryDataset(episodes, horizon_k=3, max_tokens=history_budget, tokenizer=tokenizer)
         pool = dataset.samples
         torch.save(pool, cache.with_suffix('.tmp'))
         cache.with_suffix('.tmp').replace(cache)
@@ -130,7 +132,7 @@ def main():
         assert json.loads((run / 'selection.json').read_text()) == selection
     else:
         save(run / 'selection.json', selection)
-    collator = TextJEPACollator(tokenizer, max_obs_length=512, max_action_length=32)
+    collator = TextJEPACollator(tokenizer, max_obs_length=context, max_action_length=32)
     probe_batches = [collator([pool[i] for i in probe_indices[start:start+32]]) for start in (0, 32)]
     event('data_ready', windows=population, episodes=len(episodes), **hardware)
     model = TextJEPA(model_name=model_name, **config['model']).to(device)
@@ -141,7 +143,11 @@ def main():
         frozen_backbone_parameters=sum(p.numel() for p in model.encoders.backbone.parameters()),
         backbone_frozen=all(not p.requires_grad for p in model.encoders.backbone.parameters()))
     assert architecture['backbone_frozen']
-    assert model.encoders.obs_head.output_proj.out_features == config['model']['latent_dim']
+    fixed_mean = config['model'].get('observation_pooling') == 'masked_mean'
+    if fixed_mean:
+        assert architecture['trainable_parameters']['observation'] == 0 and weight == 0
+    else:
+        assert model.encoders.obs_head.output_proj.out_features == model.latent_dim
     assert model.encoders.action_head.output_proj.out_features == config['model']['action_dim']
     architecture['total_trainable_parameters']=sum(architecture['trainable_parameters'].values())
     save(run/'architecture.json',architecture)
@@ -149,7 +155,7 @@ def main():
     opt = torch.optim.AdamW(parameters, lr=lr, weight_decay=0.01)
     scheduler = make_scheduler(opt, config)
     pred = MultiStepPredictionLoss(gamma=1.)
-    sigreg = SIGRegLoss(num_projections=1024, knots=17, pool_over_time=config.get('sigreg_scope') == 'pooled_encoded_states').to(device)
+    sigreg = None if fixed_mean else SIGRegLoss(num_projections=1024, knots=17, pool_over_time=config.get('sigreg_scope') == 'pooled_encoded_states').to(device)
     def probe():
         with torch.random.fork_rng(devices=[torch.cuda.current_device()]):
             torch.manual_seed(123)
@@ -194,6 +200,21 @@ def main():
         temporary = checkpoint.with_suffix('.tmp')
         torch.save(value, temporary)
         temporary.replace(checkpoint)
+    if step == 0 and 'initial_checkpoint' in manifest:
+        source = Path(manifest['initial_checkpoint'])
+        assert hashlib.sha256(source.read_bytes()).hexdigest() == manifest['initial_checkpoint_sha256']
+        initial = torch.load(source, map_location='cpu', weights_only=False)
+        assert initial['completed_updates'] == 0 and initial['split_sha256'] == split_hash
+        assert initial['dataset_sha256'] == manifest['dataset_sha256']
+        init_modules = modules
+        if fixed_mean and initial['config']['model'].get('observation_pooling', 'learned') == 'learned':
+            init_modules = {'action': modules['action']}
+        for name, module in init_modules.items():
+            module.load_state_dict(initial['modules'][name])
+        random.setstate(initial['python_rng'])
+        np.random.set_state(initial['numpy_rng'])
+        torch.set_rng_state(initial['torch_rng'])
+        torch.cuda.set_rng_state_all(initial['cuda_rng'])
     if step == 0 and split_hash:
         import shutil
         save_checkpoint()
@@ -204,11 +225,13 @@ def main():
     event('training', completed_updates=step, planned_updates=updates)
     frozen_cache = None
     unique_histories = {text for row in pool for text in [row['h_0_text'], *row['target_histories']]}
-    estimated_bytes = len(unique_histories) * 512 * model.encoders.backbone.config.hidden_size * 4
-    if split_hash and estimated_bytes + 8 * 2**30 < torch.cuda.mem_get_info()[0]:
+    estimated_bytes = len(unique_histories) * context * model.encoders.backbone.config.hidden_size * 4
+    if split_hash and (context > 512 or estimated_bytes + 8 * 2**30 < torch.cuda.mem_get_info()[0]):
         from frozen_token_cache import FrozenTokenCache
         event('caching_frozen_training_features', histories=len(unique_histories))
-        frozen_cache = FrozenTokenCache(pool, tokenizer, model.encoders, device)
+        frozen_cache = FrozenTokenCache(pool, tokenizer, model.encoders, device, context)
+        if frozen_cache.states is None:
+            frozen_cache = None
     while step < updates:
         if stop or time.monotonic() - started > args.max_seconds - 30 or (args.stop_after is not None and step >= args.stop_after):
             save_checkpoint()

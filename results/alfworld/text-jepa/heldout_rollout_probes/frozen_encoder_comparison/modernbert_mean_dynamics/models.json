@@ -1,0 +1,47 @@
+{
+  "backbone_revision": "8949b909ec900327062f0ebf497f51aef5e6f0c8",
+  "weight_sha256": "340ac08b74eef0d7bdec2d7981a6a3d4249bf0e6aab60634b72ad02c2b8023a9",
+  "tokenizer_sha256": "9fd55248d51d33976b324fc11592e28071da7d41e0e9401dfb7082e30574b7b1",
+  "tokenized_examples_sha256": "9c3a0c4ed03a3256378c08bd4ce582fd3796f141f0dfb0a0f2143eec53588633",
+  "architectures": {
+    "learned_state": {
+      "model": {
+        "latent_dim": 64,
+        "action_dim": 64,
+        "hidden_dim": 512,
+        "use_layer_norm": true
+      },
+      "trainable_parameters": {
+        "observation": 855872,
+        "action": 855872,
+        "predictor": 361536
+      },
+      "frozen_backbone_parameters": 149014272,
+      "backbone_frozen": true,
+      "total_trainable_parameters": 2073280
+    },
+    "fixed_mean": {
+      "model": {
+        "latent_dim": 768,
+        "action_dim": 64,
+        "hidden_dim": 512,
+        "use_layer_norm": true,
+        "observation_pooling": "masked_mean"
+      },
+      "trainable_parameters": {
+        "observation": 0,
+        "action": 855872,
+        "predictor": 1083136
+      },
+      "frozen_backbone_parameters": 149014272,
+      "backbone_frozen": true,
+      "total_trainable_parameters": 1939008
+    }
+  },
+  "reference_checkpoint_sha256": {
+    "step_000000": "6d97fadc9f43a4edbd5fbadccf41a523ad7ce62309bc00a1d2bfdcc76f817a5b",
+    "step_002000": "1fe379c0b32ee866724413ed97d359c88248fd7e4d349549ca03b6c85fc84fe4",
+    "step_004000": "64c5e4e42d3846e5769b262f99db72a3cf922b74ec996ce8e012074fc38bae19",
+    "step_006000": "b09b7c9c4aa095d518b54da3421fb31b259e214509e8c3ea793b6781c7d51840"
+  }
+}

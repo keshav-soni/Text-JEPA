@@ -62,12 +62,18 @@ preparation refuses existing directories. The training command uses the existing
 fixed-update trainer, including restart checkpoints and saved measurements. If
 interrupted, rerun the training command to resume its latest checkpoint.
 
-The locked recipe in `configs/rollout_probes.json` uses 128 windows per update,
-3,000 updates, a peak LR of 0.001, and a 300-update warmup followed by cosine
+The locked recipe in `configs/rollout_probes.json` uses 64 windows per update,
+6,000 updates, a peak LR of 0.001, and a 600-update warmup followed by cosine
 decay. Weight-50 SIGReg pools the four encoded state positions into one batch of
-512 vectors. The 64-dimensional residual predictor rolls forward three steps.
+256 vectors. The 64-dimensional residual predictor rolls forward three steps.
 The sampler shuffles windows from training games only. Each checkpoint records
 the split checksum. The recurring 64-window diagnostic uses training examples.
+
+A local ModernBERT-base snapshot can be selected with `--backbone`. Preparation
+uses its native 8,192-token context in training and probe extraction. Both models
+reserve room for special tokens and use the goal-preserving sliding window when
+a history exceeds the budget. Supply `--initial-checkpoint` with a matched
+step-zero checkpoint to reuse the initial trainable modules and random states.
 
 ## Evaluate the four checkpoints
 

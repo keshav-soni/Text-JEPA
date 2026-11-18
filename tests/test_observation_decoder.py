@@ -64,3 +64,12 @@ def test_backbone_width_produces_one_token():
     adapter=StateToken(torch.zeros(768),torch.ones(768),width=2560)
     assert adapter(torch.randn(2,768)).shape==(2,1,2560)
     assert sum(p.numel() for p in adapter.parameters())==854784
+
+
+def test_heldout_reconstruction_panel_uses_only_validation_frames():
+    from observation_decoder import panel
+    data = {'train_indices': list(range(500)), 'eval_indices': list(range(500, 800))}
+    current, = panel(data)
+    assert current == panel(data)[0]
+    assert len(set(current)) == len(current) == 256
+    assert all(h == 0 and i in data['eval_indices'] for h, i in current)

@@ -47,13 +47,25 @@ def get_device(device_pref: str = "auto") -> torch.device:
     return torch.device(device_pref)
 
 
+def state_regularization(states, sigreg_loss_fn):
+    if sigreg_loss_fn is not None:
+        return sigreg_loss_fn(states)
+    with torch.no_grad():
+        pooled = states.flatten(0, 1)
+        diagnostics = {
+            "latent_mean_norm": pooled.mean(dim=0).norm().item(),
+            "latent_avg_std": pooled.std(dim=0, unbiased=False).mean().item(),
+        }
+    return states.new_zeros(()), diagnostics
+
+
 def train_epoch(
     model: TextJEPA,
     dataloader: DataLoader,
     optimizer: torch.optim.Optimizer,
     scheduler: Optional[Any],
     pred_loss_fn: MultiStepPredictionLoss,
-    sigreg_loss_fn: SIGRegLoss,
+    sigreg_loss_fn: Optional[SIGRegLoss],
     lambda_sigreg: float,
     max_grad_norm: float,
     device: torch.device,
@@ -112,7 +124,7 @@ def train_epoch(
         l_pred, pred_metrics = pred_loss_fn(predicted_latents, target_latents.detach())
         # The configured regularizer pools all encoded positions for this recipe.
         encoded_states = torch.stack([z_0, *targ_latents_list], dim=0)
-        l_sigreg, sig_metrics = sigreg_loss_fn(encoded_states)
+        l_sigreg, sig_metrics = state_regularization(encoded_states, sigreg_loss_fn)
         loss = l_pred + lambda_sigreg * l_sigreg
 
         # 6. Backward and step
@@ -155,7 +167,7 @@ def evaluate_epoch(
     model: TextJEPA,
     dataloader: DataLoader,
     pred_loss_fn: MultiStepPredictionLoss,
-    sigreg_loss_fn: SIGRegLoss,
+    sigreg_loss_fn: Optional[SIGRegLoss],
     lambda_sigreg: float,
     device: torch.device,
 ) -> Dict[str, float]:
@@ -193,7 +205,7 @@ def evaluate_epoch(
 
         l_pred, pred_metrics = pred_loss_fn(predicted_latents, target_latents)
         encoded_states = torch.cat([z_0.unsqueeze(0), target_latents.transpose(0, 1)], dim=0)
-        l_sigreg, sig_metrics = sigreg_loss_fn(encoded_states)
+        l_sigreg, sig_metrics = state_regularization(encoded_states, sigreg_loss_fn)
         loss = l_pred + lambda_sigreg * l_sigreg
         last_sig_metrics = sig_metrics
 
@@ -236,7 +248,9 @@ def train(config: Dict[str, Any]) -> None:
 
     # Initialize Tokenizer and Model
     tokenizer = AutoTokenizer.from_pretrained(config["model"]["backbone_name"])
+    observation_pooling = config["model"].get("observation_pooling", "learned")
     model = TextJEPA(
+        observation_pooling=observation_pooling,
         model_name=config["model"]["backbone_name"],
         latent_dim=config["model"]["latent_dim"],
         action_dim=config["model"]["action_dim"],
@@ -246,11 +260,13 @@ def train(config: Dict[str, Any]) -> None:
 
     # Losses
     pred_loss_fn = MultiStepPredictionLoss(gamma=config["loss"]["gamma"])
-    sigreg_loss_fn = SIGRegLoss(
+    lambda_sigreg = config["loss"]["lambda_sigreg"]
+    if observation_pooling == "masked_mean" and lambda_sigreg != 0:
+        raise ValueError("Use zero SIGReg weight for frozen masked-mean targets")
+    sigreg_loss_fn = None if observation_pooling == "masked_mean" else SIGRegLoss(
         num_projections=config["loss"]["sigreg_num_projections"],
         knots=config["loss"].get("sigreg_knots", 17),
     ).to(device)
-    lambda_sigreg = config["loss"]["lambda_sigreg"]
 
     # Datasets
     collator = TextJEPACollator(

@@ -19,14 +19,14 @@ from state_probe_common import digest, records, save
 from state_probe_metrics import binary_metrics
 
 
-def make_examples(episodes, assignment, tokenizer):
+def make_examples(episodes, assignment, tokenizer, max_history_tokens=510, context=512):
     examples, histories = [], []
     for ep in episodes:
         for t, step in enumerate(ep['steps']):
             # Exactly the training history builder; action t never enters H_t.
             history = ep['steps'][:t] + [dict(obs=step['obs'], action=None)]
-            text = build_history_string(ep['task_desc'], history, max_tokens=510, tokenizer=tokenizer)
-            encoded = tokenizer(text, truncation=True, max_length=512)
+            text = build_history_string(ep['task_desc'], history, max_tokens=max_history_tokens, tokenizer=tokenizer)
+            encoded = tokenizer(text, truncation=True, max_length=context)
             examples.append(dict(trajectory_id=ep['trajectory_id'], task_id=ep['task_id'],
                 task_type=ep['task_type'], timestep=t, terminal=step['action'] is None,
                 split=assignment[ep['trajectory_id']],
@@ -54,7 +54,9 @@ def extract(run, preflight=False, batch_size=32):
     torch.set_num_threads(4)
     tokenizer = AutoTokenizer.from_pretrained(manifest['backbone'], local_files_only=True)
     episodes = records(labelled)
-    examples, histories = make_examples(episodes, split['assignment'], tokenizer)
+    budget = manifest.get('max_history_tokens', 510)
+    context = budget + tokenizer.num_special_tokens_to_add(pair=False)
+    examples, histories = make_examples(episodes, split['assignment'], tokenizer, budget, context)
     cache = run/(prefix+'features')
     cache.mkdir(exist_ok=True)
     metadata = cache/'examples.jsonl'
@@ -69,6 +71,7 @@ def extract(run, preflight=False, batch_size=32):
     model_config = manifest.get('model', {})
     latent_dim = model_config.get('latent_dim', 64)
     encoders = TextJEPAEncoders(model_name=manifest['backbone'], latent_dim=latent_dim,
+        observation_pooling=model_config.get('observation_pooling', 'learned'),
         action_dim=model_config.get('action_dim', latent_dim),
         use_layer_norm=model_config.get('use_layer_norm', True)).to('cuda').eval()
     heads = {}
@@ -79,7 +82,7 @@ def extract(run, preflight=False, batch_size=32):
         head = copy.deepcopy(encoders.obs_head)
         head.load_state_dict(checkpoint['modules']['observation'], strict=True)
         heads[name] = head.eval()
-        assert not head.training and not head.bn.training
+        assert all(not module.training for module in head.modules())
     for parameter in encoders.parameters():
         parameter.requires_grad_(False)
     for head in heads.values():
@@ -100,7 +103,7 @@ def extract(run, preflight=False, batch_size=32):
         with torch.inference_mode():
             for offset in range(start, stop, batch_size):
                 batch = tokenizer(histories[offset:min(offset+batch_size, stop)], padding=True,
-                                  truncation=True, max_length=512, return_tensors='pt').to('cuda')
+                                  truncation=True, max_length=context, return_tensors='pt').to('cuda')
                 tokens = encoders.extract_features(batch['input_ids'], batch['attention_mask'])
                 for name, head in heads.items():
                     z = head(tokens, batch['attention_mask'])
@@ -250,7 +253,8 @@ def fit_and_score(run, cache):
     summary = dict(complete=True, candidates=list(manifest['candidates']),
         probes=['holding_anything','current_receptacle_types'],frames=len(examples),
         train_frames=int(train.sum()),eval_frames=int(evaluation.sum()),
-        encoder_training_scope=('training games' if manifest.get('split_sha256') else 'all official training trajectories'),
+        encoder_training_scope=manifest.get('encoder_training_scope',
+            'training games' if manifest.get('split_sha256') else 'all official training trajectories'),
         probe_evaluation_scope=('held-out validation games' if manifest.get('split_sha256') else '20% of official training trajectories'),
         official_validation_test_used=False,feature_summary_sha256=digest(cache/'summary.json'),
         prediction_rows=len(examples)*len(manifest['candidates'])*2,

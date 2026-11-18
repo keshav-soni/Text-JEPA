@@ -2,7 +2,7 @@
 
 Ensures:
 1. Histories strictly contain observations and actions (no agentic thoughts or CoT).
-2. Goal-Preserving Sliding Window: When histories exceed RoBERTa's 512-token limit,
+2. Goal-Preserving Sliding Window: When histories exceed the encoder's token budget,
    the initial task objective/observation is preserved, while older intermediate steps
    are truncated in favor of the most recent steps.
 """

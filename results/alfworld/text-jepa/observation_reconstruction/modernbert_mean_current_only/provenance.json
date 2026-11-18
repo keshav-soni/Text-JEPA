@@ -1,0 +1,30 @@
+{
+  "representation": "frozen_modernbert_masked_mean",
+  "current_only": true,
+  "qwen_path": "/home/ubuntu/Text-JEPA/.cache/runtime/hf-home/hub/models--Qwen--Qwen3-4B/snapshots/1cfa9a7208912126459214e8b04321603b3df60c",
+  "backbone": "/home/ubuntu/Text-JEPA/.cache/runtime/hf-home/hub/models--answerdotai--ModernBERT-base/snapshots/8949b909ec900327062f0ebf497f51aef5e6f0c8",
+  "encoder_weights_sha256": "340ac08b74eef0d7bdec2d7981a6a3d4249bf0e6aab60634b72ad02c2b8023a9",
+  "dataset_sha256": "eda08a56f04ce52d73fcf600b9e2918f054977e467d247bde677cb03ae45f78f",
+  "split_sha256": "9708c77b5d9711db9a06df2f826a0f3bf5a5cd7779a1584fda40fd8f470b1283",
+  "example_identities_sha256": "9c3a0c4ed03a3256378c08bd4ce582fd3796f141f0dfb0a0f2143eec53588633",
+  "features_sha256": "c1c651352e7adbb3e439d1684cf5e679d8cae712b1bcc708b6f0b13c42b28953",
+  "feature_source": "/home/ubuntu/Text-JEPA/runs/modernbert_direct_current_state",
+  "source_summary_sha256": "ba51e7d9c512a78e00c2af352a91475e137c966dabfc963f079ffd789f771949",
+  "train_frames": 52773,
+  "val_frames": 6006,
+  "panel_size": 256,
+  "seed": 42,
+  "source_sha256": {
+    "scripts/observation_decoder.py": "b48ed2dbfc02178f5afe8ecec0402c4d63fa2198fd920b39e0305994177060b2",
+    "scripts/prepare_mean_observation_decoder.py": "69de01472f1a60d562b84888fde16abeaf7f444340b1a4350c02f84a92ac8899",
+    "scripts/state_probe_common.py": "b84903f5366443d1c9b3de6c97ea488161f3ac3a9568baa97cfaab97e8e6a9e2"
+  },
+  "frozen_decoder_verified": true,
+  "qwen_revision": "1cfa9a7208912126459214e8b04321603b3df60c",
+  "steps": 1000,
+  "trainable_parameters": 854784,
+  "validation_games": 351,
+  "panel_games": 169,
+  "projection_sha256": "1eff95be3156e5b6c519158733c7037b1ef327071261c095b5cf7da6b10d93af",
+  "final_resume_checkpoint_sha256": "a6845f3bb168c1921b69eb8c3c4cf678e2e48d2fa809ebbb7802c8f7f645d42b"
+}

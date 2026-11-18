@@ -1,4 +1,4 @@
-"""Compare held-out rollout probes across SIGReg reductions, batch sizes, or training budgets."""
+"""Compare held-out rollout probes across world-model training recipes."""
 import argparse
 import csv
 import json
@@ -42,9 +42,13 @@ def write_csv(path, rows):
         writer.writerows(rows)
 
 
-def compare_rows(reference, candidate, batch_comparison=False, batch_size=64, duration=False):
+def compare_rows(reference, candidate, batch_comparison=False, batch_size=64, duration=False, encoders=False, fixed_mean=False):
     factor = 128 // batch_size if batch_comparison else 1
     names = ('batch_128', f'batch_{batch_size}') if batch_comparison else ('pooled', 'horizon_mean')
+    if encoders:
+        names = ('roberta', 'modernbert')
+    if fixed_mean:
+        names = ('learned_state', 'fixed_mean')
     if duration:
         short = max(k[0] for k in reference)
         long = max(k[0] for k in candidate)
@@ -59,7 +63,7 @@ def compare_rows(reference, candidate, batch_comparison=False, batch_size=64, du
         a = reference[(step, horizon, subset, method, target)]
         for field in ['starts', 'games', 'vocabulary', 'per_label_positive_support']:
             assert a.get(field) == b.get(field)
-        if step == 0:
+        if step == 0 and not (encoders or fixed_mean):
             assert a == b
         if duration:
             checkpoint = {names[0]+'_update': step, names[1]+'_update': candidate_step}
@@ -105,7 +109,7 @@ def verify_batch_order(train, logs, batch_size=64):
 
 
 @torch.inference_mode()
-def final_game_counts(run, examples, episodes):
+def final_game_counts(run, examples, episodes, eligible_starts=None):
     """Independently rebuild every eligible open-loop forecast from its start and actions."""
     manifest = load(run/'run.json')
     name = max(manifest['candidates'], key=lambda k: manifest['candidates'][k]['encoder_updates'])
@@ -141,11 +145,15 @@ def final_game_counts(run, examples, episodes):
         for e in traces:
             tid = e['trajectory_id']
             for t in range(len(e['steps'])-h):
+                if eligible_starts is not None and index[tid,t] not in eligible_starts:
+                    continue
                 starts.append(index[tid,t])
                 ends.append(index[tid,t+h])
                 owners.append(e['task_id'])
                 if h:
                     sequences.append([action_ids[s['action']] for s in e['steps'][t:t+h]])
+        if not starts:
+            break
         z = states[starts]
         if h:
             z = model.rollout(z, actions[torch.tensor(sequences, device='cuda')])[:, -1]
@@ -195,6 +203,10 @@ def plot(rows, output, subset, batch_comparison=False):
     axis = 'windows' if batch_comparison else 'update'
     treatments = ([('batch_128','Batch 128','o-'),('batch_64','Batch 64','s--')] if batch_comparison
                   else [('pooled','Pooled','o-'),('horizon_mean','Horizon mean','s--')])
+    if 'fixed_mean' in rows[0]:
+        treatments = [('learned_state', 'Learned state', 'o-'), ('fixed_mean', 'Frozen token mean', 's--')]
+    if 'modernbert' in rows[0]:
+        treatments = [('roberta','RoBERTa-base','o-'), ('modernbert','ModernBERT-base','s--')]
     if 'batch_32' in rows[0]:
         treatments.append(('batch_32','Batch 32','^-.'))
     schedules = [key for key in rows[0] if key.startswith('schedule_') and key.endswith('_update')]
@@ -230,9 +242,56 @@ def plot(rows, output, subset, batch_comparison=False):
     plt.close(fig)
 
 
+def encoder_context_audit(runs, manifests, examples, episodes, out):
+    """Measure causal history lengths before clipping and group forecasts by starting history."""
+    from data.tokenizer_utils import build_history_string
+    ids = {(e['trajectory_id'], e['timestep']): i for i,e in enumerate(examples)}
+    encoders = ('roberta', 'modernbert')
+    tokenizers = [AutoTokenizer.from_pretrained(m['backbone'], local_files_only=True) for m in manifests]
+    groups = {'fits_roberta': set(), 'exceeds_roberta': set()}
+    audit = {}
+    for episode in episodes:
+        tid = episode['trajectory_id']
+        split = examples[ids[tid, 0]]['split']
+        steps = episode['steps']
+        histories = [build_history_string(episode['task_desc'], steps[:t]+[dict(obs=s['obs'],action=None)])
+                     for t,s in enumerate(steps)]
+        for encoder, tokenizer in zip(encoders, tokenizers):
+            limit = tokenizer.model_max_length
+            lengths = tokenizer(histories, truncation=False, return_length=True, verbose=False)['length']
+            n_clipped = sum(length > limit for length in lengths)
+            stats = audit.setdefault(encoder, {}).setdefault(split, dict(limit=limit, states=0, over_limit=0,
+                        max_tokens=0, episodes=0, episodes_over_limit=0))
+            stats['states'] += len(lengths)
+            stats['over_limit'] += n_clipped
+            stats['max_tokens'] = max(stats['max_tokens'], max(lengths))
+            stats['episodes'] += 1
+            stats['episodes_over_limit'] += int(n_clipped > 0)
+            if encoder == 'roberta' and split == 'probe_eval':
+                for t,length in enumerate(lengths):
+                    groups['exceeds_roberta' if length > limit else 'fits_roberta'].add(ids[tid,t])
+    save(out/'context_lengths.json', audit)
+    rows = []
+    for group, start_ids in groups.items():
+        if not start_ids:
+            continue
+        for encoder, run in zip(encoders, runs):
+            counts = final_game_counts(run, examples, episodes, start_ids)
+            for h,(games, by_game) in enumerate(counts):
+                if not len(games):
+                    continue
+                row = dict(starting_history=group, encoder=encoder, horizon=h,
+                           starts=int(by_game[:,0].sum()), games=len(games))
+                row.update(zip([name for _,_,name in METRICS], scores(by_game.sum(0, keepdims=True))[0]))
+                rows.append(row)
+    write_csv(out/'final_by_starting_history.csv', rows)
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     variant = parser.add_mutually_exclusive_group(required=True)
+    variant.add_argument('--fixed-mean', type=Path, help='Compare learned and raw token-mean states on ModernBERT')
+    variant.add_argument('--modernbert', type=Path, help='Compare the two native encoder contexts at batch 64')
     variant.add_argument('--horizon-mean', type=Path)
     variant.add_argument('--batch-64', type=Path)
     variant.add_argument('--batch-128-6k', type=Path, help='Compare the 3k and 6k pooled schedules at batch 128')
@@ -243,16 +302,30 @@ def main():
     args=parser.parse_args()
     batch_comparison = args.batch_64 is not None
     duration = args.batch_128_6k or args.batch_64_12k
-    runs = [args.pooled,args.batch_64 or args.horizon_mean or duration]
+    runs = [args.pooled,args.batch_64 or args.horizon_mean or duration or args.modernbert or args.fixed_mean]
     if args.batch_32:
         if not batch_comparison:
             parser.error('--batch-32 requires --batch-64')
         runs.append(args.batch_32)
     manifests = [load(p/'run.json') for p in runs]
-    for field in ['backbone','dataset_sha256','split_sha256','model','seed']:
+    matched_fields = ['dataset_sha256', 'split_sha256', 'seed']
+    if not args.fixed_mean:
+        matched_fields.append('model')
+    for field in matched_fields:
         assert all(m[field] == manifests[0][field] for m in manifests[1:])
-    for path in ['split.json','features/examples.jsonl','labelled_trajectories.jsonl']:
+    for path in ['split.json','labelled_trajectories.jsonl']:
         assert len({digest(run/path) for run in runs}) == 1
+    if args.modernbert:
+        metadata = [records(run/'features/examples.jsonl') for run in runs]
+        for a,b in zip(*metadata, strict=True):
+            for row in (a,b):
+                row.pop('input_sha256')
+                row.pop('input_tokens')
+            assert a == b
+        assert [load(Path(m['backbone'])/'config.json')['model_type'] for m in manifests] == ['roberta','modernbert']
+    else:
+        assert all(m['backbone'] == manifests[0]['backbone'] for m in manifests)
+        assert len({digest(run/'features/examples.jsonl') for run in runs}) == 1
     train = [Path(next(iter(m['candidates'].values()))['checkpoint']).parents[1] for m in manifests]
     configs = [load(t/'config.yaml') for t in train]
     assert configs[0]['sigreg_scope']=='pooled_encoded_states'
@@ -275,6 +348,23 @@ def main():
             assert a['batch_indices_sha256'] == b['batch_indices_sha256']
             if i <= configs[0]['warmup_updates']:
                 assert a['applied_learning_rate'] == b['applied_learning_rate']
+    elif args.modernbert or args.fixed_mean:
+        assert configs[0]['batch_size'] == 64 and configs[0]['updates'] == 6000
+        if args.fixed_mean:
+            backbone = load(Path(manifests[0]['backbone'])/'config.json')
+            assert backbone['model_type'] == 'modernbert'
+            model = dict(configs[0]['model'], latent_dim=backbone['hidden_size'], observation_pooling='masked_mean')
+            assert configs[1] == dict(configs[0], model=model, sigreg_scope='none', sigreg_weight=0)
+        else:
+            assert configs[1] == dict(configs[0], max_history_tokens=8190)
+        assert len(logs[0]) == len(logs[1]) == 6000
+        for a,b in zip(*logs):
+            assert all(a[k]==b[k] for k in ['step','batch_indices_sha256','applied_learning_rate'])
+        init = [torch.load(t/'checkpoints/step_000000.pt', weights_only=False, map_location='cpu') for t in train]
+        shared_modules = ['action'] if args.fixed_mean else init[0]['modules']
+        for module in shared_modules:
+            for key,value in init[0]['modules'][module].items():
+                assert torch.equal(value, init[1]['modules'][module][key])
     else:
         assert configs[1] == dict(configs[0],sigreg_scope='initial_and_future_horizon_mean')
         assert load(train[0]/'run.json')['source_sha256']==load(train[1]/'run.json')['source_sha256']
@@ -282,7 +372,8 @@ def main():
         for a,b in zip(*logs):
             assert all(a[k]==b[k] for k in ['step','batch_indices_sha256','applied_learning_rate'])
     indices = [score_index(r) for r in runs]
-    rows = compare_rows(*indices[:2], batch_comparison=batch_comparison, duration=duration)
+    rows = compare_rows(*indices[:2], batch_comparison=batch_comparison, duration=duration, encoders=bool(args.modernbert),
+                        fixed_mean=bool(args.fixed_mean))
     if args.batch_32:
         smaller = compare_rows(indices[0], indices[2], batch_comparison=True, batch_size=32)
         for row, extra in zip(rows, smaller, strict=True):
@@ -304,7 +395,13 @@ def main():
                                   candidate_batch=configs[b]['batch_size'], **r) for r in pair)
     else:
         intervals = bootstrap(counts,indices)
-    if duration:
+    if args.fixed_mean:
+        out = args.out/'frozen_encoder_comparison'/'modernbert_mean_dynamics'
+        dest = out/'fixed_mean'
+    elif args.modernbert:
+        out = args.out/'frozen_encoder_comparison'
+        dest = out/'modernbert'
+    elif duration:
         out = args.out/f'batch_{batch}_training_duration'
         dest = out/('twelve_thousand_updates' if args.batch_64_12k else 'six_thousand_updates')
     elif batch_comparison:
@@ -322,6 +419,23 @@ def main():
         split_sha256=m['split_sha256'],labelled_sha256=load(runs[-1]/'labels_summary.json')['labelled_sha256'],
         checkpoint_sha256={k:v['checkpoint_sha256'] for k,v in m['candidates'].items()},
         train_source=load(train[-1]/'run.json')['source_sha256'],probe_source=m['source_sha256']))
+    if args.fixed_mean:
+        backbone = Path(m['backbone'])
+        save(out/'models.json', dict(
+            backbone_revision=backbone.name, weight_sha256=digest(backbone/'model.safetensors'),
+            tokenizer_sha256=digest(backbone/'tokenizer.json'),
+            tokenized_examples_sha256=digest(runs[-1]/'features/examples.jsonl'),
+            architectures={name: load(path/'architecture.json')
+                           for name, path in zip(('learned_state', 'fixed_mean'), train)},
+            reference_checkpoint_sha256={k:v['checkpoint_sha256'] for k,v in manifests[0]['candidates'].items()},
+        ))
+    if args.modernbert:
+        encoder_context_audit(runs, manifests, examples, episodes, out)
+        save(out/'encoders.json', [dict(backbone=m['backbone'], config=config,
+             weight_sha256=digest(Path(m['backbone'])/'model.safetensors'),
+             tokenizer_sha256=digest(Path(m['backbone'])/'tokenizer.json'),
+             initial_checkpoint_sha256=m['candidates']['step_000000']['checkpoint_sha256'])
+             for m,config in zip(manifests,configs)])
     prefix = 'three_batches_' if args.batch_32 else ''
     write_csv(out/(prefix+'comparison.csv'),rows)
     write_csv(out/(prefix+'paired_game_intervals.csv'),intervals)

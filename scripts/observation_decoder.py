@@ -1,4 +1,4 @@
-"""Single-state-token reconstruction; all measurements are training diagnostics."""
+"""Single-state-token reconstruction from current or predicted states."""
 import argparse
 from collections import Counter
 import csv
@@ -100,6 +100,11 @@ def extract_backbone(run,tiny=False):
 
 def extract(run, tiny=False):
     m=json.loads((run/'run.json').read_text())
+    if m.get('representation') == 'frozen_modernbert_masked_mean':
+        if tiny:
+            raise ValueError('Prepared mean features use the game-disjoint production split')
+        assert digest(run/'features.pt') == m['features_sha256']
+        return
     if m.get('representation')=='frozen_roberta_masked_mean':return extract_backbone(run,tiny)
     cache=run/('tiny_features.pt' if tiny else 'features.pt')
     if cache.exists(): return
@@ -168,7 +173,8 @@ class Decoder:
         assert self.llm.config.hidden_size==2560
         self.adapter=StateToken(data['mean'],data['std']).cuda()
         self.tokens=[self.tok.encode(s['obs'],add_special_tokens=False)+[self.tok.eos_token_id] for s in data['states']]
-        self.limit=max(map(len,self.tokens))+32
+        fit = data.get('train_indices', range(len(self.tokens)))
+        self.limit=max(len(self.tokens[i]) for i in fit)+32
         assert self.limit+len(self.ids)<self.llm.config.max_position_embeddings
     def pair(self,h,i,control='correct'):
         d=self.data
@@ -226,7 +232,11 @@ def seed():
     random.seed(42);np.random.seed(42);torch.manual_seed(42);torch.cuda.manual_seed_all(42)
 
 def panel(data):
-    rng=random.Random(42);sizes=[len(data['z'])]+[len(data['pred'])]*3
+    rng=random.Random(42)
+    if 'eval_indices' in data:
+        eligible = data['eval_indices']
+        return [[(0, i) for i in rng.sample(eligible, min(256, len(eligible)))]]
+    sizes=[len(data['z'])]+[len(data['pred'])]*3
     return [[(h,i) for i in rng.sample(range(sizes[h]),min(256,sizes[h]))] for h in range(4)]
 
 def rescore_generation(source, state):
@@ -272,7 +282,7 @@ def evaluate(dec,step,generate=False,controls=False):
                 else:
                     for off in range(0,len(pairs),8):
                         examples.extend(dec.generate_many(pairs[off:off+8],mode,shuffled[off:off+8] if mode=='shuffled' else None))
-            row=dict(step=step,scope='training_diagnostic',state_type=TYPES[h],control=mode,loss=float(np.mean(loss)),examples=examples,count=len(pairs))
+            row=dict(step=step,scope='heldout_games' if 'eval_indices' in dec.data else 'training_diagnostic',state_type=TYPES[h],control=mode,loss=float(np.mean(loss)),examples=examples,count=len(pairs))
             for key in ['exact_match','word_f1','output_tokens','terminated','limit_hit']:
                 if examples:row[key]=float(np.mean([x[key] for x in examples]))
             if generation_reuse:row['generation_reuse_source']=generation_reuse
@@ -311,8 +321,12 @@ def train(run,preflight=False):
     if not preflight and start%100==0:evaluate(dec,start,generate=(start==1000 if current_only else start in [0,500,1000]),controls=start==1000)
     prior=records(log) if log.exists() else []
     first=prior[0]['loss'] if prior else None;last=prior[-1]['loss'] if prior else None;times=[r['seconds'] for r in prior]
+    current_pool = data.get('train_indices', range(len(data['z'])))
     for step in range(start,steps):
-        pairs=[(0,i%min(8,len(data['z']))) for i in range(64)] if preflight else ([(0,rng.randrange(len(data['z']))) for _ in range(64)] if current_only else mixture(step,rng,[len(data['z'])]+[len(data['pred'])]*3))
+        pairs=[(0,i%min(8,len(data['z']))) for i in range(64)] if preflight else ([(0,rng.choice(current_pool)) for _ in range(64)] if current_only else mixture(step,rng,[len(data['z'])]+[len(data['pred'])]*3))
+        if 'train_indices' in data:
+            # Keep the sampled batch, group similar target lengths to reduce Qwen padding.
+            pairs.sort(key=lambda pair: len(dec.tokens[pair[1]]))
         lr=.001*min(1,(step+1)/100) if step<100 else 1e-5+(.001-1e-5)*.5*(1+math.cos(math.pi*(step-99)/900))
         if preflight:lr=.001
         for g in opt.param_groups:g['lr']=lr

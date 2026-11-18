@@ -1,0 +1,42 @@
+{
+  "inputs": {
+    "workflow": "direct_frozen_current_state",
+    "candidates": [
+      "cls",
+      "masked_mean"
+    ],
+    "backbone": "/home/ubuntu/Text-JEPA/.cache/runtime/hf-home/hub/models--answerdotai--ModernBERT-base/snapshots/8949b909ec900327062f0ebf497f51aef5e6f0c8",
+    "model": {
+      "latent_dim": 768
+    },
+    "seed": 42,
+    "split_sha256": "9708c77b5d9711db9a06df2f826a0f3bf5a5cd7779a1584fda40fd8f470b1283",
+    "dataset_sha256": "eda08a56f04ce52d73fcf600b9e2918f054977e467d247bde677cb03ae45f78f",
+    "labelled_sha256": "f36a9d9c10a10a7686ab32a806e79e8f92342d16558f7993ec595c760e58e878",
+    "examples_sha256": "9c3a0c4ed03a3256378c08bd4ce582fd3796f141f0dfb0a0f2143eec53588633",
+    "weight_sha256": "340ac08b74eef0d7bdec2d7981a6a3d4249bf0e6aab60634b72ad02c2b8023a9",
+    "tokenizer_sha256": "9fd55248d51d33976b324fc11592e28071da7d41e0e9401dfb7082e30574b7b1",
+    "max_history_tokens": 8190,
+    "context": 8192,
+    "encoder_training_scope": "frozen pretrained encoder"
+  },
+  "fit_recipe": {
+    "optimizer": "CPU float64 L-BFGS, strong Wolfe",
+    "max_iterations": 300,
+    "l2": 0.001,
+    "class_weights": null,
+    "standardization": "probe-training frames only",
+    "threshold": 0.5,
+    "objective": "sum over outputs of mean BCE + 0.5 * 0.001 * sum(W**2)",
+    "location_label_policy": "all_colocated_types_true; all zero at no receptacle",
+    "test_used_for_selection": false,
+    "seed": 42
+  },
+  "reference_checkpoint": {
+    "checkpoint": "/home/ubuntu/Text-JEPA/runs/modernbert_b64_6k/checkpoints/step_006000.pt",
+    "checkpoint_sha256": "b09b7c9c4aa095d518b54da3421fb31b259e214509e8c3ea793b6781c7d51840",
+    "encoder_updates": 6000
+  },
+  "reference_probe_metrics_sha256": "14e0733cf13701716ef657feab12ae0e8059f91eb89c12e8d81f18490914199c",
+  "raw_feature_summary_sha256": "ba51e7d9c512a78e00c2af352a91475e137c966dabfc963f079ffd789f771949"
+}

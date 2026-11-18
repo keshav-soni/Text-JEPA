@@ -1,5 +1,41 @@
 # Held-out ALFWorld rollout probe comparisons
 
+## Frozen encoder comparison
+
+The default training recipe uses batch 64 and 6,000 updates. With that recipe, ModernBERT-base fit every history and scored 97.6% on three-step holding, versus 96.8% for RoBERTa-base. Location exact-set accuracy was 56.5% versus 55.7%, and location macro F1 was 45.9% versus 48.1%. Among the 787 three-step starts with histories over RoBERTa’s 512-token limit, location exact-set accuracy was 47.5% for ModernBERT and 57.1% for RoBERTa. [Encoder report, paired intervals and context audit](frozen_encoder_comparison/README.md)
+
+With ModernBERT, using the frozen token mean as the dynamics target raised three-step location exact-set accuracy to 69.2% and location macro F1 to 61.6%, with 97.5% holding accuracy. [Fixed-mean dynamics comparison](frozen_encoder_comparison/modernbert_mean_dynamics/README.md)
+
+## Choosing a batch size
+
+With pooled SIGReg at weight 50, **batch 64 with a 6k cosine schedule** is a reasonable default when both semantic probes matter, especially if location macro F1 at longer horizons is important. **Batch 32 with 12k updates** is preferable when the priority is holding or exact location-set prediction. These recipes both process 384,000 windows. Smaller batches also receive more optimizer updates per window and pool fewer states per SIGReg estimate. Results come from one training seed and a common validation split.
+
+| Batch | Updates | Windows | Holding at 3 steps | Location exact set at 3 steps | Location macro F1 at 3 steps | Location macro F1 at 10 steps |
+|---:|---:|---:|---:|---:|---:|---:|
+| 32 | 12,000 | 384,000 | 98.1% | 56.3% | 46.1% | 31.2% |
+| 64 | 6,000 | 384,000 | 96.8% | 55.7% | 48.1% | 34.8% |
+| 128 | 3,000 | 384,000 | 84.1% | 54.0% | 49.3% | 30.2% |
+| 64 | 12,000 | 768,000 | 97.8% | 54.6% | 44.1% | 30.9% |
+| 128 | 6,000 | 768,000 | 89.7% | 52.6% | 47.9% | 31.3% |
+
+Batch 32's three-step holding advantage over batch 64 at equal exposure is 1.3 percentage points (paired game-bootstrap 95% interval 0.7–1.9). Both three-step location intervals include zero. Batch 64/6k leads the three equal-exposure recipes on location macro F1 at each horizon from 5 through 10, although the individual batch-64 versus batch-32 intervals at those horizons all include zero. Steps 3 and 10 cover 4,341 starts from 351 games and 1,464 starts from 153 games respectively. The historical full-corpus sweeps used training-game diagnostics. The separate pooling comparison favored pooled SIGReg over horizon mean on three-step held-out probes at batch 128. [Equal-exposure results and paired intervals](batch_size_comparison/README.md)
+
+## Does longer training hurt generalization?
+
+We compared the same checkpoint's open-loop predictions on training and validation games using its original fitted linear readouts. For an additional probe-independent check, we summed per-dimension latent prediction MSE over steps 1–3 and divided it by the MSE from copying the starting state on the same windows. The ratio accounts for changes in target movement across checkpoints. Lower values mean more improvement over copying the starting state. Each split includes every eligible three-step window (37,737 training and 4,341 validation).
+
+| Run and checkpoint interval | Three-step location macro F1, training | Three-step location macro F1, validation | Relative latent MSE, training | Relative latent MSE, validation |
+|---|---:|---:|---:|---:|
+| Batch 32, 6k → 12k of 12k | 43.2% → 49.6% | 40.8% → 46.1% | .209 → .175 | .220 → .192 |
+| Batch 64, 6k → 12k of 12k | 47.1% → 47.4% | 43.8% → 44.1% | .213 → .186 | .233 → .210 |
+| Batch 128, 3k → 6k of 6k | 49.5% → 51.4% | 47.0% → 47.9% | .217 → .210 | .244 → .245 |
+
+Batch 32 still improved on location during the second half. Batch 64's semantic scores largely plateaued while relative latent error continued to fall on both splits. The shorter batch-64 schedule finished at 51.2% training and 48.1% validation location macro F1. Its advantage over the longer schedule was already visible at update 6,000 on both splits, after the two learning-rate schedules had diverged. Batch 128 showed the clearest sign of diminishing generalization on latent prediction: training relative MSE fell while validation relative MSE was essentially flat. The paired 95% game-bootstrap interval for its validation change of +.001 was −.003 to +.006. These results give limited evidence of a widening gap at batch 128 and little support for a general late-training decline in held-out probe scores.
+
+![Training and validation scores by checkpoint](train_validation_by_checkpoint.png)
+
+[Training and validation semantic rollout scores](train_validation_rollouts.csv) · [Latent MSE, persistence MSE and ratios](train_validation_latent_prediction.csv)
+
 ## Batch 64 for 6,000 or 12,000 updates
 
 At three steps, the 12k schedule gained 1.0 percentage point in holding accuracy (97.8% versus 96.8%) and lost 4.0 points in location macro F1 (44.1% versus 48.1%). The 12k run already scored 97.7% and 43.8% on these measures at its 6k midpoint. At ten steps the two final checkpoints scored similarly on holding (95.2% versus 95.4%).
@@ -48,7 +84,7 @@ Intervals use 2,000 paired bootstrap resamples of the eligible **games** at each
 
 [Matched scores, counts and differences at every checkpoint and horizon](comparison.csv) · [Final-checkpoint paired game intervals](paired_game_intervals.csv) · [Horizon-mean per-label scores](horizon_mean/rollout_metrics.json) · [Horizon-mean encoded and persistence references](horizon_mean/rollout_all.png) · [Horizon-mean provenance](horizon_mean/provenance.json)
 
-To repeat the comparison, add `--horizon-mean` to the portable world-model preparation command for the second run. Prepare and evaluate its probes with the same commands used for pooled training. Generate the matched CSVs, intervals and plots with:
+To repeat the batch-128 comparison, prepare the pooled run with `--batch-128-3k` and the horizon-mean run with `--horizon-mean`. Prepare and evaluate its probes with the same commands used for pooled training. Generate the matched CSVs, intervals and plots with:
 
 ```bash
 python scripts/compare_rollout_probes.py --pooled runs/rollout_probes \

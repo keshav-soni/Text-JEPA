@@ -51,6 +51,7 @@ def test_preparation_uses_new_server_paths_and_freezes_source(portable_root):
     run = root / 'runs/new_experiment'
     command = prepare_world_model(run, config, dataset, root / 'backbone', root)
     manifest = json.loads((run / 'run.json').read_text())
+    assert (manifest['batch_size'], manifest['updates'], manifest['warmup_updates']) == (64, 6000, 600)
     assert manifest['dataset'] == str(dataset.resolve())
     assert manifest['backbone'] == str((root / 'backbone').resolve())
     assert manifest['held_out'] and not manifest['sigreg_batch_scaling']
@@ -76,7 +77,8 @@ def test_preparation_rejects_scaled_sigreg_before_creating_run(portable_root):
 
 
 @pytest.mark.parametrize('variant, expected_steps', [
-    ({}, [0, 1000, 2000, 3000]),
+    ({}, [0, 2000, 4000, 6000]),
+    ({'batch_128_3k': True}, [0, 1000, 2000, 3000]),
     ({'matched_batch_64': True}, [0, 2000, 4000, 6000]),
     ({'matched_batch_32': True}, [0, 4000, 8000, 12000]),
     ({'batch_128_6k': True}, [0, 2000, 3000, 6000]),

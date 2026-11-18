@@ -75,23 +75,33 @@ def check_dataset(dataset, root=ROOT):
 
 def prepare_world_model(run, config_path, dataset, backbone, root=ROOT, *, horizon_mean=False,
                         matched_batch_64=False, matched_batch_32=False, batch_128_6k=False,
-                        batch_64_12k=False):
+                        batch_64_12k=False, batch_128_3k=False, fixed_mean_state=False, initial_checkpoint=None):
     config = load(config_path)
     from state_probe_common import records, rollout_split
     if config != load(ROOT / 'configs/rollout_probes.json') or config['sigreg_batch_scaling']:
         raise ValueError('Use the locked pooled, unscaled SIGReg recipe')
+    if horizon_mean or batch_128_6k or batch_128_3k:
+        config.update(batch_size=128, updates=3000, warmup_updates=300,
+                      probe_updates=[0, 1000, 2000, 3000])
+        config.pop('sampler_group_size')
     if horizon_mean:
         config['sigreg_scope'] = 'initial_and_future_horizon_mean'
     if batch_128_6k:
         config.update(updates=6000, probe_updates=[0, 2000, 3000, 6000])
-    if matched_batch_64 or matched_batch_32 or batch_64_12k:
-        batch = 32 if matched_batch_32 else 64
-        factor = config['batch_size'] // batch
-        config.update(batch_size=batch, updates=config['updates'] * factor,
-                      warmup_updates=config['warmup_updates'] * factor, sampler_group_size=128,
-                      probe_updates=[step * factor for step in config['probe_updates']])
-        if batch_64_12k:
-            config.update(updates=12000, probe_updates=[0, 4000, 6000, 12000])
+    if matched_batch_32:
+        config.update(batch_size=32, updates=12000, warmup_updates=1200,
+                      probe_updates=[0, 4000, 8000, 12000])
+    if batch_64_12k:
+        config.update(updates=12000, probe_updates=[0, 4000, 6000, 12000])
+    backbone_config = backbone / 'config.json'
+    if fixed_mean_state:
+        config['model'].update(observation_pooling='masked_mean', latent_dim=load(backbone_config)['hidden_size'])
+        config.update(sigreg_scope='none', sigreg_weight=0.0)
+    if backbone_config.is_file() and load(backbone_config).get('model_type') == 'modernbert':
+        from transformers import AutoTokenizer
+        tokenizer = AutoTokenizer.from_pretrained(backbone, local_files_only=True)
+        context = min(tokenizer.model_max_length, load(backbone_config)['max_position_embeddings'])
+        config['max_history_tokens'] = context - tokenizer.num_special_tokens_to_add(pair=False)
     _, manifest_hash = check_dataset(dataset, root)
     split = rollout_split(records(dataset), config['seed'])
     allowed = split['train_game_ids']
@@ -108,6 +118,9 @@ def prepare_world_model(run, config_path, dataset, backbone, root=ROOT, *, horiz
     for key in ['batch_size', 'learning_rate', 'sigreg_weight', 'updates', 'model',
                 'warmup_updates', 'sigreg_scope', 'sigreg_batch_scaling']:
         manifest[key] = config[key]
+    if initial_checkpoint is not None:
+        manifest['initial_checkpoint'] = str(initial_checkpoint.resolve())
+        manifest['initial_checkpoint_sha256'] = digest(initial_checkpoint)
     save(run / 'run.json', manifest)
     return [sys.executable, '-u', str(run / 'source/scripts/train_updates.py'),
             '--run-dir', str(run), '--max-seconds', '2147483647']
@@ -135,6 +148,7 @@ def prepare_probes(run, training_run, data_root, root=ROOT):
     shutil.copyfile(split, run / 'split.json')
     save(run / 'run.json', dict(workflow='rollout_probes', seed=42, dataset=str(dataset),
         dataset_sha256=digest(dataset), split_sha256=digest(split), data_root=str(data_root.resolve()),
+        max_history_tokens=load(training_run / 'config.yaml')['max_history_tokens'],
         backbone=training['backbone'], model=training['model'], candidates=candidates, source_sha256=sources))
     return [sys.executable, '-u', str(run / 'source/scripts/run_rollout_probes.py'), '--run-dir', str(run)]
 
@@ -145,6 +159,11 @@ def main():
     commands.add_parser('verify-data', help='Check all bundled inputs without a GPU or dependencies')
     world = commands.add_parser('world-model', help='Prepare training on the game-grouped 90% partition')
     variants = world.add_mutually_exclusive_group()
+    variants.add_argument('--fixed-mean-state', action='store_true',
+                          help='Predict the frozen backbone token mean with no observation projection or SIGReg')
+    variants.add_argument('--batch-128-3k', action='store_true', help='Reproduce the former batch-128 default')
+    world.add_argument('--initial-checkpoint', type=Path,
+                       help='Use the trainable modules and RNG of a matched step-zero checkpoint (action head only for a learned-to-fixed state change)')
     variants.add_argument('--batch-64-12k', action='store_true',
                           help='Train batch 64 for 12,000 updates with a 600-update warmup')
     variants.add_argument('--batch-128-6k', action='store_true',
@@ -152,7 +171,7 @@ def main():
     variants.add_argument('--matched-batch-32', action='store_true',
                           help='Split each reference batch into quarters and train for 12,000 updates')
     variants.add_argument('--matched-batch-64', action='store_true',
-                          help='Split each reference batch in half and train for 6,000 updates')
+                          help='Use the default batch-64, 6,000-update recipe (compatibility alias)')
     variants.add_argument('--horizon-mean', action='store_true',
                        help='Compute SIGReg per encoded horizon and average the four losses')
     world.add_argument('--backbone', type=Path, default=os.environ.get('TEXT_JEPA_BACKBONE'))
@@ -168,7 +187,7 @@ def main():
         print(f"Verified {len(bundle['files'])} bundled files, including decompressed probe labels.")
         return
     if args.kind == 'world-model' and (args.backbone is None or not args.backbone.is_dir()):
-        parser.error('Set TEXT_JEPA_BACKBONE or --backbone to the pinned local RoBERTa snapshot')
+        parser.error('Set TEXT_JEPA_BACKBONE or --backbone to a pinned local encoder snapshot')
     run = args.run_dir.resolve()
     if (run / 'run.json').exists() or run.exists():
         parser.error('Choose a new run directory; existing experiments are never overwritten')
@@ -176,7 +195,8 @@ def main():
         command = prepare_world_model(run, ROOT / 'configs/rollout_probes.json', ROOT / 'data/trajectories/alfworld_train.jsonl', args.backbone,
                                       horizon_mean=args.horizon_mean, matched_batch_64=args.matched_batch_64,
                                       matched_batch_32=args.matched_batch_32, batch_128_6k=args.batch_128_6k,
-                                      batch_64_12k=args.batch_64_12k)
+                                      batch_64_12k=args.batch_64_12k, batch_128_3k=args.batch_128_3k,
+                                      fixed_mean_state=args.fixed_mean_state, initial_checkpoint=args.initial_checkpoint)
     else:
         command = prepare_probes(run, args.training_run.resolve(), args.data_root)
     import shlex

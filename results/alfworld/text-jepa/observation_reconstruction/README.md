@@ -1,10 +1,11 @@
 # Observation reconstruction
 
-What can frozen Qwen3-4B reconstruct from a single token derived from frozen RoBERTa or a trained world model?
+These experiments reconstruct the latest ALFWorld observation from a single projected state token supplied to frozen Qwen3-4B.
 
 ## Start here
 
-- [Comparison](comparison/README.md)
+- [Frozen ModernBERT token mean evaluated on held-out games](modernbert_mean_current_only/README.md)
+- [Historical RoBERTa and world-model comparison](comparison/README.md)
 
 The current-only frozen-RoBERTa adapter is compared with the existing world-model adapter trained on mixed current/future supervision. This is a descriptive comparison with different feature dimensions and current-state exposure, not a matched intervention.
 

@@ -62,3 +62,31 @@ def test_sigmoid_outputs_can_both_be_true():
     prediction=x@w.T+b>=0
     np.testing.assert_array_equal(y,prediction)
     assert prediction[-1].tolist()==[True,True]
+
+
+def test_native_context_keeps_long_histories_before_sliding_window():
+    tokenizer = Tokenizer()
+    labels = dict(holding_anything=False, current_receptacle_types=[])
+    episode = dict(trajectory_id='trace', task_id='game', task_type='test', task_desc='goal',
+                   steps=[dict(obs=chr(65+i)*160, action='go' if i<7 else None, state_labels=labels)
+                          for i in range(8)])
+    split = {'trace': 'probe_train'}
+    short_rows, short = make_examples([episode], split, tokenizer)
+    long_rows, long = make_examples([episode], split, tokenizer, 8190, 8192)
+    assert 'intermediate history omitted' in short[-1]
+    assert 'intermediate history omitted' not in long[-1]
+    assert short_rows[-1]['input_tokens'] <= 512 < long_rows[-1]['input_tokens']
+    assert 'A'*160 in long[-1] and 'H'*160 in long[-1]
+
+
+def test_packed_cache_recovers_valid_tokens_and_masks_variable_lengths():
+    import torch
+    from frozen_token_cache import FrozenTokenCache
+    lengths = torch.tensor([2, 1, 600])
+    offsets = lengths.cumsum(0) - lengths
+    features = torch.arange(int(lengths.sum())*2).reshape(-1, 2)
+    indices = torch.tensor([[0, 2], [1, 0]])
+    for (values, mask), column in zip(FrozenTokenCache.lookup_packed((features, offsets, lengths), indices), indices.T):
+        for row,idx in enumerate(column):
+            assert mask[row].sum() == lengths[idx]
+            assert torch.equal(values[row, mask[row]], features[offsets[idx]:offsets[idx]+lengths[idx]])

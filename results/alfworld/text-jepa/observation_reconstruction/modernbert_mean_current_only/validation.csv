@@ -1,0 +1,14 @@
+step,scope,state_type,control,count,loss,exact_match,word_f1,output_tokens,terminated,limit_hit
+0,heldout_games,current,correct,256,6.6425671968609095,,,,,
+100,heldout_games,current,correct,256,1.4326918877195567,,,,,
+200,heldout_games,current,correct,256,0.5771006940376537,,,,,
+300,heldout_games,current,correct,256,0.4048285558601492,,,,,
+400,heldout_games,current,correct,256,0.30692768373774015,,,,,
+500,heldout_games,current,correct,256,0.25797647649051214,,,,,
+600,heldout_games,current,correct,256,0.2403826161644247,,,,,
+700,heldout_games,current,correct,256,0.21374847981223866,,,,,
+800,heldout_games,current,correct,256,0.1971471878605371,,,,,
+900,heldout_games,current,correct,256,0.19078185223361288,,,,,
+1000,heldout_games,current,constant,256,5.742401830852032,0.0,0.11386462027505433,23.0,1.0,0.0
+1000,heldout_games,current,correct,256,0.189780293025251,0.32421875,0.8217068289013858,55.57421875,0.9453125,0.0546875
+1000,heldout_games,current,shuffled,256,2.158573514527234,0.00390625,0.2636950620351526,55.57421875,0.9453125,0.0546875

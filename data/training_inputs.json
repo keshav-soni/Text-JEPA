@@ -256,10 +256,10 @@
     {
       "path": "configs/rollout_probes.json",
       "source": "local training recipe",
-      "sha256": "80335b7a86312cfa238584da21e9a017bfc68203aa5928ebee82533af7e8d8de",
-      "bytes": 550,
-      "uncompressed_sha256": "80335b7a86312cfa238584da21e9a017bfc68203aa5928ebee82533af7e8d8de",
-      "uncompressed_bytes": 550,
+      "sha256": "9e0dbd09f46deb1337c9b98ec989c537a8cbcad89ba564d9d99cd59c91bfedcd",
+      "bytes": 578,
+      "uncompressed_sha256": "9e0dbd09f46deb1337c9b98ec989c537a8cbcad89ba564d9d99cd59c91bfedcd",
+      "uncompressed_bytes": 578,
       "gzip": false
     }
   ]

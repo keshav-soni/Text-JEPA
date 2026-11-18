@@ -5,11 +5,11 @@
     "hidden_dim": 512,
     "use_layer_norm": true
   },
-  "batch_size": 128,
+  "batch_size": 64,
   "learning_rate": 0.001,
   "sigreg_weight": 50.0,
-  "updates": 3000,
-  "warmup_updates": 300,
+  "updates": 6000,
+  "warmup_updates": 600,
   "scheduler": "linear_warmup_cosine",
   "weight_decay": 0.01,
   "max_grad_norm": 1.0,
@@ -21,8 +21,9 @@
   "full_training_corpus": false,
   "probe_updates": [
     0,
-    1000,
     2000,
-    3000
-  ]
+    4000,
+    6000
+  ],
+  "sampler_group_size": 128
 }

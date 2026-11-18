@@ -1,7 +1,7 @@
 """Observation and Action Encoders for Text-JEPA.
 
 Architecture:
-- Frozen Transformer backbone (RoBERTa-base, D' = 768).
+- Frozen Transformer backbone (RoBERTa-base or ModernBERT-base, hidden size 768).
 - Observation Head (psi_O): Attention Pooling -> Linear(1024) -> BatchNorm -> GELU -> Linear(64).
 - Action Head (psi_A): Attention Pooling -> Linear(1024) -> LayerNorm -> GELU -> Linear(64).
 """
@@ -116,8 +116,19 @@ class ObservationProjectionHead(nn.Module):
         return self.output_proj(self.activation(out))
 
 
+class MaskedMeanPooling(nn.Module):
+    """Average final-layer features over every non-padding token."""
+
+    def forward(self, features, attention_mask=None):
+        if attention_mask is None:
+            return features.mean(dim=1)
+        mask = attention_mask.bool()
+        total = features.masked_fill(~mask.unsqueeze(-1), 0).sum(dim=1)
+        return total / mask.sum(dim=1, keepdim=True).clamp_min(1)
+
+
 class TextJEPAEncoders(nn.Module):
-    """Shared frozen RoBERTa backbone with dedicated Observation and Action heads.
+    """Shared frozen text backbone with dedicated observation and action heads.
 
     Sharing the frozen backbone saves significant GPU/RAM memory (~500MB)
     while maintaining separate trainable projection heads psi_O and psi_A.
@@ -129,6 +140,7 @@ class TextJEPAEncoders(nn.Module):
         latent_dim: int = 64,
         use_layer_norm: bool = True,
         action_dim: Optional[int] = None,
+        observation_pooling: str = "learned",
     ):
         super().__init__()
         self.model_name = model_name
@@ -143,11 +155,14 @@ class TextJEPAEncoders(nn.Module):
 
         embed_dim = self.backbone.config.hidden_size  # 768 for roberta-base
 
-        # Observation head: unnormalized final latent for dynamics and SIGReg.
-        self.obs_head = ObservationProjectionHead(
-            embed_dim=embed_dim,
-            latent_dim=latent_dim,
-        )
+        if observation_pooling == "masked_mean":
+            if latent_dim != embed_dim:
+                raise ValueError("Masked mean state width must equal the backbone hidden size")
+            self.obs_head = MaskedMeanPooling()
+        elif observation_pooling == "learned":
+            self.obs_head = ObservationProjectionHead(embed_dim=embed_dim, latent_dim=latent_dim)
+        else:
+            raise ValueError(f"Unknown observation pooling: {observation_pooling}")
 
         # Action Head (psi_A)
         self.action_head = ProjectionHead(
