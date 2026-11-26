@@ -21,13 +21,11 @@ def frame(observation, info):
     }
 
 
-def replay(env, task):
-    env.load(task)
-    variation = min(env.get_variations_train())
+def replay(env, task, variation):
     env.load(task, variation, generateGoldPath=True)
     actions = env.get_gold_action_sequence()
     if not actions or actions[0].startswith("ERROR"):
-        raise RuntimeError(f"No gold path for {task} variation {variation}: {actions}")
+        return {"task": task, "variation": variation, "error": "no gold path"}
 
     observation, info = env.reset()
     initial = frame(observation, info)
@@ -53,11 +51,14 @@ def replay(env, task):
 def main():
     env = ScienceWorldEnv()
     try:
-        episodes = [replay(env, task) for task in PILOT_TASKS]
+        episodes = []
+        for task in PILOT_TASKS:
+            env.load(task)
+            episodes.append(replay(env, task, min(env.get_variations_train())))
     finally:
         env.close()
     print(json.dumps(episodes, indent=2))
-    return 0 if all(ep["done"] and ep["score"] == 100 for ep in episodes) else 1
+    return 0 if all(ep.get("done") and ep["score"] == 100 for ep in episodes) else 1
 
 
 if __name__ == "__main__":

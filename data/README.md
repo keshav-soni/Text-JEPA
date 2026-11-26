@@ -7,6 +7,35 @@ and historical labels.
 
 The [decoder transfer tasks](decoder_tasks/README.md) provide state questions, adjacent-state action recovery, and goal-conditioned planning examples for the frozen ModernBERT projection.
 
+## ScienceWorld trajectories
+
+The [ScienceWorld dataset](scienceworld/) contains the replayed trajectories,
+state labels, and report for this run. ScienceWorld can generate different gold
+paths on repeated runs of the same variation. Use the checked-in files to
+repeat an experiment on the same episodes.
+
+Install the pinned dependencies with `python -m pip install -r requirements-scienceworld.txt`
+using Python 3.9 or newer and make sure Java is on your path. This run used
+Java 21. From the repository root, run:
+
+```bash
+python scripts/prepare_scienceworld.py --out runs/scienceworld_dataset \
+    --tasks find-living-thing find-non-living-thing boil \
+    --limit-per-split 20 8 9
+```
+
+This run uses seed 42 to sample up to 20 train, 8 dev, and 9 test variations
+per task from the official splits, without simulator simplifications. Use a new
+output directory for each run. The simulator generates the gold path, then
+resets and replays it. Only completed episodes with score 100 are exported.
+
+Each split's JSONL file stores the observation before each action, with a final
+observation and a null action. The matching `*_labels.jsonl` file stores room
+and raw inventory by trajectory ID and timestep. `report.json` records replay
+failures and counts three-step windows where the room, inventory descriptions,
+or number of reported inventory entries changes. Inventory descriptions can change
+when an item changes state, such as a thermometer's reading.
+
 ## How the corpus was built
 
 Agent-G2 supplied 3,553 successful trajectories from 3,553 official ALFWorld training games. A source audit identified 2,156 additional AgentTraj-L candidates with verified training-game IDs. AgentInstruct records lacked full game IDs and were excluded. [Source audit](../results/archive/alfworld/text-jepa/public_trajectory_source_audit/audit.json)
