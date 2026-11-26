@@ -1,1 +1,0 @@
-Batch size of 64 or larger needed. SIGReg weight of 50 or larger. LR of 1e-3 works.

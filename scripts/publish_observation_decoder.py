@@ -1,10 +1,5 @@
 """Export the single-token pilot after all scheduled diagnostics exist."""
 
-try:
-    from results_paths import result_path
-except ModuleNotFoundError:
-    from scripts.results_paths import result_path
-
 import csv
 import json
 from pathlib import Path
@@ -32,8 +27,8 @@ def main(run):
                         np.testing.assert_allclose(r[key],np.mean([e[key] for e in examples]),rtol=0,atol=1e-12)
                     assert all(e['exact_match']==float(e['generated']==e['target']) for e in examples)
                 evaluations.append(r)
-    project=Path('/projects/bgzj/Text-JEPA/results');dest=result_path(project, m['experiment']);dest.mkdir(parents=True,exist_ok=True)
-    archive=project/'archive/alfworld/text-jepa'/m['experiment'];archive.mkdir(parents=True,exist_ok=True)
+    dest = Path('/projects/bgzj/Text-JEPA/results/archive/alfworld/text-jepa') / m['experiment']
+    dest.mkdir(parents=True, exist_ok=True)
     rows=[dict(record_type='optimizer',**r) for r in train]+[dict(record_type='panel',**r) for r in evaluations]
     fields=sorted(set().union(*(r.keys() for r in rows)))
     with (dest/'metrics.csv').open('w') as f:
@@ -64,7 +59,7 @@ Frozen expanded-corpus horizon-mean SIGReg50 Text-JEPA at update3000 maps its 64
 
 Full official-training corpus: 5567 trajectories, 58779 encoded states, 42078 three-step windows. No held-out split. These are **training-only diagnostics**, not unseen-game generalization or control success. Seed42; 1000 adapter updates; batch64; 64000 examples, half encoded current and half predicted, balanced across horizons1–3. AdamW LR.001, 100-update warmup/cosine to1e-5, weight decay.01, clip1. BF16 frozen LLM and FP32 adapter. Fixed encoded-state normalization; no WM or LLM finetuning. No SIGReg objective is trained in this adapter experiment.
 
-[Metrics](metrics.csv) · [Convergence](convergence.png) · [Original run and adapter checkpoint]({run}) · [WM checkpoint]({m['checkpoint']}) · [Manifest]({run}/run.json) · [Generated observations and control JSON]({run}) · [Verification]({archive}/verification.json)
+[Metrics](metrics.csv) · [Convergence](convergence.png) · [Original run and adapter checkpoint]({run}) · [WM checkpoint]({m['checkpoint']}) · [Manifest]({run}/run.json) · [Generated observations and control JSON]({run}) · [Verification]({dest}/verification.json)
 
 ![Convergence](convergence.png)
 
@@ -80,6 +75,6 @@ Compare correct versus shuffled/constant prefixes to assess state dependence; te
 '''
     (dest/'README.md').write_text(text)
     verification=dict(complete=True,training_rows=len(train),evaluation_rows=len(evaluations),csv_sha256=digest(dest/'metrics.csv'),figure_sha256=digest(dest/'convergence.png'),scores_recomputed=True,figure_rendered=True,source_run=str(run))
-    save(archive/'verification.json',verification);save(run/'publication_verified.json',verification)
+    save(dest/'verification.json',verification);save(run/'publication_verified.json',verification)
     m['stage']='published';m['published_results']=str(dest);save(run/'run.json',m)
 if __name__=='__main__':main(Path(sys.argv[1]))

@@ -1,11 +1,5 @@
 """Verify, publish and activate the combined Agent-G2 / AgentTraj-L corpus."""
 
-try:
-    from results_paths import result_path, result_relative_path
-except ModuleNotFoundError:
-    from scripts.results_paths import result_path, result_relative_path
-
-
 import argparse
 from collections import Counter
 import csv
@@ -111,16 +105,14 @@ def main():
     # Verify the actual saved corpus, including exact preservation of base records.
     assert (run_dir / "alfworld_train.jsonl").read_bytes().startswith(baseline_bytes)
     assert counts(read_jsonl(run_dir / "alfworld_train.jsonl")) == counts(combined)
-    results = result_path(PROJECT / 'results', EXPERIMENT)
     archive = PROJECT / "results/archive/alfworld/text-jepa" / EXPERIMENT
-    results.mkdir(parents=True, exist_ok=True)
     archive.mkdir(parents=True, exist_ok=True)
     identity = archive / "dataset_identity.json"
     if identity.exists():
         assert json.loads(identity.read_text())["run_directory"] == str(run_dir)
     write_json(identity, dict(run_directory=str(run_dir), experiment=EXPERIMENT,
                              baseline_sha256=run["baseline_sha256"]))
-    with (results / "metrics.csv").open("w", newline="") as stream:
+    with (archive / "metrics.csv").open("w", newline="") as stream:
         writer = csv.DictWriter(stream, fieldnames=list(rows[0]))
         writer.writeheader()
         writer.writerows(rows)
@@ -142,7 +134,7 @@ def main():
     axes[0].legend(fontsize=8)
     fig.suptitle("Verified training corpus expansion; official training games only")
     fig.tight_layout()
-    figure = results / "dataset_comparison.png"
+    figure = archive / "dataset_comparison.png"
     fig.savefig(figure, dpi=160)
     plt.close(fig)
     assert figure.read_bytes().startswith(b"\x89PNG\r\n\x1a\n")
@@ -158,7 +150,7 @@ Completed replay, independent verification and corpus export. **Added {new['traj
 
 ## Recipe and exclusions
 
-Replay the 2,156 explicit training-ID candidates from the [completed source audit]({PROJECT}/results/alfworld/text-jepa/dataset_preparation/source_audit/README.md). Pinned AgentTraj-L revision `cb518f5359f0b635a6b8c0c5cbf0469939a927c7`, file `alfworld_train.json`, SHA-256 `423a6316906b56359d350cded873bf55b7642881056f830beb4b649e4243e52f`. Remove the explicit action envelope and surrounding command whitespace only; no aliases, repairs or expert policy. Reset and step the real environment, seed 42; stop at actual termination. Preserve genuine invalid-action no-ops and final observations. Source reasoning and source-supplied observations do not enter training records. A five-per-task-type pilot precedes full replay; journal records support resumption.
+Replay the 2,156 explicit training-ID candidates from the [completed source audit]({PROJECT}/results/archive/alfworld/text-jepa/public_trajectory_source_audit/audit.json). Pinned AgentTraj-L revision `cb518f5359f0b635a6b8c0c5cbf0469939a927c7`, file `alfworld_train.json`, SHA-256 `423a6316906b56359d350cded873bf55b7642881056f830beb4b649e4243e52f`. Remove the explicit action envelope and surrounding command whitespace only; no aliases, repairs or expert policy. Reset and step the real environment, seed 42; stop at actual termination. Preserve genuine invalid-action no-ops and final observations. Source reasoning and source-supplied observations do not enter training records. A five-per-task-type pilot precedes full replay; journal records support resumption.
 
 The source audit already excluded 239 unknown game IDs, two malformed action sequences and 23 exact Agent-G2 matches. Of the 2,156 replay candidates, **{len(successful):,} won** and **{len(failures):,} failed to win**; failed episodes are preserved separately and excluded. Deduplication after terminal trimming removed **{len(duplicate_ids):,} successful replays** whose executed game/action sequences were already present. Only the remaining **{len(added):,}** were added. AgentInstruct remains excluded pending full game/trial identification. Both official validation manifests remain excluded.
 
@@ -174,19 +166,14 @@ All 2,156 journal/export records are checked for source commands, provenance, tr
 
 Reproduce using the frozen commands in [run.json]({run_dir}/run.json); do not overwrite this dataset identity with another source collection. No commits or pushes were made.
 """
-    (results / "README.md").write_text(description)
+    (archive / "README.md").write_text(description)
     for name in ["provenance.json", "replay_report.json", "replay_verification.json", "merge_report.json", "pilot_report.json"]:
         shutil.copyfile(run_dir / name, archive / name)
-    index = PROJECT / "results/README.md"
-    entry = f"- [ALFWorld / Text-JEPA: expanded Agent-G2 + AgentTraj-L corpus](alfworld/text-jepa/{result_relative_path(EXPERIMENT)}/README.md) — {len(added):,} new verified trajectories; {after['three_step_windows']:,} total K=3 windows.\n"
-    text = index.read_text()
-    if f"({('alfworld/text-jepa/'+result_relative_path(EXPERIMENT)+'/README.md')})" not in text:
-        index.write_text(text.rstrip()+"\n"+entry)
     readme = PROJECT / "README.md"
     marker = "## Expanded Agent-G2 + AgentTraj-L training corpus"
     if marker not in readme.read_text():
         with readme.open("a") as stream:
-            stream.write(f"\n{marker}\n\nThe active training path now uses the independently verified combined corpus: **{after['trajectories']:,} trajectories, {after['transitions']:,} transitions and {after['three_step_windows']:,} K=3 windows**, adding {len(added):,} AgentTraj-L trajectories to the preserved Agent-G2 corpus. All episodes are from the original 3,553 training games. No model training was launched. [Dataset recipe, exclusions and verification](results/alfworld/text-jepa/{result_relative_path(EXPERIMENT)}/README.md). Earlier Agent-G2 sections describe the preserved original corpus.\n")
+            stream.write(f"\n{marker}\n\nThe active training path now uses the independently verified combined corpus: **{after['trajectories']:,} trajectories, {after['transitions']:,} transitions and {after['three_step_windows']:,} K=3 windows**, adding {len(added):,} AgentTraj-L trajectories to the preserved Agent-G2 corpus. All episodes are from the original 3,553 training games. No model training was launched. [Dataset recipe, exclusions and verification](data/README.md#how-the-corpus-was-built). Earlier Agent-G2 sections describe the preserved original corpus.\n")
     links = PROJECT / "data/trajectories"
     active = links / "alfworld_train.jsonl"
     expected_old = Path(run["baseline_path"]).resolve()
@@ -202,16 +189,16 @@ Reproduce using the frozen commands in [run.json]({run_dir}/run.json); do not ov
     # Activation happens only after verified exports and human-facing artifacts exist.
     atomic_link(active, expected_new)
     assert active.resolve() == expected_new and sha256(active.read_bytes()) == sha256(combined_bytes)
-    with (results / "metrics.csv").open() as stream:
+    with (archive / "metrics.csv").open() as stream:
         saved_rows = list(csv.DictReader(stream))
     assert len(saved_rows) == len(rows)
     for saved, row in zip(saved_rows, rows):
         assert all(saved[k] == str(v) for k, v in row.items())
     publication = dict(verified=True, dataset_path=str(expected_new), dataset_sha256=sha256(combined_bytes),
         baseline_sha256=run["baseline_sha256"], added_sha256=sha256(extra_bytes),
-        baseline_preserved=True, active_training_link=str(active), results_directory=str(results),
+        baseline_preserved=True, active_training_link=str(active), results_directory=str(archive),
         counts=after, added_counts=new, figure_sha256=sha256(figure.read_bytes()),
-        metrics_sha256=sha256((results / "metrics.csv").read_bytes()),
+        metrics_sha256=sha256((archive / "metrics.csv").read_bytes()),
         unique_executed_game_action_sequences=len(combined), training_only=True)
     write_json(run_dir / "publication_verified.json", publication)
     shutil.copyfile(run_dir / "publication_verified.json", archive / "publication_verified.json")

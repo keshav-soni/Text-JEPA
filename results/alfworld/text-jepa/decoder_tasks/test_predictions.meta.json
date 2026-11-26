@@ -1,0 +1,19 @@
+{
+  "dataset_manifest_sha256": "fd6bd494e203669c7a1a17808bb80f36ef59bf11918896af88e4e9e5d6b00c82",
+  "state_manifest_sha256": "f49720b4644fa628704a313f61c484b500deed7e774879d0d5439b8c411642af",
+  "projection_sha256": "7edf2efc401e88c2c4353eac757611f7966366051a6af9d8213ac90fc611849a",
+  "qwen_snapshot": "1cfa9a7208912126459214e8b04321603b3df60c",
+  "split": "test",
+  "tasks": [
+    "agent_location",
+    "holding",
+    "inverse",
+    "object_location",
+    "previous_valid"
+  ],
+  "limit_per_task": null,
+  "max_new_tokens": 192,
+  "generation": "greedy",
+  "rows": 4997,
+  "predictions_sha256": "31aeea96098a2e96ffb3073fd2f9fe7c44771f5116e3c76ed8f3653e1514e829"
+}

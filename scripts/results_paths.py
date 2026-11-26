@@ -6,10 +6,6 @@ identities and their study-relative destinations to LAYOUT before publishing.
 from pathlib import Path
 
 LAYOUT = {
-    'agentg2_agenttraj_l_placement_translation_expansion':
-        'dataset_preparation/placement_translation',
-    'agentg2_agenttraj_l_training_expansion':
-        'dataset_preparation/unchanged_commands',
     'expanded_corpus_1000_updates_horizon_mean_sigreg_50':
         'sigreg_sweep_expanded_corpus_horizon_mean/runs/updates_1000_weight_50',
     'expanded_corpus_3000_updates_horizon_mean_sigreg_100':
@@ -62,14 +58,6 @@ LAYOUT = {
         'learning_rate_batch_size_sigreg_sweep/runs/lr_3e-4_batch_64_weight_1',
     'lr_batch_sigreg_weights_1_10_lr_3e-4_batch_64_sigreg_10':
         'learning_rate_batch_size_sigreg_sweep/runs/lr_3e-4_batch_64_weight_10',
-    'public_trajectory_source_audit':
-        'dataset_preparation/source_audit',
-    'single_token_qwen3_4b_frozen_roberta_current_only_pilot':
-        'observation_reconstruction/runs/frozen_roberta_current_only',
-    'single_token_qwen3_4b_frozen_roberta_vs_wm_current_reconstruction':
-        'observation_reconstruction/comparison',
-    'single_token_qwen3_4b_observation_reconstruction_sigreg_50_pilot':
-        'observation_reconstruction/runs/world_model_current_and_future',
 }
 
 

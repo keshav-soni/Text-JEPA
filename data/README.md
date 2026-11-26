@@ -5,6 +5,14 @@ game share one partition, stratified by task type. The portable trainer and prob
 suite use a common seed-42 split. Other exports below provide source provenance
 and historical labels.
 
+The [decoder transfer tasks](decoder_tasks/README.md) provide state questions, adjacent-state action recovery, and goal-conditioned planning examples for the frozen ModernBERT projection.
+
+## How the corpus was built
+
+Agent-G2 supplied 3,553 successful trajectories from 3,553 official ALFWorld training games. A source audit identified 2,156 additional AgentTraj-L candidates with verified training-game IDs. AgentInstruct records lacked full game IDs and were excluded. [Source audit](../results/archive/alfworld/text-jepa/public_trajectory_source_audit/audit.json)
+
+Replaying the original commands added 230 trajectories. Translating `put OBJECT in/on RECEPTACLE` to `move OBJECT to RECEPTACLE` and replaying those commands added another 1,784. The expanded corpus covers the same 3,553 games with **5,567 successful trajectories, 53,212 transitions and 42,078 overlapping three-step windows**. [Unchanged-command replay](provenance/agenttraj_l_unchanged/replay_report.json) · [Translation ledger](provenance/agenttraj_l_translated/translation_ledger.csv) · [Final corpus counts](provenance/agenttraj_l_translated/merge_report.json)
+
 ## Included data
 
 | Path | Purpose |

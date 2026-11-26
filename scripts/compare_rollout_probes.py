@@ -287,6 +287,16 @@ def encoder_context_audit(runs, manifests, examples, episodes, out):
     write_csv(out/'final_by_starting_history.csv', rows)
 
 
+def export_run(run, train_dir, config, manifest, dest):
+    dest.mkdir(parents=True, exist_ok=True)
+    for name in ['rollout_metrics.json', 'rollout_metrics.csv', 'rollout_all.png', 'rollout_changed.png']:
+        shutil.copyfile(run/name, dest/name)
+    save(dest/'provenance.json', dict(config=config, dataset_sha256=manifest['dataset_sha256'],
+        split_sha256=manifest['split_sha256'], labelled_sha256=load(run/'labels_summary.json')['labelled_sha256'],
+        checkpoint_sha256={k:v['checkpoint_sha256'] for k,v in manifest['candidates'].items()},
+        train_source=load(train_dir/'run.json')['source_sha256'], probe_source=manifest['source_sha256']))
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     variant = parser.add_mutually_exclusive_group(required=True)
@@ -396,8 +406,9 @@ def main():
     else:
         intervals = bootstrap(counts,indices)
     if args.fixed_mean:
-        out = args.out/'frozen_encoder_comparison'/'modernbert_mean_dynamics'
+        out = args.out/'frozen_modernbert'
         dest = out/'fixed_mean'
+        export_run(runs[0], train[0], configs[0], manifests[0], args.out/'modernbert_sigreg')
     elif args.modernbert:
         out = args.out/'frozen_encoder_comparison'
         dest = out/'modernbert'
@@ -410,15 +421,8 @@ def main():
     else:
         out = args.out
         dest = out/'horizon_mean'
-    out.mkdir(parents=True,exist_ok=True)
-    dest.mkdir(exist_ok=True)
-    for name in ['rollout_metrics.json','rollout_metrics.csv','rollout_all.png','rollout_changed.png']:
-        shutil.copyfile(runs[-1]/name,dest/name)
     m = manifests[-1]
-    save(dest/'provenance.json',dict(config=configs[-1],dataset_sha256=m['dataset_sha256'],
-        split_sha256=m['split_sha256'],labelled_sha256=load(runs[-1]/'labels_summary.json')['labelled_sha256'],
-        checkpoint_sha256={k:v['checkpoint_sha256'] for k,v in m['candidates'].items()},
-        train_source=load(train[-1]/'run.json')['source_sha256'],probe_source=m['source_sha256']))
+    export_run(runs[-1], train[-1], configs[-1], m, dest)
     if args.fixed_mean:
         backbone = Path(m['backbone'])
         save(out/'models.json', dict(

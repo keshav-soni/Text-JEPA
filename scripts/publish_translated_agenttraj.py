@@ -1,11 +1,5 @@
 """Publish a separate corpus with the user-authorized placement translation."""
 
-try:
-    from results_paths import result_path, result_relative_path
-except ModuleNotFoundError:
-    from scripts.results_paths import result_path, result_relative_path
-
-
 import argparse
 from collections import Counter
 import csv
@@ -78,9 +72,7 @@ def main():
             temporary.replace(target)
     assert counts(read_jsonl(run_dir / "alfworld_train.jsonl")) == counts(combined)
     assert (run_dir / "alfworld_train.jsonl").read_bytes().startswith((parent / "alfworld_train.jsonl").read_bytes())
-    results = result_path(PROJECT / 'results', run["experiment"])
     archive = PROJECT / "results/archive/alfworld/text-jepa" / run["experiment"]
-    results.mkdir(parents=True, exist_ok=True)
     archive.mkdir(parents=True, exist_ok=True)
     identity = archive / "dataset_identity.json"
     if identity.exists():
@@ -91,7 +83,7 @@ def main():
         failed_terminations=dict(Counter(e["termination"] for e in failures)),
         executed_translated_commands=sum(s.get("action_translated", False) for e in translated_added for s in e["steps"]))
     write_json(run_dir / "merge_report.json", merge_report)
-    with (results / "metrics.csv").open("w", newline="") as stream:
+    with (archive / "metrics.csv").open("w", newline="") as stream:
         writer = csv.DictWriter(stream, fieldnames=list(rows[0]))
         writer.writeheader()
         writer.writerows(rows)
@@ -113,7 +105,7 @@ def main():
     axes[0].legend(fontsize=7)
     fig.suptitle("Verified corpus expansion with explicit placement-command translation")
     fig.tight_layout()
-    figure = results / "dataset_comparison.png"
+    figure = archive / "dataset_comparison.png"
     fig.savefig(figure, dpi=160)
     plt.close(fig)
     assert figure.read_bytes().startswith(b"\x89PNG\r\n\x1a\n")
@@ -128,7 +120,7 @@ Completed dataset expansion: **{new['trajectories']:,} new AgentTraj-L trajector
 
 ## Source, translation and admission
 
-Use the [pinned source audit]({PROJECT}/results/alfworld/text-jepa/dataset_preparation/source_audit/README.md) and preserve the [separate unchanged-command experiment]({PROJECT}/results/alfworld/text-jepa/dataset_preparation/unchanged_commands/README.md). AgentTraj-L revision `cb518f5359f0b635a6b8c0c5cbf0469939a927c7`, `alfworld_train.json`, SHA-256 `423a6316906b56359d350cded873bf55b7642881056f830beb4b649e4243e52f`. Original Agent-G2 bytes and source provenance remain preserved.
+Use the [pinned source audit]({PROJECT}/results/archive/alfworld/text-jepa/public_trajectory_source_audit/audit.json) and preserve the [separate unchanged-command experiment]({PROJECT}/results/archive/alfworld/text-jepa/agentg2_agenttraj_l_training_expansion/replay_verification.json). AgentTraj-L revision `cb518f5359f0b635a6b8c0c5cbf0469939a927c7`, `alfworld_train.json`, SHA-256 `423a6316906b56359d350cded873bf55b7642881056f830beb4b649e4243e52f`. Original Agent-G2 bytes and source provenance remain preserved.
 
 The user explicitly authorized a separately versioned translation after the first replay exposed the dialect mismatch. Apply exactly one rule, **`put OBJECT in/on RECEPTACLE` → `move OBJECT to RECEPTACLE`**, named `put_in_on_to_move_to_v1`. The pinned games' compiled grammar and successful Agent-G2 traces use the latter form. Preserve original commands in `source_action`, executed commands in `action`, and per-step `action_translated` / `translation_rule` fields, plus episode-level translation provenance. All other commands remain unchanged. This is translated training data, never mislabeled as an unchanged-source replay.
 
@@ -148,19 +140,14 @@ This adds paths through existing games rather than new games or scenes. Longer h
 
 The active project `data/trajectories/alfworld_train.jsonl` now points to this corpus. Dedicated original/unchanged/translated data links remain available. Existing checkpoints and historical training results retain their original dataset identities. No commits or pushes.
 """
-    (results / "README.md").write_text(description)
+    (archive / "README.md").write_text(description)
     for name in ["translation_audit.json", "provenance.json", "replay_report.json", "replay_verification.json", "merge_report.json", "pilot_report.json"]:
         shutil.copyfile(run_dir / name, archive / name)
-    entry = f"- [ALFWorld / Text-JEPA: AgentTraj-L corpus with explicit placement translation](alfworld/text-jepa/{result_relative_path(run['experiment'])}/README.md) — {len(added):,} total new trajectories; {total['three_step_windows']:,} K=3 windows.\n"
-    index = PROJECT / "results/README.md"
-    if f"(alfworld/text-jepa/{result_relative_path(run['experiment'])}/README.md)" not in index.read_text():
-        with index.open("a") as stream:
-            stream.write(entry)
     readme = PROJECT / "README.md"
     marker = "## AgentTraj-L placement-translation expansion"
     if marker not in readme.read_text():
         with readme.open("a") as stream:
-            stream.write(f"\n{marker}\n\nThe active dataset is now **{total['trajectories']:,} trajectories, {total['transitions']:,} transitions and {total['three_step_windows']:,} K=3 windows**. It reuses verified unchanged AgentTraj-L trajectories and adds separately labeled placement-command translations. Original corpora, checkpoints and historical reports are preserved. [Recipe, measured counts and verification](results/alfworld/text-jepa/{result_relative_path(run['experiment'])}/README.md).\n")
+            stream.write(f"\n{marker}\n\nThe active dataset is now **{total['trajectories']:,} trajectories, {total['transitions']:,} transitions and {total['three_step_windows']:,} K=3 windows**. It reuses verified unchanged AgentTraj-L trajectories and adds separately labeled placement-command translations. Original corpora, checkpoints and historical reports are preserved. [Recipe, measured counts and verification](data/README.md#how-the-corpus-was-built).\n")
     links = PROJECT / "data/trajectories"
     active = links / "alfworld_train.jsonl"
     target = run_dir / "alfworld_train.jsonl"
@@ -176,15 +163,15 @@ The active project `data/trajectories/alfworld_train.jsonl` now points to this c
     atomic_link(links / "alfworld_agenttraj_l_train.jsonl", run_dir / "added_agenttraj_l.jsonl")
     atomic_link(active, target)
     assert sha256(active.read_bytes()) == sha256(combined_bytes)
-    with (results / "metrics.csv").open() as stream:
+    with (archive / "metrics.csv").open() as stream:
         saved = list(csv.DictReader(stream))
     assert len(saved) == len(rows) and all(all(s[k] == str(v) for k, v in r.items()) for s, r in zip(saved, rows))
     publication = dict(verified=True, dataset_path=str(target), dataset_sha256=sha256(combined_bytes),
         baseline_sha256=run["baseline_sha256"], baseline_preserved=True, reused_unchanged_sha256=sha256(reused_bytes),
         added_sha256=sha256(added_bytes), translated_added_sha256=sha256(translated_bytes),
-        active_training_link=str(active), results_directory=str(results), counts=total, added_counts=new,
+        active_training_link=str(active), results_directory=str(archive), counts=total, added_counts=new,
         translated_added_counts=counts(translated_added), reused_unchanged_counts=counts(reused),
-        figure_sha256=sha256(figure.read_bytes()), metrics_sha256=sha256((results / "metrics.csv").read_bytes()),
+        figure_sha256=sha256(figure.read_bytes()), metrics_sha256=sha256((archive / "metrics.csv").read_bytes()),
         unique_executed_game_action_sequences=len(combined), training_only=True,
         action_translation=run["action_translation"])
     write_json(run_dir / "publication_verified.json", publication)

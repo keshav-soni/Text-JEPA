@@ -1,0 +1,55 @@
+{
+  "reconstruction_only": {
+    "draws": {
+      "reconstruction": 64000
+    },
+    "distinct_frames_or_transitions_by_task": {
+      "reconstruction": 37136
+    },
+    "validity_answers": {}
+  },
+  "mixed_1k": {
+    "draws": {
+      "reconstruction": 21334,
+      "agent_location": 5347,
+      "holding": 5212,
+      "object_location": 5456,
+      "previous_valid": 5318,
+      "inverse": 21333
+    },
+    "distinct_frames_or_transitions_by_task": {
+      "reconstruction": 17493,
+      "agent_location": 5091,
+      "holding": 4976,
+      "object_location": 5154,
+      "previous_valid": 5028,
+      "inverse": 17362
+    },
+    "validity_answers": {
+      "yes": 5212,
+      "no": 106
+    }
+  },
+  "mixed_3k": {
+    "draws": {
+      "reconstruction": 64000,
+      "agent_location": 15962,
+      "previous_valid": 15891,
+      "holding": 16047,
+      "object_location": 16100,
+      "inverse": 64000
+    },
+    "distinct_frames_or_transitions_by_task": {
+      "reconstruction": 52773,
+      "agent_location": 13769,
+      "previous_valid": 13547,
+      "holding": 13891,
+      "object_location": 13536,
+      "inverse": 35314
+    },
+    "validity_answers": {
+      "yes": 15551,
+      "no": 340
+    }
+  }
+}

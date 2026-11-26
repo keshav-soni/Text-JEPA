@@ -1,0 +1,122 @@
+{
+  "agent_location": {
+    "scored": 1092,
+    "available": 1092,
+    "metrics": {
+      "reference_match": {
+        "n": 1092,
+        "score": 0.7564102564102564
+      }
+    }
+  },
+  "holding": {
+    "scored": 1092,
+    "available": 1092,
+    "metrics": {
+      "reference_match": {
+        "n": 1092,
+        "score": 0.7234432234432234
+      },
+      "match_empty": {
+        "n": 526,
+        "score": 0.9942965779467681
+      },
+      "match_held_object": {
+        "n": 566,
+        "score": 0.4717314487632509
+      }
+    }
+  },
+  "inverse": {
+    "scored": 952,
+    "available": 952,
+    "metrics": {
+      "reference_match": {
+        "n": 952,
+        "score": 0.5588235294117647
+      },
+      "verb_match": {
+        "n": 952,
+        "score": 0.851890756302521
+      },
+      "command_match_verb_go": {
+        "n": 394,
+        "score": 0.7690355329949239
+      },
+      "match_admissible": {
+        "n": 812,
+        "score": 0.6551724137931034
+      },
+      "command_match_verb_open": {
+        "n": 166,
+        "score": 0.1746987951807229
+      },
+      "match_invalid": {
+        "n": 140,
+        "score": 0
+      },
+      "command_match_verb_use": {
+        "n": 13,
+        "score": 0.8461538461538461
+      },
+      "command_match_verb_take": {
+        "n": 164,
+        "score": 0.47560975609756095
+      },
+      "command_match_verb_move": {
+        "n": 147,
+        "score": 0.4557823129251701
+      },
+      "command_match_verb_clean": {
+        "n": 27,
+        "score": 0.5185185185185185
+      },
+      "command_match_verb_cool": {
+        "n": 25,
+        "score": 0.8
+      },
+      "command_match_verb_heat": {
+        "n": 16,
+        "score": 0.625
+      },
+      "macro_command_match_by_verb": 0.5830998452338428
+    }
+  },
+  "object_location": {
+    "scored": 909,
+    "available": 909,
+    "metrics": {
+      "reference_match": {
+        "n": 909,
+        "score": 0.6039603960396039
+      },
+      "match_current_evidence": {
+        "n": 300,
+        "score": 0.7133333333333334
+      },
+      "match_earlier_evidence": {
+        "n": 609,
+        "score": 0.5500821018062397
+      }
+    }
+  },
+  "previous_valid": {
+    "scored": 952,
+    "available": 952,
+    "metrics": {
+      "reference_match": {
+        "n": 952,
+        "score": 0.8960084033613446
+      },
+      "recall_yes": {
+        "n": 812,
+        "score": 0.9938423645320197
+      },
+      "recall_no": {
+        "n": 140,
+        "score": 0.32857142857142857
+      },
+      "balanced_accuracy": 0.6612068965517242
+    }
+  }
+}
