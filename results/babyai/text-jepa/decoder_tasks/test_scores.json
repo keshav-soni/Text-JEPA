@@ -1,0 +1,88 @@
+{
+  "dist_to_target": {
+    "scored": 4650,
+    "available": 4650,
+    "metrics": {
+      "reference_match": {
+        "n": 4650,
+        "score": 0.4565591397849462
+      },
+      "parse_fail": {
+        "n": 4650,
+        "score": 0.0
+      },
+      "mae": {
+        "n": 4650,
+        "score": 1.0733333333333333
+      }
+    }
+  },
+  "holding": {
+    "scored": 4650,
+    "available": 4650,
+    "metrics": {
+      "reference_match": {
+        "n": 4650,
+        "score": 0.9365591397849462
+      },
+      "match_empty": {
+        "n": 3628,
+        "score": 0.9925578831312017
+      },
+      "match_held_object": {
+        "n": 1022,
+        "score": 0.7377690802348337
+      }
+    }
+  },
+  "holding_correct": {
+    "scored": 4650,
+    "available": 4650,
+    "metrics": {
+      "reference_match": {
+        "n": 4650,
+        "score": 0.9817204301075269
+      },
+      "recall_no": {
+        "n": 3628,
+        "score": 0.984013230429989
+      },
+      "recall_yes": {
+        "n": 1022,
+        "score": 0.9735812133072407
+      },
+      "balanced_accuracy": 0.9787972218686148
+    }
+  },
+  "inverse": {
+    "scored": 4150,
+    "available": 4150,
+    "metrics": {
+      "reference_match": {
+        "n": 4150,
+        "score": 0.8778313253012048
+      },
+      "verb_match": {
+        "n": 4150,
+        "score": 0.9496385542168675
+      },
+      "command_match_verb_go": {
+        "n": 2246,
+        "score": 0.9545859305431879
+      },
+      "command_match_verb_turn": {
+        "n": 1405,
+        "score": 0.7188612099644128
+      },
+      "command_match_verb_pick": {
+        "n": 333,
+        "score": 0.996996996996997
+      },
+      "command_match_verb_drop": {
+        "n": 166,
+        "score": 0.9457831325301205
+      },
+      "macro_command_match_by_verb": 0.9040568175086795
+    }
+  }
+}

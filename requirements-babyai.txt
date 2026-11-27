@@ -1,0 +1,18 @@
+# BabyAI-Text simulator stack (isolated venv recommended).
+# Official install path from flowersteam/Grounding_LLMs_with_online_RL:
+#   pip install blosc
+#   pip install -e babyai-text/babyai
+#   pip install -e babyai-text/gym-minigrid
+#   pip install -e babyai-text
+#
+# Use an isolated venv for BabyAI (old gym API).
+# Always `unset LD_LIBRARY_PATH` before import torch/gym if the host sets it.
+gym>=0.9.6,<0.26.2
+numpy>=1.23,<1.27
+blosc>=1.5.1
+torch
+tqdm>=4.65,<5
+pyyaml>=6.0,<7
+colorama
+termcolor
+pytest>=7.4,<9

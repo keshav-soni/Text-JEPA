@@ -1,0 +1,24 @@
+{
+  "seed": 42,
+  "grouping": "train/test trajectory files",
+  "probe_train_source": "data/trajectories/babyai_train.jsonl",
+  "probe_eval_source": "data/trajectories/babyai_test.jsonl",
+  "assignment_rule": "train jsonl -> probe_train; test jsonl -> probe_eval",
+  "counts": {
+    "frames": 32437,
+    "probe_train": 27787,
+    "probe_eval": 4650,
+    "holding_correct_instance": 7267,
+    "dist_to_target_bin": {
+      "2": 5248,
+      "1": 13714,
+      ">=4": 8692,
+      "3": 4783
+    },
+    "task_type": {
+      "goto": 8154,
+      "pickup": 9051,
+      "putnext": 15232
+    }
+  }
+}

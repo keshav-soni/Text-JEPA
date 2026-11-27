@@ -51,7 +51,7 @@ def run(args):
             chunk = items[start:start+args.batch_size]
             prompts = [task_prompt(r['prompt'],len(r['inputs'])) for r in chunk]
             ids = [tok.apply_chat_template([dict(role='user',content=p)],tokenize=True,
-                        add_generation_prompt=True, enable_thinking=False) for p in prompts]
+                        add_generation_prompt=True, enable_thinking=False, return_dict=False) for p in prompts]
             batch = tok.pad({'input_ids':ids},padding=True,return_tensors='pt').to('cuda')
             embeds = llm.get_input_embeddings()(batch.input_ids).clone()
             for i,r in enumerate(chunk):

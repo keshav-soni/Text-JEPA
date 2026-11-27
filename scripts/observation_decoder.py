@@ -158,7 +158,7 @@ def prompt(tok):
     marker=tok.encode(sentinel,add_special_tokens=False)
     assert len(marker)==1
     text=INSTRUCTION+'\nState:\n'+sentinel+'\nEnd state.'
-    ids=tok.apply_chat_template([dict(role='user',content=text)],tokenize=True,add_generation_prompt=True,enable_thinking=False)
+    ids=tok.apply_chat_template([dict(role='user',content=text)],tokenize=True,add_generation_prompt=True,enable_thinking=False, return_dict=False)
     hits=[i for i,value in enumerate(ids) if value==marker[0]]
     assert len(hits)==1
     return ids,hits[0]

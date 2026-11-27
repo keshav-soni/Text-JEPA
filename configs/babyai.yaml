@@ -1,0 +1,60 @@
+# BabyAI-Text collection (no open): goto / pickup / putnext only.
+env:
+  id: BabyAI-GoToLocal-v0
+  max_steps: 64
+  seed: 42
+actions:
+  - turn left
+  - turn right
+  - go forward
+  - pick up
+  - drop
+  - toggle
+  - done
+
+collection:
+  policy: bot
+  success_only: true
+  num_train_episodes: 3000
+  num_val_episodes: 300
+  num_test_episodes: 500
+  num_failure_episodes: 500
+  task_envs:
+    goto: BabyAI-GoToLocal-v0
+    pickup: BabyAI-PickupLocal-v0
+    putnext: BabyAI-PutNextLocal-v0
+  failure_task_envs:
+    goto: BabyAI-GoToObjMaze-v0
+    pickup: BabyAI-Pickup-v0
+    putnext: BabyAI-PutNext-v0
+  output_train: data/trajectories/babyai_train.jsonl
+  output_val: data/trajectories/babyai_val.jsonl
+  output_test: data/trajectories/babyai_test.jsonl
+  output_failures: data/trajectories/babyai_failures.jsonl
+  failure_definition:
+    policy_required: bot
+    source: natural_bot_rollout
+    levels: failure_task_envs
+    include:
+      - bot_timeout_without_goal
+      - bot_episode_done_without_reward
+    exclude:
+      - bot_exceptions_or_replan_crashes
+      - random_policy_rollouts
+      - hand_written_or_edited_trajectories
+      - success_episodes
+      - open_door_tasks
+    schema: identical_to_success_jsonl
+    obs_format: babyai_text_descriptions_same_as_success
+    min_transitions: 3
+    split_label: failures
+    max_attempts_multiplier: 80
+  probes:
+    holding_correct_instance: true
+    dist_to_target_bin: true
+    dist_bins: [1, 2, 3, ">=4"]
+    # d==0 (holding target / same cell) maps into bin 1
+    putnext_primary: desc_move
+probes:
+  holding_correct_instance: true
+  dist_to_target_bin: true

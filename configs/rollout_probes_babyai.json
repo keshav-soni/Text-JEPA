@@ -1,0 +1,34 @@
+{
+  "model": {
+    "latent_dim": 64,
+    "action_dim": 64,
+    "hidden_dim": 512,
+    "use_layer_norm": true
+  },
+  "batch_size": 64,
+  "learning_rate": 0.001,
+  "sigreg_weight": 50.0,
+  "updates": 6000,
+  "warmup_updates": 600,
+  "scheduler": "linear_warmup_cosine",
+  "weight_decay": 0.01,
+  "max_grad_norm": 1.0,
+  "seed": 42,
+  "horizon_k": 3,
+  "max_history_tokens": 510,
+  "sigreg_scope": "pooled_encoded_states",
+  "sigreg_batch_scaling": false,
+  "full_training_corpus": false,
+  "probe_updates": [
+    0,
+    2000,
+    4000,
+    6000
+  ],
+  "sampler_group_size": 128,
+  "dataset": "data/trajectories/babyai_train.jsonl",
+  "probes": [
+    "holding_correct_instance",
+    "dist_to_target_bin"
+  ]
+}

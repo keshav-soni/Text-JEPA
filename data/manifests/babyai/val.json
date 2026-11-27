@@ -1,0 +1,2715 @@
+{
+  "split": "val",
+  "envs": {
+    "goto": "BabyAI-GoToLocal-v0",
+    "pickup": "BabyAI-PickupLocal-v0",
+    "putnext": "BabyAI-PutNextLocal-v0"
+  },
+  "task_type_counts": {
+    "goto": 100,
+    "pickup": 100,
+    "putnext": 100
+  },
+  "episodes": [
+    {
+      "task_id": "BabyAI-GoToLocal-v0/val/seed_200042",
+      "task_type": "goto",
+      "trajectory_id": "bf22d49b2b1dfe1d0e49f023013198c3f2a37b0fb750a1a8f022390f9be20a69",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-GoToLocal-v0",
+      "num_transitions": 9
+    },
+    {
+      "task_id": "BabyAI-GoToLocal-v0/val/seed_200044",
+      "task_type": "goto",
+      "trajectory_id": "32638c526e5a03861f57def2b5e25755765a1d589c8f10eaf47b5fd7e02a884a",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-GoToLocal-v0",
+      "num_transitions": 4
+    },
+    {
+      "task_id": "BabyAI-GoToLocal-v0/val/seed_200045",
+      "task_type": "goto",
+      "trajectory_id": "6adcfcb286f4b8efd341c3ae91b7ed11ac3c92fe832ec879f73774bac26e0660",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-GoToLocal-v0",
+      "num_transitions": 3
+    },
+    {
+      "task_id": "BabyAI-GoToLocal-v0/val/seed_200046",
+      "task_type": "goto",
+      "trajectory_id": "78b6f4f2cdefbd0b178759775fc53ef4973b34ead7fbf48d8c9bfe7917ac1bf2",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-GoToLocal-v0",
+      "num_transitions": 3
+    },
+    {
+      "task_id": "BabyAI-GoToLocal-v0/val/seed_200047",
+      "task_type": "goto",
+      "trajectory_id": "a8ff1e866f39de681d9d91d8d9e583ecac3d0e437076dac0039c0bc2e358e2c5",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-GoToLocal-v0",
+      "num_transitions": 3
+    },
+    {
+      "task_id": "BabyAI-GoToLocal-v0/val/seed_200048",
+      "task_type": "goto",
+      "trajectory_id": "34a548dd8815008c02ae99c38877756aa0b11a7d990c5e5f2875cdc85ff700d4",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-GoToLocal-v0",
+      "num_transitions": 16
+    },
+    {
+      "task_id": "BabyAI-GoToLocal-v0/val/seed_200049",
+      "task_type": "goto",
+      "trajectory_id": "e5a777faae4f886d1eb81a17c4f18b38c0127ec90f233006e8bae428908a45f5",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-GoToLocal-v0",
+      "num_transitions": 4
+    },
+    {
+      "task_id": "BabyAI-GoToLocal-v0/val/seed_200051",
+      "task_type": "goto",
+      "trajectory_id": "321cb6107c15511d79ea6fa5e1c5bdeb459c47ccde83363b5e3c0a83beed4175",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-GoToLocal-v0",
+      "num_transitions": 5
+    },
+    {
+      "task_id": "BabyAI-GoToLocal-v0/val/seed_200052",
+      "task_type": "goto",
+      "trajectory_id": "cb90a64e2f639dfda59754810ec3201f67587c48f484b27a0d5604b4159937e2",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-GoToLocal-v0",
+      "num_transitions": 3
+    },
+    {
+      "task_id": "BabyAI-GoToLocal-v0/val/seed_200053",
+      "task_type": "goto",
+      "trajectory_id": "63aeb1099468e7dc6566cee9b11dc6e65067a2681cf022f6a71812ac726cdc3b",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-GoToLocal-v0",
+      "num_transitions": 5
+    },
+    {
+      "task_id": "BabyAI-GoToLocal-v0/val/seed_200054",
+      "task_type": "goto",
+      "trajectory_id": "f3c5165db7e4224f31f1fb84b2373552818828ae48f7391a1c65ecd8b05b3cef",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-GoToLocal-v0",
+      "num_transitions": 7
+    },
+    {
+      "task_id": "BabyAI-GoToLocal-v0/val/seed_200055",
+      "task_type": "goto",
+      "trajectory_id": "dbddc30ec24ade29d1acad75e454864584b52580f5bd71a2be4ce15382e9453a",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-GoToLocal-v0",
+      "num_transitions": 5
+    },
+    {
+      "task_id": "BabyAI-GoToLocal-v0/val/seed_200056",
+      "task_type": "goto",
+      "trajectory_id": "2114f365ef77965df14bd7590230be250f79696cbb4a8c78aa5e39e4527694ec",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-GoToLocal-v0",
+      "num_transitions": 3
+    },
+    {
+      "task_id": "BabyAI-GoToLocal-v0/val/seed_200058",
+      "task_type": "goto",
+      "trajectory_id": "472137d33c956da8afd574cf6650f8753c005b939b22a72173f85b6e85cd446e",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-GoToLocal-v0",
+      "num_transitions": 4
+    },
+    {
+      "task_id": "BabyAI-GoToLocal-v0/val/seed_200059",
+      "task_type": "goto",
+      "trajectory_id": "73a61b7edbe491992617b74a37bbbc83f930e73efc80fd3155b5a014a3bc7ede",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-GoToLocal-v0",
+      "num_transitions": 4
+    },
+    {
+      "task_id": "BabyAI-GoToLocal-v0/val/seed_200060",
+      "task_type": "goto",
+      "trajectory_id": "e1d006d167d01b20f940a68824ebe34549e746589000a916f48e7bf9286a7533",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-GoToLocal-v0",
+      "num_transitions": 6
+    },
+    {
+      "task_id": "BabyAI-GoToLocal-v0/val/seed_200061",
+      "task_type": "goto",
+      "trajectory_id": "481287ebb5a35d4eb31f3b59a9797542ef130a66c752f0162edff75b74ef042c",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-GoToLocal-v0",
+      "num_transitions": 4
+    },
+    {
+      "task_id": "BabyAI-GoToLocal-v0/val/seed_200062",
+      "task_type": "goto",
+      "trajectory_id": "493a99a157dfeab53bd4192640147827481b8e9946602b91e6d9070f1270d963",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-GoToLocal-v0",
+      "num_transitions": 4
+    },
+    {
+      "task_id": "BabyAI-GoToLocal-v0/val/seed_200064",
+      "task_type": "goto",
+      "trajectory_id": "2178c138887962b619f7be23e7723fb67a117baffae52a982c4403b7f4b78345",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-GoToLocal-v0",
+      "num_transitions": 8
+    },
+    {
+      "task_id": "BabyAI-GoToLocal-v0/val/seed_200065",
+      "task_type": "goto",
+      "trajectory_id": "8ba82b65f8589596c1ecf2edccaa69be79ccfd6080001e431ec739344b592183",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-GoToLocal-v0",
+      "num_transitions": 5
+    },
+    {
+      "task_id": "BabyAI-GoToLocal-v0/val/seed_200066",
+      "task_type": "goto",
+      "trajectory_id": "238b8c3bc86f44934482cfdded6196528a7ef114d2de0e2547bed9fea2e40dee",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-GoToLocal-v0",
+      "num_transitions": 4
+    },
+    {
+      "task_id": "BabyAI-GoToLocal-v0/val/seed_200067",
+      "task_type": "goto",
+      "trajectory_id": "0d6ffe840fe7f42367f6cb2ef7cbb7c5223bc24dc9e20ee67ac9e5681a262375",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-GoToLocal-v0",
+      "num_transitions": 5
+    },
+    {
+      "task_id": "BabyAI-GoToLocal-v0/val/seed_200068",
+      "task_type": "goto",
+      "trajectory_id": "9e266d907eb73f59210631aac622ee2c9ea08e5536935be2e94c09e1599c9029",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-GoToLocal-v0",
+      "num_transitions": 6
+    },
+    {
+      "task_id": "BabyAI-GoToLocal-v0/val/seed_200069",
+      "task_type": "goto",
+      "trajectory_id": "00a91ec50a0ed14ed6ec468ae1f1b74ee5e3b96c163c0328e0671195a894f2bb",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-GoToLocal-v0",
+      "num_transitions": 5
+    },
+    {
+      "task_id": "BabyAI-GoToLocal-v0/val/seed_200070",
+      "task_type": "goto",
+      "trajectory_id": "4d71f0d1dda699d18a46fab23934cf2697eb82bfcf619c57cbf862acea147755",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-GoToLocal-v0",
+      "num_transitions": 4
+    },
+    {
+      "task_id": "BabyAI-GoToLocal-v0/val/seed_200071",
+      "task_type": "goto",
+      "trajectory_id": "eea6dd9a55633343b45045c72cbec8e23188f12c39765fc087d34117e4f570b1",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-GoToLocal-v0",
+      "num_transitions": 9
+    },
+    {
+      "task_id": "BabyAI-GoToLocal-v0/val/seed_200072",
+      "task_type": "goto",
+      "trajectory_id": "6124c928e25fe7850fd2a5c4f76809ca83039a23af8deec55ede2e91513fb71e",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-GoToLocal-v0",
+      "num_transitions": 6
+    },
+    {
+      "task_id": "BabyAI-GoToLocal-v0/val/seed_200073",
+      "task_type": "goto",
+      "trajectory_id": "fbcbbd7c8f375160750a13e89585927f3d0c115b1a8bf92abb6340b5b1cd0a6e",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-GoToLocal-v0",
+      "num_transitions": 10
+    },
+    {
+      "task_id": "BabyAI-GoToLocal-v0/val/seed_200074",
+      "task_type": "goto",
+      "trajectory_id": "b1f5e094deaf267c074fcb29f7797cc13711562e420f422c3bcca8716e99522c",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-GoToLocal-v0",
+      "num_transitions": 11
+    },
+    {
+      "task_id": "BabyAI-GoToLocal-v0/val/seed_200075",
+      "task_type": "goto",
+      "trajectory_id": "ef1d2240844608c95206e8632a47515a77024fd40a07efa000ef5e8478450aec",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-GoToLocal-v0",
+      "num_transitions": 6
+    },
+    {
+      "task_id": "BabyAI-GoToLocal-v0/val/seed_200079",
+      "task_type": "goto",
+      "trajectory_id": "38400bdcd49dc24b718cf44dc72899a9f09aec54fe8968735b79bb5a29ab0d76",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-GoToLocal-v0",
+      "num_transitions": 3
+    },
+    {
+      "task_id": "BabyAI-GoToLocal-v0/val/seed_200080",
+      "task_type": "goto",
+      "trajectory_id": "1af7ab5a287b8b35b4bb0f094a0eb111b86951af20acf7ed6a0d7aaafeb91360",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-GoToLocal-v0",
+      "num_transitions": 11
+    },
+    {
+      "task_id": "BabyAI-GoToLocal-v0/val/seed_200081",
+      "task_type": "goto",
+      "trajectory_id": "bdacaa127f3e500b46d48a8373aad647c1118419e0829b1e5eb002fc016bd911",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-GoToLocal-v0",
+      "num_transitions": 12
+    },
+    {
+      "task_id": "BabyAI-GoToLocal-v0/val/seed_200083",
+      "task_type": "goto",
+      "trajectory_id": "147640bbe6da7461158716c7aa2f78b6171d057d3cf47966940510fb55c8c12e",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-GoToLocal-v0",
+      "num_transitions": 9
+    },
+    {
+      "task_id": "BabyAI-GoToLocal-v0/val/seed_200084",
+      "task_type": "goto",
+      "trajectory_id": "78e3710cded47916fb26bb756b8eb78c6fd654968657a3a7cae0dbf97436fd09",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-GoToLocal-v0",
+      "num_transitions": 8
+    },
+    {
+      "task_id": "BabyAI-GoToLocal-v0/val/seed_200085",
+      "task_type": "goto",
+      "trajectory_id": "4e043e82c03e0d3294c7c4aa58709f157c3cc87cdf3ed46555e22cd445e2e98b",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-GoToLocal-v0",
+      "num_transitions": 4
+    },
+    {
+      "task_id": "BabyAI-GoToLocal-v0/val/seed_200086",
+      "task_type": "goto",
+      "trajectory_id": "322adbead5ce48ab36e4e0d0103c3f17d56663c05411c273b6242d79526aa2fe",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-GoToLocal-v0",
+      "num_transitions": 7
+    },
+    {
+      "task_id": "BabyAI-GoToLocal-v0/val/seed_200087",
+      "task_type": "goto",
+      "trajectory_id": "cfc36ba0d1957c6f2d71d93b6c89b30b1d84e7109dc45010c80d6e8d357d7ef8",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-GoToLocal-v0",
+      "num_transitions": 4
+    },
+    {
+      "task_id": "BabyAI-GoToLocal-v0/val/seed_200088",
+      "task_type": "goto",
+      "trajectory_id": "59001003ee3501598d3e1012407d6c910eacd83a7ef1650f31c0092b5cb82f39",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-GoToLocal-v0",
+      "num_transitions": 3
+    },
+    {
+      "task_id": "BabyAI-GoToLocal-v0/val/seed_200089",
+      "task_type": "goto",
+      "trajectory_id": "08b722487ac4ab1dad1aabce8fba21bc6c9e277da6651036f913192fbf4f50d8",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-GoToLocal-v0",
+      "num_transitions": 9
+    },
+    {
+      "task_id": "BabyAI-GoToLocal-v0/val/seed_200090",
+      "task_type": "goto",
+      "trajectory_id": "4d3b8d2b81019d7cc7ad5020488f3d069e0cb4f8b9bcaf0c3012580a94709d41",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-GoToLocal-v0",
+      "num_transitions": 4
+    },
+    {
+      "task_id": "BabyAI-GoToLocal-v0/val/seed_200093",
+      "task_type": "goto",
+      "trajectory_id": "c2c625a47ff2307112f0f7fe25cbd4fff7ea7b56f053859cecb165defc539e5e",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-GoToLocal-v0",
+      "num_transitions": 9
+    },
+    {
+      "task_id": "BabyAI-GoToLocal-v0/val/seed_200094",
+      "task_type": "goto",
+      "trajectory_id": "81146e9e410976b03fd0a46b2805be046e5fca31ca1e471819208e3108fdf1ea",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-GoToLocal-v0",
+      "num_transitions": 11
+    },
+    {
+      "task_id": "BabyAI-GoToLocal-v0/val/seed_200097",
+      "task_type": "goto",
+      "trajectory_id": "378128e35dd8c0824a8a819ff0db57470c0e87de4444a738203acf0eedb11946",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-GoToLocal-v0",
+      "num_transitions": 5
+    },
+    {
+      "task_id": "BabyAI-GoToLocal-v0/val/seed_200098",
+      "task_type": "goto",
+      "trajectory_id": "cc0c36b117f5386dd3628ba7c763f849cc1cce680602aa67010a4a0ce62d55c8",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-GoToLocal-v0",
+      "num_transitions": 4
+    },
+    {
+      "task_id": "BabyAI-GoToLocal-v0/val/seed_200099",
+      "task_type": "goto",
+      "trajectory_id": "74d2192b441f512b2d0d2bf5b64bf1b7b8e2991314eb86f57e614772d51b4e7e",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-GoToLocal-v0",
+      "num_transitions": 6
+    },
+    {
+      "task_id": "BabyAI-GoToLocal-v0/val/seed_200101",
+      "task_type": "goto",
+      "trajectory_id": "db05ec155313aade74e89aa77b5e8b73c8eca4a973a6e03cf89d40ed945e4598",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-GoToLocal-v0",
+      "num_transitions": 10
+    },
+    {
+      "task_id": "BabyAI-GoToLocal-v0/val/seed_200102",
+      "task_type": "goto",
+      "trajectory_id": "c286bf896708486f0e4738d105da89c687ad24a53eaef2b1c06859366efb998f",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-GoToLocal-v0",
+      "num_transitions": 3
+    },
+    {
+      "task_id": "BabyAI-GoToLocal-v0/val/seed_200103",
+      "task_type": "goto",
+      "trajectory_id": "6167aede00d7be78c92cfbcd41c472c1f7b9fede8dec1fb3987065f0ecc263f8",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-GoToLocal-v0",
+      "num_transitions": 10
+    },
+    {
+      "task_id": "BabyAI-GoToLocal-v0/val/seed_200104",
+      "task_type": "goto",
+      "trajectory_id": "3e8768a72fd6ad5653a9f8cd4f9556a1008818b6211645ef96051b3366f333d4",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-GoToLocal-v0",
+      "num_transitions": 5
+    },
+    {
+      "task_id": "BabyAI-GoToLocal-v0/val/seed_200105",
+      "task_type": "goto",
+      "trajectory_id": "c34f6c4f1e915e0e45893faec5166b332a4ff578c92df7e640ba7405aaae7ed6",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-GoToLocal-v0",
+      "num_transitions": 5
+    },
+    {
+      "task_id": "BabyAI-GoToLocal-v0/val/seed_200106",
+      "task_type": "goto",
+      "trajectory_id": "d72ae6dca101e99d6725656940a634f6b8136b11d381ee7aad9eb30e453c4369",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-GoToLocal-v0",
+      "num_transitions": 4
+    },
+    {
+      "task_id": "BabyAI-GoToLocal-v0/val/seed_200107",
+      "task_type": "goto",
+      "trajectory_id": "bdcc6855ec0953001ae8456ed5b120b9e719d38d949fddb6a84734f3b54e0c8c",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-GoToLocal-v0",
+      "num_transitions": 8
+    },
+    {
+      "task_id": "BabyAI-GoToLocal-v0/val/seed_200109",
+      "task_type": "goto",
+      "trajectory_id": "12be8354bebee8ab8677c00bc156c143b0aae13a02c77b466078de438c670b3d",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-GoToLocal-v0",
+      "num_transitions": 6
+    },
+    {
+      "task_id": "BabyAI-GoToLocal-v0/val/seed_200111",
+      "task_type": "goto",
+      "trajectory_id": "6fb2edaf8969454d53ecdfcff33ca1c3437bd39621b42546f645ad01d29da2ad",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-GoToLocal-v0",
+      "num_transitions": 3
+    },
+    {
+      "task_id": "BabyAI-GoToLocal-v0/val/seed_200112",
+      "task_type": "goto",
+      "trajectory_id": "c90dc1b23ebf3e5bcb147fab61846cd1d5b1d8e7897865321b97f7a61f3761e7",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-GoToLocal-v0",
+      "num_transitions": 5
+    },
+    {
+      "task_id": "BabyAI-GoToLocal-v0/val/seed_200113",
+      "task_type": "goto",
+      "trajectory_id": "a037b44277fef68d8bba5d36885d9b18c1f3d805c39a120e604c20dd644f6d3a",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-GoToLocal-v0",
+      "num_transitions": 3
+    },
+    {
+      "task_id": "BabyAI-GoToLocal-v0/val/seed_200114",
+      "task_type": "goto",
+      "trajectory_id": "79f142b910a59987dc4e70e10e009332a4da0796e58473c89e13ee78d580db0f",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-GoToLocal-v0",
+      "num_transitions": 3
+    },
+    {
+      "task_id": "BabyAI-GoToLocal-v0/val/seed_200115",
+      "task_type": "goto",
+      "trajectory_id": "a0f53cf1c38ea698b1e748a2a7caf199bb1f08a13690c676a5ca5739c1be06b2",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-GoToLocal-v0",
+      "num_transitions": 3
+    },
+    {
+      "task_id": "BabyAI-GoToLocal-v0/val/seed_200116",
+      "task_type": "goto",
+      "trajectory_id": "ad921106aad8ce03ae2acdeff7a38e57cf28fdbcd0d459317c09bdd7d1b8f42a",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-GoToLocal-v0",
+      "num_transitions": 6
+    },
+    {
+      "task_id": "BabyAI-GoToLocal-v0/val/seed_200117",
+      "task_type": "goto",
+      "trajectory_id": "087d03b8fa8bd4a1c3402ee8e8911d3f53c142f2b3acb8e8a95e5853dbcdaddd",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-GoToLocal-v0",
+      "num_transitions": 4
+    },
+    {
+      "task_id": "BabyAI-GoToLocal-v0/val/seed_200118",
+      "task_type": "goto",
+      "trajectory_id": "bf0f4c8326bd15f45b2b053b63cac10ea4196896075cd38788b75fc5af49f2cd",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-GoToLocal-v0",
+      "num_transitions": 9
+    },
+    {
+      "task_id": "BabyAI-GoToLocal-v0/val/seed_200119",
+      "task_type": "goto",
+      "trajectory_id": "0a9b7288526e92bbd9dfa03efff4f7fe5e9f3fed9c15a13e20a20d94a04abfb5",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-GoToLocal-v0",
+      "num_transitions": 4
+    },
+    {
+      "task_id": "BabyAI-GoToLocal-v0/val/seed_200120",
+      "task_type": "goto",
+      "trajectory_id": "8d6ab693d3f31439cab5034b8b0b4d38b5a95d86d4e208f6d84c01470ba98e1a",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-GoToLocal-v0",
+      "num_transitions": 7
+    },
+    {
+      "task_id": "BabyAI-GoToLocal-v0/val/seed_200121",
+      "task_type": "goto",
+      "trajectory_id": "31c496f0fe2ce744620136d3c525c589aa0c0a6f5d16e6a7f862fa31a639f44b",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-GoToLocal-v0",
+      "num_transitions": 3
+    },
+    {
+      "task_id": "BabyAI-GoToLocal-v0/val/seed_200122",
+      "task_type": "goto",
+      "trajectory_id": "03658c43297ad92469350d0f7c74be0146b9a43d4527ca9ec8ed04ab807c0a2d",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-GoToLocal-v0",
+      "num_transitions": 4
+    },
+    {
+      "task_id": "BabyAI-GoToLocal-v0/val/seed_200123",
+      "task_type": "goto",
+      "trajectory_id": "76687004cf8d9eec8660b8e8325dafe37b2412da17a2e05bc62e1729e2816d7e",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-GoToLocal-v0",
+      "num_transitions": 12
+    },
+    {
+      "task_id": "BabyAI-GoToLocal-v0/val/seed_200124",
+      "task_type": "goto",
+      "trajectory_id": "5c9e3090ab1a6ca6f845a22a08ef280dbd353a09201ef051d899a2b3b6b1c9d3",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-GoToLocal-v0",
+      "num_transitions": 7
+    },
+    {
+      "task_id": "BabyAI-GoToLocal-v0/val/seed_200127",
+      "task_type": "goto",
+      "trajectory_id": "a75002d6c36edd007d15e5d8069f02acade30b1fdc7e0d75b19c710bfc26e9a0",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-GoToLocal-v0",
+      "num_transitions": 8
+    },
+    {
+      "task_id": "BabyAI-GoToLocal-v0/val/seed_200128",
+      "task_type": "goto",
+      "trajectory_id": "9abf6957491c558d2d7665e947842c2370101d697edc247abd7b1ebd294ca96a",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-GoToLocal-v0",
+      "num_transitions": 9
+    },
+    {
+      "task_id": "BabyAI-GoToLocal-v0/val/seed_200129",
+      "task_type": "goto",
+      "trajectory_id": "bdbb896ac8790fb51b2b228f641e42ca474fea67f5c9555c4cf7bad66cfc3790",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-GoToLocal-v0",
+      "num_transitions": 3
+    },
+    {
+      "task_id": "BabyAI-GoToLocal-v0/val/seed_200130",
+      "task_type": "goto",
+      "trajectory_id": "035d728cfc859562d3c2ecdf58c9a7e556a05b5a20b803b5027ec321b65e4eba",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-GoToLocal-v0",
+      "num_transitions": 3
+    },
+    {
+      "task_id": "BabyAI-GoToLocal-v0/val/seed_200131",
+      "task_type": "goto",
+      "trajectory_id": "408f8598538854f712b26b7c3b3c656925b35aa3d6b507ca8d7d741670e09bcf",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-GoToLocal-v0",
+      "num_transitions": 5
+    },
+    {
+      "task_id": "BabyAI-GoToLocal-v0/val/seed_200132",
+      "task_type": "goto",
+      "trajectory_id": "abc97528c499fa6fe3513f6971d1ac925aec3f5c38f4e71f2ce0b33aba916ad1",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-GoToLocal-v0",
+      "num_transitions": 5
+    },
+    {
+      "task_id": "BabyAI-GoToLocal-v0/val/seed_200134",
+      "task_type": "goto",
+      "trajectory_id": "ad3c864c5b995955aba6002e3f557ade4911bc66472badfc1cb2abb8c6a74568",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-GoToLocal-v0",
+      "num_transitions": 7
+    },
+    {
+      "task_id": "BabyAI-GoToLocal-v0/val/seed_200135",
+      "task_type": "goto",
+      "trajectory_id": "14878a3459d4c43a35cdf80e4ad389257e606a7558110c9f669a3762858e36ae",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-GoToLocal-v0",
+      "num_transitions": 4
+    },
+    {
+      "task_id": "BabyAI-GoToLocal-v0/val/seed_200137",
+      "task_type": "goto",
+      "trajectory_id": "9fb40ffeb113ce7ed9ae5b3a0694fd7a67dd5b82b60033112468679bbe60e128",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-GoToLocal-v0",
+      "num_transitions": 4
+    },
+    {
+      "task_id": "BabyAI-GoToLocal-v0/val/seed_200138",
+      "task_type": "goto",
+      "trajectory_id": "3863f26e8e2555447ddf9ea564badd530e12d5818222a2d7b56e8a2e64a9953e",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-GoToLocal-v0",
+      "num_transitions": 6
+    },
+    {
+      "task_id": "BabyAI-GoToLocal-v0/val/seed_200139",
+      "task_type": "goto",
+      "trajectory_id": "251dd78d4858f04062ddda4a5529f3b2a4b37e3b607d9640025d89e7be42a37b",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-GoToLocal-v0",
+      "num_transitions": 3
+    },
+    {
+      "task_id": "BabyAI-GoToLocal-v0/val/seed_200140",
+      "task_type": "goto",
+      "trajectory_id": "e6d5ea62db658de6d9ae3a8b16b69609ca2f2286f96d8967ce51055a96a82e46",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-GoToLocal-v0",
+      "num_transitions": 3
+    },
+    {
+      "task_id": "BabyAI-GoToLocal-v0/val/seed_200141",
+      "task_type": "goto",
+      "trajectory_id": "b43e9821c228bf3d63a6ef064683e4e0966f469e46140badd91c0a136b661cdd",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-GoToLocal-v0",
+      "num_transitions": 5
+    },
+    {
+      "task_id": "BabyAI-GoToLocal-v0/val/seed_200142",
+      "task_type": "goto",
+      "trajectory_id": "4909e8f6b744e51c97ec904e83b7264ba149a555f15dbd4937a00343d8c620d7",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-GoToLocal-v0",
+      "num_transitions": 3
+    },
+    {
+      "task_id": "BabyAI-GoToLocal-v0/val/seed_200143",
+      "task_type": "goto",
+      "trajectory_id": "21b883b37f769ead7cbbe81788e318ad3c01916824ebae492eb7af2e7b31faa1",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-GoToLocal-v0",
+      "num_transitions": 3
+    },
+    {
+      "task_id": "BabyAI-GoToLocal-v0/val/seed_200144",
+      "task_type": "goto",
+      "trajectory_id": "d5393e352898e148c94c47fe0724060333da48803df244ec55fcfda64d64da90",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-GoToLocal-v0",
+      "num_transitions": 3
+    },
+    {
+      "task_id": "BabyAI-GoToLocal-v0/val/seed_200145",
+      "task_type": "goto",
+      "trajectory_id": "06f2dd6ff06ae6bd0267ad47d81a2bfe4768805e0d4d0cdfbe9aac26a0c4af34",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-GoToLocal-v0",
+      "num_transitions": 9
+    },
+    {
+      "task_id": "BabyAI-GoToLocal-v0/val/seed_200147",
+      "task_type": "goto",
+      "trajectory_id": "4a2910987a4fd9039c0cf455c44866c6594cd67ced74485c2912ee9c4760502d",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-GoToLocal-v0",
+      "num_transitions": 3
+    },
+    {
+      "task_id": "BabyAI-GoToLocal-v0/val/seed_200148",
+      "task_type": "goto",
+      "trajectory_id": "ced9b08f979d0d5f208873a4585dbf9b8181fe644fbc4de79fe253c220b87aa4",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-GoToLocal-v0",
+      "num_transitions": 4
+    },
+    {
+      "task_id": "BabyAI-GoToLocal-v0/val/seed_200149",
+      "task_type": "goto",
+      "trajectory_id": "629ac6d782a5901fc8930b8b4352f30b3f0b4507b5a1c96ddb20d2f62eda9344",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-GoToLocal-v0",
+      "num_transitions": 12
+    },
+    {
+      "task_id": "BabyAI-GoToLocal-v0/val/seed_200151",
+      "task_type": "goto",
+      "trajectory_id": "ebe9de73913851b9c454a93dfe16bcca99a7f676b40c9e14b7fd5dffcd394fd9",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-GoToLocal-v0",
+      "num_transitions": 11
+    },
+    {
+      "task_id": "BabyAI-GoToLocal-v0/val/seed_200152",
+      "task_type": "goto",
+      "trajectory_id": "2a9219865121917720cdceffeba6b2347a4d09bcddcd3d63427d6ea179d82dd8",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-GoToLocal-v0",
+      "num_transitions": 11
+    },
+    {
+      "task_id": "BabyAI-GoToLocal-v0/val/seed_200153",
+      "task_type": "goto",
+      "trajectory_id": "42447bd58133809ec299d027bebb7629a6aae6bbb7c2124909a5fb39b07c8fcc",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-GoToLocal-v0",
+      "num_transitions": 5
+    },
+    {
+      "task_id": "BabyAI-GoToLocal-v0/val/seed_200154",
+      "task_type": "goto",
+      "trajectory_id": "3ed97ffc10e2bce370fe2cfbe0825f1d28a37cd285d21f478cefdd2b23c685cf",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-GoToLocal-v0",
+      "num_transitions": 9
+    },
+    {
+      "task_id": "BabyAI-GoToLocal-v0/val/seed_200155",
+      "task_type": "goto",
+      "trajectory_id": "3c8ad2f9c02a6781d06ed41333189a701a1f88e304eba8e06d25e24c42940824",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-GoToLocal-v0",
+      "num_transitions": 3
+    },
+    {
+      "task_id": "BabyAI-GoToLocal-v0/val/seed_200156",
+      "task_type": "goto",
+      "trajectory_id": "aaf2828cc79c9f7573ddfa872c580c7aa6461d465cf16983c32de24763736d9b",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-GoToLocal-v0",
+      "num_transitions": 7
+    },
+    {
+      "task_id": "BabyAI-GoToLocal-v0/val/seed_200157",
+      "task_type": "goto",
+      "trajectory_id": "ada94b4e86fda2b01d4234e95634f76c0eee6287415136f8792857cfb83dfda9",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-GoToLocal-v0",
+      "num_transitions": 7
+    },
+    {
+      "task_id": "BabyAI-GoToLocal-v0/val/seed_200158",
+      "task_type": "goto",
+      "trajectory_id": "14e20c16f5912f34fdd0c906776c2c00572031af6ed0976c6c17fdc39fd25153",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-GoToLocal-v0",
+      "num_transitions": 5
+    },
+    {
+      "task_id": "BabyAI-GoToLocal-v0/val/seed_200159",
+      "task_type": "goto",
+      "trajectory_id": "5cdca1faca08818d85ef0035bdd03273891ccaa42225adf5f78e699ee6426aed",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-GoToLocal-v0",
+      "num_transitions": 5
+    },
+    {
+      "task_id": "BabyAI-GoToLocal-v0/val/seed_200161",
+      "task_type": "goto",
+      "trajectory_id": "860a0f0c238675e76031cc403ac01ac815c704344bd5e148be70935c179a3d9b",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-GoToLocal-v0",
+      "num_transitions": 3
+    },
+    {
+      "task_id": "BabyAI-GoToLocal-v0/val/seed_200162",
+      "task_type": "goto",
+      "trajectory_id": "7e6c50ac1c5de12c8e0b697d216651829337624c83b7f5cb8e3e45176cdf978c",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-GoToLocal-v0",
+      "num_transitions": 8
+    },
+    {
+      "task_id": "BabyAI-GoToLocal-v0/val/seed_200163",
+      "task_type": "goto",
+      "trajectory_id": "206ecfab7c24971a7c05440ae2d62ef5768f26db27e76ae3b9035ed553aeaf18",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-GoToLocal-v0",
+      "num_transitions": 13
+    },
+    {
+      "task_id": "BabyAI-PickupLocal-v0/val/seed_200164",
+      "task_type": "pickup",
+      "trajectory_id": "e4976c487104ed697dd0685d48be8ea1c708161918498bc83e2b93d9fc8339d0",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-PickupLocal-v0",
+      "num_transitions": 7
+    },
+    {
+      "task_id": "BabyAI-PickupLocal-v0/val/seed_200165",
+      "task_type": "pickup",
+      "trajectory_id": "8df03a745dcf6e466016bfb8a03aa6fe186b34798076f2f20e6eaa694d493ce7",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-PickupLocal-v0",
+      "num_transitions": 5
+    },
+    {
+      "task_id": "BabyAI-PickupLocal-v0/val/seed_200166",
+      "task_type": "pickup",
+      "trajectory_id": "4efe66f1164b746c091076c0f095f416b1e421d47c15719cfcb56431f7ac0efb",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-PickupLocal-v0",
+      "num_transitions": 7
+    },
+    {
+      "task_id": "BabyAI-PickupLocal-v0/val/seed_200167",
+      "task_type": "pickup",
+      "trajectory_id": "726796bbf6115537b158b1bc60f29afe20f670e4f6d98b869415ae82cd23c2a5",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-PickupLocal-v0",
+      "num_transitions": 6
+    },
+    {
+      "task_id": "BabyAI-PickupLocal-v0/val/seed_200168",
+      "task_type": "pickup",
+      "trajectory_id": "60611a5743d39036e7b592c48aa6e371c6e1addfccc838d7b021a856b9413244",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-PickupLocal-v0",
+      "num_transitions": 3
+    },
+    {
+      "task_id": "BabyAI-PickupLocal-v0/val/seed_200169",
+      "task_type": "pickup",
+      "trajectory_id": "3d6bddc293641e1b5bb4250a8b6cc37ab9c8a2243013bbfbbb656d4ebedebaf7",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-PickupLocal-v0",
+      "num_transitions": 5
+    },
+    {
+      "task_id": "BabyAI-PickupLocal-v0/val/seed_200170",
+      "task_type": "pickup",
+      "trajectory_id": "0e99aa6176952d9350037d9c3fa3cef4a16386f17b3293cb4fa2a2181c6c73e3",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-PickupLocal-v0",
+      "num_transitions": 9
+    },
+    {
+      "task_id": "BabyAI-PickupLocal-v0/val/seed_200171",
+      "task_type": "pickup",
+      "trajectory_id": "d2599e1f6422577e923feb57f7790ad18de25a351f7e798a3966c52fe7f7c87b",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-PickupLocal-v0",
+      "num_transitions": 4
+    },
+    {
+      "task_id": "BabyAI-PickupLocal-v0/val/seed_200172",
+      "task_type": "pickup",
+      "trajectory_id": "f436260015260a97fb0734cd2c46ee3762e5041a6a6bb1cd852b1e46fbda6064",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-PickupLocal-v0",
+      "num_transitions": 4
+    },
+    {
+      "task_id": "BabyAI-PickupLocal-v0/val/seed_200173",
+      "task_type": "pickup",
+      "trajectory_id": "9781ac5628cb76ffbc35d19a741efd3591fece6a48f8b97b79de9dbf562be963",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-PickupLocal-v0",
+      "num_transitions": 6
+    },
+    {
+      "task_id": "BabyAI-PickupLocal-v0/val/seed_200174",
+      "task_type": "pickup",
+      "trajectory_id": "edac0053e550a1841ccde016f12c721b091bb1bd9e9fd70d7ce656dec472cf10",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-PickupLocal-v0",
+      "num_transitions": 8
+    },
+    {
+      "task_id": "BabyAI-PickupLocal-v0/val/seed_200175",
+      "task_type": "pickup",
+      "trajectory_id": "6e8945ac9050cd9d833e9ca569981e4277e777b424dd0d6716b6977fc6b5e9e2",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-PickupLocal-v0",
+      "num_transitions": 3
+    },
+    {
+      "task_id": "BabyAI-PickupLocal-v0/val/seed_200176",
+      "task_type": "pickup",
+      "trajectory_id": "18d729b44d152f6a6ee0f24da0c3eb7a94dcfa9bbca533d1820cfdd137b0264f",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-PickupLocal-v0",
+      "num_transitions": 3
+    },
+    {
+      "task_id": "BabyAI-PickupLocal-v0/val/seed_200177",
+      "task_type": "pickup",
+      "trajectory_id": "e4eeffe3984820560814bcdcfda138216b868bacfaa3c3ea7b579e07ad575c8c",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-PickupLocal-v0",
+      "num_transitions": 8
+    },
+    {
+      "task_id": "BabyAI-PickupLocal-v0/val/seed_200178",
+      "task_type": "pickup",
+      "trajectory_id": "746b647284dca2fac135025ff862315667249b851f991f03f65a627aef1a04c9",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-PickupLocal-v0",
+      "num_transitions": 9
+    },
+    {
+      "task_id": "BabyAI-PickupLocal-v0/val/seed_200179",
+      "task_type": "pickup",
+      "trajectory_id": "a9c7265dcf6083540f4266dbea8d0e94e4ab2b40b04ab7a1b4651837377755c1",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-PickupLocal-v0",
+      "num_transitions": 9
+    },
+    {
+      "task_id": "BabyAI-PickupLocal-v0/val/seed_200180",
+      "task_type": "pickup",
+      "trajectory_id": "b3415e4b1a4f8d24d94cc0b380ab19a403426d864bb3a886f10b9c58439204c9",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-PickupLocal-v0",
+      "num_transitions": 4
+    },
+    {
+      "task_id": "BabyAI-PickupLocal-v0/val/seed_200181",
+      "task_type": "pickup",
+      "trajectory_id": "10731c99b43271b1ad0b321d03634302af7f39d68f93abf0a9209e6bdb9e0bf7",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-PickupLocal-v0",
+      "num_transitions": 9
+    },
+    {
+      "task_id": "BabyAI-PickupLocal-v0/val/seed_200182",
+      "task_type": "pickup",
+      "trajectory_id": "19fc38ebc5adbb4adb6fd7fc2d072ee3634ecc3b6afce63a7581276a69d877a3",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-PickupLocal-v0",
+      "num_transitions": 14
+    },
+    {
+      "task_id": "BabyAI-PickupLocal-v0/val/seed_200183",
+      "task_type": "pickup",
+      "trajectory_id": "43015b92eaaf0e2df4f2f19c77e3bfd9cac13d6429cbd5d99b9b1435b813b3cd",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-PickupLocal-v0",
+      "num_transitions": 8
+    },
+    {
+      "task_id": "BabyAI-PickupLocal-v0/val/seed_200184",
+      "task_type": "pickup",
+      "trajectory_id": "b48bfab0ab1dbb13cbf8e4d5d7de0e6b83af48da8ea6d4848add948b157de972",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-PickupLocal-v0",
+      "num_transitions": 5
+    },
+    {
+      "task_id": "BabyAI-PickupLocal-v0/val/seed_200185",
+      "task_type": "pickup",
+      "trajectory_id": "896a2ff770aa48a8577f60c4385f215fea9ca0a38b9c3885611ca83147f66678",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-PickupLocal-v0",
+      "num_transitions": 5
+    },
+    {
+      "task_id": "BabyAI-PickupLocal-v0/val/seed_200186",
+      "task_type": "pickup",
+      "trajectory_id": "2aa9e3e9aacd163cde0ff67169c28e8167e9d635860a1b2c7914187fa2a09a55",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-PickupLocal-v0",
+      "num_transitions": 14
+    },
+    {
+      "task_id": "BabyAI-PickupLocal-v0/val/seed_200187",
+      "task_type": "pickup",
+      "trajectory_id": "9d28e20e29bdd4d4ded4cf6c59df55c60ea7f0857dc53051427b179167338944",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-PickupLocal-v0",
+      "num_transitions": 3
+    },
+    {
+      "task_id": "BabyAI-PickupLocal-v0/val/seed_200188",
+      "task_type": "pickup",
+      "trajectory_id": "65ef0624d34d5306914831b2371268b9d97c58bed6854242d631e0bd608fda84",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-PickupLocal-v0",
+      "num_transitions": 11
+    },
+    {
+      "task_id": "BabyAI-PickupLocal-v0/val/seed_200189",
+      "task_type": "pickup",
+      "trajectory_id": "b67de55d4f055787f29b249a551cd55ba49a1a9628ecf5bd62287bb83b5aa1bd",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-PickupLocal-v0",
+      "num_transitions": 4
+    },
+    {
+      "task_id": "BabyAI-PickupLocal-v0/val/seed_200190",
+      "task_type": "pickup",
+      "trajectory_id": "b24cf28a63024581f0dcd962c63f1317b9833002321bb76c4f590903fec83e26",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-PickupLocal-v0",
+      "num_transitions": 6
+    },
+    {
+      "task_id": "BabyAI-PickupLocal-v0/val/seed_200191",
+      "task_type": "pickup",
+      "trajectory_id": "58e25296d338a45caedae6baf113dfa71818bf2b0ca752b1278be2d3bff05844",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-PickupLocal-v0",
+      "num_transitions": 4
+    },
+    {
+      "task_id": "BabyAI-PickupLocal-v0/val/seed_200192",
+      "task_type": "pickup",
+      "trajectory_id": "0f297354472053d82c60f1ad4caa0a5135203ba9ff5c207c839b6f49bd17b95f",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-PickupLocal-v0",
+      "num_transitions": 16
+    },
+    {
+      "task_id": "BabyAI-PickupLocal-v0/val/seed_200193",
+      "task_type": "pickup",
+      "trajectory_id": "c21254bd83ae9949b89e8615f7de93c24a152308d07018145f307b53fa73cd39",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-PickupLocal-v0",
+      "num_transitions": 7
+    },
+    {
+      "task_id": "BabyAI-PickupLocal-v0/val/seed_200194",
+      "task_type": "pickup",
+      "trajectory_id": "0356e9af36d01cac2e87ba01d30369b0a4b7641e45224ae841de59368e8333aa",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-PickupLocal-v0",
+      "num_transitions": 3
+    },
+    {
+      "task_id": "BabyAI-PickupLocal-v0/val/seed_200196",
+      "task_type": "pickup",
+      "trajectory_id": "0666e3e2784e737e1305e871f0116918c17b9bc14a0588ae06dc683811b79b4f",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-PickupLocal-v0",
+      "num_transitions": 6
+    },
+    {
+      "task_id": "BabyAI-PickupLocal-v0/val/seed_200197",
+      "task_type": "pickup",
+      "trajectory_id": "e906489e68370aba7d21b18e1f03fd7a574c783b56f2efead8893b759047d7f4",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-PickupLocal-v0",
+      "num_transitions": 5
+    },
+    {
+      "task_id": "BabyAI-PickupLocal-v0/val/seed_200198",
+      "task_type": "pickup",
+      "trajectory_id": "a22d59edd1041a49e648da82d1e1a56f905c634459ada67932fae36cb1a26708",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-PickupLocal-v0",
+      "num_transitions": 8
+    },
+    {
+      "task_id": "BabyAI-PickupLocal-v0/val/seed_200199",
+      "task_type": "pickup",
+      "trajectory_id": "4d77b102c415a4432026fd8ca24f87289b37e82ec95c43e0738d0d53614cc0d7",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-PickupLocal-v0",
+      "num_transitions": 9
+    },
+    {
+      "task_id": "BabyAI-PickupLocal-v0/val/seed_200200",
+      "task_type": "pickup",
+      "trajectory_id": "b9233ef77b3a75ef69821e8e7451a3fd1732e61fac74535bd065786beb63bfde",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-PickupLocal-v0",
+      "num_transitions": 8
+    },
+    {
+      "task_id": "BabyAI-PickupLocal-v0/val/seed_200201",
+      "task_type": "pickup",
+      "trajectory_id": "d8db47b34f38377b6d6f4e70662799958f82e7ce3a03364ed2da37c9abdbb14a",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-PickupLocal-v0",
+      "num_transitions": 4
+    },
+    {
+      "task_id": "BabyAI-PickupLocal-v0/val/seed_200202",
+      "task_type": "pickup",
+      "trajectory_id": "031ad20c4dc73fd883e9ecfd90bcfa0e24d05f260301db2eac4ec3a214ab7c4b",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-PickupLocal-v0",
+      "num_transitions": 6
+    },
+    {
+      "task_id": "BabyAI-PickupLocal-v0/val/seed_200203",
+      "task_type": "pickup",
+      "trajectory_id": "2d99cae716acf285517857ce81992e1c358fd70774f329c85b6f184e3a4852fe",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-PickupLocal-v0",
+      "num_transitions": 11
+    },
+    {
+      "task_id": "BabyAI-PickupLocal-v0/val/seed_200204",
+      "task_type": "pickup",
+      "trajectory_id": "3a05c2b0b507bb76a7987bea7d16a912b8202cc182e398b8fc21d32921769450",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-PickupLocal-v0",
+      "num_transitions": 4
+    },
+    {
+      "task_id": "BabyAI-PickupLocal-v0/val/seed_200205",
+      "task_type": "pickup",
+      "trajectory_id": "91f060140ef9cdf491e5ca9473a0db426c40dda512a5f7c66056f0cf1c96be9c",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-PickupLocal-v0",
+      "num_transitions": 7
+    },
+    {
+      "task_id": "BabyAI-PickupLocal-v0/val/seed_200206",
+      "task_type": "pickup",
+      "trajectory_id": "e89a4fd46ae564ed939d37161fdeb039ae9e557e1e394e8c8544ad073fc60df0",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-PickupLocal-v0",
+      "num_transitions": 5
+    },
+    {
+      "task_id": "BabyAI-PickupLocal-v0/val/seed_200207",
+      "task_type": "pickup",
+      "trajectory_id": "f0478cfa42e7a89c0021d7afee42c821cd3044a9bbdabccb22d18e026366760d",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-PickupLocal-v0",
+      "num_transitions": 6
+    },
+    {
+      "task_id": "BabyAI-PickupLocal-v0/val/seed_200208",
+      "task_type": "pickup",
+      "trajectory_id": "068a38737468dc958ee94e2ac31c73df249b5a659e75aa91e2e551067dd78d1d",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-PickupLocal-v0",
+      "num_transitions": 4
+    },
+    {
+      "task_id": "BabyAI-PickupLocal-v0/val/seed_200209",
+      "task_type": "pickup",
+      "trajectory_id": "b4a6e19a52a192a063179318c7cb08584f035ba4171691bcac04d92ca75e5f87",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-PickupLocal-v0",
+      "num_transitions": 7
+    },
+    {
+      "task_id": "BabyAI-PickupLocal-v0/val/seed_200210",
+      "task_type": "pickup",
+      "trajectory_id": "9ba522bfd5995ad5bc3949458ddd9bff458fed97a6055c5cdeed2cc6df91b4a7",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-PickupLocal-v0",
+      "num_transitions": 8
+    },
+    {
+      "task_id": "BabyAI-PickupLocal-v0/val/seed_200211",
+      "task_type": "pickup",
+      "trajectory_id": "afb08d6e67a02d7e64baa0b90711b0146f0da137e4d046193271c50268e5a3c4",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-PickupLocal-v0",
+      "num_transitions": 3
+    },
+    {
+      "task_id": "BabyAI-PickupLocal-v0/val/seed_200212",
+      "task_type": "pickup",
+      "trajectory_id": "b5eb51245661d85094b233955eb1b481f159c4925abe21f067f54e7804c6b423",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-PickupLocal-v0",
+      "num_transitions": 3
+    },
+    {
+      "task_id": "BabyAI-PickupLocal-v0/val/seed_200213",
+      "task_type": "pickup",
+      "trajectory_id": "561fe89d1344515e3310b5cc69ec76f0a5df2f94b2e622ba79a3feb98a901148",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-PickupLocal-v0",
+      "num_transitions": 13
+    },
+    {
+      "task_id": "BabyAI-PickupLocal-v0/val/seed_200214",
+      "task_type": "pickup",
+      "trajectory_id": "51176cd9bffd74a8ac05f5771bcfcba30acbd0439898d050c436cd25a44e191b",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-PickupLocal-v0",
+      "num_transitions": 3
+    },
+    {
+      "task_id": "BabyAI-PickupLocal-v0/val/seed_200215",
+      "task_type": "pickup",
+      "trajectory_id": "36ce61b9aab8726a21510fce728a97e9f4135799e639eb9e5dbd2ae2863a2e74",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-PickupLocal-v0",
+      "num_transitions": 4
+    },
+    {
+      "task_id": "BabyAI-PickupLocal-v0/val/seed_200216",
+      "task_type": "pickup",
+      "trajectory_id": "bb6174959cbbe2890002d9102d322fb8e5425543c92185c74b9b8a11022ecf52",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-PickupLocal-v0",
+      "num_transitions": 13
+    },
+    {
+      "task_id": "BabyAI-PickupLocal-v0/val/seed_200217",
+      "task_type": "pickup",
+      "trajectory_id": "d123705435567bed21ef3589399a090d890f15c8ee3d498d08ec1ad988f2a168",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-PickupLocal-v0",
+      "num_transitions": 5
+    },
+    {
+      "task_id": "BabyAI-PickupLocal-v0/val/seed_200218",
+      "task_type": "pickup",
+      "trajectory_id": "38683b3fffe66fb401988d18d78e0afb064ab842caece2269514ef40d39cfac2",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-PickupLocal-v0",
+      "num_transitions": 7
+    },
+    {
+      "task_id": "BabyAI-PickupLocal-v0/val/seed_200219",
+      "task_type": "pickup",
+      "trajectory_id": "d6b6cd636579dd6b7130b926aa98f85a0ba8e46c6ec1abdad7fcec970cba056e",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-PickupLocal-v0",
+      "num_transitions": 5
+    },
+    {
+      "task_id": "BabyAI-PickupLocal-v0/val/seed_200220",
+      "task_type": "pickup",
+      "trajectory_id": "5bd544494f1a177fdfef4f8c27c2cb708bebac71d1da3c2612f29e129ff1d1b3",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-PickupLocal-v0",
+      "num_transitions": 12
+    },
+    {
+      "task_id": "BabyAI-PickupLocal-v0/val/seed_200221",
+      "task_type": "pickup",
+      "trajectory_id": "4d01bea3e5ac504fb3a415a42a49ccba55f4884fe73edf7d3cf6f946dafbc17a",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-PickupLocal-v0",
+      "num_transitions": 7
+    },
+    {
+      "task_id": "BabyAI-PickupLocal-v0/val/seed_200222",
+      "task_type": "pickup",
+      "trajectory_id": "2cbdcf06b61f44ab3c5cac5cdaeaa7070ca3b2fa4bbd39e2c9daa2034c7be42a",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-PickupLocal-v0",
+      "num_transitions": 4
+    },
+    {
+      "task_id": "BabyAI-PickupLocal-v0/val/seed_200223",
+      "task_type": "pickup",
+      "trajectory_id": "9c1019db08af9832925e031b532db8d3daa84a5668af707d22eb3fec24cbd834",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-PickupLocal-v0",
+      "num_transitions": 4
+    },
+    {
+      "task_id": "BabyAI-PickupLocal-v0/val/seed_200224",
+      "task_type": "pickup",
+      "trajectory_id": "7e49293dafdf1e3f5b4346a2a47ac1c64f6a6ee7628e5edd91da576251a2a640",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-PickupLocal-v0",
+      "num_transitions": 11
+    },
+    {
+      "task_id": "BabyAI-PickupLocal-v0/val/seed_200225",
+      "task_type": "pickup",
+      "trajectory_id": "e44cf059c8b27459b5c2b069dbaa768c4980a4a2e3d07a7a9d90777a06bab28b",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-PickupLocal-v0",
+      "num_transitions": 8
+    },
+    {
+      "task_id": "BabyAI-PickupLocal-v0/val/seed_200226",
+      "task_type": "pickup",
+      "trajectory_id": "973635908ef3d60fb298e6c0667653a9e3fa8f68459c901ad0eb0272768aead1",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-PickupLocal-v0",
+      "num_transitions": 5
+    },
+    {
+      "task_id": "BabyAI-PickupLocal-v0/val/seed_200227",
+      "task_type": "pickup",
+      "trajectory_id": "91a6702fb873afb33ad52593496cfb82d0c88054068400c07fc2a9fdd551b1a1",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-PickupLocal-v0",
+      "num_transitions": 18
+    },
+    {
+      "task_id": "BabyAI-PickupLocal-v0/val/seed_200228",
+      "task_type": "pickup",
+      "trajectory_id": "fdc78d791add8211d10e0669221b0b0542f4f3ab868224b70c206d1870fc9152",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-PickupLocal-v0",
+      "num_transitions": 4
+    },
+    {
+      "task_id": "BabyAI-PickupLocal-v0/val/seed_200229",
+      "task_type": "pickup",
+      "trajectory_id": "8bd7168b144f56636770830cac945c7d293b056569a22c536362050b5e60adce",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-PickupLocal-v0",
+      "num_transitions": 5
+    },
+    {
+      "task_id": "BabyAI-PickupLocal-v0/val/seed_200230",
+      "task_type": "pickup",
+      "trajectory_id": "1ec2ef3811423d4c9c68b1d99857cfb143b70f5200f8ac027e4d27ee9bed3db2",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-PickupLocal-v0",
+      "num_transitions": 11
+    },
+    {
+      "task_id": "BabyAI-PickupLocal-v0/val/seed_200231",
+      "task_type": "pickup",
+      "trajectory_id": "3b5289fafbf814e33c721c6d1f60768dbd408e39e54c0a3a825aa092d90521c6",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-PickupLocal-v0",
+      "num_transitions": 3
+    },
+    {
+      "task_id": "BabyAI-PickupLocal-v0/val/seed_200232",
+      "task_type": "pickup",
+      "trajectory_id": "a60091314a9e64377347a8de6159b2ea0a202b2683fabb36cf0b044ffd526071",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-PickupLocal-v0",
+      "num_transitions": 4
+    },
+    {
+      "task_id": "BabyAI-PickupLocal-v0/val/seed_200233",
+      "task_type": "pickup",
+      "trajectory_id": "7390a11158db4d455024d4817679b402a6db45ec3e3c8ca396dbf6105f2e36b5",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-PickupLocal-v0",
+      "num_transitions": 6
+    },
+    {
+      "task_id": "BabyAI-PickupLocal-v0/val/seed_200234",
+      "task_type": "pickup",
+      "trajectory_id": "787805ae85f267c74aae3956d45cf1114845c211220dbf8743dfcd5f768dacb4",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-PickupLocal-v0",
+      "num_transitions": 8
+    },
+    {
+      "task_id": "BabyAI-PickupLocal-v0/val/seed_200235",
+      "task_type": "pickup",
+      "trajectory_id": "7b2ebdb438f1614ab94319c74f2c046a2d5a6ec8d78f90d512fbf878de01c646",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-PickupLocal-v0",
+      "num_transitions": 13
+    },
+    {
+      "task_id": "BabyAI-PickupLocal-v0/val/seed_200236",
+      "task_type": "pickup",
+      "trajectory_id": "23d297bd65595fb0da2783be2bbd3cda8f303b52d8c4643f386c896f05228489",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-PickupLocal-v0",
+      "num_transitions": 8
+    },
+    {
+      "task_id": "BabyAI-PickupLocal-v0/val/seed_200237",
+      "task_type": "pickup",
+      "trajectory_id": "dd076d95304b19465ab6c073c52c360b108309f7291955f85db430d77d837fdb",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-PickupLocal-v0",
+      "num_transitions": 6
+    },
+    {
+      "task_id": "BabyAI-PickupLocal-v0/val/seed_200238",
+      "task_type": "pickup",
+      "trajectory_id": "c399a3a7747d5e3f16678c4ad7f38cd9707ca07db2c52bda0d723502858a9cf6",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-PickupLocal-v0",
+      "num_transitions": 4
+    },
+    {
+      "task_id": "BabyAI-PickupLocal-v0/val/seed_200239",
+      "task_type": "pickup",
+      "trajectory_id": "737ac8a637b370c3b5c4676769c341656aa39469da1fb10af913807b05cf5216",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-PickupLocal-v0",
+      "num_transitions": 7
+    },
+    {
+      "task_id": "BabyAI-PickupLocal-v0/val/seed_200240",
+      "task_type": "pickup",
+      "trajectory_id": "9aba795d043ec986838ccdb6f09f567d80471ff5ea1a3a6bb69de18f9c2f8c97",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-PickupLocal-v0",
+      "num_transitions": 5
+    },
+    {
+      "task_id": "BabyAI-PickupLocal-v0/val/seed_200241",
+      "task_type": "pickup",
+      "trajectory_id": "77ff58652e2d56dbd114f91b509d04cd194eebde9cce372b39edbaa74addd859",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-PickupLocal-v0",
+      "num_transitions": 4
+    },
+    {
+      "task_id": "BabyAI-PickupLocal-v0/val/seed_200242",
+      "task_type": "pickup",
+      "trajectory_id": "dde69940c3532d793caae8d26e62e5215db88dcab34ab22abbfe2d0edd5690f9",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-PickupLocal-v0",
+      "num_transitions": 7
+    },
+    {
+      "task_id": "BabyAI-PickupLocal-v0/val/seed_200243",
+      "task_type": "pickup",
+      "trajectory_id": "c277ed070877dc5fc96ea6663e077caf245bc5e7f5f5ab17202d5eafd5e384cb",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-PickupLocal-v0",
+      "num_transitions": 6
+    },
+    {
+      "task_id": "BabyAI-PickupLocal-v0/val/seed_200244",
+      "task_type": "pickup",
+      "trajectory_id": "f25742903f3ffe009521edf373d91decb844d7ead79b10ea4b1023c46e89bc50",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-PickupLocal-v0",
+      "num_transitions": 7
+    },
+    {
+      "task_id": "BabyAI-PickupLocal-v0/val/seed_200245",
+      "task_type": "pickup",
+      "trajectory_id": "c185b2c50fd9ab391ec69f5ed311898fc1fbe2f8afe6ed53eee9c5603c813012",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-PickupLocal-v0",
+      "num_transitions": 6
+    },
+    {
+      "task_id": "BabyAI-PickupLocal-v0/val/seed_200246",
+      "task_type": "pickup",
+      "trajectory_id": "6c4c9c6b6467313acd11c107c52962ab1ca45d72efe0418ff49bddd5a4be0cfe",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-PickupLocal-v0",
+      "num_transitions": 10
+    },
+    {
+      "task_id": "BabyAI-PickupLocal-v0/val/seed_200247",
+      "task_type": "pickup",
+      "trajectory_id": "cfb26b44c395e953c46643f5be45899d83514e64f4c3ea7faef9d71cfeb6bb05",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-PickupLocal-v0",
+      "num_transitions": 5
+    },
+    {
+      "task_id": "BabyAI-PickupLocal-v0/val/seed_200248",
+      "task_type": "pickup",
+      "trajectory_id": "1803f376a5209a79944b1a06e91ee1fbfdc937fac24dfec657e33e6ac30821ac",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-PickupLocal-v0",
+      "num_transitions": 5
+    },
+    {
+      "task_id": "BabyAI-PickupLocal-v0/val/seed_200249",
+      "task_type": "pickup",
+      "trajectory_id": "e411009a744ded2801d688cdb3312714023d8aec0741ef160f46312313fed408",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-PickupLocal-v0",
+      "num_transitions": 4
+    },
+    {
+      "task_id": "BabyAI-PickupLocal-v0/val/seed_200250",
+      "task_type": "pickup",
+      "trajectory_id": "5bf6b942c2fb8bb4e54be92bc148c21249e8300773a36f97a3da591d9d75226a",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-PickupLocal-v0",
+      "num_transitions": 6
+    },
+    {
+      "task_id": "BabyAI-PickupLocal-v0/val/seed_200251",
+      "task_type": "pickup",
+      "trajectory_id": "11e828c01896d278a56e2fb88f9cedd15541fdec05ad2c6c9681c8ae574e6a48",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-PickupLocal-v0",
+      "num_transitions": 4
+    },
+    {
+      "task_id": "BabyAI-PickupLocal-v0/val/seed_200252",
+      "task_type": "pickup",
+      "trajectory_id": "7783c4f8ddd46d5c1ddb437fdc1307020690278bd9ea451b02fa2f36ade32ff3",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-PickupLocal-v0",
+      "num_transitions": 13
+    },
+    {
+      "task_id": "BabyAI-PickupLocal-v0/val/seed_200253",
+      "task_type": "pickup",
+      "trajectory_id": "8ee41354c5f72a39e296a132006b49c3233df63ea2363106f0bf17a461c5f4af",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-PickupLocal-v0",
+      "num_transitions": 5
+    },
+    {
+      "task_id": "BabyAI-PickupLocal-v0/val/seed_200254",
+      "task_type": "pickup",
+      "trajectory_id": "590005bec76aba6f64575b920ffb0b2cda475763bc3d99d0affcb5ed536a6b8c",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-PickupLocal-v0",
+      "num_transitions": 9
+    },
+    {
+      "task_id": "BabyAI-PickupLocal-v0/val/seed_200255",
+      "task_type": "pickup",
+      "trajectory_id": "ede4a4c755dfa76bc133176e46403745a585ba2d2da518d0ddd6952371c1a14a",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-PickupLocal-v0",
+      "num_transitions": 4
+    },
+    {
+      "task_id": "BabyAI-PickupLocal-v0/val/seed_200256",
+      "task_type": "pickup",
+      "trajectory_id": "33bba202f1eef9e337f4012a8a23d090f824f77e14d7f6db020314eddbaac19f",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-PickupLocal-v0",
+      "num_transitions": 9
+    },
+    {
+      "task_id": "BabyAI-PickupLocal-v0/val/seed_200257",
+      "task_type": "pickup",
+      "trajectory_id": "6d253c7a5dd4ee5828f60d0ebc2675596ac3e765a3e27af2fe076958c4a26219",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-PickupLocal-v0",
+      "num_transitions": 3
+    },
+    {
+      "task_id": "BabyAI-PickupLocal-v0/val/seed_200258",
+      "task_type": "pickup",
+      "trajectory_id": "c7343a62ab4fa89a88d2533d3b56af6a5404196da8d4ec211cb702c09f60b75e",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-PickupLocal-v0",
+      "num_transitions": 15
+    },
+    {
+      "task_id": "BabyAI-PickupLocal-v0/val/seed_200259",
+      "task_type": "pickup",
+      "trajectory_id": "e58138e7e92a5cf9527de0c22b04cb92ce660ace92f6f918dba304f63974bea5",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-PickupLocal-v0",
+      "num_transitions": 3
+    },
+    {
+      "task_id": "BabyAI-PickupLocal-v0/val/seed_200260",
+      "task_type": "pickup",
+      "trajectory_id": "8679c1789c18c93ddba38d93e1513e4731ff88b75ef4fa208860192a4400d9bd",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-PickupLocal-v0",
+      "num_transitions": 7
+    },
+    {
+      "task_id": "BabyAI-PickupLocal-v0/val/seed_200261",
+      "task_type": "pickup",
+      "trajectory_id": "96427908c4fabeda42b1274a58b08d2827c2f872a36e086c0785c9a1e0a09749",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-PickupLocal-v0",
+      "num_transitions": 5
+    },
+    {
+      "task_id": "BabyAI-PickupLocal-v0/val/seed_200262",
+      "task_type": "pickup",
+      "trajectory_id": "fd65ac53f31ab22d50762a2ef3ddbc57c3d044b3d1fc6db11cfc3ade1f6b6cde",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-PickupLocal-v0",
+      "num_transitions": 7
+    },
+    {
+      "task_id": "BabyAI-PickupLocal-v0/val/seed_200263",
+      "task_type": "pickup",
+      "trajectory_id": "a4288a23f76f28d7d9f9f82b926e3369391f4ede98a15483bb4d735eb052597f",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-PickupLocal-v0",
+      "num_transitions": 5
+    },
+    {
+      "task_id": "BabyAI-PickupLocal-v0/val/seed_200265",
+      "task_type": "pickup",
+      "trajectory_id": "0b76e16ac6fefdbbcbed4b6d18d9a4637edaad078f650e41173c5857845582dd",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-PickupLocal-v0",
+      "num_transitions": 12
+    },
+    {
+      "task_id": "BabyAI-PutNextLocal-v0/val/seed_200266",
+      "task_type": "putnext",
+      "trajectory_id": "4d4eac671807ce6ee9f8981c9b29da7d371c16ed6eb3656007edb6dc98646024",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-PutNextLocal-v0",
+      "num_transitions": 12
+    },
+    {
+      "task_id": "BabyAI-PutNextLocal-v0/val/seed_200267",
+      "task_type": "putnext",
+      "trajectory_id": "f204dac4a1115f166834d890f53ff9395e9fb096c164776b3019162332a0be04",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-PutNextLocal-v0",
+      "num_transitions": 14
+    },
+    {
+      "task_id": "BabyAI-PutNextLocal-v0/val/seed_200268",
+      "task_type": "putnext",
+      "trajectory_id": "93e0a5c56e9bb3a54758c46f1a9a276910a64e621e55a291d0016c7670206a01",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-PutNextLocal-v0",
+      "num_transitions": 9
+    },
+    {
+      "task_id": "BabyAI-PutNextLocal-v0/val/seed_200269",
+      "task_type": "putnext",
+      "trajectory_id": "08a30ce4079997786a33a25aa1516a27b7b0fd50fef0ea287522a3c3ec2062e1",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-PutNextLocal-v0",
+      "num_transitions": 6
+    },
+    {
+      "task_id": "BabyAI-PutNextLocal-v0/val/seed_200270",
+      "task_type": "putnext",
+      "trajectory_id": "2dce85c277696e42faf9fb9bcc729e9e8b7e91ba4e88c4d83d82ea10a9a86f32",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-PutNextLocal-v0",
+      "num_transitions": 8
+    },
+    {
+      "task_id": "BabyAI-PutNextLocal-v0/val/seed_200271",
+      "task_type": "putnext",
+      "trajectory_id": "6f207606b7e969d9f219e885414531fda3d6cf4fa78f08beefdd2eb0776677ae",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-PutNextLocal-v0",
+      "num_transitions": 10
+    },
+    {
+      "task_id": "BabyAI-PutNextLocal-v0/val/seed_200272",
+      "task_type": "putnext",
+      "trajectory_id": "093e29573256b3a9058efa94732d671604b88bb4627cc5c97a580d04ab83fb61",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-PutNextLocal-v0",
+      "num_transitions": 8
+    },
+    {
+      "task_id": "BabyAI-PutNextLocal-v0/val/seed_200273",
+      "task_type": "putnext",
+      "trajectory_id": "b8dde8f79eb52dde261ba03960c219bf8cda395b3ee45bb77ff2a3664f75b93b",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-PutNextLocal-v0",
+      "num_transitions": 15
+    },
+    {
+      "task_id": "BabyAI-PutNextLocal-v0/val/seed_200274",
+      "task_type": "putnext",
+      "trajectory_id": "ab96d06a2c3aa7784f4abddfc18a9cff4cb9c161f7331eafcb87e6303991e6a9",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-PutNextLocal-v0",
+      "num_transitions": 11
+    },
+    {
+      "task_id": "BabyAI-PutNextLocal-v0/val/seed_200275",
+      "task_type": "putnext",
+      "trajectory_id": "f6d7ca92d7b06fce0042d31e770c4404afaa3af376680529e1ae5eb8751bf115",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-PutNextLocal-v0",
+      "num_transitions": 16
+    },
+    {
+      "task_id": "BabyAI-PutNextLocal-v0/val/seed_200276",
+      "task_type": "putnext",
+      "trajectory_id": "0332183f6162b6676af5b19e8a596a2487aa25b5a370e3a9930a65a357736830",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-PutNextLocal-v0",
+      "num_transitions": 7
+    },
+    {
+      "task_id": "BabyAI-PutNextLocal-v0/val/seed_200277",
+      "task_type": "putnext",
+      "trajectory_id": "14778cb6a6a3756fb49d119fc1cca6c6ba37a1032d97d3bf5453efb23c2200e7",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-PutNextLocal-v0",
+      "num_transitions": 10
+    },
+    {
+      "task_id": "BabyAI-PutNextLocal-v0/val/seed_200278",
+      "task_type": "putnext",
+      "trajectory_id": "b52b0a5034c57efefbe35abc87ea2d4f4f203862779ba44780112d9284202902",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-PutNextLocal-v0",
+      "num_transitions": 14
+    },
+    {
+      "task_id": "BabyAI-PutNextLocal-v0/val/seed_200279",
+      "task_type": "putnext",
+      "trajectory_id": "464842d6cbd96f8d50a5c5565ffa326c775e928ff99e72209e6704f81016081d",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-PutNextLocal-v0",
+      "num_transitions": 12
+    },
+    {
+      "task_id": "BabyAI-PutNextLocal-v0/val/seed_200280",
+      "task_type": "putnext",
+      "trajectory_id": "215317e508e45c6aa7351c1e152a5e5a954888f39de3afb82d4edadf7293921c",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-PutNextLocal-v0",
+      "num_transitions": 7
+    },
+    {
+      "task_id": "BabyAI-PutNextLocal-v0/val/seed_200281",
+      "task_type": "putnext",
+      "trajectory_id": "a16841bb1caaa691cc5b8cd93073be1e786846677b0501742a075db885175d53",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-PutNextLocal-v0",
+      "num_transitions": 12
+    },
+    {
+      "task_id": "BabyAI-PutNextLocal-v0/val/seed_200282",
+      "task_type": "putnext",
+      "trajectory_id": "01cfa3599d79319fa46cf71b3dae1fb9dc2fb19ca17faed21a2839321db856f2",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-PutNextLocal-v0",
+      "num_transitions": 14
+    },
+    {
+      "task_id": "BabyAI-PutNextLocal-v0/val/seed_200283",
+      "task_type": "putnext",
+      "trajectory_id": "d3701be6e737e51685b3f705ff09f4a0dc860c10ffa48f87c2f6cd17ba73af11",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-PutNextLocal-v0",
+      "num_transitions": 7
+    },
+    {
+      "task_id": "BabyAI-PutNextLocal-v0/val/seed_200284",
+      "task_type": "putnext",
+      "trajectory_id": "962ae503fb0fb86722309a5984cc16ac911b5a5537ef6751d1eef649707baddd",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-PutNextLocal-v0",
+      "num_transitions": 23
+    },
+    {
+      "task_id": "BabyAI-PutNextLocal-v0/val/seed_200285",
+      "task_type": "putnext",
+      "trajectory_id": "d2b6ae994dfc4cc32ee9209a144826f26a5884a4f98b624b518897deda962196",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-PutNextLocal-v0",
+      "num_transitions": 14
+    },
+    {
+      "task_id": "BabyAI-PutNextLocal-v0/val/seed_200286",
+      "task_type": "putnext",
+      "trajectory_id": "d8fe15475a05009a4246792928fd7f7fc0d8f9c4ff0514df284c7b5140527257",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-PutNextLocal-v0",
+      "num_transitions": 13
+    },
+    {
+      "task_id": "BabyAI-PutNextLocal-v0/val/seed_200287",
+      "task_type": "putnext",
+      "trajectory_id": "9dc6c854b0a50163b9cfacb70594e1f8afc3fa67bb081564bfdfe201027b7544",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-PutNextLocal-v0",
+      "num_transitions": 18
+    },
+    {
+      "task_id": "BabyAI-PutNextLocal-v0/val/seed_200288",
+      "task_type": "putnext",
+      "trajectory_id": "5ea578de7432b5c77e604037df9a911f5027560db6d11ea12db6eee8c239c05c",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-PutNextLocal-v0",
+      "num_transitions": 21
+    },
+    {
+      "task_id": "BabyAI-PutNextLocal-v0/val/seed_200289",
+      "task_type": "putnext",
+      "trajectory_id": "716f3e95b89f174e6924b985032a87cf413d4bd0a3e19b99644257210a4daab7",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-PutNextLocal-v0",
+      "num_transitions": 7
+    },
+    {
+      "task_id": "BabyAI-PutNextLocal-v0/val/seed_200290",
+      "task_type": "putnext",
+      "trajectory_id": "6724adf572c1b032631422e4ab8bb2dccc6df29328e2da4678615b96ad546554",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-PutNextLocal-v0",
+      "num_transitions": 7
+    },
+    {
+      "task_id": "BabyAI-PutNextLocal-v0/val/seed_200291",
+      "task_type": "putnext",
+      "trajectory_id": "7cccbcc780121a1276693434ad11758460cfc7ffb0d43de4adc7ca7a8407d45f",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-PutNextLocal-v0",
+      "num_transitions": 6
+    },
+    {
+      "task_id": "BabyAI-PutNextLocal-v0/val/seed_200292",
+      "task_type": "putnext",
+      "trajectory_id": "317045711977332fd22512592ac12e1ec11516ac1c24294be53650a6b5052d73",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-PutNextLocal-v0",
+      "num_transitions": 9
+    },
+    {
+      "task_id": "BabyAI-PutNextLocal-v0/val/seed_200293",
+      "task_type": "putnext",
+      "trajectory_id": "7e3fc38b8fbcb3582d5bf33099a97cc3f69689db9d79c45d83c4f22d28f657f3",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-PutNextLocal-v0",
+      "num_transitions": 8
+    },
+    {
+      "task_id": "BabyAI-PutNextLocal-v0/val/seed_200294",
+      "task_type": "putnext",
+      "trajectory_id": "ab99fa83628bfb895653a71c064fc88c1b19dabe4ced97fa6b0bc9d50dd971b9",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-PutNextLocal-v0",
+      "num_transitions": 19
+    },
+    {
+      "task_id": "BabyAI-PutNextLocal-v0/val/seed_200295",
+      "task_type": "putnext",
+      "trajectory_id": "a33a45530b4f33770decca32c548efe302cf5445d0c4bfb6873d1bac81fe8d71",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-PutNextLocal-v0",
+      "num_transitions": 16
+    },
+    {
+      "task_id": "BabyAI-PutNextLocal-v0/val/seed_200296",
+      "task_type": "putnext",
+      "trajectory_id": "20b205347d6d17df9b506de65a9992aed217bc38569fd2d18b6bb8a9b60d71c8",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-PutNextLocal-v0",
+      "num_transitions": 11
+    },
+    {
+      "task_id": "BabyAI-PutNextLocal-v0/val/seed_200297",
+      "task_type": "putnext",
+      "trajectory_id": "8df0fce42cd5db13a1008e3793516b534b999fd4931e53c42096e26f27779c32",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-PutNextLocal-v0",
+      "num_transitions": 18
+    },
+    {
+      "task_id": "BabyAI-PutNextLocal-v0/val/seed_200298",
+      "task_type": "putnext",
+      "trajectory_id": "702b436ee4e5a6ca83fb500ffa5452844b77a935306f2b0405fef6cf1493ba72",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-PutNextLocal-v0",
+      "num_transitions": 22
+    },
+    {
+      "task_id": "BabyAI-PutNextLocal-v0/val/seed_200299",
+      "task_type": "putnext",
+      "trajectory_id": "e8ea55ae55baa6ba03ef4176ea3968dadf8bc14091cc6f7da3494afb12ddc305",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-PutNextLocal-v0",
+      "num_transitions": 11
+    },
+    {
+      "task_id": "BabyAI-PutNextLocal-v0/val/seed_200300",
+      "task_type": "putnext",
+      "trajectory_id": "5a09d94a559586c9a57515a96eb56a143ca0d5a3042b809733b6d7485734f60e",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-PutNextLocal-v0",
+      "num_transitions": 14
+    },
+    {
+      "task_id": "BabyAI-PutNextLocal-v0/val/seed_200301",
+      "task_type": "putnext",
+      "trajectory_id": "4aedd440e7bca073403a262c5127054997920f47827af36a9eb98500d137bbec",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-PutNextLocal-v0",
+      "num_transitions": 13
+    },
+    {
+      "task_id": "BabyAI-PutNextLocal-v0/val/seed_200302",
+      "task_type": "putnext",
+      "trajectory_id": "d9d77bf6c1d1bb54ab1c1a179a89c81e87e5c43d59f5b3017a6a1e64eebf3906",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-PutNextLocal-v0",
+      "num_transitions": 9
+    },
+    {
+      "task_id": "BabyAI-PutNextLocal-v0/val/seed_200303",
+      "task_type": "putnext",
+      "trajectory_id": "3f1a67c32272c079ab3a963ba2a004f95b07d1d670c6cefb043a2e975deaf656",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-PutNextLocal-v0",
+      "num_transitions": 10
+    },
+    {
+      "task_id": "BabyAI-PutNextLocal-v0/val/seed_200304",
+      "task_type": "putnext",
+      "trajectory_id": "d8dbc1032887ed8fd66162a530be01460b3ab40d4a4f4f749d39c3e4d634e3c2",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-PutNextLocal-v0",
+      "num_transitions": 7
+    },
+    {
+      "task_id": "BabyAI-PutNextLocal-v0/val/seed_200305",
+      "task_type": "putnext",
+      "trajectory_id": "6503bfa119bd70573e2bfadac838fe8d609e716fb9fdb9c9605e72eeb2782eb8",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-PutNextLocal-v0",
+      "num_transitions": 11
+    },
+    {
+      "task_id": "BabyAI-PutNextLocal-v0/val/seed_200306",
+      "task_type": "putnext",
+      "trajectory_id": "a4e8fbb964d863851e53b4fbba0fa22f3ddc5688f2278b3684f986dc56e53151",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-PutNextLocal-v0",
+      "num_transitions": 21
+    },
+    {
+      "task_id": "BabyAI-PutNextLocal-v0/val/seed_200307",
+      "task_type": "putnext",
+      "trajectory_id": "3b54346d19b2a5a9a3af2ac642e0a3da0ad95b8b2366343700bbb38d0321f67c",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-PutNextLocal-v0",
+      "num_transitions": 9
+    },
+    {
+      "task_id": "BabyAI-PutNextLocal-v0/val/seed_200308",
+      "task_type": "putnext",
+      "trajectory_id": "317a1ddd8854167bf2eb57ee359bfcc057252c5fe52847be240960ac450ccd2f",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-PutNextLocal-v0",
+      "num_transitions": 10
+    },
+    {
+      "task_id": "BabyAI-PutNextLocal-v0/val/seed_200309",
+      "task_type": "putnext",
+      "trajectory_id": "7f5688f50ceb51f14b884b6418551458ced279d679b275a6243f4841b69ddc16",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-PutNextLocal-v0",
+      "num_transitions": 15
+    },
+    {
+      "task_id": "BabyAI-PutNextLocal-v0/val/seed_200310",
+      "task_type": "putnext",
+      "trajectory_id": "a9031e149af9276d06e442719048d9803ad951a7ff87312ee176730ee44dc6ff",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-PutNextLocal-v0",
+      "num_transitions": 12
+    },
+    {
+      "task_id": "BabyAI-PutNextLocal-v0/val/seed_200311",
+      "task_type": "putnext",
+      "trajectory_id": "8a7d8b77cf40523269b29c09c9fbcc1bc645af1e49a1523954364aed726f5498",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-PutNextLocal-v0",
+      "num_transitions": 10
+    },
+    {
+      "task_id": "BabyAI-PutNextLocal-v0/val/seed_200312",
+      "task_type": "putnext",
+      "trajectory_id": "b2f504639e59101ef7a96ed95bd93d75232e09f20817cf4d8d8b3a3b9db4b9f5",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-PutNextLocal-v0",
+      "num_transitions": 8
+    },
+    {
+      "task_id": "BabyAI-PutNextLocal-v0/val/seed_200313",
+      "task_type": "putnext",
+      "trajectory_id": "64e48f3b65b81e088c0e4a910df98c22d4a77a632d7f5c677b1022b9f2da38c1",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-PutNextLocal-v0",
+      "num_transitions": 14
+    },
+    {
+      "task_id": "BabyAI-PutNextLocal-v0/val/seed_200314",
+      "task_type": "putnext",
+      "trajectory_id": "0617931c415309edb1245e84fe1e7600bc565024ede7345ef6b1bbd20b982800",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-PutNextLocal-v0",
+      "num_transitions": 7
+    },
+    {
+      "task_id": "BabyAI-PutNextLocal-v0/val/seed_200315",
+      "task_type": "putnext",
+      "trajectory_id": "d814a1ec57f38d1d26838b5fd2008b522a3de0d814d45bd7ecd21fa961d84359",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-PutNextLocal-v0",
+      "num_transitions": 17
+    },
+    {
+      "task_id": "BabyAI-PutNextLocal-v0/val/seed_200316",
+      "task_type": "putnext",
+      "trajectory_id": "b8ae0eecfb979102138301f0a7c20ad560f339ff4dcab32358bb16ee0bb82783",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-PutNextLocal-v0",
+      "num_transitions": 8
+    },
+    {
+      "task_id": "BabyAI-PutNextLocal-v0/val/seed_200317",
+      "task_type": "putnext",
+      "trajectory_id": "58066b07fd5198bd191dd01db17bdbc23e35f981875d23a889137177a4e28db9",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-PutNextLocal-v0",
+      "num_transitions": 10
+    },
+    {
+      "task_id": "BabyAI-PutNextLocal-v0/val/seed_200318",
+      "task_type": "putnext",
+      "trajectory_id": "214a82ddf339771a3c564cebb731c7d1d1cba5f96c5891b49fdf841e22b67bd5",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-PutNextLocal-v0",
+      "num_transitions": 9
+    },
+    {
+      "task_id": "BabyAI-PutNextLocal-v0/val/seed_200319",
+      "task_type": "putnext",
+      "trajectory_id": "a224a9381dea38452d1aaa91227e42453e1678ba5f23d1679ec232f9b672980c",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-PutNextLocal-v0",
+      "num_transitions": 12
+    },
+    {
+      "task_id": "BabyAI-PutNextLocal-v0/val/seed_200320",
+      "task_type": "putnext",
+      "trajectory_id": "d29cf4d683cc471ed87875fd7489bf46436c2b266e69c196f84886e27698bcd5",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-PutNextLocal-v0",
+      "num_transitions": 6
+    },
+    {
+      "task_id": "BabyAI-PutNextLocal-v0/val/seed_200321",
+      "task_type": "putnext",
+      "trajectory_id": "bbf27309cd309900ba7d7a9d75e70b5a3cd826ed1903a011824c38bf2b505419",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-PutNextLocal-v0",
+      "num_transitions": 11
+    },
+    {
+      "task_id": "BabyAI-PutNextLocal-v0/val/seed_200322",
+      "task_type": "putnext",
+      "trajectory_id": "af3efbc81d0e40815bfc7715cd21ce2b100e232f23a8dfbf122c517a45e81be5",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-PutNextLocal-v0",
+      "num_transitions": 11
+    },
+    {
+      "task_id": "BabyAI-PutNextLocal-v0/val/seed_200323",
+      "task_type": "putnext",
+      "trajectory_id": "42d6ed317e063bd4c7dd5e2bb950f308f912ed06b10e0ccb3ab7d2f99fe9ac00",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-PutNextLocal-v0",
+      "num_transitions": 8
+    },
+    {
+      "task_id": "BabyAI-PutNextLocal-v0/val/seed_200324",
+      "task_type": "putnext",
+      "trajectory_id": "dd24c43a4ecd76eeda228ede668d48c5c9a37cb6feb206bed6dd97cde90e19d6",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-PutNextLocal-v0",
+      "num_transitions": 11
+    },
+    {
+      "task_id": "BabyAI-PutNextLocal-v0/val/seed_200325",
+      "task_type": "putnext",
+      "trajectory_id": "bdb3ddab604dea44d6054ba72d87c1bcd550af336920b177af6bbcd0f56fe482",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-PutNextLocal-v0",
+      "num_transitions": 14
+    },
+    {
+      "task_id": "BabyAI-PutNextLocal-v0/val/seed_200326",
+      "task_type": "putnext",
+      "trajectory_id": "13c264137e41070f764c770c6287c78da39b294e9113592737fbac80be4d1064",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-PutNextLocal-v0",
+      "num_transitions": 15
+    },
+    {
+      "task_id": "BabyAI-PutNextLocal-v0/val/seed_200327",
+      "task_type": "putnext",
+      "trajectory_id": "34337e47c72084dd528fba121a82a0db38fe024e90c947384ad9bd4c570573e0",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-PutNextLocal-v0",
+      "num_transitions": 14
+    },
+    {
+      "task_id": "BabyAI-PutNextLocal-v0/val/seed_200328",
+      "task_type": "putnext",
+      "trajectory_id": "87117ffc86b4dd6fa32cac5c77f0aba198f9e9e91954d35e2abf5dfb07ef98e5",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-PutNextLocal-v0",
+      "num_transitions": 8
+    },
+    {
+      "task_id": "BabyAI-PutNextLocal-v0/val/seed_200329",
+      "task_type": "putnext",
+      "trajectory_id": "046933b27a8646d462a0ae3eaaf4c932a7a931bb797da9f56cf02e411e51705d",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-PutNextLocal-v0",
+      "num_transitions": 11
+    },
+    {
+      "task_id": "BabyAI-PutNextLocal-v0/val/seed_200330",
+      "task_type": "putnext",
+      "trajectory_id": "0f0a44d0e199fc842425d59560346a0b97d2eb5057bb7404c3c8b77c3c422254",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-PutNextLocal-v0",
+      "num_transitions": 10
+    },
+    {
+      "task_id": "BabyAI-PutNextLocal-v0/val/seed_200331",
+      "task_type": "putnext",
+      "trajectory_id": "e5ed4aef406875fb2e3b419b6255a731e686c1c795a7797ec2d3af527c4e20e5",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-PutNextLocal-v0",
+      "num_transitions": 12
+    },
+    {
+      "task_id": "BabyAI-PutNextLocal-v0/val/seed_200332",
+      "task_type": "putnext",
+      "trajectory_id": "098c51283b44225f14c3d64595785123849957386142bd2439d37600fbb2ef06",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-PutNextLocal-v0",
+      "num_transitions": 10
+    },
+    {
+      "task_id": "BabyAI-PutNextLocal-v0/val/seed_200333",
+      "task_type": "putnext",
+      "trajectory_id": "e200025513337cfd2b1d245e8c1eec61a8ae072464fef4ed513e0c7a84f5cae6",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-PutNextLocal-v0",
+      "num_transitions": 15
+    },
+    {
+      "task_id": "BabyAI-PutNextLocal-v0/val/seed_200334",
+      "task_type": "putnext",
+      "trajectory_id": "adacd67b8e42d9817078bf9f68e610ad673bea3dd3a3d34c1ef6d2f24fb59670",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-PutNextLocal-v0",
+      "num_transitions": 12
+    },
+    {
+      "task_id": "BabyAI-PutNextLocal-v0/val/seed_200335",
+      "task_type": "putnext",
+      "trajectory_id": "a48e4624f839bdfcf7c9773154c60d286e9d488a0e1db6a3dd5e100fda859d53",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-PutNextLocal-v0",
+      "num_transitions": 15
+    },
+    {
+      "task_id": "BabyAI-PutNextLocal-v0/val/seed_200336",
+      "task_type": "putnext",
+      "trajectory_id": "8e54aa19fd7c94f4692580ce954227f60c752f7a6b0dfb50219c17617b5d1ac2",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-PutNextLocal-v0",
+      "num_transitions": 12
+    },
+    {
+      "task_id": "BabyAI-PutNextLocal-v0/val/seed_200337",
+      "task_type": "putnext",
+      "trajectory_id": "14cbcec91054e0ee81f9159166595806316aeb2f508986b083c40a42feabb6ac",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-PutNextLocal-v0",
+      "num_transitions": 9
+    },
+    {
+      "task_id": "BabyAI-PutNextLocal-v0/val/seed_200338",
+      "task_type": "putnext",
+      "trajectory_id": "73a387c0363a8f05245ac86defd70ab5e2ed7fb81a2af619e87f59b1449b6f4e",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-PutNextLocal-v0",
+      "num_transitions": 9
+    },
+    {
+      "task_id": "BabyAI-PutNextLocal-v0/val/seed_200339",
+      "task_type": "putnext",
+      "trajectory_id": "c0443d732dc0533e4c7954dd383dc6ce16020caa1dc095b53d0d5efa5ebbad16",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-PutNextLocal-v0",
+      "num_transitions": 7
+    },
+    {
+      "task_id": "BabyAI-PutNextLocal-v0/val/seed_200340",
+      "task_type": "putnext",
+      "trajectory_id": "20cb38215bb152c8ac6f4f69e30a1f2c6ec525de8e32c0bb8fac580b5f40a406",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-PutNextLocal-v0",
+      "num_transitions": 7
+    },
+    {
+      "task_id": "BabyAI-PutNextLocal-v0/val/seed_200341",
+      "task_type": "putnext",
+      "trajectory_id": "a18d502d6d5bd25bc98173cebe902a9455cbc78fed396c40746c9db536c9bf59",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-PutNextLocal-v0",
+      "num_transitions": 12
+    },
+    {
+      "task_id": "BabyAI-PutNextLocal-v0/val/seed_200342",
+      "task_type": "putnext",
+      "trajectory_id": "1588a7aa35b263c0e91fed6a55b8f1c74ff25f98b0eafd95da1cbd8a14281899",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-PutNextLocal-v0",
+      "num_transitions": 10
+    },
+    {
+      "task_id": "BabyAI-PutNextLocal-v0/val/seed_200343",
+      "task_type": "putnext",
+      "trajectory_id": "2975b45d47303b64234da85e922cccb521cdad0ba9bb3155386f5b2f64c0fa9a",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-PutNextLocal-v0",
+      "num_transitions": 24
+    },
+    {
+      "task_id": "BabyAI-PutNextLocal-v0/val/seed_200344",
+      "task_type": "putnext",
+      "trajectory_id": "a9b8d1ade5737ab32423ec17aadf54c4ffa35403c11a75810ce0937f680800c5",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-PutNextLocal-v0",
+      "num_transitions": 14
+    },
+    {
+      "task_id": "BabyAI-PutNextLocal-v0/val/seed_200345",
+      "task_type": "putnext",
+      "trajectory_id": "3f4abbf0b1e5f8e52f3e1265488cbffafe9c36d520678a0fbcf8929f3152ba84",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-PutNextLocal-v0",
+      "num_transitions": 14
+    },
+    {
+      "task_id": "BabyAI-PutNextLocal-v0/val/seed_200346",
+      "task_type": "putnext",
+      "trajectory_id": "33c4f79f81d9076f1f92cdcf1caf337f6855c17385d4002ffb6c48b9200d07fc",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-PutNextLocal-v0",
+      "num_transitions": 9
+    },
+    {
+      "task_id": "BabyAI-PutNextLocal-v0/val/seed_200347",
+      "task_type": "putnext",
+      "trajectory_id": "01af26a966d7929306c891a560fc246aced593356035359620a72b3c381bc3df",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-PutNextLocal-v0",
+      "num_transitions": 8
+    },
+    {
+      "task_id": "BabyAI-PutNextLocal-v0/val/seed_200348",
+      "task_type": "putnext",
+      "trajectory_id": "c3d8470841591b7ac2e80f08e903c1892e277e25eb8d092adca929c36a213752",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-PutNextLocal-v0",
+      "num_transitions": 16
+    },
+    {
+      "task_id": "BabyAI-PutNextLocal-v0/val/seed_200349",
+      "task_type": "putnext",
+      "trajectory_id": "e032a4ab1333dd49cdef5c0619fe569c71f52f6600af1bb07048fdd6ff7f1888",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-PutNextLocal-v0",
+      "num_transitions": 12
+    },
+    {
+      "task_id": "BabyAI-PutNextLocal-v0/val/seed_200350",
+      "task_type": "putnext",
+      "trajectory_id": "740af1f682497fbc43ff3fe7335f189368f2bd49aa6ecbc95f212d70480d1ebe",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-PutNextLocal-v0",
+      "num_transitions": 18
+    },
+    {
+      "task_id": "BabyAI-PutNextLocal-v0/val/seed_200351",
+      "task_type": "putnext",
+      "trajectory_id": "a0fa956280fe41e33ec6e75452cf6be4386ab8eb1e47b2f051b6243f574afb03",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-PutNextLocal-v0",
+      "num_transitions": 13
+    },
+    {
+      "task_id": "BabyAI-PutNextLocal-v0/val/seed_200352",
+      "task_type": "putnext",
+      "trajectory_id": "b45d2a3c7f7da578b1da2efcf963b1dd1af3b04ffb3fe55c6d4ccc832e7f6ce4",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-PutNextLocal-v0",
+      "num_transitions": 18
+    },
+    {
+      "task_id": "BabyAI-PutNextLocal-v0/val/seed_200353",
+      "task_type": "putnext",
+      "trajectory_id": "be1b152aeb162928380398b149273747f2787ae65259f9c6815c66252b3ac353",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-PutNextLocal-v0",
+      "num_transitions": 9
+    },
+    {
+      "task_id": "BabyAI-PutNextLocal-v0/val/seed_200354",
+      "task_type": "putnext",
+      "trajectory_id": "8b359ac529d571c02dbbf09b9f742bc72f5d102f6f3771001174744025a81751",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-PutNextLocal-v0",
+      "num_transitions": 20
+    },
+    {
+      "task_id": "BabyAI-PutNextLocal-v0/val/seed_200355",
+      "task_type": "putnext",
+      "trajectory_id": "c2d011497bd464f11f7c1416c075e59d41b4ee9f1d6e79b9af858d9950eb848d",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-PutNextLocal-v0",
+      "num_transitions": 9
+    },
+    {
+      "task_id": "BabyAI-PutNextLocal-v0/val/seed_200356",
+      "task_type": "putnext",
+      "trajectory_id": "ad67700bb03b712e171e6b60db7fd81da659e530615580e8f336dda3ef6832ca",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-PutNextLocal-v0",
+      "num_transitions": 17
+    },
+    {
+      "task_id": "BabyAI-PutNextLocal-v0/val/seed_200357",
+      "task_type": "putnext",
+      "trajectory_id": "24e20d1947208102ddd839ff4cc3a659b952c9259feef825c0f98da24ab51c06",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-PutNextLocal-v0",
+      "num_transitions": 12
+    },
+    {
+      "task_id": "BabyAI-PutNextLocal-v0/val/seed_200358",
+      "task_type": "putnext",
+      "trajectory_id": "95d942288272786e07d78283444952bb5876f4fb742b506fb27c30818c3d5cdd",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-PutNextLocal-v0",
+      "num_transitions": 12
+    },
+    {
+      "task_id": "BabyAI-PutNextLocal-v0/val/seed_200359",
+      "task_type": "putnext",
+      "trajectory_id": "e76ce10d084413d64808865bf8c66df8a88e46d84613c0b173baed2b1d14331b",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-PutNextLocal-v0",
+      "num_transitions": 14
+    },
+    {
+      "task_id": "BabyAI-PutNextLocal-v0/val/seed_200360",
+      "task_type": "putnext",
+      "trajectory_id": "fdaeebd009a97cc394599a2111259eddb54e44779dbbea004e0b639afdff9468",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-PutNextLocal-v0",
+      "num_transitions": 10
+    },
+    {
+      "task_id": "BabyAI-PutNextLocal-v0/val/seed_200361",
+      "task_type": "putnext",
+      "trajectory_id": "e1e7df010f316fcce10d28bd3649cd770272a8b404d18aa2bd1d9ee874c78509",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-PutNextLocal-v0",
+      "num_transitions": 11
+    },
+    {
+      "task_id": "BabyAI-PutNextLocal-v0/val/seed_200362",
+      "task_type": "putnext",
+      "trajectory_id": "55e6514c742985ac1cea5e1058ac81b368f969200a7231f77e7f6935dfd9dc3c",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-PutNextLocal-v0",
+      "num_transitions": 13
+    },
+    {
+      "task_id": "BabyAI-PutNextLocal-v0/val/seed_200363",
+      "task_type": "putnext",
+      "trajectory_id": "fa259be2325cf47656b3e7e4d9142c15808b54a57ba3d89a6afebd9505b53fde",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-PutNextLocal-v0",
+      "num_transitions": 10
+    },
+    {
+      "task_id": "BabyAI-PutNextLocal-v0/val/seed_200364",
+      "task_type": "putnext",
+      "trajectory_id": "3815f1a8b9fb7598de627a4d1d27957254a1c4190f22fed19bc3ff0cacd0d5ff",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-PutNextLocal-v0",
+      "num_transitions": 8
+    },
+    {
+      "task_id": "BabyAI-PutNextLocal-v0/val/seed_200365",
+      "task_type": "putnext",
+      "trajectory_id": "0fb98d7ee192f5562cb5d305708b0f6d82d6ba85e0e7b77b34f8c09d59798188",
+      "success": true,
+      "termination": "success",
+      "env_id": "BabyAI-PutNextLocal-v0",
+      "num_transitions": 12
+    }
+  ]
+}
