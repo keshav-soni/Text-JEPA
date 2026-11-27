@@ -11,16 +11,17 @@ def rows(path):
             yield json.loads(line)
 
 
-def task_rows(data, split):
-    for family in ('state', 'inverse', 'planning'):
+def task_rows(data, split, rollout=False):
+    families = ('rollout',) if rollout else ('state', 'inverse', 'planning', 'reconstruction')
+    for family in families:
         path = data / f'{family}_{split}.jsonl.gz'
         if path.exists():
             yield from rows(path)
 
 
-def select_panel(data, split, tasks, limit):
+def select_panel(data, split, tasks, limit, rollout=False):
     groups = defaultdict(list)
-    for row in task_rows(data, split):
+    for row in task_rows(data, split, rollout):
         if not tasks or row['task'] in tasks:
             groups[row['task']].append(row)
     missing = set(tasks) - groups.keys()

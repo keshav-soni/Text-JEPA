@@ -30,11 +30,11 @@ def reconstruction_indices(size, count, seed):
         yield from order[:count-start]
 
 
-def sample_batch(pools, rng, step, reconstruction_order=None):
+def sample_batch(pools, rng, step, reconstruction_order=None, qa=QA):
     batch = []
     for i, family in enumerate(FAMILIES):
         for _ in range(21 + (step % 3 == i)):
-            task = rng.choice(QA) if family == 'state' else family
+            task = rng.choice(qa) if family == 'state' else family
             if task == 'reconstruction' and reconstruction_order is not None:
                 example = pools[task][next(reconstruction_order)]
             else:
@@ -109,11 +109,12 @@ class MixedLoss:
             owners.extend([i]*len(slots))
             columns.extend(slots)
             states.extend(indices)
-        embeds = self.dec.llm.get_input_embeddings()(ids.cuda())
+        device = self.states.device
+        embeds = self.dec.llm.get_input_embeddings()(ids.to(device))
         embeds[owners,columns] = self.dec.adapter(self.states[states])[:,0].to(embeds.dtype)
         # Only answer positions contribute CE. Avoid materializing vocabulary logits for prompt/pad tokens.
-        hidden = self.dec.llm.model(inputs_embeds=embeds,attention_mask=mask.cuda(),use_cache=False).last_hidden_state
-        labels = target[:,1:].cuda()
+        hidden = self.dec.llm.model(inputs_embeds=embeds,attention_mask=mask.to(device),use_cache=False).last_hidden_state
+        labels = target[:,1:].to(device)
         valid = labels != -100
         logits = self.dec.llm.lm_head(hidden[:,:-1][valid])
         terms = F.cross_entropy(logits.float(),labels[valid],reduction='none')
@@ -130,20 +131,50 @@ def development(loss, panel):
     return {k:float(np.mean(v)) for k,v in sums.items()}
 
 
+def current_reconstruction(frames, states):
+    indices = sorted(frames)
+    z = states[indices]
+    train = [i for i, key in enumerate(indices) if frames[key]['split'] == 'train']
+    dev = [i for i, key in enumerate(indices) if frames[key]['split'] == 'dev']
+    if not train or not dev:
+        raise ValueError('Reconstruction requires both train and dev states')
+    fit = z[train]
+    return dict(z=z, states=[frames[i] for i in indices], mean=fit.mean(0),
+                std=fit.std(0, unbiased=False), train_indices=train, eval_indices=dev)
+
+
 def train(args):
     if args.steps <= 100:
         raise ValueError('Training must extend beyond the 100-update warmup')
     seed()
-    base = json.loads((args.baseline/'run.json').read_text())
     manifest = json.loads((args.data/'manifest.json').read_text())
     views = json.loads((args.views/'manifest.json').read_text())
     assert views['dataset_manifest_sha256']==digest(args.data/'manifest.json')
-    assert views['encoder_weights_sha256']==base['encoder_weights_sha256']
-    assert manifest['split_sha256']==base['split_sha256']
     for name in ['frames.jsonl.gz',*(f'{f}_{s}.jsonl.gz' for f in ['state','inverse'] for s in ['train','dev'])]:
         assert digest(args.data/name)==manifest['sha256'][name]
     assert digest(args.views/'current.npy')==views['sha256']['current.npy']
-    assert digest(args.baseline/'features.pt')==base['features_sha256']
+    frames = {f['current']:f for f in rows(args.data/'frames.jsonl.gz') if f['split'] in ('train','dev')}
+    train_games = {f['game'] for f in frames.values() if f['split']=='train'}
+    assert train_games.isdisjoint(f['game'] for f in frames.values() if f['split']=='dev')
+    states = torch.from_numpy(np.load(args.views/'current.npy'))
+    qa = QA
+    if getattr(args, 'qwen', None) is not None:
+        if manifest.get('environment') != 'scienceworld':
+            raise ValueError('--qwen without a reconstruction run requires a ScienceWorld bundle')
+        qwen_config = json.loads((args.qwen/'config.json').read_text())
+        if qwen_config.get('model_type') != 'qwen3' or qwen_config.get('hidden_size') != 2560:
+            raise ValueError('Use the Qwen3-4B snapshot')
+        base = dict(qwen_path=str(args.qwen.resolve()), backbone=views['backbone'],
+                    encoder_weights_sha256=views['encoder_weights_sha256'],
+                    split_sha256=manifest['split_sha256'], features_sha256=views['sha256']['current.npy'])
+        reconstruction = current_reconstruction(frames, states)
+        qa = ('agent_location', 'holding')
+    else:
+        base = json.loads((args.baseline/'run.json').read_text())
+        assert views['encoder_weights_sha256']==base['encoder_weights_sha256']
+        assert manifest['split_sha256']==base['split_sha256']
+        assert digest(args.baseline/'features.pt')==base['features_sha256']
+        reconstruction = torch.load(args.baseline/'features.pt',map_location='cpu',weights_only=True)
     args.run.mkdir(parents=True,exist_ok=True)
     config = dict(qwen_path=base['qwen_path'],backbone=base['backbone'],encoder_weights_sha256=base['encoder_weights_sha256'],
                   split_sha256=base['split_sha256'],state_manifest_sha256=digest(args.views/'manifest.json'),
@@ -153,22 +184,20 @@ def train(args):
                   initialization='fresh',source_sha256=digest(__file__),current_only=True)
     if args.full_reconstruction:
         config['reconstruction_sampling'] = 'shuffled complete epochs before repeats'
+    if qa != QA:
+        config.update(qa_tasks=list(qa), context=views['context'])
     # current_only selects the current-state reconstruction panel in the shared evaluator.
     manifest_path = args.run/'run.json'
     if manifest_path.exists():
         assert json.loads(manifest_path.read_text())==config
     else:
         save(manifest_path,config)
-    reconstruction = torch.load(args.baseline/'features.pt',map_location='cpu',weights_only=True)
     dec = Decoder(args.run,reconstruction)
-    frames = {f['current']:f for f in rows(args.data/'frames.jsonl.gz') if f['split'] in ('train','dev')}
-    train_games = {f['game'] for f in frames.values() if f['split']=='train'}
-    assert train_games.isdisjoint(f['game'] for f in frames.values() if f['split']=='dev')
     pools = load_pools(args.data,'train',frames)
     dev = load_pools(args.data,'dev',frames)
     panel_rng = random.Random(123)
     panel = [(k,x) for k,items in dev.items() for x in panel_rng.sample(items,64)]
-    states = torch.from_numpy(np.load(args.views/'current.npy')).cuda()
+    states = states.cuda()
     loss = MixedLoss(dec,states)
     opt = torch.optim.AdamW(dec.adapter.parameters(),lr=.001,weight_decay=.01)
     rng = random.Random(42)
@@ -195,7 +224,7 @@ def train(args):
         save(args.run/'reconstruction_coverage.json',dict(train_frames=len(pools['reconstruction']),
              draws=total,unique_frames=len(set(order)),repeated_draws=total-len(set(order))))
     for step in range(start,args.steps):
-        batch = sample_batch(pools,rng,step,reconstruction_order)
+        batch = sample_batch(pools,rng,step,reconstruction_order,qa)
         lr = .001*(step+1)/100 if step<100 else 1e-5+(.001-1e-5)*.5*(1+math.cos(math.pi*(step-99)/(args.steps-100)))
         opt.param_groups[0]['lr'] = lr
         opt.zero_grad(set_to_none=True)
@@ -223,6 +252,7 @@ def train(args):
 if __name__=='__main__':
     p=argparse.ArgumentParser(description=__doc__)
     p.add_argument('--baseline',type=Path,default=ROOT/'runs/modernbert_mean_observation_reconstruction')
+    p.add_argument('--qwen',type=Path,help='Qwen3-4B snapshot for a prepared ScienceWorld bundle')
     p.add_argument('--data',type=Path,default=ROOT/'data/decoder_tasks/alfworld')
     p.add_argument('--views',type=Path,default=ROOT/'runs/decoder_tasks/views')
     p.add_argument('--run',type=Path,default=ROOT/'runs/modernbert_mixed_decoder')

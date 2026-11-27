@@ -73,7 +73,7 @@ def encode(texts, tokenizer, encoder, limit, batch_size, device):
 
 
 @torch.inference_mode()
-def forecast(model, start_features, actions, tokenizer, batch_size, device):
+def forecast(model, start_features, actions, tokenizer, batch_size, device, *, all_steps=False):
     commands = list(dict.fromkeys(command for window in actions for command in window))
     command_index = {command: i for i, command in enumerate(commands)}
     features = encode(commands, tokenizer, model.encoders.encode_action, 32, batch_size, device)
@@ -83,7 +83,8 @@ def forecast(model, start_features, actions, tokenizer, batch_size, device):
         stop = start + batch_size
         initial = torch.from_numpy(start_features[start:stop]).to(device)
         sequence = torch.from_numpy(features[indices[start:stop]]).to(device)
-        predictions.append(model.rollout(initial, sequence)[:, -1].cpu().numpy())
+        rollout = model.rollout(initial, sequence)
+        predictions.append((rollout if all_steps else rollout[:, -1]).cpu().numpy())
     values = np.concatenate(predictions)
     if not np.isfinite(values).all():
         raise ValueError('Nonfinite rollout features')
