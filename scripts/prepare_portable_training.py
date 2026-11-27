@@ -153,6 +153,63 @@ def prepare_probes(run, training_run, data_root, root=ROOT):
     return [sys.executable, '-u', str(run / 'source/scripts/run_rollout_probes.py'), '--run-dir', str(run)]
 
 
+def prepare_scienceworld(run, backbone, smoke, root=ROOT):
+    from transformers import AutoTokenizer
+
+    reference = load(root / 'results/alfworld/text-jepa/frozen_modernbert/models.json')
+    backbone_config = load(backbone / 'config.json')
+    if (backbone_config.get('model_type') != 'modernbert'
+            or digest(backbone / 'model.safetensors') != reference['weight_sha256']
+            or digest(backbone / 'tokenizer.json') != reference['tokenizer_sha256']):
+        raise ValueError('Use the ModernBERT snapshot from the frozen-mean ALFWorld baseline')
+
+    config = load(root / 'configs/rollout_probes.json')
+    config['model'].update(observation_pooling='masked_mean', latent_dim=backbone_config['hidden_size'])
+    config.update(sigreg_scope='none', sigreg_weight=0.0)
+    tokenizer = AutoTokenizer.from_pretrained(backbone, local_files_only=True)
+    context = min(tokenizer.model_max_length, backbone_config['max_position_embeddings'])
+    if smoke:
+        context = min(context, 512)
+        config.update(batch_size=2, updates=4, warmup_updates=1, probe_updates=[0, 4],
+                      diagnostic_windows=4)
+        config.pop('sampler_group_size')
+    config['max_history_tokens'] = context - tokenizer.num_special_tokens_to_add(pair=False)
+
+    paths = {split: root / 'data/scienceworld' / f'{split}.jsonl'
+             for split in ('train', 'dev', 'test')}
+    split_ids = {}
+    for split, path in paths.items():
+        episodes = [json.loads(line) for line in path.read_text().splitlines() if line.strip()]
+        ids = {ep['task_id'] for ep in episodes}
+        if (not ids or len(ids) != len(episodes)
+                or any(ep['split'] != split or ep['official_split'] != split for ep in episodes)):
+            raise ValueError(f'Invalid ScienceWorld {split} trajectories')
+        split_ids[split] = ids
+    if len(set.union(*split_ids.values())) != sum(map(len, split_ids.values())):
+        raise ValueError('ScienceWorld splits overlap')
+
+    run.mkdir(parents=True, exist_ok=False)
+    sources = freeze_source(run, root)
+    save(run / 'config.yaml', config)
+    save(run / 'training_ids.json', sorted(split_ids['train']))
+    save(run / 'split.json', dict(train_game_ids=sorted(split_ids['train']),
+        eval_game_ids=sorted(split_ids['dev'] | split_ids['test']),
+        dev_game_ids=sorted(split_ids['dev']), test_game_ids=sorted(split_ids['test'])))
+    manifest = dict(workflow='fixed_update_training', experiment=run.name,
+        environment='scienceworld', smoke=smoke, dataset=str(paths['train'].resolve()),
+        dataset_sha256=digest(paths['train']), backbone=str(backbone.resolve()),
+        backbone_revision=reference['backbone_revision'], held_out=True,
+        split_sha256=digest(run / 'split.json'), source_sha256=sources,
+        split_dataset_sha256={split: digest(path) for split, path in paths.items()})
+    for key in ('batch_size', 'learning_rate', 'sigreg_weight', 'updates', 'model',
+                'warmup_updates', 'sigreg_scope', 'sigreg_batch_scaling'):
+        manifest[key] = config[key]
+    save(run / 'run.json', manifest)
+    command = [sys.executable, '-u', str(run / 'source/scripts/train_updates.py'),
+               '--run-dir', str(run), '--max-seconds', '2147483647']
+    return command + ['--device', 'cpu'] if smoke else command
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     commands = parser.add_subparsers(dest='kind', required=True)
@@ -175,18 +232,22 @@ def main():
     variants.add_argument('--horizon-mean', action='store_true',
                        help='Compute SIGReg per encoded horizon and average the four losses')
     world.add_argument('--backbone', type=Path, default=os.environ.get('TEXT_JEPA_BACKBONE'))
+    scienceworld = commands.add_parser('scienceworld', help='Prepare frozen-mean ScienceWorld training')
+    scienceworld.add_argument('--backbone', type=Path, default=os.environ.get('TEXT_JEPA_BACKBONE'))
+    scienceworld.add_argument('--smoke', action='store_true', help='Prepare a four-update CPU check')
     probes = commands.add_parser('probes', help='Prepare probes for a newly trained world model')
     probes.add_argument('--training-run', type=Path, required=True)
     probes.add_argument('--data-root', type=Path, default=os.environ.get('ALFWORLD_DATA', ROOT / '.cache/runtime/alfworld'))
-    for command in [world, probes]:
+    for command in [world, scienceworld, probes]:
         command.add_argument('--run-dir', type=Path, required=True)
 
     args = parser.parse_args()
-    bundle = verify_inputs()
+    if args.kind != 'scienceworld':
+        bundle = verify_inputs()
     if args.kind == 'verify-data':
         print(f"Verified {len(bundle['files'])} bundled files, including decompressed probe labels.")
         return
-    if args.kind == 'world-model' and (args.backbone is None or not args.backbone.is_dir()):
+    if args.kind in ('world-model', 'scienceworld') and (args.backbone is None or not args.backbone.is_dir()):
         parser.error('Set TEXT_JEPA_BACKBONE or --backbone to a pinned local encoder snapshot')
     run = args.run_dir.resolve()
     if (run / 'run.json').exists() or run.exists():
@@ -197,10 +258,12 @@ def main():
                                       matched_batch_32=args.matched_batch_32, batch_128_6k=args.batch_128_6k,
                                       batch_64_12k=args.batch_64_12k, batch_128_3k=args.batch_128_3k,
                                       fixed_mean_state=args.fixed_mean_state, initial_checkpoint=args.initial_checkpoint)
+    elif args.kind == 'scienceworld':
+        command = prepare_scienceworld(run, args.backbone, args.smoke)
     else:
         command = prepare_probes(run, args.training_run.resolve(), args.data_root)
     import shlex
-    print('Prepared a fresh run; no training was started. Run on a GPU:')
+    print('Prepared a fresh run. Start training with:')
     print(shlex.join(command))
 
 

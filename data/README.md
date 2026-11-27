@@ -36,6 +36,30 @@ failures and counts three-step windows where the room, inventory descriptions,
 or number of reported inventory entries changes. Inventory descriptions can change
 when an item changes state, such as a thermometer's reading.
 
+### Train the ScienceWorld baseline
+
+Get the same ModernBERT-base snapshot used for the ALFWorld frozen-mean run.
+The preparation script checks the weights and tokenizer against the recorded
+hashes. From the training environment, run:
+
+```bash
+export TEXT_JEPA_BACKBONE="$(python -c "from huggingface_hub import snapshot_download; print(snapshot_download('answerdotai/ModernBERT-base', revision='8949b909ec900327062f0ebf497f51aef5e6f0c8', allow_patterns=['*.json', 'model.safetensors']))")"
+python scripts/prepare_portable_training.py scienceworld --smoke --run-dir runs/scienceworld_smoke
+python -u runs/scienceworld_smoke/source/scripts/train_updates.py \
+    --run-dir runs/scienceworld_smoke --device cpu
+```
+
+The CPU check uses four updates at batch size 2 and caps inputs at 512 tokens.
+For the full baseline, prepare a new run without `--smoke` and run the printed
+training command on a CUDA GPU. The full configuration uses native ModernBERT
+context, three-step prediction, batch size 64, 6,000 updates, and a peak
+learning rate of 0.001 with 600 warmup updates. It predicts the frozen
+768-dimensional token mean with prediction loss alone. The action head and
+predictor start from fresh seed-42 initialization.
+
+Training uses only `train.jsonl`, and the loss diagnostics use windows from
+that file. `split.json` keeps dev and test IDs for later evaluation.
+
 ## How the corpus was built
 
 Agent-G2 supplied 3,553 successful trajectories from 3,553 official ALFWorld training games. A source audit identified 2,156 additional AgentTraj-L candidates with verified training-game IDs. AgentInstruct records lacked full game IDs and were excluded. [Source audit](../results/archive/alfworld/text-jepa/public_trajectory_source_audit/audit.json)
