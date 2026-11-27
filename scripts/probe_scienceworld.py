@@ -150,10 +150,12 @@ def main():
     device = torch.device(args.device)
 
     manifest = json.loads((args.run_dir / 'run.json').read_text())
+    config = json.loads((args.run_dir / 'config.yaml').read_text())
     split_path = args.run_dir / 'split.json'
     # Local training checkpoints include NumPy RNG state for resuming training.
     checkpoint = torch.load(args.checkpoint, map_location='cpu', weights_only=False)
-    config = checkpoint['config']
+    if checkpoint['config'] != config:
+        raise ValueError('Checkpoint training configuration does not match the ScienceWorld run')
     if (manifest['environment'] != 'scienceworld' or digest(split_path) != manifest['split_sha256']
             or checkpoint['split_sha256'] != manifest['split_sha256']
             or checkpoint['dataset_sha256'] != manifest['dataset_sha256']
