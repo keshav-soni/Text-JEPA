@@ -1,0 +1,21 @@
+{
+  "status": "ok",
+  "probes": [
+    "holding_correct_instance",
+    "dist_to_target_bin"
+  ],
+  "dist_bins": [
+    "1",
+    "2",
+    "3",
+    ">=4"
+  ],
+  "frames": 32437,
+  "labelled_frames_sha256": "924cc5863a33df785c6a3cfb778581c602f3dbb764b3df81112185e0a586b2ca",
+  "train_sha256": "ce9c32955ec26cd573ffc83e53c77a1af117ef0fffe337968e60340578f2f683",
+  "test_sha256": "10739d3f24af8c9bef1937b0148ffe4080aeae7a22e5a6d82962737f708e9438",
+  "outputs": {
+    "labelled_frames": "data/probes/babyai_engine_facts/labelled_frames.jsonl.gz",
+    "split": "data/probes/babyai_engine_facts/split.json"
+  }
+}

@@ -70,7 +70,7 @@ class MixedLoss:
     @lru_cache(maxsize=8192)
     def prompt_ids(self, question, count):
         return self.dec.tok.apply_chat_template([dict(role='user',content=task_prompt(question,count))],
-                    tokenize=True,add_generation_prompt=True,enable_thinking=False)
+                    tokenize=True,add_generation_prompt=True,enable_thinking=False, return_dict=False)
 
     @lru_cache(maxsize=65536)
     def answer_ids(self, answer):

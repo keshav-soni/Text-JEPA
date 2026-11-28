@@ -148,7 +148,7 @@ def evaluate(args):
                 pk = (question,len(states))
                 if pk not in prompt_ids:
                     prompt_ids[pk] = tok.apply_chat_template([dict(role='user',content=task_prompt(*pk))],
-                                        tokenize=True,add_generation_prompt=True,enable_thinking=False)
+                                        tokenize=True,add_generation_prompt=True,enable_thinking=False, return_dict=False)
                 ids.append(prompt_ids[pk])
                 vectors.extend(z[state] for state in states)
             tokens = tok.pad({'input_ids':ids}, padding=True, return_tensors='pt').to('cuda')

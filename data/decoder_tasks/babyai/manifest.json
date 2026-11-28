@@ -1,0 +1,64 @@
+{
+  "environment": "babyai",
+  "counts": {
+    "train": {
+      "holding": 27787,
+      "holding_correct": 27787,
+      "dist_to_target": 27787,
+      "inverse": 24787,
+      "trajectories": 3000,
+      "frames": 27787
+    },
+    "dev": {
+      "holding": 2763,
+      "holding_correct": 2763,
+      "dist_to_target": 2763,
+      "inverse": 2463,
+      "trajectories": 300,
+      "frames": 2763
+    },
+    "test": {
+      "holding": 4650,
+      "holding_correct": 4650,
+      "dist_to_target": 4650,
+      "inverse": 4150,
+      "trajectories": 500,
+      "frames": 4650
+    }
+  },
+  "games": {
+    "train": 3000,
+    "dev": 300,
+    "test": 500
+  },
+  "trajectories": {
+    "train": 3000,
+    "dev": 300,
+    "test": 500
+  },
+  "views": {
+    "current": 35200
+  },
+  "tasks": [
+    "dist_to_target",
+    "holding",
+    "holding_correct",
+    "inverse"
+  ],
+  "train_sha256": "ce9c32955ec26cd573ffc83e53c77a1af117ef0fffe337968e60340578f2f683",
+  "val_sha256": "767f363f0ea836ac0139e091e09037296e1288c6b8ee84840c33c373f81f5d84",
+  "test_sha256": "10739d3f24af8c9bef1937b0148ffe4080aeae7a22e5a6d82962737f708e9438",
+  "split_sha256": "5c5adbeda858186144bc92d6f2dba8b3796ab8ceb61bdc2a798aa8d6682368b0",
+  "generator_sha256": "1ad5586653a83295e7b794a153ff97555aba2daaccee029dfbf79365226f3302",
+  "notes": "previous_valid omitted (Bot demos have essentially no invalid actions). Answers come from engine fields stored on trajectories.",
+  "sha256": {
+    "frames.jsonl.gz": "dcf4d030f28285f70c2779abe3f9d5b4fccba809bd77bf2dd9f1a0ee4198791d",
+    "inverse_dev.jsonl.gz": "b1fe25c3507959387cdc6c069452fa6f0fa7833b15e33b521cdd74831fb9e1a1",
+    "inverse_test.jsonl.gz": "bbe4bce5db55a0c7cc26ac9bc7591db104f72103580d489cd373fa363630eadb",
+    "inverse_train.jsonl.gz": "3355ba9017691bf274af4063488511e07adfd81eba6f73749db5cdb09d076eb3",
+    "state_dev.jsonl.gz": "61cf96f7de46de67edb1f69efee1156344174fec40762eb9605835d4862858d2",
+    "state_test.jsonl.gz": "b433c0770badd743458f72860dfc5b84252e2eefbde7a83f1abef4cbe1470965",
+    "state_train.jsonl.gz": "6eb9bd45f0b6d6ed41a50b4fea62ee4c2dce5b0edbc0e2b570b25d316e4f972e",
+    "split.json": "5c5adbeda858186144bc92d6f2dba8b3796ab8ceb61bdc2a798aa8d6682368b0"
+  }
+}

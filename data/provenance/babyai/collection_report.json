@@ -1,0 +1,325 @@
+{
+  "corpus_version": "babyai_multitask_v3_no_open",
+  "policy": "bot",
+  "max_steps": 64,
+  "pilot": false,
+  "task_envs": {
+    "goto": "BabyAI-GoToLocal-v0",
+    "pickup": "BabyAI-PickupLocal-v0",
+    "putnext": "BabyAI-PutNextLocal-v0"
+  },
+  "failure_task_envs": {
+    "goto": "BabyAI-GoToObjMaze-v0",
+    "pickup": "BabyAI-Pickup-v0",
+    "putnext": "BabyAI-PutNext-v0"
+  },
+  "failure_definition": {
+    "policy_required": "bot",
+    "source": "natural_bot_rollout",
+    "levels": "failure_task_envs",
+    "include": [
+      "bot_timeout_without_goal",
+      "bot_episode_done_without_reward"
+    ],
+    "exclude": [
+      "bot_exceptions_or_replan_crashes",
+      "random_policy_rollouts",
+      "hand_written_or_edited_trajectories",
+      "success_episodes",
+      "open_door_tasks"
+    ],
+    "schema": "identical_to_success_jsonl",
+    "obs_format": "babyai_text_descriptions_same_as_success",
+    "min_transitions": 3,
+    "split_label": "failures",
+    "max_attempts_multiplier": 80
+  },
+  "seconds": 69.27,
+  "train": {
+    "split": "train",
+    "target": 3000,
+    "collected": 3000,
+    "quotas": {
+      "goto": 1000,
+      "pickup": 1000,
+      "putnext": 1000
+    },
+    "task_envs": {
+      "goto": "BabyAI-GoToLocal-v0",
+      "pickup": "BabyAI-PickupLocal-v0",
+      "putnext": "BabyAI-PutNextLocal-v0"
+    },
+    "task_type_counts": {
+      "goto": 1000,
+      "pickup": 1000,
+      "putnext": 1000
+    },
+    "per_task": {
+      "goto": {
+        "split": "train",
+        "task_type": "goto",
+        "env_id": "BabyAI-GoToLocal-v0",
+        "target": 1000,
+        "collected": 1000,
+        "attempts": 1176,
+        "policy_errors": 0,
+        "skipped_wrong_type": 0,
+        "skipped_short": 176,
+        "skipped_success_when_unwanted": 0,
+        "skipped_non_admitted_failure": 0,
+        "seed_start": 42,
+        "seed_end": 1217
+      },
+      "pickup": {
+        "split": "train",
+        "task_type": "pickup",
+        "env_id": "BabyAI-PickupLocal-v0",
+        "target": 1000,
+        "collected": 1000,
+        "attempts": 1105,
+        "policy_errors": 0,
+        "skipped_wrong_type": 0,
+        "skipped_short": 105,
+        "skipped_success_when_unwanted": 0,
+        "skipped_non_admitted_failure": 0,
+        "seed_start": 1218,
+        "seed_end": 2322
+      },
+      "putnext": {
+        "split": "train",
+        "task_type": "putnext",
+        "env_id": "BabyAI-PutNextLocal-v0",
+        "target": 1000,
+        "collected": 1000,
+        "attempts": 1000,
+        "policy_errors": 0,
+        "skipped_wrong_type": 0,
+        "skipped_short": 0,
+        "skipped_success_when_unwanted": 0,
+        "skipped_non_admitted_failure": 0,
+        "seed_start": 2323,
+        "seed_end": 3322
+      }
+    },
+    "seed_start": 42,
+    "seed_end": 3322
+  },
+  "val": {
+    "split": "val",
+    "target": 300,
+    "collected": 300,
+    "quotas": {
+      "goto": 100,
+      "pickup": 100,
+      "putnext": 100
+    },
+    "task_envs": {
+      "goto": "BabyAI-GoToLocal-v0",
+      "pickup": "BabyAI-PickupLocal-v0",
+      "putnext": "BabyAI-PutNextLocal-v0"
+    },
+    "task_type_counts": {
+      "goto": 100,
+      "pickup": 100,
+      "putnext": 100
+    },
+    "per_task": {
+      "goto": {
+        "split": "val",
+        "task_type": "goto",
+        "env_id": "BabyAI-GoToLocal-v0",
+        "target": 100,
+        "collected": 100,
+        "attempts": 122,
+        "policy_errors": 0,
+        "skipped_wrong_type": 0,
+        "skipped_short": 22,
+        "skipped_success_when_unwanted": 0,
+        "skipped_non_admitted_failure": 0,
+        "seed_start": 200042,
+        "seed_end": 200163
+      },
+      "pickup": {
+        "split": "val",
+        "task_type": "pickup",
+        "env_id": "BabyAI-PickupLocal-v0",
+        "target": 100,
+        "collected": 100,
+        "attempts": 102,
+        "policy_errors": 0,
+        "skipped_wrong_type": 0,
+        "skipped_short": 2,
+        "skipped_success_when_unwanted": 0,
+        "skipped_non_admitted_failure": 0,
+        "seed_start": 200164,
+        "seed_end": 200265
+      },
+      "putnext": {
+        "split": "val",
+        "task_type": "putnext",
+        "env_id": "BabyAI-PutNextLocal-v0",
+        "target": 100,
+        "collected": 100,
+        "attempts": 100,
+        "policy_errors": 0,
+        "skipped_wrong_type": 0,
+        "skipped_short": 0,
+        "skipped_success_when_unwanted": 0,
+        "skipped_non_admitted_failure": 0,
+        "seed_start": 200266,
+        "seed_end": 200365
+      }
+    },
+    "seed_start": 200042,
+    "seed_end": 200365
+  },
+  "test": {
+    "split": "test",
+    "target": 500,
+    "collected": 500,
+    "quotas": {
+      "goto": 167,
+      "pickup": 167,
+      "putnext": 166
+    },
+    "task_envs": {
+      "goto": "BabyAI-GoToLocal-v0",
+      "pickup": "BabyAI-PickupLocal-v0",
+      "putnext": "BabyAI-PutNextLocal-v0"
+    },
+    "task_type_counts": {
+      "goto": 167,
+      "pickup": 167,
+      "putnext": 166
+    },
+    "per_task": {
+      "goto": {
+        "split": "test",
+        "task_type": "goto",
+        "env_id": "BabyAI-GoToLocal-v0",
+        "target": 167,
+        "collected": 167,
+        "attempts": 193,
+        "policy_errors": 0,
+        "skipped_wrong_type": 0,
+        "skipped_short": 26,
+        "skipped_success_when_unwanted": 0,
+        "skipped_non_admitted_failure": 0,
+        "seed_start": 100042,
+        "seed_end": 100234
+      },
+      "pickup": {
+        "split": "test",
+        "task_type": "pickup",
+        "env_id": "BabyAI-PickupLocal-v0",
+        "target": 167,
+        "collected": 167,
+        "attempts": 187,
+        "policy_errors": 0,
+        "skipped_wrong_type": 0,
+        "skipped_short": 20,
+        "skipped_success_when_unwanted": 0,
+        "skipped_non_admitted_failure": 0,
+        "seed_start": 100235,
+        "seed_end": 100421
+      },
+      "putnext": {
+        "split": "test",
+        "task_type": "putnext",
+        "env_id": "BabyAI-PutNextLocal-v0",
+        "target": 166,
+        "collected": 166,
+        "attempts": 166,
+        "policy_errors": 0,
+        "skipped_wrong_type": 0,
+        "skipped_short": 0,
+        "skipped_success_when_unwanted": 0,
+        "skipped_non_admitted_failure": 0,
+        "seed_start": 100422,
+        "seed_end": 100587
+      }
+    },
+    "seed_start": 100042,
+    "seed_end": 100587
+  },
+  "failures": {
+    "split": "failures",
+    "target": 500,
+    "collected": 500,
+    "quotas": {
+      "goto": 167,
+      "pickup": 167,
+      "putnext": 166
+    },
+    "task_envs": {
+      "goto": "BabyAI-GoToObjMaze-v0",
+      "pickup": "BabyAI-Pickup-v0",
+      "putnext": "BabyAI-PutNext-v0"
+    },
+    "task_type_counts": {
+      "goto": 167,
+      "pickup": 167,
+      "putnext": 166
+    },
+    "per_task": {
+      "goto": {
+        "split": "failures",
+        "task_type": "goto",
+        "env_id": "BabyAI-GoToObjMaze-v0",
+        "target": 167,
+        "collected": 167,
+        "attempts": 339,
+        "policy_errors": 0,
+        "skipped_wrong_type": 0,
+        "skipped_short": 11,
+        "skipped_success_when_unwanted": 161,
+        "skipped_non_admitted_failure": 0,
+        "seed_start": 300042,
+        "seed_end": 300380
+      },
+      "pickup": {
+        "split": "failures",
+        "task_type": "pickup",
+        "env_id": "BabyAI-Pickup-v0",
+        "target": 167,
+        "collected": 167,
+        "attempts": 440,
+        "policy_errors": 0,
+        "skipped_wrong_type": 0,
+        "skipped_short": 2,
+        "skipped_success_when_unwanted": 271,
+        "skipped_non_admitted_failure": 0,
+        "seed_start": 300381,
+        "seed_end": 300820
+      },
+      "putnext": {
+        "split": "failures",
+        "task_type": "putnext",
+        "env_id": "BabyAI-PutNext-v0",
+        "target": 166,
+        "collected": 166,
+        "attempts": 250,
+        "policy_errors": 0,
+        "skipped_wrong_type": 0,
+        "skipped_short": 0,
+        "skipped_success_when_unwanted": 84,
+        "skipped_non_admitted_failure": 0,
+        "seed_start": 300821,
+        "seed_end": 301070
+      }
+    },
+    "seed_start": 300042,
+    "seed_end": 301070
+  },
+  "outputs": {
+    "train_jsonl": "data/trajectories/babyai_train.jsonl",
+    "val_jsonl": "data/trajectories/babyai_val.jsonl",
+    "test_jsonl": "data/trajectories/babyai_test.jsonl",
+    "failures_jsonl": "data/trajectories/babyai_failures.jsonl",
+    "train_manifest": "data/manifests/babyai/train.json",
+    "val_manifest": "data/manifests/babyai/val.json",
+    "test_manifest": "data/manifests/babyai/test.json",
+    "failures_manifest": "data/manifests/babyai/failures.json",
+    "failure_definition": "data/provenance/babyai/FAILURE_DEFINITION.md"
+  }
+}
