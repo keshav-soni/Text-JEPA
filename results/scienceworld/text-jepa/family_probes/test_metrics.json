@@ -1,0 +1,289 @@
+{
+  "checkpoint_sha256": "0ffd996da9ecc7fe88195324a4fd1f8403a6872816a18789e3a71dca64fcf5de",
+  "updates": 6000,
+  "smoke": false,
+  "split": "test",
+  "horizon": 3,
+  "training_split_sha256": "370f78a2ef8820f19a955f62766f0f02dc33cd709a7ab9d38b1e72aca66d3913",
+  "families": [
+    "conduct",
+    "thermal",
+    "find"
+  ],
+  "episode_counts": {
+    "conduct": {
+      "train": 750,
+      "eval": 375,
+      "train_states": 21324,
+      "eval_states": 11161,
+      "train_positive_rate": 0.21384355655599324,
+      "eval_positive_rate": 0.19263506854224532
+    },
+    "thermal": {
+      "train": 689,
+      "eval": 352,
+      "train_states": 24234,
+      "eval_states": 13787,
+      "train_positive_rate": 0.8904019146653462,
+      "eval_positive_rate": 0.9015739464713135
+    },
+    "find": {
+      "train": 600,
+      "eval": 300,
+      "train_states": 7230,
+      "eval_states": 3601,
+      "train_positive_rate": 0.3665283540802213,
+      "eval_positive_rate": 0.3757289641766176
+    }
+  },
+  "metrics": [
+    {
+      "method": "unchanged_start",
+      "subset": "all",
+      "windows": 10036,
+      "accuracy": 0.7759067357512953,
+      "positive_windows": 2150,
+      "balanced_accuracy": 0.6672757138054486,
+      "macro_f1": 0.4770983492211114,
+      "family": "conduct",
+      "target": "conduct_evidence"
+    },
+    {
+      "method": "unchanged_start",
+      "subset": "changed",
+      "windows": 2200,
+      "accuracy": 0.00045454545454545455,
+      "positive_windows": 1125,
+      "balanced_accuracy": 0.00044444444444444447,
+      "macro_f1": 0.0009086778736937755,
+      "family": "conduct",
+      "target": "conduct_evidence"
+    },
+    {
+      "method": "observed_endpoint",
+      "subset": "all",
+      "windows": 10036,
+      "accuracy": 0.9776803507373456,
+      "positive_windows": 2150,
+      "balanced_accuracy": 0.9839369149921262,
+      "macro_f1": 0.950244335850733,
+      "family": "conduct",
+      "target": "conduct_evidence"
+    },
+    {
+      "method": "observed_endpoint",
+      "subset": "changed",
+      "windows": 2200,
+      "accuracy": 0.9459090909090909,
+      "positive_windows": 1125,
+      "balanced_accuracy": 0.9446511627906977,
+      "macro_f1": 0.9497678345293372,
+      "family": "conduct",
+      "target": "conduct_evidence"
+    },
+    {
+      "method": "forecast",
+      "subset": "all",
+      "windows": 10036,
+      "accuracy": 0.967018732562774,
+      "positive_windows": 2150,
+      "balanced_accuracy": 0.9737696477124607,
+      "macro_f1": 0.9275552637338587,
+      "family": "conduct",
+      "target": "conduct_evidence"
+    },
+    {
+      "method": "forecast",
+      "subset": "changed",
+      "windows": 2200,
+      "accuracy": 0.92,
+      "positive_windows": 1125,
+      "balanced_accuracy": 0.9181395348837209,
+      "macro_f1": 0.9274525968672712,
+      "family": "conduct",
+      "target": "conduct_evidence"
+    },
+    {
+      "method": "unchanged_start",
+      "subset": "all",
+      "windows": 12731,
+      "accuracy": 0.926243028827272,
+      "positive_windows": 12313,
+      "balanced_accuracy": 0.9618695687484773,
+      "macro_f1": 0.9603580022797314,
+      "family": "thermal",
+      "target": "thermal_reading"
+    },
+    {
+      "method": "unchanged_start",
+      "subset": "changed",
+      "windows": 939,
+      "accuracy": 0.0,
+      "positive_windows": 939,
+      "balanced_accuracy": 0.0,
+      "macro_f1": 0.0,
+      "family": "thermal",
+      "target": "thermal_reading"
+    },
+    {
+      "method": "observed_endpoint",
+      "subset": "all",
+      "windows": 12731,
+      "accuracy": 1.0,
+      "positive_windows": 12313,
+      "balanced_accuracy": 1.0,
+      "macro_f1": 1.0,
+      "family": "thermal",
+      "target": "thermal_reading"
+    },
+    {
+      "method": "observed_endpoint",
+      "subset": "changed",
+      "windows": 939,
+      "accuracy": 1.0,
+      "positive_windows": 939,
+      "balanced_accuracy": 1.0,
+      "macro_f1": 1.0,
+      "family": "thermal",
+      "target": "thermal_reading"
+    },
+    {
+      "method": "forecast",
+      "subset": "all",
+      "windows": 12731,
+      "accuracy": 1.0,
+      "positive_windows": 12313,
+      "balanced_accuracy": 1.0,
+      "macro_f1": 1.0,
+      "family": "thermal",
+      "target": "thermal_reading"
+    },
+    {
+      "method": "forecast",
+      "subset": "changed",
+      "windows": 939,
+      "accuracy": 1.0,
+      "positive_windows": 939,
+      "balanced_accuracy": 1.0,
+      "macro_f1": 1.0,
+      "family": "thermal",
+      "target": "thermal_reading"
+    },
+    {
+      "method": "unchanged_start",
+      "subset": "all",
+      "windows": 2701,
+      "accuracy": 0.6756756756756757,
+      "positive_windows": 1353,
+      "balanced_accuracy": 0.6760158763578464,
+      "macro_f1": 0.6032608695652174,
+      "family": "find",
+      "target": "find_progress"
+    },
+    {
+      "method": "unchanged_start",
+      "subset": "changed",
+      "windows": 876,
+      "accuracy": 0.0,
+      "positive_windows": 687,
+      "balanced_accuracy": 0.0,
+      "macro_f1": 0.0,
+      "family": "find",
+      "target": "find_progress"
+    },
+    {
+      "method": "observed_endpoint",
+      "subset": "all",
+      "windows": 2701,
+      "accuracy": 0.9955572010366531,
+      "positive_windows": 1353,
+      "balanced_accuracy": 0.9955599272744818,
+      "macro_f1": 0.9955588452997779,
+      "family": "find",
+      "target": "find_progress"
+    },
+    {
+      "method": "observed_endpoint",
+      "subset": "changed",
+      "windows": 876,
+      "accuracy": 0.9931506849315068,
+      "positive_windows": 687,
+      "balanced_accuracy": 0.9879623853422981,
+      "macro_f1": 0.9956395348837209,
+      "family": "find",
+      "target": "find_progress"
+    },
+    {
+      "method": "forecast",
+      "subset": "all",
+      "windows": 2701,
+      "accuracy": 0.9374305812661977,
+      "positive_windows": 1353,
+      "balanced_accuracy": 0.9374324229484539,
+      "macro_f1": 0.9374768775434702,
+      "family": "find",
+      "target": "find_progress"
+    },
+    {
+      "method": "forecast",
+      "subset": "changed",
+      "windows": 876,
+      "accuracy": 0.8310502283105022,
+      "positive_windows": 687,
+      "balanced_accuracy": 0.750375453432222,
+      "macro_f1": 0.8922852983988355,
+      "family": "find",
+      "target": "find_progress"
+    }
+  ],
+  "macro_average": [
+    {
+      "method": "forecast",
+      "subset": "all",
+      "families": 3,
+      "accuracy": 0.968149771276324,
+      "balanced_accuracy": 0.970400690220305,
+      "macro_f1": 0.9550107137591096
+    },
+    {
+      "method": "forecast",
+      "subset": "changed",
+      "families": 3,
+      "accuracy": 0.9170167427701674,
+      "balanced_accuracy": 0.8895049961053143,
+      "macro_f1": 0.939912631755369
+    },
+    {
+      "method": "observed_endpoint",
+      "subset": "all",
+      "families": 3,
+      "accuracy": 0.9910791839246663,
+      "balanced_accuracy": 0.9931656140888694,
+      "macro_f1": 0.9819343937168371
+    },
+    {
+      "method": "observed_endpoint",
+      "subset": "changed",
+      "families": 3,
+      "accuracy": 0.9796865919468658,
+      "balanced_accuracy": 0.9775378493776653,
+      "macro_f1": 0.9818024564710194
+    },
+    {
+      "method": "unchanged_start",
+      "subset": "all",
+      "families": 3,
+      "accuracy": 0.7926084800847478,
+      "balanced_accuracy": 0.7683870529705907,
+      "macro_f1": 0.6802390736886866
+    },
+    {
+      "method": "unchanged_start",
+      "subset": "changed",
+      "families": 3,
+      "accuracy": 0.00015151515151515152,
+      "balanced_accuracy": 0.00014814814814814815,
+      "macro_f1": 0.00030289262456459186
+    }
+  ]
+}

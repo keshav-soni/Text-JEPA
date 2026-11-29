@@ -1,0 +1,83 @@
+{
+  "environment": "scienceworld",
+  "checkpoint": "/root/text-jepa-runtime/scienceworld/runs/jepa_pooled6000/checkpoints/step_006000.pt",
+  "updates": 6000,
+  "families": [
+    "conduct",
+    "thermal",
+    "find"
+  ],
+  "labels": {
+    "conduct": "circuit connection update or lit bulb",
+    "thermal": "numeric thermometer reading in obs/inventory",
+    "find": "carrying a non-orange item or delivering to the red box"
+  },
+  "probes_test": {
+    "forecast_all": {
+      "conduct": {
+        "accuracy": 0.967018732562774,
+        "balanced_accuracy": 0.9737696477124607,
+        "windows": 10036
+      },
+      "thermal": {
+        "accuracy": 1.0,
+        "balanced_accuracy": 1.0,
+        "windows": 12731
+      },
+      "find": {
+        "accuracy": 0.9374305812661977,
+        "balanced_accuracy": 0.9374324229484539,
+        "windows": 2701
+      }
+    },
+    "forecast_all_macro": {
+      "accuracy": 0.968149771276324,
+      "balanced_accuracy": 0.970400690220305
+    },
+    "forecast_changed_macro": {
+      "accuracy": 0.9170167427701674,
+      "balanced_accuracy": 0.8895049961053143
+    }
+  },
+  "decoder_test": {
+    "current_macro": 0.9607572496574524,
+    "current": {
+      "conduct_evidence": 0.8989337872950453,
+      "find_progress": 0.9833379616773119,
+      "thermal_reading": 1
+    },
+    "rollout": {
+      "observed_endpoint": {
+        "macro": 0.9551302095130614,
+        "tasks": {
+          "conduct_evidence": 0.8876046233559187,
+          "find_progress": 0.9777860051832654,
+          "thermal_reading": 1
+        }
+      },
+      "forecast": {
+        "macro": 0.9451915348359383,
+        "tasks": {
+          "conduct_evidence": 0.8822239936229573,
+          "find_progress": 0.9533506108848575,
+          "thermal_reading": 1
+        }
+      },
+      "unchanged_start": {
+        "macro": 0.7705636651873528,
+        "tasks": {
+          "conduct_evidence": 0.7127341570346751,
+          "find_progress": 0.6727138097001111,
+          "thermal_reading": 0.926243028827272
+        }
+      }
+    }
+  },
+  "runtime_root": "/root/text-jepa-runtime/scienceworld",
+  "runs": {
+    "jepa": "runs/jepa_pooled6000",
+    "decoder_bundle": "runs/decoder_families",
+    "decoder_testrollout": "runs/decoder_families_testrollout",
+    "mixed_decoder": "runs/mixed_decoder_families"
+  }
+}

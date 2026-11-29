@@ -1,9 +1,11 @@
 """Reuse deterministic frozen-backbone outputs across overlapping training windows."""
 import torch
 
+from models.encoders import MaskedMeanPooling
+
 
 class FrozenTokenCache:
-    def __init__(self, pool, tokenizer, encoders, device, context=512):
+    def __init__(self, pool, tokenizer, encoders, device, context=512, pool_observations=False):
         states = {}
         actions = {}
         state_windows = []
@@ -14,8 +16,12 @@ class FrozenTokenCache:
             action_windows.append([actions.setdefault(text, len(actions)) for text in row['actions']])
         self.state_windows = torch.tensor(state_windows, device=device)
         self.action_windows = torch.tensor(action_windows, device=device)
-        self.packed = context > 512
-        if self.packed:
+        self.pool_observations = pool_observations
+        self.packed = (not pool_observations) and context > 512
+        if pool_observations:
+            # Masked-mean obs head is parameter-free: store [N, H] once.
+            self.states = self.encode_pooled(list(states), context, tokenizer, encoders, device)
+        elif self.packed:
             self.states = self.encode_packed(list(states), context, tokenizer, encoders, device)
         else:
             self.states = self.encode(list(states), context, tokenizer, encoders, device)
@@ -40,6 +46,27 @@ class FrozenTokenCache:
         for start in range(0, len(tokens), 128):
             features[start:start+128].masked_fill_(~mask[start:start+128, :, None], 0)
         return features, mask
+
+    @staticmethod
+    @torch.no_grad()
+    def encode_pooled(texts, limit, tokenizer, encoders, device):
+        """Encode then masked-mean once; keep only the [N, H] state vectors."""
+        encoders.backbone.eval()
+        pooler = MaskedMeanPooling()
+        tokens = tokenizer(texts, truncation=True, max_length=limit)['input_ids']
+        sizes = [len(ids) for ids in tokens]
+        hidden_size = encoders.backbone.config.hidden_size
+        pooled = torch.empty((len(texts), hidden_size), device=device)
+        start = 0
+        while start < len(tokens):
+            width = max(sizes[start:start + 32])
+            count = max(1, min(32, 32 * 768 ** 2 // max(width, 1) ** 2))
+            ids = tokens[start:start + count]
+            batch = tokenizer.pad({'input_ids': ids}, return_tensors='pt').to(device)
+            values = encoders.extract_features(batch.input_ids, batch.attention_mask)
+            pooled[start:start + len(ids)] = pooler(values, batch.attention_mask)
+            start += len(ids)
+        return pooled
 
     @staticmethod
     @torch.no_grad()
@@ -80,6 +107,11 @@ class FrozenTokenCache:
         return result
 
     def batch(self, indices):
+        if self.pool_observations:
+            windows = self.state_windows[indices]
+            pooled_states = [self.states[windows[:, column]] for column in range(windows.shape[1])]
+            return {'pooled_states': pooled_states,
+                    'cached_actions': self.lookup(self.actions, self.action_windows[indices])}
         lookup = self.lookup_packed if self.packed else self.lookup
         return {'cached_states': lookup(self.states, self.state_windows[indices]),
                 'cached_actions': self.lookup(self.actions, self.action_windows[indices])}

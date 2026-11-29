@@ -1,0 +1,80 @@
+{
+  "environment": "scienceworld",
+  "dataset_sha256": "ca3077421ce92644cd5ab8d7f16bc85da7a3cbc886e3e318d652bcdc8299d481",
+  "split_sha256": "370f78a2ef8820f19a955f62766f0f02dc33cd709a7ab9d38b1e72aca66d3913",
+  "family_qa": [
+    "conduct_evidence",
+    "thermal_reading",
+    "find_progress"
+  ],
+  "context": 8192,
+  "counts": {
+    "inverse_dev": {
+      "inverse": 39075
+    },
+    "inverse_test": {
+      "inverse": 39994
+    },
+    "inverse_train": {
+      "inverse": 75719
+    },
+    "reconstruction_dev": {
+      "reconstruction": 40362
+    },
+    "reconstruction_test": {
+      "reconstruction": 41300
+    },
+    "reconstruction_train": {
+      "reconstruction": 78296
+    },
+    "rollout_dev": {
+      "reconstruction": 36501,
+      "thermal_reading": 13101,
+      "find_progress": 2705,
+      "conduct_evidence": 9186,
+      "inverse": 36501
+    },
+    "state_dev": {
+      "thermal_reading": 14136,
+      "find_progress": 3605,
+      "conduct_evidence": 10296
+    },
+    "state_test": {
+      "thermal_reading": 13787,
+      "find_progress": 3601,
+      "conduct_evidence": 11161
+    },
+    "state_train": {
+      "thermal_reading": 24234,
+      "find_progress": 7230,
+      "conduct_evidence": 21324
+    },
+    "rollout_test": {
+      "reconstruction": 37382,
+      "thermal_reading": 12731,
+      "find_progress": 2701,
+      "conduct_evidence": 10036,
+      "inverse": 37382
+    }
+  },
+  "sha256": {
+    "frames.jsonl.gz": "ce57b75f1009ccbae74c950aecbe4e630eca1f2e95ef8cd9fb75929bd047e243",
+    "inverse_dev.jsonl.gz": "242a05e4be487edf43efd6509690f5d770e4dca793c67aa0119f4534d13b08a7",
+    "inverse_test.jsonl.gz": "816be12eb76029580ae0a750a8b4882f5fc3f6ad1f5cbb315db4a98777b77a5d",
+    "inverse_train.jsonl.gz": "65a1926dca1965a2de6b44f1693a14a778e91d7550dd2b50cdcff69f13b8b78b",
+    "reconstruction_dev.jsonl.gz": "3dbdf2790f86181df94af80f24d1b0da8fcee5e60fd40cf867360a9055d2f112",
+    "reconstruction_test.jsonl.gz": "2f9b455501e8201526a8c7bef2f4bddb6b0cb49a7d97b3bf7c14dddf7d227b44",
+    "reconstruction_train.jsonl.gz": "299883bdd5ddb47c364bda840b74da9061aeb51c32dab5c5118fb329bc881293",
+    "rollout_dev.jsonl.gz": "5c866f2ef91cc8d82472867078f20de2c08c585c2d3116b20ae1f00f5056f1df",
+    "rollout_test.jsonl.gz": "084a63bb639e4d006a521fcdcdb98459de030708d30582e143136f6c5ef74ac1",
+    "state_dev.jsonl.gz": "a328142ef8e97022f6f2d236c16786b179c8434faf02e176257839b8320faf2e",
+    "state_test.jsonl.gz": "ced2832f3cf6daf4709624b181ae6442e58fc6463eb639b85324befa6da7c246",
+    "state_train.jsonl.gz": "4d2bf3529ebb7e28c7efe8b91214b8c2c9434e25eaa76a59d909db096b6a36fb"
+  },
+  "note": "Task JSONLs only (ALFWorld-style). State vectors live under /root/text-jepa-runtime/scienceworld/runs/*/views/.",
+  "runtime_views": {
+    "current": "/root/text-jepa-runtime/scienceworld/runs/decoder_families/views/current.npy",
+    "forecast_dev": "/root/text-jepa-runtime/scienceworld/runs/decoder_families/views/forecast.npy",
+    "forecast_test": "/root/text-jepa-runtime/scienceworld/runs/decoder_families_testrollout/views/forecast.npy"
+  }
+}

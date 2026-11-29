@@ -1,0 +1,87 @@
+{
+  "split": "test",
+  "panel": "current",
+  "dataset_manifest_sha256": "f90c5bb8d6c6db4d1a5e2258647176dfa0aedd2b5ea323207cd9ec1ba7841dbb",
+  "rows": 28549,
+  "tasks": {
+    "conduct_evidence": {
+      "terminated": {
+        "count": 11161,
+        "rate": 1
+      },
+      "exact_match": {
+        "count": 11161,
+        "rate": 0.8989337872950453
+      },
+      "recall_no": {
+        "count": 9011,
+        "rate": 0.879702585728554
+      },
+      "recall_yes": {
+        "count": 2150,
+        "rate": 0.9795348837209302
+      }
+    },
+    "find_progress": {
+      "terminated": {
+        "count": 3601,
+        "rate": 1
+      },
+      "exact_match": {
+        "count": 3601,
+        "rate": 0.9833379616773119
+      },
+      "recall_no": {
+        "count": 2248,
+        "rate": 0.9968861209964412
+      },
+      "recall_yes": {
+        "count": 1353,
+        "rate": 0.9608277900960828
+      }
+    },
+    "thermal_reading": {
+      "terminated": {
+        "count": 13787,
+        "rate": 1
+      },
+      "exact_match": {
+        "count": 13787,
+        "rate": 1
+      },
+      "recall_no": {
+        "count": 1357,
+        "rate": 1
+      },
+      "recall_yes": {
+        "count": 12430,
+        "rate": 1
+      }
+    }
+  },
+  "macro_average": {
+    "exact_match": 0.9607572496574524,
+    "families": [
+      "conduct_evidence",
+      "thermal_reading",
+      "find_progress"
+    ]
+  },
+  "generation": {
+    "dataset_manifest_sha256": "f90c5bb8d6c6db4d1a5e2258647176dfa0aedd2b5ea323207cd9ec1ba7841dbb",
+    "state_manifest_sha256": "510c125a8c73791c47f035d615799a9dc5a1f8d21fa28db8b34a7e07be169374",
+    "projection_sha256": "ea58fb2f8c79e15cd6ffb207a65d22b182167346d7444bccecd2f979e61621f9",
+    "qwen_snapshot": "1cfa9a7208912126459214e8b04321603b3df60c",
+    "split": "test",
+    "tasks": [
+      "conduct_evidence",
+      "find_progress",
+      "thermal_reading"
+    ],
+    "limit_per_task": null,
+    "max_new_tokens": 16,
+    "generation": "greedy",
+    "rows": 28549,
+    "predictions_sha256": "7f89ba88b0ce1abfdb9203af5f39fd9f02ea722e81c0cdc5a0fb66bb16fcd327"
+  }
+}
