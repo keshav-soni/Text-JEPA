@@ -59,3 +59,6 @@ AGENTS.md
 
 # Local conda installation and runtime caches
 .conda/
+
+# Local presentation files
+/presentation/

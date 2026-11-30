@@ -22,6 +22,8 @@ The fixed mean already gives the probe a stronger starting representation. The d
 
 ## Experiment
 
+![Text-JEPA architecture showing the shared frozen ModernBERT encoder, masked-mean history state, learned action head, residual rollout and three-step training loss.](architecture.svg)
+
 Each observation state is the arithmetic mean of the frozen final-layer ModernBERT token vectors over the full observed history, including special tokens and excluding padding. The predictor starts from this 768-dimensional vector and minimizes the sum of the three per-step mean squared errors against future vectors in the same space. SIGReg on fixed target vectors cannot update the dynamics, so this variant uses prediction loss alone. The action encoder retains learned attention pooling and a 64-dimensional output.
 
 Both runs used seed 42, batch 64, 6,000 updates, the same AdamW schedule with peak LR 0.001, and identical training windows in every minibatch. They shared the pretrained snapshot, tokenized histories, game split and initial action-head weights. The fixed mean requires a wider predictor input and output. Its predictor has 1,083,136 parameters versus 361,536 for the learned-state predictor. Total trainable parameters are 1,939,008 versus 2,073,280 because the fixed mean has no observation-head parameters. The comparison measures the complete variant, including the wider linear readout and removal of target regularization.

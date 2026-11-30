@@ -6,6 +6,8 @@ The 3,000-update mixed projection reconstructed 96 of 256 observations exactly, 
 
 [Compare directly encoded states with one- to ten-step dynamics forecasts on held-out games](heldout_rollouts/README.md).
 
+The [validation rollout figure](validation_rollouts/scores_by_horizon_three_tasks.png) shows observation word F1, object location and inverse action on the same 555 development trajectories from 351 games used for the linear probes. The [per-horizon metrics](validation_rollouts/metrics.csv) give each task's eligible window and game counts.
+
 | Evaluation | Examples | Reconstruction only | Mixed, 1k | Mixed, 3k |
 |---|---:|---:|---:|---:|
 | Observation reconstruction, exact match | 256 | 32.4% | 19.1% | 37.5% |
