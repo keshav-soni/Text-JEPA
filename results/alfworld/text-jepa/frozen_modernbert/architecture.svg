@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img" aria-labelledby="title desc">
+<title id="title">Text-JEPA with a frozen ModernBERT encoder</title>
+<desc id="desc">Observed history and recorded action text pass separately through one shared frozen ModernBERT-base. A masked mean gives a 768-dimensional state. A learned attention pool and projection give a 64-dimensional action. A residual MLP takes the concatenated vectors, predicts a state change and adds it to the input state. Its forecast is reused with the next action. Training sums mean squared errors over three steps against detached means of observed future histories.</desc>
+<defs>
+<marker id="ink" markerUnits="userSpaceOnUse" viewBox="0 0 12 12" markerWidth="12" markerHeight="12" refX="10.2" refY="6" orient="auto"><path d="M1 1 L10.5 6 L1 11 Z" fill="#152d3c"/></marker>
+<marker id="train" markerUnits="userSpaceOnUse" viewBox="0 0 12 12" markerWidth="12" markerHeight="12" refX="10.2" refY="6" orient="auto"><path d="M1 1 L10.5 6 L1 11 Z" fill="#994322"/></marker>
+<marker id="target" markerUnits="userSpaceOnUse" viewBox="0 0 12 12" markerWidth="12" markerHeight="12" refX="10.2" refY="6" orient="auto"><path d="M1 1 L10.5 6 L1 11 Z" fill="#70528a"/></marker>
+</defs>
+<rect x="0" y="0" width="1600" height="900" rx="0" fill="#fbfcfc" stroke="none" stroke-width="1.6"/>
+<text x="50" y="46" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="700" fill="#176474" letter-spacing="1.3">ALFWORLD   /   LATENT WORLD MODEL</text>
+<text x="48" y="107" font-family="DejaVu Sans, Arial, sans-serif" font-size="47" font-weight="700" fill="#152d3c" letter-spacing="0">Text-JEPA with a frozen ModernBERT encoder</text>
+<text x="51" y="151" font-family="DejaVu Sans, Arial, sans-serif" font-size="25" font-weight="400" fill="#445e6a" letter-spacing="0">A history initializes the state. Each recorded action advances it by one step in latent space.</text>
+<path d="M50 178 H1550" fill="none" stroke="#c6d2d6" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="50" y="222" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="700" fill="#445e6a" letter-spacing="1.3">TEXT INPUTS</text>
+<text x="360" y="222" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="700" fill="#445e6a" letter-spacing="1.3">SHARED ENCODER</text>
+<text x="695" y="222" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="700" fill="#445e6a" letter-spacing="1.3">POOLING &amp; PROJECTION</text>
+<text x="1115" y="222" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="700" fill="#445e6a" letter-spacing="1.3">LATENT DYNAMICS</text>
+<rect x="50" y="262" width="248" height="126" rx="12" fill="#ffffff" stroke="#b3c3c9" stroke-width="1.6"/>
+<text x="68" y="301" font-family="DejaVu Sans, Arial, sans-serif" font-size="21" font-weight="700" fill="#152d3c" letter-spacing="0">Observed history</text>
+<text x="68" y="337" font-family="DejaVu Sans, Arial, sans-serif" font-size="19" font-weight="400" fill="#152d3c" letter-spacing="0">Goal, past actions and</text>
+<text x="68" y="363" font-family="DejaVu Sans, Arial, sans-serif" font-size="19" font-weight="400" fill="#152d3c" letter-spacing="0">observations through t</text>
+<rect x="50" y="449" width="248" height="125" rx="12" fill="#ffffff" stroke="#b3c3c9" stroke-width="1.6"/>
+<text x="68" y="490" font-family="DejaVu Sans, Arial, sans-serif" font-size="22" font-weight="700" fill="#152d3c" letter-spacing="0">Recorded action</text>
+<text x="68" y="526" font-family="DejaVu Sans, Arial, sans-serif" font-size="19" font-weight="400" fill="#152d3c" letter-spacing="0">Command text for</text>
+<text x="68" y="551" font-family="DejaVu Sans, Arial, sans-serif" font-size="19" font-weight="400" fill="#152d3c" letter-spacing="0">one rollout step</text>
+<rect x="351" y="262" width="275" height="312" rx="12" fill="#e7f3f3" stroke="#80b1b6" stroke-width="1.6"/>
+<text x="372" y="302" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="700" fill="#176474" letter-spacing="1.3">FROZEN</text>
+<text x="372" y="349" font-family="DejaVu Sans, Arial, sans-serif" font-size="33" font-weight="700" fill="#152d3c" letter-spacing="0">ModernBERT</text>
+<text x="372" y="385" font-family="DejaVu Sans, Arial, sans-serif" font-size="27" font-weight="700" fill="#152d3c" letter-spacing="0">base</text>
+<path d="M372 412 H601" fill="none" stroke="#a8cdd0" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="372" y="447" font-family="DejaVu Sans, Arial, sans-serif" font-size="20" font-weight="400" fill="#152d3c" letter-spacing="0">One pass per input.</text>
+<text x="372" y="493" font-family="DejaVu Sans, Arial, sans-serif" font-size="21" font-weight="700" fill="#152d3c" letter-spacing="0">Final hidden layer</text>
+<text x="372" y="525" font-family="DejaVu Sans, Arial, sans-serif" font-size="19" font-weight="400" fill="#152d3c" letter-spacing="0">768 features per token</text>
+<path d="M298 327 H348" fill="none" stroke="#152d3c" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#ink)"/>
+<path d="M298 513 H348" fill="none" stroke="#152d3c" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#ink)"/>
+<path d="M626 327 H681" fill="none" stroke="#152d3c" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#ink)"/>
+<path d="M626 513 H681" fill="none" stroke="#152d3c" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#ink)"/>
+<rect x="684" y="255" width="327" height="150" rx="12" fill="#e7f3f3" stroke="#80b1b6" stroke-width="1.6"/>
+<text x="705" y="292" font-family="DejaVu Sans, Arial, sans-serif" font-size="25" font-weight="700" fill="#152d3c" letter-spacing="0">Masked token mean</text>
+<text x="705" y="325" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="400" fill="#152d3c" letter-spacing="0">Average non-padding tokens,</text>
+<text x="705" y="350" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="400" fill="#152d3c" letter-spacing="0">including special tokens.</text>
+<text x="705" y="386" font-family="DejaVu Sans, Arial, sans-serif" font-size="21" font-weight="700" fill="#176474" letter-spacing="0">Initial state  zₜ  ·  768-D</text>
+<rect x="684" y="432" width="327" height="159" rx="12" fill="#fbede6" stroke="#d9a78e" stroke-width="1.6"/>
+<text x="705" y="467" font-family="DejaVu Sans, Arial, sans-serif" font-size="24" font-weight="700" fill="#152d3c" letter-spacing="0">Learned action head</text>
+<text x="705" y="498" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="400" fill="#152d3c" letter-spacing="0">Attention pooling → Linear 1024</text>
+<text x="705" y="525" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="400" fill="#152d3c" letter-spacing="0">LayerNorm → GELU → Linear 64</text>
+<text x="705" y="566" font-family="DejaVu Sans, Arial, sans-serif" font-size="21" font-weight="700" fill="#994322" letter-spacing="0">Action vector  ·  64-D</text>
+<path d="M1011 327 H1098" fill="none" stroke="#152d3c" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#ink)"/>
+<path d="M1011 513 H1051 V424 H1098" fill="none" stroke="#152d3c" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#ink)"/>
+<rect x="1101" y="255" width="391" height="215" rx="12" fill="#fbede6" stroke="#d9a78e" stroke-width="1.6"/>
+<text x="1124" y="297" font-family="DejaVu Sans, Arial, sans-serif" font-size="28" font-weight="700" fill="#152d3c" letter-spacing="0">Residual predictor</text>
+<text x="1124" y="336" font-family="DejaVu Sans, Arial, sans-serif" font-size="19" font-weight="400" fill="#152d3c" letter-spacing="0">Concatenate state + action  ·  832-D</text>
+<text x="1124" y="373" font-family="DejaVu Sans, Arial, sans-serif" font-size="21" font-weight="700" fill="#152d3c" letter-spacing="0">MLP   832 → 512 → 512 → 768</text>
+<text x="1124" y="402" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="400" fill="#152d3c" letter-spacing="0">GELU after each hidden layer</text>
+<text x="1124" y="446" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="700" fill="#994322" letter-spacing="0">Next state = state + predicted change</text>
+<path d="M1296 470 V508" fill="none" stroke="#152d3c" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#ink)"/>
+<rect x="1101" y="510" width="391" height="81" rx="12" fill="#fff" stroke="#a6b9bf" stroke-width="1.6"/>
+<text x="1124" y="558" font-family="DejaVu Sans, Arial, sans-serif" font-size="21" font-weight="700" fill="#152d3c" letter-spacing="0">Predicted next state  ·  768-D</text>
+<path d="M1150 591 V637 H1541 V305 H1495" fill="none" stroke="#994322" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#train)"/>
+<text x="1170" y="625" font-family="DejaVu Sans, Arial, sans-serif" font-size="19" font-weight="700" fill="#994322" letter-spacing="0">Reuse with the next action</text>
+<rect x="49" y="670" width="1502" height="185" rx="15" fill="#f3eff6" stroke="#c9bbd2" stroke-width="1.6"/>
+<text x="73" y="707" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="700" fill="#70528a" letter-spacing="1.3">THREE-STEP TRAINING OBJECTIVE</text>
+<text x="73" y="759" font-family="DejaVu Sans, Arial, sans-serif" font-size="25" font-weight="700" fill="#152d3c" letter-spacing="0">Future histories</text>
+<text x="73" y="792" font-family="DejaVu Sans, Arial, sans-serif" font-size="19" font-weight="400" fill="#152d3c" letter-spacing="0">Observed at t+1, t+2, t+3</text>
+<path d="M343 765 H396" fill="none" stroke="#70528a" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#target)" stroke-dasharray="7 6"/>
+<text x="421" y="758" font-family="DejaVu Sans, Arial, sans-serif" font-size="23" font-weight="700" fill="#152d3c" letter-spacing="0">Same frozen encoder + mean</text>
+<text x="421" y="792" font-family="DejaVu Sans, Arial, sans-serif" font-size="19" font-weight="400" fill="#152d3c" letter-spacing="0">One detached 768-D target per step</text>
+<path d="M817 765 H901" fill="none" stroke="#70528a" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#target)" stroke-dasharray="7 6"/>
+<rect x="911" y="720" width="604" height="108" rx="12" fill="#fff" stroke="#c9bbd2" stroke-width="1.6"/>
+<text x="934" y="761" font-family="DejaVu Sans, Arial, sans-serif" font-size="25" font-weight="700" fill="#152d3c" letter-spacing="0">Sum of three per-step MSEs</text>
+<text x="934" y="798" font-family="DejaVu Sans, Arial, sans-serif" font-size="21" font-weight="400" fill="#152d3c" letter-spacing="0">Updates the action head and residual predictor.</text>
+<path d="M1101 550 H1065 V717" fill="none" stroke="#70528a" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#target)" stroke-dasharray="7 6"/>
+</svg>
