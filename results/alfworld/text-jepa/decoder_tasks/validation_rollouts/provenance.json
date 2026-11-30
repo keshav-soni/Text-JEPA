@@ -1,0 +1,33 @@
+{
+  "split": "dev",
+  "games": 351,
+  "trajectories": 555,
+  "horizons": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "task_windows": 223991,
+  "new_generations": 248084,
+  "direct_qa_generations": 0,
+  "batch_size": 256,
+  "projection_sha256": "7edf2efc401e88c2c4353eac757611f7966366051a6af9d8213ac90fc611849a",
+  "dynamics_checkpoint_sha256": "4b5d0f43c9023a28bcd5e0e52d99460804db1e72ffd2b191b20f53b955393ca2",
+  "dataset_sha256": "fd6bd494e203669c7a1a17808bb80f36ef59bf11918896af88e4e9e5d6b00c82",
+  "state_manifest_sha256": "f49720b4644fa628704a313f61c484b500deed7e774879d0d5439b8c411642af",
+  "direct_predictions_sha256": null,
+  "qwen_snapshot": "1cfa9a7208912126459214e8b04321603b3df60c",
+  "decoding": "greedy",
+  "reconstruction_token_cap": 387,
+  "qa_token_cap": 192,
+  "source_sha256": "545386faf0b423f224af878388811c3dfdb98e9bbbaceaf2e72aa13a5eb2b9c6",
+  "predictions_sha256": "4bb35f92d88af2418b01465097b61372f99a0276a7dd5f86cbfa8c902a38d64f"
+}
