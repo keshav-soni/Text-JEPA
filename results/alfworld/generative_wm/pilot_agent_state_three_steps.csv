@@ -1,0 +1,9 @@
+method,task,metric,windows,horizon,score,latent
+Fine-tuned Qwen,agent_location,exact,28,3,0.7857142857142857,0.8571428571428571
+Fine-tuned Qwen,holding,exact,28,3,0.5357142857142857,0.6428571428571429
+Three-shot Qwen,agent_location,exact,28,3,0.8214285714285714,0.8571428571428571
+Three-shot Qwen,holding,exact,28,3,0.6071428571428571,0.6428571428571429
+Zero-shot Qwen,agent_location,exact,28,3,0.6428571428571429,0.8571428571428571
+Zero-shot Qwen,holding,exact,28,3,0.5714285714285714,0.6428571428571429
+Action lookup,agent_location,exact,28,3,0.7857142857142857,0.8571428571428571
+Action lookup,holding,exact,28,3,0.7142857142857143,0.6428571428571429
