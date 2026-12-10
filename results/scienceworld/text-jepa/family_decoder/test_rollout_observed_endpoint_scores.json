@@ -1,0 +1,88 @@
+{
+  "split": "test",
+  "panel": "rollout",
+  "dataset_manifest_sha256": "bab19d077945bc0793879df029c17a9248411c05fe4847bb69d17326fbe7c555",
+  "rows": 25468,
+  "tasks": {
+    "conduct_evidence": {
+      "terminated": {
+        "count": 10036,
+        "rate": 1
+      },
+      "exact_match": {
+        "count": 10036,
+        "rate": 0.8876046233559187
+      },
+      "recall_no": {
+        "count": 7886,
+        "rate": 0.8625412122749175
+      },
+      "recall_yes": {
+        "count": 2150,
+        "rate": 0.9795348837209302
+      }
+    },
+    "find_progress": {
+      "terminated": {
+        "count": 2701,
+        "rate": 1
+      },
+      "exact_match": {
+        "count": 2701,
+        "rate": 0.9777860051832654
+      },
+      "recall_no": {
+        "count": 1348,
+        "rate": 0.994807121661721
+      },
+      "recall_yes": {
+        "count": 1353,
+        "rate": 0.9608277900960828
+      }
+    },
+    "thermal_reading": {
+      "terminated": {
+        "count": 12731,
+        "rate": 1
+      },
+      "exact_match": {
+        "count": 12731,
+        "rate": 1
+      },
+      "recall_yes": {
+        "count": 12313,
+        "rate": 1
+      },
+      "recall_no": {
+        "count": 418,
+        "rate": 1
+      }
+    }
+  },
+  "macro_average": {
+    "exact_match": 0.9551302095130614,
+    "families": [
+      "conduct_evidence",
+      "thermal_reading",
+      "find_progress"
+    ]
+  },
+  "generation": {
+    "dataset_manifest_sha256": "bab19d077945bc0793879df029c17a9248411c05fe4847bb69d17326fbe7c555",
+    "state_manifest_sha256": "6d3d6d8af8f04099eb9d0d8b83e14c5cbee4728e664718449291b8fbbd6d248a",
+    "projection_sha256": "ea58fb2f8c79e15cd6ffb207a65d22b182167346d7444bccecd2f979e61621f9",
+    "qwen_snapshot": "1cfa9a7208912126459214e8b04321603b3df60c",
+    "split": "test",
+    "tasks": [
+      "conduct_evidence",
+      "find_progress",
+      "thermal_reading"
+    ],
+    "limit_per_task": null,
+    "max_new_tokens": 16,
+    "generation": "greedy",
+    "rows": 25468,
+    "predictions_sha256": "01a0cd78426c4f5da729d9fa564b1563819dc080ba6b0273ff61091d8531c4c0",
+    "rollout_method": "observed_endpoint"
+  }
+}

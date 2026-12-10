@@ -1,0 +1,81 @@
+{
+  "targets": {
+    "conduct": "conduct_evidence",
+    "thermal": "thermal_reading",
+    "find": "find_progress"
+  },
+  "thermal_tasks": [
+    "boil",
+    "change-the-state-of-matter-of",
+    "freeze",
+    "measure-melting-point-known-substance",
+    "measure-melting-point-unknown-substance",
+    "melt",
+    "use-thermometer"
+  ],
+  "find_tasks": [
+    "find-animal",
+    "find-living-thing",
+    "find-non-living-thing",
+    "find-plant"
+  ],
+  "conduct": "task_name startswith test-conductivity",
+  "definitions": {
+    "conduct_evidence": "obs contains connection update OR lit bulb",
+    "thermal_reading": "numeric thermometer reading in obs/inventory",
+    "find_progress": "carrying non-orange item OR deliver to red box"
+  },
+  "splits": {
+    "train": {
+      "episodes": {
+        "thermal": 689,
+        "find": 600,
+        "conduct": 750
+      },
+      "states": {
+        "thermal": 24234,
+        "find": 7230,
+        "conduct": 21324
+      },
+      "positive_rate": {
+        "thermal": 0.8904019146653462,
+        "find": 0.3665283540802213,
+        "conduct": 0.21384355655599324
+      }
+    },
+    "dev": {
+      "episodes": {
+        "thermal": 345,
+        "find": 300,
+        "conduct": 370
+      },
+      "states": {
+        "thermal": 14136,
+        "find": 3605,
+        "conduct": 10296
+      },
+      "positive_rate": {
+        "thermal": 0.9062676853423882,
+        "find": 0.3597780859916782,
+        "conduct": 0.22736985236985238
+      }
+    },
+    "test": {
+      "episodes": {
+        "thermal": 352,
+        "find": 300,
+        "conduct": 375
+      },
+      "states": {
+        "thermal": 13787,
+        "find": 3601,
+        "conduct": 11161
+      },
+      "positive_rate": {
+        "thermal": 0.9015739464713135,
+        "find": 0.3757289641766176,
+        "conduct": 0.19263506854224532
+      }
+    }
+  }
+}

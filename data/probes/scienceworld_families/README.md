@@ -1,0 +1,12 @@
+# ScienceWorld family probes
+
+Primary probes (equal-weight macro-average):
+
+| Family | Target | Positive when |
+| --- | --- | --- |
+| Conduct | `conduct_evidence` | circuit connection update or lit bulb |
+| Thermal | `thermal_reading` | numeric thermometer reading |
+| Find | `find_progress` | carry non-orange / deliver to red box |
+
+Episode text + inventory labels live in `data/scienceworld/{split,split_labels}.jsonl`.
+Fitted probe weights and test metrics: `/root/text-jepa-runtime/scienceworld/runs/jepa_pooled6000/probes_families_*` and `results/scienceworld/text-jepa/family_probes/`.

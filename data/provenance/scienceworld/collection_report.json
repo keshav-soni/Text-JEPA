@@ -1,0 +1,17 @@
+{
+  "environment": "scienceworld",
+  "data_dir": "data/scienceworld",
+  "file_sha256": {
+    "train.jsonl": "ca3077421ce92644cd5ab8d7f16bc85da7a3cbc886e3e318d652bcdc8299d481",
+    "dev.jsonl": "bc9e0f28c206f096719d75eb8e9a4b0ef2d777582d93ea546fe77c29a6945230",
+    "test.jsonl": "6894b578a588e06e4102f479fb85e6ef2565ee319405bedd094bde7fc035d0af",
+    "train_labels.jsonl": "f01d272dcb9524055fc4a9aa68bae9dff94a5258cb54d99e11574393c69ec454",
+    "dev_labels.jsonl": "4ab3c81358c77a417528f1f84974da4b539aac5a0dc560552a68a384bd9c91c5",
+    "test_labels.jsonl": "1a879df5ea710a3587716727442c4d988099b2d8557a31af916e2fa232ff1450"
+  },
+  "jepa_run": "/root/text-jepa-runtime/scienceworld/runs/jepa_pooled6000",
+  "decoder_tasks": "data/decoder_tasks/scienceworld",
+  "decoder_views": "/root/text-jepa-runtime/scienceworld/runs/decoder_families/views",
+  "mixed_decoder": "/root/text-jepa-runtime/scienceworld/runs/mixed_decoder_families",
+  "results": "results/scienceworld/text-jepa"
+}

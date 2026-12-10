@@ -168,7 +168,15 @@ def train(args):
                     encoder_weights_sha256=views['encoder_weights_sha256'],
                     split_sha256=manifest['split_sha256'], features_sha256=views['sha256']['current.npy'])
         reconstruction = current_reconstruction(frames, states)
-        qa = ('agent_location', 'holding')
+        if args.family_qa:
+            qa = tuple(manifest.get('family_qa') or (
+                'conduct_evidence', 'thermal_reading', 'find_progress'))
+            available = set(manifest.get('counts', {}).get('state_train', {}))
+            missing = [task for task in qa if task not in available]
+            if missing:
+                raise ValueError(f'Family QA tasks missing from state bundle: {missing}')
+        else:
+            qa = ('agent_location', 'holding')
     else:
         base = json.loads((args.baseline/'run.json').read_text())
         assert views['encoder_weights_sha256']==base['encoder_weights_sha256']
@@ -253,6 +261,8 @@ if __name__=='__main__':
     p=argparse.ArgumentParser(description=__doc__)
     p.add_argument('--baseline',type=Path,default=ROOT/'runs/modernbert_mean_observation_reconstruction')
     p.add_argument('--qwen',type=Path,help='Qwen3-4B snapshot for a prepared ScienceWorld bundle')
+    p.add_argument('--family-qa',action='store_true',
+                   help='Use ScienceWorld Conduct/Thermal/Find yes-no QA instead of room/holding')
     p.add_argument('--data',type=Path,default=ROOT/'data/decoder_tasks/alfworld')
     p.add_argument('--views',type=Path,default=ROOT/'runs/decoder_tasks/views')
     p.add_argument('--run',type=Path,default=ROOT/'runs/modernbert_mixed_decoder')
