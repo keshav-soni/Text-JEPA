@@ -125,9 +125,65 @@ def plot(out, stats, windows):
     plt.close(fig)
 
 
+
+def plot_three_tasks(out, stats):
+    """Plot the selected decoder metrics in the style of the final-checkpoint probe figure."""
+    from matplotlib.ticker import PercentFormatter
+
+    panels = [
+        ('reconstruction', 'word_f1', 'Observation word F1'),
+        ('object_location', 'exact_match', 'Object location exact match'),
+        ('inverse', 'exact_match', 'Inverse action exact match'),
+    ]
+    methods = [
+        ('rollout', 'action-conditioned rollout', '#165dac', 'o', '-', 2.7, 4.7),
+        ('encoded', 'encoded endpoint', '#ad522b', 'D', (0, (5, 2.4)), 1.8, 3.6),
+        ('persistence', 'persistence (copy start)', '#537574', 's', (0, (1.3, 2)), 1.8, 3.8),
+    ]
+    ink, muted, rule = '#182f41', '#4f626d', '#d7dfe4'
+    with plt.rc_context({'font.family': 'DejaVu Sans', 'svg.fonttype': 'none', 'text.color': ink}):
+        fig, axes = plt.subplots(1, len(panels), figsize=(14.6, 4.7), sharey=True)
+        fig.subplots_adjust(left=.053, right=.98, bottom=.196, top=.79, wspace=.13)
+        for ax, (task, metric, title) in zip(axes, panels, strict=True):
+            points = sorted((r for r in stats if (r['task'], r['metric']) == (task, metric)),
+                            key=lambda r: int(r['horizon']))
+            x = [int(r['horizon']) for r in points]
+            if x != list(range(11)):
+                raise ValueError(f'Expected horizons 0 through 10 for {task}/{metric}')
+            ax.set_title(title, loc='left', fontweight='bold', fontsize=15, pad=12, color=ink)
+            ax.set(xlim=(-.18, 10.18), ylim=(-1, 102), xticks=x, yticks=range(0, 101, 20))
+            ax.yaxis.set_major_formatter(PercentFormatter(100, decimals=0))
+            ax.tick_params(length=0, pad=7, labelsize=10, colors=muted)
+            ax.set_axisbelow(True)
+            ax.grid(axis='y', color=rule, linewidth=.75)
+            ax.spines[['top', 'right', 'left']].set_visible(False)
+            ax.spines['bottom'].set_color(rule)
+            ax.axvline(3, color='#bbcad5', linestyle=(0, (3, 3)), linewidth=1, zorder=1)
+            for index, (method, label, color, marker, linestyle, width, size) in enumerate(methods):
+                y = [100 * float(r[method]) for r in points]
+                ax.plot(x, y, label=label, color=color, marker=marker, markersize=size,
+                        linestyle=linestyle, linewidth=width, zorder=5-index)
+                if method == 'rollout':
+                    ax.scatter(3, y[3], s=68, facecolor=color, edgecolor='white', linewidth=1.4, zorder=6)
+                    ax.annotate(f'{y[3]:.1f}%', (3, y[3]), xytext=(4, -19), textcoords='offset points',
+                                weight='bold', size=10, color=color, zorder=7,
+                                bbox=dict(facecolor='white', edgecolor='none', pad=1.4))
+        fig.legend(*axes[0].get_legend_handles_labels(), loc='center left', bbox_to_anchor=(.047, .953),
+                   frameon=False, ncol=3, handlelength=2.6, columnspacing=2.4, fontsize=11.5)
+        fig.text(.516, .052, 'Environment steps ahead  (trained horizon = 3)', ha='center', size=12, color=muted)
+        for extension in ('png', 'svg'):
+            fig.savefig(out / f'scores_by_horizon_three_tasks.{extension}', dpi=180, facecolor='white')
+        plt.close(fig)
+
+
 if __name__=='__main__':
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument('--out',type=Path,default=RESULTS/'heldout_rollouts')
-    out = p.parse_args().out
+    p.add_argument('--three-tasks', action='store_true', help='Plot reconstruction, object location and inverse action')
+    args = p.parse_args()
+    out = args.out
     stats, windows = scores(out)
-    plot(out,stats,windows)
+    if args.three_tasks:
+        plot_three_tasks(out, stats)
+    else:
+        plot(out,stats,windows)

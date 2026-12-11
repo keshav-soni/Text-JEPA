@@ -1,0 +1,49 @@
+{
+  "run": "/home/ubuntu/Text-JEPA/runs/generative_alfworld/pilot_three123",
+  "split": "dev",
+  "trajectories": 6,
+  "games": 6,
+  "forecast_config": {
+    "split": "dev",
+    "trajectory_ids": [
+      "a21ef2cd69d8f9f0eb1363fb26ee06d00538ca212db75895a78a7fc3c08b2de5",
+      "d01ec596cce1c29307da6dd4b354974a3a84cdadd49867f1c4b4a5a869c29878",
+      "71eeaa882d05a928ea5dde92fb2401d1bbcf73440eda0a9133790bfe0686ec53",
+      "52047579634f8cc0505352b9ee66e7bb1de04ad1b8c3cf9dd0881e8313ee2811",
+      "934fe7c0d1f5fb58ddd907e9047ed96adb6c3ce555531f99f7a239651fba6e85",
+      "1a034b194677d1e0da9b85dd9f85606a2cb605312ea74c627b670029ccaa1ab5"
+    ],
+    "demo_ids": [
+      "5b8964dcf6de9bec8f2b03058266f65d3b1ce8a9a2d6b9a5c53745ec4e2764e2",
+      "dc489a9c5dcd07c19984907b0e8761348deef0b874041728ddccfbe654d07909",
+      "f0c5d4b68bbf7f561f9c4a8875bc1a673e38023e2bdd2504473aa6ace255b7d0"
+    ],
+    "model": "/home/ubuntu/Text-JEPA/.cache/runtime/hf-home/hub/models--Qwen--Qwen3-4B/snapshots/1cfa9a7208912126459214e8b04321603b3df60c",
+    "lookup": false,
+    "cap": 387,
+    "batch_size": 24,
+    "horizon": 10,
+    "dataset": "fd6bd494e203669c7a1a17808bb80f36ef59bf11918896af88e4e9e5d6b00c82",
+    "source": [
+      "4abc05e7207b0a9b929854322450c9cfa2719d134a13eadb25c48bdbc8aecf07",
+      "0252bb2f63db274f337ce5c03ae2bfceb6f2575580aac6d5ed3c97affdfc70ea"
+    ]
+  },
+  "forecast_hashes": {
+    "horizon_01.jsonl.gz": "c7e401957df9fa15e3df4522ec4543730b5b56974a49dd63dfd47570638d171c",
+    "horizon_02.jsonl.gz": "afeed85c0f5d3dda1c2aa6c0e1988d94025eb4a33cb371a6bd00e12b93bc5ee3",
+    "horizon_03.jsonl.gz": "7ffd0be28d040d337b91245cafee39c0bb4d953d7c8fc243f4560818da1e30b5",
+    "horizon_04.jsonl.gz": "0fbba31ffc5fd9016188566cc44d731ac77bccbdd9f455a6dc7b79ee7d1e82db",
+    "horizon_05.jsonl.gz": "616d708c41924732e50b1ae82d24f811f3de22983f044f257f156afaaf928656",
+    "horizon_06.jsonl.gz": "df824df8c3d8dc62c812f66bc5a22a8c9f6509f2c3aa1561eba923330a929eaa",
+    "horizon_07.jsonl.gz": "d872d99a2619988aa4b7cad6453d0cc8df95ffe583e783b1296b748087b0ad12",
+    "horizon_08.jsonl.gz": "8e7b2a256120f6544d431e4d8dd4139d6e141e5b0ec3679f3c3ff16b54efcc5b",
+    "horizon_09.jsonl.gz": "02485d309b4f713e9467431883e9e4f1a6f46098424f7b939aca9a1d339bd953",
+    "horizon_10.jsonl.gz": "578fd65b959c562daede5d34dacbc2b7765fbdd8ff9d8c1534a4a2d367baa4a1"
+  },
+  "readers": {},
+  "latent_predictions_sha256": "4bb35f92d88af2418b01465097b61372f99a0276a7dd5f86cbfa8c902a38d64f",
+  "native_real_history_sha256": null,
+  "metrics_sha256": "45316e7f62fd8d5c0858bb42a631fcdfc7ffd2190a409da1a4610c5ce519da3d",
+  "predictions_sha256": "51402750afe10f89bcf9d3c2ca291aa04e3c2417e6d297c70438d7a6b342272c"
+}

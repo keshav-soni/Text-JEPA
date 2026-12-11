@@ -1,4 +1,4 @@
-"""Decode matched open-loop forecasts, encoded endpoints and unchanged starts on ALFWorld test."""
+"""Decode matched open-loop forecasts, encoded endpoints and unchanged starts on held-out ALFWorld trajectories."""
 import argparse
 from collections import defaultdict
 import gzip
@@ -128,7 +128,8 @@ def evaluate(args):
     assert digest(Path(dyn['backbone'])/'model.safetensors') == vm['encoder_weights_sha256'] == recipe['encoder_weights_sha256']
     assert digest(Path(dyn['backbone'])/'tokenizer.json') == vm['tokenizer_sha256']
     assert Path(recipe['qwen_path']).name == prior['qwen_snapshot']
-    for name in ['frames.jsonl.gz','state_test.jsonl.gz','inverse_test.jsonl.gz']:
+    split = args.split
+    for name in ['frames.jsonl.gz', f'state_{split}.jsonl.gz', f'inverse_{split}.jsonl.gz']:
         assert digest(DATA/name) == dm['sha256'][name]
     assert digest(CURRENT_STATE/'test_predictions.jsonl') == prior['predictions_sha256']
     traces = test_frames()
@@ -137,16 +138,18 @@ def evaluate(args):
     tasks = defaultdict(list)
     predictions = {}
     for family in ('state', 'inverse'):
-        for r in rows(DATA/f'{family}_test.jsonl.gz'):
+        for r in rows(DATA/f'{family}_{split}.jsonl.gz'):
             trace, t = traces[r['trajectory_id']], r['timestep']
             inputs = r['inputs']
             assert all(v['view']=='current' for v in inputs)
             assert [v['row'] for v in inputs] == [f['current'] for f in trace[t+1-len(inputs):t+1]]
-            key = (r['prompt'], tuple((v['row'],0) for v in inputs))
-            pred = prior_gen[r['id']]
-            predictions[key] = (pred['prediction'], pred['terminated'])
+            if split == 'test':
+                key = (r['prompt'], tuple((v['row'],0) for v in inputs))
+                pred = prior_gen[r['id']]
+                predictions[key] = (pred['prediction'], pred['terminated'])
             tasks[r['trajectory_id'],t].append(r)
-    assert len(prior_gen) == len(predictions) == prior['rows']
+    if split == 'test':
+        assert len(prior_gen) == len(predictions) == prior['rows']
     examples = list(assignments(traces,tasks))
     # Preserve input order; contiguous groups of short responses reduce decode padding.
     jobs = {}
@@ -181,17 +184,21 @@ def evaluate(args):
                                   for method,k in zip(METHODS,keys,strict=True)}
             stream.write(json.dumps(row)+'\n')
     temp.replace(path)
-    save(args.out/'provenance.json',dict(split='test',games=len(traces),horizons=list(range(MAX_HORIZON+1)),
+    save(args.out/'provenance.json',dict(split=split,games=len(games),trajectories=len(traces),horizons=list(range(MAX_HORIZON+1)),
         task_windows=len(examples),new_generations=len(jobs),direct_qa_generations=len(prior_gen),batch_size=args.batch_size,
         projection_sha256=prior['projection_sha256'],dynamics_checkpoint_sha256=candidate['checkpoint_sha256'],
         dataset_sha256=recipe['dataset_manifest_sha256'],state_manifest_sha256=recipe['state_manifest_sha256'],
-        direct_predictions_sha256=prior['predictions_sha256'],qwen_snapshot=prior['qwen_snapshot'],
+        direct_predictions_sha256=prior['predictions_sha256'] if prior_gen else None,qwen_snapshot=prior['qwen_snapshot'],
         decoding='greedy',reconstruction_token_cap=387,qa_token_cap=prior['max_new_tokens'],
         source_sha256=digest(__file__), predictions_sha256=digest(path)))
 
 
 if __name__=='__main__':
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('--out', type=Path, default=RESULTS/'heldout_rollouts')
+    parser.add_argument('--split', choices=('dev','test'), default='test')
+    parser.add_argument('--out', type=Path)
     parser.add_argument('--batch-size', type=int, default=96)
-    evaluate(parser.parse_args())
+    args = parser.parse_args()
+    if args.out is None:
+        args.out = RESULTS/('validation_rollouts' if args.split == 'dev' else 'heldout_rollouts')
+    evaluate(args)
