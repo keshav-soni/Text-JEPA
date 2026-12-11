@@ -20,7 +20,8 @@ DATA = ROOT / 'data/decoder_tasks/alfworld'
 VIEWS = ROOT / 'runs/decoder_tasks/views'
 DECODER = ROOT / 'runs/modernbert_mixed_decoder_3k'
 DYNAMICS = ROOT / 'runs/rollout_probes_modernbert_fixed_mean_b64_6k'
-RESULTS = ROOT / 'results/alfworld/text-jepa/decoder_tasks'
+RESULTS = ROOT / 'results/alfworld/text-jepa/decoder_tasks/original_projector'
+CURRENT_STATE = RESULTS / 'current_state'
 METHODS = ('encoded', 'rollout', 'persistence')
 MAX_HORIZON = 10
 
@@ -29,9 +30,9 @@ def load(path):
     return json.loads(path.read_text())
 
 
-def test_frames():
+def test_frames(data=DATA):
     traces = defaultdict(list)
-    for frame in rows(DATA / 'frames.jsonl.gz'):
+    for frame in rows(data / 'frames.jsonl.gz'):
         if frame['split'] == 'test':
             trace = traces[frame['trajectory_id']]
             assert frame['timestep'] == len(trace)
@@ -39,7 +40,7 @@ def test_frames():
     return traces
 
 
-def rollout_states(traces, dynamics, checkpoint):
+def rollout_states(traces, dynamics, checkpoint, views=VIEWS, max_horizon=MAX_HORIZON):
     """Index each vector by (start frame row, number of actions applied)."""
     model = TextJEPA(model_name=dynamics['backbone'], **dynamics['model']).cuda().eval()
     for name, module in [('action', model.encoders.action_head), ('predictor', model.predictor)]:
@@ -52,9 +53,9 @@ def rollout_states(traces, dynamics, checkpoint):
         batch = commands[i:i+128]
         tokens = tokenizer(batch, padding=True, truncation=True, max_length=32, return_tensors='pt').to('cuda')
         vectors.update(zip(batch, model.encoders.encode_action(tokens.input_ids, tokens.attention_mask), strict=True))
-    table = np.load(VIEWS / 'current.npy', mmap_mode='r')
+    table = np.load(views / 'current.npy', mmap_mode='r')
     z = {(f['current'], 0): torch.tensor(table[f['current']]) for f in frames}
-    for h in range(1, MAX_HORIZON + 1):
+    for h in range(1, max_horizon + 1):
         pairs = [(start['current'], end['action']) for trace in traces.values()
                  for start, end in zip(trace[:-h], trace[h-1:-1], strict=True)]
         previous = torch.stack([z[i,h-1] for i, _ in pairs]).cuda()
@@ -65,12 +66,12 @@ def rollout_states(traces, dynamics, checkpoint):
     return z
 
 
-def assignments(traces, tasks):
+def assignments(traces, tasks, max_horizon=MAX_HORIZON):
     for tid, trace in traces.items():
         for t, endpoint in enumerate(trace):
             items = [dict(task='reconstruction', prompt=INSTRUCTION, answers=[endpoint['obs']]),
                      *tasks[tid,t]]
-            for h in range(min(t, MAX_HORIZON) + 1):
+            for h in range(min(t, max_horizon) + 1):
                 s = t-h
                 start = trace[s]['current']
                 direct = (endpoint['current'],0)
@@ -85,13 +86,37 @@ def assignments(traces, tasks):
                                 task=item['task'], prompt=item['prompt'], answers=item['answers']), keys)
 
 
+def decode_batch(batch, z, tok, llm, adapter, marker, prompt_ids, limit, reconstruction):
+    ids = []
+    vectors = []
+    for question, states in batch:
+        pk = (question,len(states))
+        if pk not in prompt_ids:
+            prompt_ids[pk] = tok.apply_chat_template([dict(role='user',content=task_prompt(*pk))],
+                                tokenize=True,add_generation_prompt=True,enable_thinking=False, return_dict=False)
+        ids.append(prompt_ids[pk])
+        vectors.extend(z[state] for state in states)
+    tokens = tok.pad({'input_ids':ids}, padding=True, return_tensors='pt').to('cuda')
+    embeds = llm.get_input_embeddings()(tokens.input_ids).clone()
+    embeds[tokens.input_ids==marker] = adapter(torch.stack(vectors).cuda())[:,0].to(embeds.dtype)
+    generated = llm.generate(inputs_embeds=embeds, attention_mask=tokens.attention_mask, do_sample=False,
+                             use_cache=True, max_new_tokens=limit, pad_token_id=tok.pad_token_id,
+                             eos_token_id=tok.eos_token_id).tolist()
+    for key, output in zip(batch,generated,strict=True):
+        terminated = tok.eos_token_id in output
+        if terminated:
+            output = output[:output.index(tok.eos_token_id)]
+        value = tok.decode(output,skip_special_tokens=not reconstruction, clean_up_tokenization_spaces=False)
+        yield key, (value if reconstruction else value.strip(), terminated)
+
+
 @torch.inference_mode()
 def evaluate(args):
     seed()
     recipe = load(DECODER/'run.json')
     vm = load(VIEWS/'manifest.json')
     dm = load(DATA/'manifest.json')
-    prior = load(RESULTS/'test_predictions.meta.json')
+    prior = load(CURRENT_STATE/'test_predictions.meta.json')
     dyn = load(DYNAMICS/'run.json')
     candidate = dyn['candidates']['step_006000']
     assert digest(candidate['checkpoint']) == candidate['checkpoint_sha256']
@@ -105,10 +130,10 @@ def evaluate(args):
     assert Path(recipe['qwen_path']).name == prior['qwen_snapshot']
     for name in ['frames.jsonl.gz','state_test.jsonl.gz','inverse_test.jsonl.gz']:
         assert digest(DATA/name) == dm['sha256'][name]
-    assert digest(RESULTS/'test_predictions.jsonl') == prior['predictions_sha256']
+    assert digest(CURRENT_STATE/'test_predictions.jsonl') == prior['predictions_sha256']
     traces = test_frames()
     z = rollout_states(traces, dyn, torch.load(candidate['checkpoint'], map_location='cpu', weights_only=False))
-    prior_gen = {r['id']:r for r in map(json.loads, (RESULTS/'test_predictions.jsonl').read_text().splitlines())}
+    prior_gen = {r['id']:r for r in map(json.loads, (CURRENT_STATE/'test_predictions.jsonl').read_text().splitlines())}
     tasks = defaultdict(list)
     predictions = {}
     for family in ('state', 'inverse'):
@@ -142,29 +167,9 @@ def evaluate(args):
         pending = [key for key, task in jobs.items() if task==kind]
         for i in range(0,len(pending),args.batch_size):
             batch = pending[i:i+args.batch_size]
-            ids = []
-            vectors = []
-            for question, states in batch:
-                pk = (question,len(states))
-                if pk not in prompt_ids:
-                    prompt_ids[pk] = tok.apply_chat_template([dict(role='user',content=task_prompt(*pk))],
-                                        tokenize=True,add_generation_prompt=True,enable_thinking=False, return_dict=False)
-                ids.append(prompt_ids[pk])
-                vectors.extend(z[state] for state in states)
-            tokens = tok.pad({'input_ids':ids}, padding=True, return_tensors='pt').to('cuda')
-            embeds = llm.get_input_embeddings()(tokens.input_ids).clone()
-            embeds[tokens.input_ids==marker] = adapter(torch.stack(vectors).cuda())[:,0].to(embeds.dtype)
             reconstruction = kind=='reconstruction'
             limit = 387 if reconstruction else prior['max_new_tokens']
-            generated = llm.generate(inputs_embeds=embeds, attention_mask=tokens.attention_mask, do_sample=False,
-                                     use_cache=True, max_new_tokens=limit, pad_token_id=tok.pad_token_id,
-                                     eos_token_id=tok.eos_token_id).tolist()
-            for key, output in zip(batch,generated,strict=True):
-                terminated = tok.eos_token_id in output
-                if terminated:
-                    output = output[:output.index(tok.eos_token_id)]
-                value = tok.decode(output,skip_special_tokens=not reconstruction, clean_up_tokenization_spaces=False)
-                predictions[key] = (value if reconstruction else value.strip(), terminated)
+            predictions.update(decode_batch(batch, z, tok, llm, adapter, marker, prompt_ids, limit, reconstruction))
             if i % (10*args.batch_size)==0 or i+len(batch)==len(pending):
                 print(f'{kind} {i+len(batch)}/{len(pending)}',flush=True)
     args.out.mkdir(parents=True, exist_ok=True)

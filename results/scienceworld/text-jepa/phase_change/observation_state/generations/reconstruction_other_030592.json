@@ -1,0 +1,517 @@
+{
+  "inputs_sha256": "8bb521456c5f5d757c044560a61d0c317697a02bae19ad77d8aca945f23425bb",
+  "values": [
+    [
+      "the thermometer measures a temperature of 25 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 23 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 23 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 21 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 21 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 21 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 21 degrees celsius",
+      true
+    ],
+    [
+      "a substance called lead",
+      true
+    ],
+    [
+      "a substance called lead",
+      true
+    ],
+    [
+      "a substance called lead",
+      true
+    ],
+    [
+      "a substance called lead",
+      true
+    ],
+    [
+      "a substance called lead",
+      true
+    ],
+    [
+      "a substance called lead",
+      true
+    ],
+    [
+      "a substance called a substance",
+      true
+    ],
+    [
+      "a substance called a substance",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 358 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 35 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 35 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 45 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 25 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 35 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 25 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 25 degrees celsius",
+      true
+    ],
+    [
+      "You move the object to the 'green' location.",
+      true
+    ],
+    [
+      "The door is already open.",
+      true
+    ],
+    [
+      "The door is already open.",
+      true
+    ],
+    [
+      "The door is already open.",
+      true
+    ],
+    [
+      "The door is green.",
+      true
+    ],
+    [
+      "a substance called lead",
+      true
+    ],
+    [
+      "a substance called lead",
+      true
+    ],
+    [
+      "The door is open.",
+      true
+    ],
+    [
+      "You move to the outside.",
+      true
+    ],
+    [
+      "You move to the outside.",
+      true
+    ],
+    [
+      "You move to the outside.",
+      true
+    ],
+    [
+      "You move the object to the yellow box.",
+      true
+    ],
+    [
+      "You move the object to the green box.",
+      true
+    ],
+    [
+      "You move to the kitchen.",
+      true
+    ],
+    [
+      "You move the object to the location marked with the color green.",
+      true
+    ],
+    [
+      "You move to the kitchen.",
+      true
+    ],
+    [
+      "You move the object to the yellow box.",
+      true
+    ],
+    [
+      "You move to the kitchen.",
+      true
+    ],
+    [
+      "You move to the kitchen.",
+      true
+    ],
+    [
+      "You move to the kitchen.",
+      true
+    ],
+    [
+      "You move the object to the yellow box.",
+      true
+    ],
+    [
+      "You move the object to the green door.",
+      true
+    ],
+    [
+      "You move the object with the color red.",
+      true
+    ],
+    [
+      "You move the object to the location marked with the color red.",
+      true
+    ],
+    [
+      "You focus on the orange box.",
+      true
+    ],
+    [
+      "You focus on the red box.",
+      true
+    ],
+    [
+      "You focus on the orange box.",
+      true
+    ],
+    [
+      "You focus on the orange box.",
+      true
+    ],
+    [
+      "You focus on the orange box.",
+      true
+    ],
+    [
+      "You focus on the red box.",
+      true
+    ],
+    [
+      "You move to the kitchen.",
+      true
+    ],
+    [
+      "You focus on the green box.",
+      true
+    ],
+    [
+      "You focus on the orange box.",
+      true
+    ],
+    [
+      "You focus on the orange box.",
+      true
+    ],
+    [
+      "You focus on the orange box.",
+      true
+    ],
+    [
+      "You focus on the orange box.",
+      true
+    ],
+    [
+      "You focus on the green box.",
+      true
+    ],
+    [
+      "You focus on the green box.",
+      true
+    ],
+    [
+      "You focus on the green box.",
+      true
+    ],
+    [
+      "You focus on the green box.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "You move to the hallway.",
+      true
+    ],
+    [
+      "You move to the hallway.",
+      true
+    ],
+    [
+      "You move to the hallway.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "You move to the kitchen.",
+      true
+    ],
+    [
+      "You move to the kitchen.",
+      true
+    ],
+    [
+      "You move to the kitchen.",
+      true
+    ],
+    [
+      "You move to the kitchen.",
+      true
+    ],
+    [
+      "You move to the kitchen.",
+      true
+    ],
+    [
+      "You move the thermometer to the inventory.",
+      true
+    ],
+    [
+      "You move the thermometer to the inventory.",
+      true
+    ],
+    [
+      "You move the thermometer to the inventory.",
+      true
+    ],
+    [
+      "You move the thermometer to the inventory.",
+      true
+    ],
+    [
+      "You move the thermometer to the inventory.",
+      true
+    ],
+    [
+      "You move the thermometer to the inventory.",
+      true
+    ],
+    [
+      "You move the thermometer to the inventory.",
+      true
+    ],
+    [
+      "You focus on the thermometer.",
+      true
+    ],
+    [
+      "You focus on the thermometer.",
+      true
+    ],
+    [
+      "You focus on the thermometer.",
+      true
+    ],
+    [
+      "You focus on the thermometer.",
+      true
+    ],
+    [
+      "You focus on the thermometer.",
+      true
+    ],
+    [
+      "You focus on the thermometer.",
+      true
+    ],
+    [
+      "You focus on the thermometer.",
+      true
+    ],
+    [
+      "You focus on the thermometer.",
+      true
+    ],
+    [
+      "You focus on the solid unknown substance B.",
+      true
+    ],
+    [
+      "You focus on the solid unknown substance (A) and the solid unknown substance (B).",
+      true
+    ],
+    [
+      "You focus on the solid unknown substance A.",
+      true
+    ],
+    [
+      "You focus on the solid unknown substance A.",
+      true
+    ],
+    [
+      "You focus on the solid unknown substance A.",
+      true
+    ],
+    [
+      "You have just observed the following environment:\n\nYou are in a room called \"Kitchen\". There is a solid called \"agent\" in the room. You can see a solid called \"leaden spoon\" in the room. You can see a solid called \"unknown substance J\" in the room. You can see a solid called \"unknown substance Y\" in the room. You can see a solid called \"zinc cup\" in the room. You can see a solid called \"zinc cube\" in the room. You can see a solid called \"zinc rod\" in the room. You can see a solid called \"zinc tablet\" in the room. You can see a solid called \"zinc token\" in the room. You can see a solid called \"zinc token\" in the room. You can see a solid called \"zinc token\" in the room. You can see a solid called \"zinc token\" in the room. You can see a solid called \"zinc token\" in the room. You can see a solid called \"zinc token\" in the room. You can see a solid called \"zinc token\" in the room. You can see a solid called \"zinc token\" in the room. You can see a solid called \"zinc token\" in the room. You can see a solid called \"zinc token\" in the room. You can see a solid called \"zinc token\" in the room. You can see a solid called \"zinc token\" in the room. You can see a solid called \"zinc token\" in the room. You can see a solid called \"zinc token\" in the room. You can see a solid called \"zinc token\" in the room. You can see a solid called \"zinc token\" in the room. You can see a solid called \"zinc token\" in the",
+      false
+    ],
+    [
+      "You focus on the solid unknown substance A.",
+      true
+    ],
+    [
+      "You focus on the solid unknown substance A.",
+      true
+    ],
+    [
+      "The cupboard is now open.",
+      true
+    ],
+    [
+      "The cupboard is now open.",
+      true
+    ],
+    [
+      "The cupboard is now open.",
+      true
+    ],
+    [
+      "The cupboard is now open.",
+      true
+    ],
+    [
+      "The cupboard is now open.",
+      true
+    ],
+    [
+      "The cupboard is now open.",
+      true
+    ],
+    [
+      "The cupboard is now open.",
+      true
+    ],
+    [
+      "The cupboard is now open.",
+      true
+    ],
+    [
+      "You move the solid unknown substance B to the metal pot.",
+      true
+    ],
+    [
+      "You move the solid unknown substance B to the metal pot.",
+      true
+    ],
+    [
+      "You move the solid unknown substance B to the metal pot.",
+      true
+    ],
+    [
+      "You move the solid unknown substance B to the metal pot.",
+      true
+    ],
+    [
+      "You move the solid unknown substance B to the metal pot.",
+      true
+    ],
+    [
+      "You move the solid unknown substance B to the metal pot.",
+      true
+    ],
+    [
+      "You move the solid unknown substance B to the metal pot.",
+      true
+    ],
+    [
+      "You move the solid unknown substance B to the metal pot.",
+      true
+    ],
+    [
+      "You move the metal pot to the inventory.",
+      true
+    ],
+    [
+      "You move the metal pot to the inventory.",
+      true
+    ],
+    [
+      "You move the metal pot to the inventory.",
+      true
+    ],
+    [
+      "You move the metal pot to the inventory.",
+      true
+    ],
+    [
+      "You move the metal pot to the inventory.",
+      true
+    ],
+    [
+      "You move the metal pot to the inventory.",
+      true
+    ],
+    [
+      "You move the metal pot to the inventory.",
+      true
+    ],
+    [
+      "You move the metal pot to the inventory.",
+      true
+    ],
+    [
+      "You move the metal pot to the stove.",
+      true
+    ],
+    [
+      "You move the metal pot to the stove.",
+      true
+    ],
+    [
+      "You move the metal pot to the stove.",
+      true
+    ],
+    [
+      "You move the metal pot to the stove.",
+      true
+    ]
+  ]
+}

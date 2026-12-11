@@ -1,0 +1,517 @@
+{
+  "inputs_sha256": "822eeca3b12577e2f7961887ed59e5c383ba0acc1ef21c77a582a458de98fc6e",
+  "values": [
+    [
+      "You focus on the reactant A and place it in the crucible.",
+      true
+    ],
+    [
+      "You focus on the metal door.",
+      true
+    ],
+    [
+      "You focus on the metal door.",
+      true
+    ],
+    [
+      "You focus on the metal door.",
+      true
+    ],
+    [
+      "You focus on the metal alloy.",
+      true
+    ],
+    [
+      "You focus on the metal door.",
+      true
+    ],
+    [
+      "You focus on the metal door.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "You move to the hallway.",
+      true
+    ],
+    [
+      "You move to the hallway.",
+      true
+    ],
+    [
+      "You move to the hallway.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "You move to the kitchen.",
+      true
+    ],
+    [
+      "You move to the kitchen.",
+      true
+    ],
+    [
+      "You move to the kitchen.",
+      true
+    ],
+    [
+      "You move to the kitchen.",
+      true
+    ],
+    [
+      "You move to the kitchen.",
+      true
+    ],
+    [
+      "You move the thermometer to the inventory.",
+      true
+    ],
+    [
+      "You move the thermometer to the inventory.",
+      true
+    ],
+    [
+      "You move the thermometer to the inventory.",
+      true
+    ],
+    [
+      "You move the thermometer to the inventory.",
+      true
+    ],
+    [
+      "You move the thermometer to the inventory.",
+      true
+    ],
+    [
+      "You move the thermometer to the inventory.",
+      true
+    ],
+    [
+      "You move the thermometer to the inventory.",
+      true
+    ],
+    [
+      "You focus on the thermometer.",
+      true
+    ],
+    [
+      "You focus on the thermometer.",
+      true
+    ],
+    [
+      "You focus on the thermometer.",
+      true
+    ],
+    [
+      "You focus on the thermometer.",
+      true
+    ],
+    [
+      "You focus on the thermometer.",
+      true
+    ],
+    [
+      "You focus on the thermometer.",
+      true
+    ],
+    [
+      "You focus on the thermometer.",
+      true
+    ],
+    [
+      "You focus on the thermometer.",
+      true
+    ],
+    [
+      "You focus on the lead.",
+      true
+    ],
+    [
+      "You focus on the lead.",
+      true
+    ],
+    [
+      "You focus on the lead.",
+      true
+    ],
+    [
+      "You focus on the lead.",
+      true
+    ],
+    [
+      "You focus on the lead.",
+      true
+    ],
+    [
+      "You focus on the lead.",
+      true
+    ],
+    [
+      "You focus on the lead.",
+      true
+    ],
+    [
+      "This room has the following items:\n- a substance called Agfa (it is transparent)\n- a substance called Agnaf (it is transparent)\n- a substance called Agnaf (it is transparent)\n- a substance called Agnaf (it is transparent)\n- a substance called Agnaf (it is transparent)\n- a substance called Agnaf (it is transparent)\n- a substance called Agnaf (it is transparent)\n- a substance called Agnaf (it is transparent)\n- a substance called Agnaf (it is transparent)\n- a substance called Agnaf (it is transparent)\n- a substance called Agnaf (it is transparent)\n- a substance called Agnaf (it is transparent)\n- a substance called Agnaf (it is transparent)\n- a substance called Agnaf (it is transparent)\n- a substance called Agnaf (it is transparent)\n- a substance called Agnaf (it is transparent)\n- a substance called Agnaf (it is transparent)\n- a substance called Agnaf (it is transparent)\n- a substance called Agnaf (it is transparent)\n- a substance called Agnaf (it is transparent)\n- a substance called Agnaf (it is transparent)\n- a substance called Agnaf (it is transparent)\n- a substance called Agnaf (it is transparent)\n- a substance called Agnaf (it is transparent)\n- a substance called Agnaf (it is transparent)\n- a substance called Agnaf (it is transparent)\n- a substance called Agnaf (it is transparent)\n- a substance called Agnaf (it is transparent)\n- a substance called Agnaf (it is transparent)\n- a substance called Agnaf (it is transparent)\n- a substance called Agnaf (it is transparent)\n- a substance called Agnaf (it",
+      false
+    ],
+    [
+      "The cupboard is now open.",
+      true
+    ],
+    [
+      "The cupboard is now open.",
+      true
+    ],
+    [
+      "The cupboard is now open.",
+      true
+    ],
+    [
+      "The cupboard is now open.",
+      true
+    ],
+    [
+      "The cupboard is now open.",
+      true
+    ],
+    [
+      "The cupboard is now open.",
+      true
+    ],
+    [
+      "The cupboard is now open.",
+      true
+    ],
+    [
+      "The cupboard is now open.",
+      true
+    ],
+    [
+      "You move the lead to the metal pot.",
+      true
+    ],
+    [
+      "You move the lead to the metal pot.",
+      true
+    ],
+    [
+      "You move the lead cup to the stove.",
+      true
+    ],
+    [
+      "You move the lead to the metal pot.",
+      true
+    ],
+    [
+      "You move the lead to the metal pot.",
+      true
+    ],
+    [
+      "You move the lead to the metal pot.",
+      true
+    ],
+    [
+      "You move the lead to the metal pot.",
+      true
+    ],
+    [
+      "You move the lead to the metal pot.",
+      true
+    ],
+    [
+      "You move the metal pot to the inventory.",
+      true
+    ],
+    [
+      "You move the metal pot to the inventory.",
+      true
+    ],
+    [
+      "You move the metal pot to the inventory.",
+      true
+    ],
+    [
+      "You move the metal pot to the inventory.",
+      true
+    ],
+    [
+      "You move the metal pot to the inventory.",
+      true
+    ],
+    [
+      "You move the metal pot to the inventory.",
+      true
+    ],
+    [
+      "You move the metal pot to the inventory.",
+      true
+    ],
+    [
+      "You move the metal pot to the inventory.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "You move to the outside.",
+      true
+    ],
+    [
+      "You move to the outside.",
+      true
+    ],
+    [
+      "You move to the outside.",
+      true
+    ],
+    [
+      "You move to the outside.",
+      true
+    ],
+    [
+      "You move to the outside.",
+      true
+    ],
+    [
+      "You move to the outside.",
+      true
+    ],
+    [
+      "You move to the outside.",
+      true
+    ],
+    [
+      "You move to the outside.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "You move to the foundry.",
+      true
+    ],
+    [
+      "You move to the foundry.",
+      true
+    ],
+    [
+      "You move to the foundry.",
+      true
+    ],
+    [
+      "You move to the foundry.",
+      true
+    ],
+    [
+      "You move to the foundry.",
+      true
+    ],
+    [
+      "You move to the foundry.",
+      true
+    ],
+    [
+      "You move to the foundry.",
+      true
+    ],
+    [
+      "You move to the foundry.",
+      true
+    ],
+    [
+      "The blast furnace is now open.",
+      true
+    ],
+    [
+      "The blast furnace is now open.",
+      true
+    ],
+    [
+      "The blast furnace is now open.",
+      true
+    ],
+    [
+      "The blast furnace is now open.",
+      true
+    ],
+    [
+      "The blast furnace is now open.",
+      true
+    ],
+    [
+      "The blast furnace is now open.",
+      true
+    ],
+    [
+      "The blast furnace is now open.",
+      true
+    ],
+    [
+      "The blast furnace is now open.",
+      true
+    ],
+    [
+      "You move the metal pot to the blast furnace.",
+      true
+    ],
+    [
+      "You move the metal pot to the blast furnace.",
+      true
+    ],
+    [
+      "You move the metal pot to the blast furnace.",
+      true
+    ],
+    [
+      "You move the metal pot to the blast furnace.",
+      true
+    ],
+    [
+      "You move the metal pot to the blast furnace.",
+      true
+    ],
+    [
+      "You move the metal pot to the blast furnace.",
+      true
+    ],
+    [
+      "You move the metal pot to the blast furnace.",
+      true
+    ],
+    [
+      "You move the metal pot to the blast furnace.",
+      true
+    ],
+    [
+      "The blast furnace is now activated.",
+      true
+    ],
+    [
+      "The blast furnace is now activated.",
+      true
+    ],
+    [
+      "The blast furnace is now activated.",
+      true
+    ],
+    [
+      "The blast furnace is now activated.",
+      true
+    ],
+    [
+      "The blast furnace is now activated.",
+      true
+    ],
+    [
+      "The blast furnace is now activated.",
+      true
+    ],
+    [
+      "The blast furnace is now activated.",
+      true
+    ],
+    [
+      "The blast furnace is now activated.",
+      true
+    ],
+    [
+      "a substance called lead",
+      true
+    ],
+    [
+      "a substance called lead",
+      true
+    ],
+    [
+      "a substance called lead",
+      true
+    ],
+    [
+      "a substance called lead",
+      true
+    ]
+  ]
+}

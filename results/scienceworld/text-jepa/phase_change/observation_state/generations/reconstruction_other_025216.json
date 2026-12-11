@@ -1,0 +1,517 @@
+{
+  "inputs_sha256": "0ca5740ae5e9d8d23fa13c76f32af300da3df41adc7a1bae9ba9c14c56a30149",
+  "values": [
+    [
+      "You focus on the thermometer.",
+      true
+    ],
+    [
+      "You focus on the thermometer.",
+      true
+    ],
+    [
+      "You focus on the thermometer.",
+      true
+    ],
+    [
+      "You focus on the thermometer.",
+      true
+    ],
+    [
+      "This experiment is now in the end state. The observation is: \n\nYou have moved the thermometer to the lower left corner of the container.",
+      true
+    ],
+    [
+      "You have a thermometer. You can use it to measure the temperature of any container. You can also see the following items:\n\n- 1 container(s) (a glass container, a plastic container)\n- 1 substance(s) (lead, mercury, silver, water, oxygen, carbon dioxide, nitrogen, hydrogen, helium, argon, neon, nitrogen, oxygen, carbon dioxide, nitrogen, oxygen, carbon dioxide, nitrogen, oxygen, carbon dioxide, nitrogen, oxygen, carbon dioxide, nitrogen, oxygen, carbon dioxide, nitrogen, oxygen, carbon dioxide, nitrogen, oxygen, carbon dioxide, nitrogen, oxygen, carbon dioxide, nitrogen, oxygen, carbon dioxide, nitrogen, oxygen, carbon dioxide, nitrogen, oxygen, carbon dioxide, nitrogen, oxygen, carbon dioxide, nitrogen, oxygen, carbon dioxide, nitrogen, oxygen, carbon dioxide, nitrogen, oxygen, carbon dioxide, nitrogen, oxygen, carbon dioxide, nitrogen, oxygen, carbon dioxide, nitrogen, oxygen, carbon dioxide, nitrogen, oxygen, carbon dioxide, nitrogen, oxygen, carbon dioxide, nitrogen, oxygen, carbon dioxide, nitrogen, oxygen, carbon dioxide, nitrogen, oxygen, carbon dioxide, nitrogen, oxygen, carbon dioxide, nitrogen, oxygen, carbon dioxide, nitrogen, oxygen, carbon dioxide, nitrogen, oxygen, carbon dioxide, nitrogen, oxygen, carbon dioxide, nitrogen, oxygen, carbon dioxide, nitrogen, oxygen, carbon dioxide, nitrogen, oxygen, carbon dioxide, nitrogen, oxygen, carbon dioxide, nitrogen, oxygen, carbon dioxide, nitrogen, oxygen, carbon dioxide, nitrogen, oxygen, carbon dioxide, nitrogen, oxygen, carbon dioxide, nitrogen, oxygen, carbon dioxide, nitrogen, oxygen, carbon dioxide, nitrogen, oxygen, carbon dioxide, nitrogen, oxygen, carbon dioxide, nitrogen, oxygen, carbon dioxide, nitrogen, oxygen, carbon dioxide, nitrogen, oxygen, carbon dioxide, nitrogen, oxygen, carbon dioxide, nitrogen, oxygen, carbon dioxide, nitrogen",
+      false
+    ],
+    [
+      "You have a thermometer. You can use it to measure the temperature of any container. You can also see the following items: \n- 10 containers: \n   - 1. copper container (can be placed on scale)\n   - 2. glass container (can be placed on scale)\n   - 3. iron container (can be placed on scale)\n   - 4. lead container (can be placed on scale)\n   - 5. plastic container (can be placed on scale)\n   - 6. silver container (can be placed on scale)\n   - 7. steel container (can be placed on scale)\n   - 8. tin container (can be placed on scale)\n   - 9. aluminium container (can be placed on scale)\n   - 10. copper container (can be placed on scale)\n- 1. air\n- 2. apple\n- 3. butter\n- 4. chair\n- 5. coffee cup\n- 6. copper\n- 7. doll\n- 8. flour\n- 9. glass\n- 10. gold\n- 11. iron\n- 12. knife\n- 13. lead\n- 14. maple syrup\n- 15. nickel\n- 16. paper\n- 17. plastic\n- 18. potassium\n- 19. silver\n- 20. stone\n- 21. sugar\n- 22. tin\n- 23. uranium\n- 24. wax\n- 25. zinc\n- 26. zinc\n- 27. zinc\n- 28. zinc\n- 29. zinc\n- 30. zinc\n- 31. zinc\n- 3",
+      false
+    ],
+    [
+      "You have a thermometer and a scale. The thermometer is on the counter. The scale is on the counter. You can see the following items in the room:\n\n- **Glassware**\n  - Alcohol lamp: not present\n  - Beaker: not present\n  - Bowl: not present\n  - Bucket: not present\n  - Cylinder: not present\n  - Flask: not present\n  - Graduated cylinder: not present\n  - Jar: not present\n  - beaker: not present\n  - Bowl: not present\n  - Cup: not present\n  - Dish: not present\n  - Flask: not present\n  - Pan: not present\n  - Pot: not present\n  - Spoon: not present\n  - Thermometer: on the counter\n  - Watch glass: not present\n\n- **Other objects**\n  - Airplane: not present\n  - Apple: not present\n  - Banana: not present\n  - Book: not present\n  - Bottle: not present\n  - Cane: not present\n  - Chair: not present\n  - Coin: not present\n  - Cup: not present\n  - Door: not present\n  - Drawer: not present\n  - Egg: not present\n  - Fan: not present\n  - Fish: not present\n  - Fruit: not present\n  - Hat: not present\n  - Knife: not present\n  - Lamp: not present\n  - Lock: not present\n  - Mirror: not present\n  - Money: not present\n  - Object: not present\n  - Pan: not present\n  - Paper: not present\n  - Pencil: not present\n  - Plant: not present\n  - Plate: not present\n  - Pot: not present\n  - Refrigerator: not present\n  - Room:",
+      false
+    ],
+    [
+      "You hear a sound. The sound is the sound of a thermometer being turned on.",
+      true
+    ],
+    [
+      "You hear the sound of a thermometer being moved.",
+      true
+    ],
+    [
+      "This box is transparent. It is located in the kitchen. The box contains nothing. There is a thermometer in the kitchen. The surrounding area has a temperature of 20 degrees Celsius. The following items are found in the environment: aluminium cup, bowl, coffee, cup, glass cup, sugar, and water. The oven is closed. There are no other items in the environment. The kitchen has a door leading to the hallway, and a window leading to the yard. The window is closed and locked. The oven is closed. The fridge is open. The following items are found in the fridge: apple, banana, coffee, and water.",
+      true
+    ],
+    [
+      "The oven is now focused on.",
+      true
+    ],
+    [
+      "The oven is now open.",
+      true
+    ],
+    [
+      "The freezer is now open.",
+      true
+    ],
+    [
+      "The freezer is now open.",
+      true
+    ],
+    [
+      "The freezer is now open.",
+      true
+    ],
+    [
+      "The freezer is now open.",
+      true
+    ],
+    [
+      "The freezer is now open.",
+      true
+    ],
+    [
+      "The freezer is now open.",
+      true
+    ],
+    [
+      "The cupboard is now open.",
+      true
+    ],
+    [
+      "The kettle is now focused on.",
+      true
+    ],
+    [
+      "The kettle is now focused on.",
+      true
+    ],
+    [
+      "The oven is now focused on.",
+      true
+    ],
+    [
+      "The freezer is now open.",
+      true
+    ],
+    [
+      "The freezer is now open.",
+      true
+    ],
+    [
+      "The fridge is now open.",
+      true
+    ],
+    [
+      "The oven is now focused on.",
+      true
+    ],
+    [
+      "The observed environment is: \"age\" is being observed.",
+      true
+    ],
+    [
+      "The observed environment is a single object, 'mother', which is being observed. The state is complete and no further actions are required. The observation is simply the object 'mother'.",
+      true
+    ],
+    [
+      "The freezer is now open.",
+      true
+    ],
+    [
+      "The freezer is now open.",
+      true
+    ],
+    [
+      "The freezer is now open.",
+      true
+    ],
+    [
+      "The freezer is now open.",
+      true
+    ],
+    [
+      "The freezer is now open.",
+      true
+    ],
+    [
+      "The freezer is now open.",
+      true
+    ],
+    [
+      "The observed environment is: \"focus on the substance\".",
+      true
+    ],
+    [
+      "a substance called lead",
+      true
+    ],
+    [
+      "a substance called lead",
+      true
+    ],
+    [
+      "liquid focus",
+      true
+    ],
+    [
+      "liquid focus",
+      true
+    ],
+    [
+      "The observation is: \"focus on the unknown.\"",
+      true
+    ],
+    [
+      "The substance is focused on.",
+      true
+    ],
+    [
+      "The observation is: \"focus on the unknown.\"",
+      true
+    ],
+    [
+      "The freezer is now open.",
+      true
+    ],
+    [
+      "The observed environment is: \"aglow\"",
+      true
+    ],
+    [
+      "alcohol",
+      true
+    ],
+    [
+      "a substance called 'fus' is observed.",
+      true
+    ],
+    [
+      "liquid water",
+      true
+    ],
+    [
+      "liquid water",
+      true
+    ],
+    [
+      "The sugar is focused on.",
+      true
+    ],
+    [
+      "The sugar is focused on.",
+      true
+    ],
+    [
+      "You move the ice cream to the freezer.",
+      true
+    ],
+    [
+      "You move the metal pot to the freezer.",
+      true
+    ],
+    [
+      "You move the metal spoon to the freezer.",
+      true
+    ],
+    [
+      "younger brother",
+      true
+    ],
+    [
+      "You decide to observe the substance 'thermometer' and then observe the substance 'alcohol'.",
+      true
+    ],
+    [
+      "You move the spoon to the freezer.",
+      true
+    ],
+    [
+      "You move the spoon to the freezer.",
+      true
+    ],
+    [
+      "You move the metal spoon to the freezer.",
+      true
+    ],
+    [
+      "a substance called ice",
+      true
+    ],
+    [
+      "a substance called ice",
+      true
+    ],
+    [
+      "a substance called ice",
+      true
+    ],
+    [
+      "a substance called mercury",
+      true
+    ],
+    [
+      "a substance called mercury",
+      true
+    ],
+    [
+      "a substance called mercury",
+      true
+    ],
+    [
+      "a substance called hydrogen and a substance called oxygen",
+      true
+    ],
+    [
+      "a substance called mercury",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 9 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 9 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 9 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 9 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 9 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 9 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 9 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 9 degrees celsius",
+      true
+    ],
+    [
+      "a substance called mercury",
+      true
+    ],
+    [
+      "a substance called mercury",
+      true
+    ],
+    [
+      "a substance called mercury",
+      true
+    ],
+    [
+      "a substance called mercury",
+      true
+    ],
+    [
+      "a substance called mercury",
+      true
+    ],
+    [
+      "a substance called mercury",
+      true
+    ],
+    [
+      "a substance called mercury",
+      true
+    ],
+    [
+      "a substance called mercury",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 8 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 8 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 8 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 8 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 8 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 8 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 8 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 8 degrees celsius",
+      true
+    ],
+    [
+      "a substance called liquid water",
+      true
+    ],
+    [
+      "a substance called mercury",
+      true
+    ],
+    [
+      "a substance called mercury",
+      true
+    ],
+    [
+      "a substance called mercury",
+      true
+    ],
+    [
+      "a substance called mercury",
+      true
+    ],
+    [
+      "a substance called mercury",
+      true
+    ],
+    [
+      "a substance called mercury",
+      true
+    ],
+    [
+      "a substance called mercury",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 5 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 5 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 7 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 8 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 8 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 8 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 8 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 8 degrees celsius",
+      true
+    ],
+    [
+      "a substance called mercury",
+      true
+    ],
+    [
+      "a substance called mercury",
+      true
+    ],
+    [
+      "a substance called mercury",
+      true
+    ],
+    [
+      "a substance called mercury",
+      true
+    ],
+    [
+      "a substance called mercury",
+      true
+    ],
+    [
+      "a substance called mercury",
+      true
+    ],
+    [
+      "a substance called mercury",
+      true
+    ],
+    [
+      "a substance called mercury",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 5 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 4 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 4 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 4 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 5 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 5 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 5 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 5 degrees celsius",
+      true
+    ],
+    [
+      "a substance called mercury",
+      true
+    ],
+    [
+      "a substance called mercury",
+      true
+    ],
+    [
+      "a substance called mercury",
+      true
+    ],
+    [
+      "a substance called mercury",
+      true
+    ],
+    [
+      "a substance called mercury",
+      true
+    ]
+  ]
+}

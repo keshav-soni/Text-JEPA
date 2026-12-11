@@ -1,0 +1,517 @@
+{
+  "inputs_sha256": "b8c9cc893f9bce191e8d77da4003eb1fd44e6d1984ca2762759d605c0dfab60f",
+  "values": [
+    [
+      "The observation is: \"thermometer\"",
+      true
+    ],
+    [
+      "You focus on the red box.",
+      true
+    ],
+    [
+      "You focus on the red box.",
+      true
+    ],
+    [
+      "The observation is: \"thermometer\"",
+      true
+    ],
+    [
+      "You focus on the red box.",
+      true
+    ],
+    [
+      "The observation is: \"thermometer\"",
+      true
+    ],
+    [
+      "You focus on the red box.",
+      true
+    ],
+    [
+      "You focus on the red box.",
+      true
+    ],
+    [
+      "You focus on the red box.",
+      true
+    ],
+    [
+      "You focus on the red box.",
+      true
+    ],
+    [
+      "You focus on the red box.",
+      true
+    ],
+    [
+      "You focus on the red box.",
+      true
+    ],
+    [
+      "You focus on the red box.",
+      true
+    ],
+    [
+      "You focus on the red box.",
+      true
+    ],
+    [
+      "You focus on the red box.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "You move to the kitchen.",
+      true
+    ],
+    [
+      "You move to the kitchen.",
+      true
+    ],
+    [
+      "You move to the kitchen.",
+      true
+    ],
+    [
+      "You move the thermometer to the inventory.",
+      true
+    ],
+    [
+      "You move the thermometer to the inventory.",
+      true
+    ],
+    [
+      "You move the thermometer to the inventory.",
+      true
+    ],
+    [
+      "You move the thermometer to the inventory.",
+      true
+    ],
+    [
+      "You move the thermometer to the inventory.",
+      true
+    ],
+    [
+      "The cupboard is now open.",
+      true
+    ],
+    [
+      "The cupboard is now open.",
+      true
+    ],
+    [
+      "The cupboard is now open.",
+      true
+    ],
+    [
+      "The cupboard is now open.",
+      true
+    ],
+    [
+      "The cupboard is now open.",
+      true
+    ],
+    [
+      "The cupboard is now open.",
+      true
+    ],
+    [
+      "You move the metal pot to the inventory.",
+      true
+    ],
+    [
+      "You move the metal pot to the inventory.",
+      true
+    ],
+    [
+      "You move the metal pot to the inventory.",
+      true
+    ],
+    [
+      "You move the metal pot to the inventory.",
+      true
+    ],
+    [
+      "You move the metal pot to the inventory.",
+      true
+    ],
+    [
+      "You move the metal pot to the inventory.",
+      true
+    ],
+    [
+      "You move the metal pot to the inventory.",
+      true
+    ],
+    [
+      "The drawer is now open.",
+      true
+    ],
+    [
+      "The oven is now open.",
+      true
+    ],
+    [
+      "The oven is now open.",
+      true
+    ],
+    [
+      "The oven is now open.",
+      true
+    ],
+    [
+      "The oven is now open.",
+      true
+    ],
+    [
+      "The oven is now open.",
+      true
+    ],
+    [
+      "The oven is now open.",
+      true
+    ],
+    [
+      "The oven is now open.",
+      true
+    ],
+    [
+      "The drawer is now open.",
+      true
+    ],
+    [
+      "The drawer is now open.",
+      true
+    ],
+    [
+      "The drawer is now open.",
+      true
+    ],
+    [
+      "The drawer is now open.",
+      true
+    ],
+    [
+      "The oven is now open.",
+      true
+    ],
+    [
+      "The oven is now open.",
+      true
+    ],
+    [
+      "The oven is now open.",
+      true
+    ],
+    [
+      "The oven is now open.",
+      true
+    ],
+    [
+      "The drawer is now open.",
+      true
+    ],
+    [
+      "The drawer is now open.",
+      true
+    ],
+    [
+      "The drawer is now open.",
+      true
+    ],
+    [
+      "The drawer is now open.",
+      true
+    ],
+    [
+      "The drawer is now open.",
+      true
+    ],
+    [
+      "The drawer is now open.",
+      true
+    ],
+    [
+      "The glass jar is now open.",
+      true
+    ],
+    [
+      "The drawer is now open.",
+      true
+    ],
+    [
+      "The fridge is now open.",
+      true
+    ],
+    [
+      "The fridge is now open.",
+      true
+    ],
+    [
+      "The drawer is now open.",
+      true
+    ],
+    [
+      "The drawer is now open.",
+      true
+    ],
+    [
+      "The drawer is now open.",
+      true
+    ],
+    [
+      "The fridge is now open.",
+      true
+    ],
+    [
+      "The fridge is now open.",
+      true
+    ],
+    [
+      "The fridge is now open.",
+      true
+    ],
+    [
+      "The fridge is now open.",
+      true
+    ],
+    [
+      "The fridge is now open.",
+      true
+    ],
+    [
+      "The fridge is now open.",
+      true
+    ],
+    [
+      "The fridge is now open.",
+      true
+    ],
+    [
+      "The fridge is now open.",
+      true
+    ],
+    [
+      "The fridge is now open.",
+      true
+    ],
+    [
+      "The fridge is now open.",
+      true
+    ],
+    [
+      "The fridge is now open.",
+      true
+    ],
+    [
+      "The fridge is now open.",
+      true
+    ],
+    [
+      "The fridge is now open.",
+      true
+    ],
+    [
+      "The fridge is now open.",
+      true
+    ],
+    [
+      "The fridge is now open.",
+      true
+    ],
+    [
+      "The fridge is now open.",
+      true
+    ],
+    [
+      "The fridge is now open.",
+      true
+    ],
+    [
+      "The fridge is now open.",
+      true
+    ],
+    [
+      "The fridge is now open.",
+      true
+    ],
+    [
+      "The fridge is now open.",
+      true
+    ],
+    [
+      "The fridge is now open.",
+      true
+    ],
+    [
+      "The fridge is now open.",
+      true
+    ],
+    [
+      "The fridge is now open.",
+      true
+    ],
+    [
+      "The fridge is now open.",
+      true
+    ],
+    [
+      "The fridge is now open.",
+      true
+    ],
+    [
+      "The fridge is now open.",
+      true
+    ],
+    [
+      "The fridge is now open.",
+      true
+    ],
+    [
+      "You move the object to the metal door.",
+      true
+    ],
+    [
+      "You move to the kitchen.",
+      true
+    ],
+    [
+      "The fridge is now open.",
+      true
+    ],
+    [
+      "The fridge is now open.",
+      true
+    ],
+    [
+      "The fridge is now open.",
+      true
+    ],
+    [
+      "The fridge is now open.",
+      true
+    ],
+    [
+      "The fridge is now open.",
+      true
+    ],
+    [
+      "The fridge is now open.",
+      true
+    ],
+    [
+      "You pour the contents of the metal pot into the fridge.",
+      true
+    ],
+    [
+      "The fridge is open.",
+      true
+    ],
+    [
+      "The fridge is now open.",
+      true
+    ],
+    [
+      "The fridge is now open.",
+      true
+    ],
+    [
+      "The fridge is now open.",
+      true
+    ],
+    [
+      "The fridge is now open.",
+      true
+    ],
+    [
+      "The fridge is now open.",
+      true
+    ],
+    [
+      "The fridge is now open.",
+      true
+    ],
+    [
+      "You move the orange juice to the metal pot.",
+      true
+    ],
+    [
+      "You move the orange juice into the metal pot.",
+      true
+    ],
+    [
+      "You can put the jar in the fridge.",
+      true
+    ],
+    [
+      "You are now able to move to the next room.",
+      true
+    ],
+    [
+      "You are going to the kitchen.",
+      true
+    ],
+    [
+      "Kitchen: \n- 2nd floor (upstairs) (open)\n- 1st floor (downstairs) (open)\n- 1st floor (downstairs) (open)\n- 1st floor (downstairs) (open)\n- 1st floor (downstairs) (open)\n- 1st floor (downstairs) (open)\n- 1st floor (downstairs) (open)\n- 1st floor (downstairs) (open)\n- 1st floor (downstairs) (open)\n- 1st floor (downstairs) (open)\n- 1st floor (downstairs) (open)\n- 1st floor (downstairs) (open)\n- 1st floor (downstairs) (open)\n- 1st floor (downstairs) (open)\n- 1st floor (downstairs) (open)\n- 1st floor (downstairs) (open)\n- 1st floor (downstairs) (open)\n- 1st floor (downstairs) (open)\n- 1st floor (downstairs) (open)\n- 1st floor (downstairs) (open)\n- 1st floor (downstairs) (open)\n- 1st floor (downstairs) (open)\n- 1st floor (downstairs) (open)\n- 1st floor (downstairs) (open)\n- 1st floor (downstairs) (open)\n- 1st floor (downstairs) (open)\n- 1st floor (downstairs) (open)\n- 1st floor (downstairs) (open)\n- 1st floor (downstairs) (open)\n- 1st floor (downstairs) (open)\n- 1st floor (downstairs) (open)\n- 1st floor (downstairs) (open)\n",
+      false
+    ],
+    [
+      "Kitchen: \n- 1000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      false
+    ],
+    [
+      "The fridge is now open.",
+      true
+    ],
+    [
+      "The fridge is now open.",
+      true
+    ],
+    [
+      "The fridge is now open.",
+      true
+    ],
+    [
+      "The fridge is now open.",
+      true
+    ],
+    [
+      "The fridge is now open.",
+      true
+    ],
+    [
+      "The fridge is now open.",
+      true
+    ],
+    [
+      "The fridge is now open.",
+      true
+    ],
+    [
+      "The fridge is now open.",
+      true
+    ],
+    [
+      "The fridge is now open.",
+      true
+    ],
+    [
+      "You pour the contents of the transparent glass into the metal pot.",
+      true
+    ],
+    [
+      "You move the copper pot to the fridge.",
+      true
+    ]
+  ]
+}

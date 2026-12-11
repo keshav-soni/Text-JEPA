@@ -1,0 +1,517 @@
+{
+  "inputs_sha256": "5b9dcbe4f476ce3a52636ed73b8955cd8a5916d8d02bcad1e356856448823aee",
+  "values": [
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "You move to the kitchen.",
+      true
+    ],
+    [
+      "You move to the kitchen.",
+      true
+    ],
+    [
+      "You move to the kitchen.",
+      true
+    ],
+    [
+      "You move to the kitchen.",
+      true
+    ],
+    [
+      "You move to the kitchen.",
+      true
+    ],
+    [
+      "You move the thermometer to the inventory.",
+      true
+    ],
+    [
+      "You move the thermometer to the inventory.",
+      true
+    ],
+    [
+      "You move the thermometer to the inventory.",
+      true
+    ],
+    [
+      "You move the thermometer to the inventory.",
+      true
+    ],
+    [
+      "You move the thermometer to the inventory.",
+      true
+    ],
+    [
+      "You move the thermometer to the inventory.",
+      true
+    ],
+    [
+      "You move the thermometer to the inventory.",
+      true
+    ],
+    [
+      "You focus on the thermometer.",
+      true
+    ],
+    [
+      "You focus on the thermometer.",
+      true
+    ],
+    [
+      "You focus on the thermometer.",
+      true
+    ],
+    [
+      "You focus on the thermometer.",
+      true
+    ],
+    [
+      "You focus on the thermometer.",
+      true
+    ],
+    [
+      "You focus on the thermometer.",
+      true
+    ],
+    [
+      "You focus on the thermometer.",
+      true
+    ],
+    [
+      "You focus on the thermometer.",
+      true
+    ],
+    [
+      "You focus on the mercury.",
+      true
+    ],
+    [
+      "You focus on the lead.",
+      true
+    ],
+    [
+      "You focus on the lead.",
+      true
+    ],
+    [
+      "You focus on the lead.",
+      true
+    ],
+    [
+      "You focus on the lead.",
+      true
+    ],
+    [
+      "You focus on the lead.",
+      true
+    ],
+    [
+      "You focus on the lead.",
+      true
+    ],
+    [
+      "You focus on the lead.",
+      true
+    ],
+    [
+      "The cupboard is now open.",
+      true
+    ],
+    [
+      "The cupboard is now open.",
+      true
+    ],
+    [
+      "The cupboard is now open.",
+      true
+    ],
+    [
+      "The cupboard is now open.",
+      true
+    ],
+    [
+      "The cupboard is now open.",
+      true
+    ],
+    [
+      "The cupboard is now open.",
+      true
+    ],
+    [
+      "The cupboard is now open.",
+      true
+    ],
+    [
+      "The cupboard is now open.",
+      true
+    ],
+    [
+      "You move the lead to the metal pot.",
+      true
+    ],
+    [
+      "You move the lead to the metal pot.",
+      true
+    ],
+    [
+      "You move the lead to the pot.",
+      true
+    ],
+    [
+      "The metal pot is now in the inventory.",
+      true
+    ],
+    [
+      "You focus on the mercury.",
+      true
+    ],
+    [
+      "You move the lead to the other side of the balance.",
+      true
+    ],
+    [
+      "You move the lead to the other side of the balance.",
+      true
+    ],
+    [
+      "You focus on the lead.",
+      true
+    ],
+    [
+      "You move the metal pot to the inventory.",
+      true
+    ],
+    [
+      "You move the metal pot to the inventory.",
+      true
+    ],
+    [
+      "You move the metal pot to the inventory.",
+      true
+    ],
+    [
+      "You move the metal pot to the inventory.",
+      true
+    ],
+    [
+      "You move the metal pot to the inventory.",
+      true
+    ],
+    [
+      "You move the metal pot to the inventory.",
+      true
+    ],
+    [
+      "You move the metal pot to the inventory.",
+      true
+    ],
+    [
+      "You move the metal pot to the inventory.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "You move to the outside.",
+      true
+    ],
+    [
+      "You move to the outside.",
+      true
+    ],
+    [
+      "You move to the outside.",
+      true
+    ],
+    [
+      "You move to the outside.",
+      true
+    ],
+    [
+      "You move to the outside.",
+      true
+    ],
+    [
+      "You move to the outside.",
+      true
+    ],
+    [
+      "You move to the outside.",
+      true
+    ],
+    [
+      "You move to the outside.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "You move to the foundry.",
+      true
+    ],
+    [
+      "You move to the foundry.",
+      true
+    ],
+    [
+      "You move to the foundry.",
+      true
+    ],
+    [
+      "You move to the foundry.",
+      true
+    ],
+    [
+      "You move to the foundry.",
+      true
+    ],
+    [
+      "You move to the foundry.",
+      true
+    ],
+    [
+      "You move to the foundry.",
+      true
+    ],
+    [
+      "You move to the foundry.",
+      true
+    ],
+    [
+      "The blast furnace is now open.",
+      true
+    ],
+    [
+      "The blast furnace is now open.",
+      true
+    ],
+    [
+      "The blast furnace is now open.",
+      true
+    ],
+    [
+      "The blast furnace is now open.",
+      true
+    ],
+    [
+      "The blast furnace is now open.",
+      true
+    ],
+    [
+      "The blast furnace is now open.",
+      true
+    ],
+    [
+      "The blast furnace is now open.",
+      true
+    ],
+    [
+      "The blast furnace is now open.",
+      true
+    ],
+    [
+      "You move the metal pot to the blast furnace.",
+      true
+    ],
+    [
+      "You move the metal pot to the blast furnace.",
+      true
+    ],
+    [
+      "You move the metal pot to the blast furnace.",
+      true
+    ],
+    [
+      "You move the metal pot to the blast furnace.",
+      true
+    ],
+    [
+      "You move the metal pot to the blast furnace.",
+      true
+    ],
+    [
+      "You move the metal pot to the blast furnace.",
+      true
+    ],
+    [
+      "You move the metal pot to the blast furnace.",
+      true
+    ],
+    [
+      "You move the metal pot to the blast furnace.",
+      true
+    ],
+    [
+      "The blast furnace is now activated.",
+      true
+    ],
+    [
+      "The blast furnace is now activated.",
+      true
+    ],
+    [
+      "The blast furnace is now activated.",
+      true
+    ],
+    [
+      "The blast furnace is now activated.",
+      true
+    ],
+    [
+      "The blast furnace is now activated.",
+      true
+    ],
+    [
+      "The blast furnace is now activated.",
+      true
+    ],
+    [
+      "The blast furnace is now activated.",
+      true
+    ],
+    [
+      "The blast furnace is now activated.",
+      true
+    ],
+    [
+      "a substance called lead",
+      true
+    ],
+    [
+      "a substance called lead",
+      true
+    ],
+    [
+      "a substance called lead",
+      true
+    ],
+    [
+      "a substance called lead",
+      true
+    ],
+    [
+      "a substance called lead",
+      true
+    ],
+    [
+      "a substance called lead",
+      true
+    ],
+    [
+      "a substance called lead",
+      true
+    ],
+    [
+      "a substance called lead",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 83 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 83 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 83 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 83 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 83 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 83 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 83 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 83 degrees celsius",
+      true
+    ]
+  ]
+}

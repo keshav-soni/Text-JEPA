@@ -1,0 +1,517 @@
+{
+  "inputs_sha256": "a096569b7329baddf8b5c2c010403663d68ea9c231f75a2f1e48e334f77ea5e8",
+  "values": [
+    [
+      "The blast furnace is now operational.",
+      true
+    ],
+    [
+      "The blast furnace is now operational.",
+      true
+    ],
+    [
+      "You move to the kitchen.",
+      true
+    ],
+    [
+      "You move to the kitchen.",
+      true
+    ],
+    [
+      "You move to the kitchen.",
+      true
+    ],
+    [
+      "You move to the kitchen.",
+      true
+    ],
+    [
+      "A substance called 'something' is being poured into a metal container.",
+      true
+    ],
+    [
+      "You place the object on the metal shelf.",
+      true
+    ],
+    [
+      "You place the object on the main platform.",
+      true
+    ],
+    [
+      "A substance called 'moisture' is being observed.",
+      true
+    ],
+    [
+      "You focus on the object.",
+      true
+    ],
+    [
+      "You are looking at a kitchen sink.",
+      true
+    ],
+    [
+      "a chemical substance called 'something' is placed in the kitchen.",
+      true
+    ],
+    [
+      "You are looking at a kitchen sink.",
+      true
+    ],
+    [
+      "The thermometer indicates a temperature of 213\u00b0C.",
+      true
+    ],
+    [
+      "the thermometer indicates that the temperature is 63\u00b0C",
+      true
+    ],
+    [
+      "The metal pot is now in the inventory.",
+      true
+    ],
+    [
+      "The thermometer indicates a temperature of 105 degrees.",
+      true
+    ],
+    [
+      "The thermometer indicates a temperature of 75 degrees.",
+      true
+    ],
+    [
+      "The metal pot is now in the inventory.",
+      true
+    ],
+    [
+      "the thermometer indicates that the temperature is 63\u00b0C",
+      true
+    ],
+    [
+      "the thermometer indicates that the temperature is 63 degrees celsius",
+      true
+    ],
+    [
+      "The oven is now set to 540\u00b0C.",
+      true
+    ],
+    [
+      "The blast furnace is now active.",
+      true
+    ],
+    [
+      "The blast furnace is now set to the \"med\" (medium) level.",
+      true
+    ],
+    [
+      "You move the object to the metal door.",
+      true
+    ],
+    [
+      "The blast furnace is now operational.",
+      true
+    ],
+    [
+      "You place the object on the right side of the scale.",
+      true
+    ],
+    [
+      "You move the object to the metal door.",
+      true
+    ],
+    [
+      "You place the object with the number 4 on the shelf labeled 2.",
+      true
+    ],
+    [
+      "A substance is being measured, and the result is that it is a liquid.",
+      true
+    ],
+    [
+      "You pour the contents of the metal pot into the wooden crate.",
+      true
+    ],
+    [
+      "A substance called 'moisture' is being observed.",
+      true
+    ],
+    [
+      "a substance called water",
+      true
+    ],
+    [
+      "You focus on the object.",
+      true
+    ],
+    [
+      "A liquid called \"something\" is poured into a beaker.",
+      true
+    ],
+    [
+      "a substance called water (liquid)",
+      true
+    ],
+    [
+      "A substance called 'moisture' is produced.",
+      true
+    ],
+    [
+      "the thermometer indicates that the temperature is 230 degrees Celsius",
+      true
+    ],
+    [
+      "the thermometer indicates that the temperature is 62 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer indicates that the temperature is 110 degrees",
+      true
+    ],
+    [
+      "the thermometer indicates a temperature of 105\u00b0C",
+      true
+    ],
+    [
+      "the thermometer measures 63\u00b0C",
+      true
+    ],
+    [
+      "The metal pot is now in the inventory.",
+      true
+    ],
+    [
+      "the thermometer indicates a temperature of 63\u00b0C",
+      true
+    ],
+    [
+      "the thermometer indicates a temperature of 55 degrees celsius",
+      true
+    ],
+    [
+      "The blast furnace is now operational, and the temperature is being measured. The temperature is 300 degrees Celsius. The temperature is being measured again, and it is 300 degrees Celsius. The temperature is being measured once more, and it is 300 degrees Celsius. The temperature is being measured for the fourth time, and it is 300 degrees Celsius. The temperature is being measured for the fifth time, and it is 300 degrees Celsius. The temperature is being measured for the sixth time, and it is 300 degrees Celsius. The temperature is being measured for the seventh time, and it is 300 degrees Celsius. The temperature is being measured for the eighth time, and it is 300 degrees Celsius. The temperature is being measured for the ninth time, and it is 300 degrees Celsius. The temperature is being measured for the tenth time, and it is 300 degrees Celsius.",
+      true
+    ],
+    [
+      "You pour the contents of the crucible into the pot.",
+      true
+    ],
+    [
+      "You pour the contents of the pot into the metal pot.",
+      true
+    ],
+    [
+      "You move the metal pot to the main area.",
+      true
+    ],
+    [
+      "You focus on the green door.",
+      true
+    ],
+    [
+      "You decide to move the object with the number 4 to the position labeled 'B'.",
+      true
+    ],
+    [
+      "You move the metal pot to the inventory.",
+      true
+    ],
+    [
+      "You decide to move the object with the number 4 to the position with the number 3.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "You move to the outside.",
+      true
+    ],
+    [
+      "You move to the outside.",
+      true
+    ],
+    [
+      "You move to the outside.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "You move to the kitchen.",
+      true
+    ],
+    [
+      "You move to the kitchen.",
+      true
+    ],
+    [
+      "You move to the kitchen.",
+      true
+    ],
+    [
+      "You move to the kitchen.",
+      true
+    ],
+    [
+      "You move to the kitchen.",
+      true
+    ],
+    [
+      "You move the thermometer to the inventory.",
+      true
+    ],
+    [
+      "You move the thermometer to the inventory.",
+      true
+    ],
+    [
+      "You move the thermometer to the inventory.",
+      true
+    ],
+    [
+      "You move the thermometer to the inventory.",
+      true
+    ],
+    [
+      "You move the thermometer to the inventory.",
+      true
+    ],
+    [
+      "You move the thermometer to the inventory.",
+      true
+    ],
+    [
+      "You move the thermometer to the inventory.",
+      true
+    ],
+    [
+      "You focus on the thermometer.",
+      true
+    ],
+    [
+      "You focus on the thermometer.",
+      true
+    ],
+    [
+      "You focus on the thermometer.",
+      true
+    ],
+    [
+      "You focus on the thermometer.",
+      true
+    ],
+    [
+      "You focus on the thermometer.",
+      true
+    ],
+    [
+      "You focus on the thermometer.",
+      true
+    ],
+    [
+      "You focus on the thermometer.",
+      true
+    ],
+    [
+      "You focus on the thermometer.",
+      true
+    ],
+    [
+      "You focus on the solid unknown substance B.",
+      true
+    ],
+    [
+      "You place the solid unknown substance A in the cold storage.",
+      true
+    ],
+    [
+      "You focus on the solid unknown substance B.",
+      true
+    ],
+    [
+      "You focus on the solid unknown substance B.",
+      true
+    ],
+    [
+      "You focus on the solid unknown substance B.",
+      true
+    ],
+    [
+      "You focus on the solid unknown substance A.",
+      true
+    ],
+    [
+      "You focus on the solid unknown substance A (1).",
+      true
+    ],
+    [
+      "You focus on the solid unknown substance G.",
+      true
+    ],
+    [
+      "The cupboard is now open.",
+      true
+    ],
+    [
+      "The cupboard is now open.",
+      true
+    ],
+    [
+      "The cupboard is now open.",
+      true
+    ],
+    [
+      "The cupboard is now open.",
+      true
+    ],
+    [
+      "The cupboard is now open.",
+      true
+    ],
+    [
+      "The cupboard is now open.",
+      true
+    ],
+    [
+      "The cupboard is now open.",
+      true
+    ],
+    [
+      "The cupboard contains nothing.",
+      true
+    ],
+    [
+      "You move the solid unknown substance D to the metal pot.",
+      true
+    ],
+    [
+      "You move the solid unknown substance B to the metal pot.",
+      true
+    ],
+    [
+      "You move the solid unknown substance B to the metal pot.",
+      true
+    ],
+    [
+      "You move the solid unknown substance B to the metal pot.",
+      true
+    ],
+    [
+      "You move the solid unknown substance D to the metal pot.",
+      true
+    ],
+    [
+      "You move the solid unknown substance D to the metal pot.",
+      true
+    ],
+    [
+      "You move the solid unknown substance D to the metal pot.",
+      true
+    ],
+    [
+      "You move the solid unknown substance D to the metal pot.",
+      true
+    ],
+    [
+      "You move the metal pot to the inventory.",
+      true
+    ],
+    [
+      "You move the metal pot to the inventory.",
+      true
+    ],
+    [
+      "You move the metal pot to the inventory.",
+      true
+    ],
+    [
+      "You move the metal pot to the inventory.",
+      true
+    ],
+    [
+      "You move the metal pot to the inventory.",
+      true
+    ],
+    [
+      "You move the metal pot to the inventory.",
+      true
+    ],
+    [
+      "You move the metal pot to the inventory.",
+      true
+    ],
+    [
+      "You move the metal pot to the inventory.",
+      true
+    ],
+    [
+      "You move the metal pot to the stove.",
+      true
+    ],
+    [
+      "You move the metal pot to the stove.",
+      true
+    ],
+    [
+      "You move the metal pot to the stove.",
+      true
+    ],
+    [
+      "You move the metal pot to the stove.",
+      true
+    ],
+    [
+      "You move the metal pot to the stove.",
+      true
+    ],
+    [
+      "You move the metal pot to the stove.",
+      true
+    ],
+    [
+      "You move the metal pot to the stove.",
+      true
+    ],
+    [
+      "You move the metal pot to the stove.",
+      true
+    ],
+    [
+      "The stove is now activated.",
+      true
+    ],
+    [
+      "The stove is now activated.",
+      true
+    ],
+    [
+      "The stove is now activated.",
+      true
+    ],
+    [
+      "The stove is now activated.",
+      true
+    ],
+    [
+      "The stove is now activated.",
+      true
+    ]
+  ]
+}

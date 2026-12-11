@@ -1,0 +1,25 @@
+{
+  "source": "cf3a050a89f688e434da7506adf4d4bcbdf53b01a919c2af242ab7ce74c13c87",
+  "latent_predictions": "60ddc7804a2bd7d1325bea56bbc8c15e8b88824878716ee94817402a9cd2cceb",
+  "projection_sha256": "f542eac33a96146053f708362e738575d6e46aa53d6decacd5aaa5e02adba206",
+  "generative_files": {},
+  "metrics_sha256": "326e33b9a882c5b94742fc100708cbb71603f75f3945d81b085893cf37408e62",
+  "figure_sha256": "fcc3bd1ab322b06257f423b95c4303975b663bd54291bc61cab8a53594438701",
+  "horizons": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "tasks": [
+    "agent_location",
+    "inventory_set",
+    "reconstruction",
+    "temperature"
+  ],
+  "paired_windows": 113312
+}

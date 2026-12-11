@@ -1,0 +1,517 @@
+{
+  "inputs_sha256": "06f51a8e84a5ab604c45c6750f529b7dc78e9ab19363a10a6d73d2c000b56c0a",
+  "values": [
+    [
+      "The temperature of the furnace is 250\u00b0C.",
+      true
+    ],
+    [
+      "The thermometer shows a temperature of 247 degrees Celsius.",
+      true
+    ],
+    [
+      "The temperature of the furnace is 245\u00b0C.",
+      true
+    ],
+    [
+      "The thermometer shows a temperature of 246 degrees Celsius.",
+      true
+    ],
+    [
+      "The thermometer shows a temperature of 246 degrees Celsius.",
+      true
+    ],
+    [
+      "The thermometer shows a temperature of 247 degrees Celsius.",
+      true
+    ],
+    [
+      "The thermometer shows a temperature of 247 degrees Celsius.",
+      true
+    ],
+    [
+      "The thermometer shows a temperature of 247 degrees Celsius.",
+      true
+    ],
+    [
+      "You focus on the red box.",
+      true
+    ],
+    [
+      "You focus on the red box.",
+      true
+    ],
+    [
+      "You focus on the red box.",
+      true
+    ],
+    [
+      "You focus on the yellow box.",
+      true
+    ],
+    [
+      "You focus on the red box.",
+      true
+    ],
+    [
+      "You focus on the yellow box.",
+      true
+    ],
+    [
+      "You focus on the red box.",
+      true
+    ],
+    [
+      "You focus on the yellow box.",
+      true
+    ],
+    [
+      "You focus on the red box.",
+      true
+    ],
+    [
+      "The temperature of the furnace is 250\u00b0C.",
+      true
+    ],
+    [
+      "The temperature of the furnace is 245.0\u00b0C.",
+      true
+    ],
+    [
+      "The thermometer shows a temperature of 247 degrees Celsius.",
+      true
+    ],
+    [
+      "The thermometer shows a temperature of 246 degrees Celsius.",
+      true
+    ],
+    [
+      "The thermometer shows a temperature of 247 degrees Celsius.",
+      true
+    ],
+    [
+      "The thermometer shows a temperature of 246 degrees Celsius.",
+      true
+    ],
+    [
+      "The thermometer shows a temperature of 247 degrees Celsius.",
+      true
+    ],
+    [
+      "You focus on the red box.",
+      true
+    ],
+    [
+      "You focus on the yellow box.",
+      true
+    ],
+    [
+      "You focus on the red box.",
+      true
+    ],
+    [
+      "You focus on the yellow box.",
+      true
+    ],
+    [
+      "You focus on the yellow box.",
+      true
+    ],
+    [
+      "You focus on the yellow box.",
+      true
+    ],
+    [
+      "You focus on the red box.",
+      true
+    ],
+    [
+      "You focus on the yellow box.",
+      true
+    ],
+    [
+      "You focus on the red box.",
+      true
+    ],
+    [
+      "The temperature of the furnace is 250\u00b0C.",
+      true
+    ],
+    [
+      "The temperature of the furnace is 250\u00b0C.",
+      true
+    ],
+    [
+      "The temperature of the environment is extremely high, and the object is a thermometer.",
+      true
+    ],
+    [
+      "The thermometer shows a temperature of 246 degrees Celsius.",
+      true
+    ],
+    [
+      "The thermometer shows a temperature of 253 degrees Celsius.",
+      true
+    ],
+    [
+      "The thermometer shows a temperature of 246 degrees Celsius.",
+      true
+    ],
+    [
+      "The thermometer shows a temperature of 253 degrees Celsius.",
+      true
+    ],
+    [
+      "You focus on the red box.",
+      true
+    ],
+    [
+      "You focus on the red box.",
+      true
+    ],
+    [
+      "You focus on the red box.",
+      true
+    ],
+    [
+      "You focus on the red box.",
+      true
+    ],
+    [
+      "You focus on the red box.",
+      true
+    ],
+    [
+      "You focus on the red box.",
+      true
+    ],
+    [
+      "You focus on the red box.",
+      true
+    ],
+    [
+      "You focus on the red box.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "You move to the kitchen.",
+      true
+    ],
+    [
+      "You move to the kitchen.",
+      true
+    ],
+    [
+      "You move to the kitchen.",
+      true
+    ],
+    [
+      "You move the thermometer to the inventory.",
+      true
+    ],
+    [
+      "You move the thermometer to the inventory.",
+      true
+    ],
+    [
+      "You move the thermometer to the inventory.",
+      true
+    ],
+    [
+      "You move the thermometer to the inventory.",
+      true
+    ],
+    [
+      "You move the thermometer to the inventory.",
+      true
+    ],
+    [
+      "You focus on the thermometer.",
+      true
+    ],
+    [
+      "You focus on the thermometer.",
+      true
+    ],
+    [
+      "You focus on the thermometer.",
+      true
+    ],
+    [
+      "You focus on the thermometer.",
+      true
+    ],
+    [
+      "You focus on the thermometer.",
+      true
+    ],
+    [
+      "You focus on the thermometer.",
+      true
+    ],
+    [
+      "You focus on the lead.",
+      true
+    ],
+    [
+      "You focus on the lead.",
+      true
+    ],
+    [
+      "The environment observation is: \"The environment is now focused on the 'agreement' object.\"",
+      true
+    ],
+    [
+      "The environment observation is: \"You focus on the agent.\"",
+      true
+    ],
+    [
+      "You focus on the lead.",
+      true
+    ],
+    [
+      "This room is visible to the north. It contains:\n\nSubstances:\nagent\nlead (Pb)\nsugar cube (C6H12O6)\nuhteroid (U)\nYou can see:\nthe agent\na box (B) containing nothing\na chair (C) containing nothing\na door (D) to the north\na drawer (Dr) containing:\nelements: lead (Pb)\na fridge (F) containing nothing\na glass cup (G) containing nothing\na hanged object (H) containing nothing\na keyboard (K) containing nothing\na mirror (M) containing nothing\na oven (O) containing nothing\na painting (P) containing nothing\na paper (P) containing nothing\na plastic cup (Pl) containing nothing\na red substance (R) containing nothing\na sink (S) containing nothing\na stove (St) containing nothing\na table (T) containing nothing\na television (Tv) containing nothing\na window (W) containing nothing\na yellow substance (Y) containing nothing\na yellow substance (Y) containing nothing\nYou hear:\nnothing\n\nThe substances in the environment are:\nlead (Pb)\nsugar cube (C6H12O6)\nuhteroid (U)",
+      true
+    ],
+    [
+      "This room has the following items:\n- a box labelled \"box0\" (contains nothing)\n- a chair\n- a drawer (open, contains nothing)\n- a door to the basement (closed)\n- a door to the kitchen (closed)\n- a door to the living room (closed)\n- a fridge (closed)\n- a glass cup (contains nothing)\n- a green light bulb\n- a hair dryer (on, contains nothing)\n- a heavy black opaque box (contains nothing)\n- a heavy black transparent box (contains a substance called Ag)\n- a jar (open, contains nothing)\n- a key (on the surface)\n- a light switch (on)\n- a mirror\n- a mirror (on the surface)\n- a mirror (on the surface)\n- a mirror (on the surface)\n- a mirror (on the surface)\n- a mirror (on the surface)\n- a mirror (on the surface)\n- a mirror (on the surface)\n- a mirror (on the surface)\n- a mirror (on the surface)\n- a mirror (on the surface)\n- a mirror (on the surface)\n- a mirror (on the surface)\n- a mirror (on the surface)\n- a mirror (on the surface)\n- a mirror (on the surface)\n- a mirror (on the surface)\n- a mirror (on the surface)\n- a mirror (on the surface)\n- a mirror (on the surface)\n- a mirror (on the surface)\n- a mirror (on the surface)\n- a mirror (on the surface)\n- a mirror (on the surface)\n- a mirror (on the surface)\n- a mirror (on the surface)\n- a mirror (on the surface)\n- a mirror (on the surface)\n- a mirror (on the surface)\n- a mirror (on the surface)\n- a mirror (on the surface)\n- a mirror (on the",
+      false
+    ],
+    [
+      "This room has the following items:\n- a box labelled \"box B\" (contains nothing)\n- a box labelled \"box A\" (contains nothing)\n- a chair\n- a drawer (open, contains nothing)\n- a door to the kitchen\n- a door to the basement\n- a fridge (closed)\n- a gas stove (on the left side, with a flame)\n- a hanger\n- a mirror (on the right wall)\n- a note on the table (in the note, it says \"You are now in the room. The room is a bit strange. There is a box B, a box A, a chair, a drawer, a door to the kitchen, a door to the basement, a fridge, a gas stove, a hanger, and a mirror. The fridge is closed. The gas stove is on the left side, with a flame. The mirror is on the right wall. The drawer is open. The room is a bit strange. You are now in the room. The room is a bit strange. There is a box B, a box A, a chair, a drawer, a door to the kitchen, a door to the basement, a fridge, a gas stove, a hanger, and a mirror. The fridge is closed. The gas stove is on the left side, with a flame. The mirror is on the right wall. The drawer is open. The room is a bit strange. You are now in the room. The room is a bit strange. There is a box B, a box A, a chair, a drawer, a door to the kitchen, a door to the basement, a fridge, a gas stove, a hanger, and a mirror. The fridge is closed. The gas stove is on the left side, with a flame. The mirror is on the right wall. The drawer is open. The room is",
+      false
+    ],
+    [
+      "The cupboard is now open.",
+      true
+    ],
+    [
+      "The cupboard is now open.",
+      true
+    ],
+    [
+      "The cupboard is now open.",
+      true
+    ],
+    [
+      "The cupboard is now open.",
+      true
+    ],
+    [
+      "The cupboard is now open.",
+      true
+    ],
+    [
+      "The cupboard is now open.",
+      true
+    ],
+    [
+      "The cupboard is now open.",
+      true
+    ],
+    [
+      "The cupboard is now open.",
+      true
+    ],
+    [
+      "You move the mercury to the metal pot.",
+      true
+    ],
+    [
+      "You move the mercury to the pot.",
+      true
+    ],
+    [
+      "The cupboard is now open.",
+      true
+    ],
+    [
+      "The cupboard is now open.",
+      true
+    ],
+    [
+      "The cupboard is now open.",
+      true
+    ],
+    [
+      "The cupboard is now open.",
+      true
+    ],
+    [
+      "The cupboard is now open.",
+      true
+    ],
+    [
+      "You focus on the lead.",
+      true
+    ],
+    [
+      "You move the metal pot to the inventory.",
+      true
+    ],
+    [
+      "You move the metal pot to the inventory.",
+      true
+    ],
+    [
+      "The metal pot is now open.",
+      true
+    ],
+    [
+      "The metal pot is now moved to the inventory.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The metal pot is now open.",
+      true
+    ],
+    [
+      "The metal pot is now open.",
+      true
+    ],
+    [
+      "The metal pot is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "You move to the outside.",
+      true
+    ],
+    [
+      "You move to the outside.",
+      true
+    ],
+    [
+      "You move to the outside.",
+      true
+    ],
+    [
+      "You move to the outside.",
+      true
+    ],
+    [
+      "You move to the outside.",
+      true
+    ],
+    [
+      "You move to the outside.",
+      true
+    ],
+    [
+      "You move to the outside.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "You move to the foundry.",
+      true
+    ],
+    [
+      "You move to the foundry.",
+      true
+    ],
+    [
+      "You move to the foundry.",
+      true
+    ],
+    [
+      "You move to the foundry.",
+      true
+    ],
+    [
+      "You move to the foundry.",
+      true
+    ],
+    [
+      "You move to the foundry.",
+      true
+    ],
+    [
+      "You move to the foundry.",
+      true
+    ],
+    [
+      "You move to the foundry.",
+      true
+    ]
+  ]
+}

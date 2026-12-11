@@ -1,0 +1,517 @@
+{
+  "inputs_sha256": "a018aec7fc227d0f37727a625739def96078b44d452671080731a904815c9c4e",
+  "values": [
+    [
+      "The metal drawer contains a green liquid.",
+      true
+    ],
+    [
+      "The metal container (iron) is now in the inventory.",
+      true
+    ],
+    [
+      "The metal container (iron) is now in the inventory.",
+      true
+    ],
+    [
+      "The metal door to the greenhouse opens.",
+      true
+    ],
+    [
+      "The metal pot is now ready to be moved.",
+      true
+    ],
+    [
+      "The glass is now clear.",
+      true
+    ],
+    [
+      "The glass container is now empty.",
+      true
+    ],
+    [
+      "The metal door opens.",
+      true
+    ],
+    [
+      "The metal container is now in the inventory.",
+      true
+    ],
+    [
+      "The metal drawer is now open.",
+      true
+    ],
+    [
+      "The metal door opens.",
+      true
+    ],
+    [
+      "The metal door to the old warehouse is now open.",
+      true
+    ],
+    [
+      "You look at the metal door. It is now open.",
+      true
+    ],
+    [
+      "You are looking at the metal door.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The metal door opens.",
+      true
+    ],
+    [
+      "The metal door opens.",
+      true
+    ],
+    [
+      "The fridge is now open.",
+      true
+    ],
+    [
+      "The metal container (iron) is now in the inventory.",
+      true
+    ],
+    [
+      "The metal door to the cellar is now open.",
+      true
+    ],
+    [
+      "The metal door is now open.",
+      true
+    ],
+    [
+      "The metal door is now open.",
+      true
+    ],
+    [
+      "You are looking at the metal door.",
+      true
+    ],
+    [
+      "The metal door opens.",
+      true
+    ],
+    [
+      "The metal door opens.",
+      true
+    ],
+    [
+      "The metal door opens.",
+      true
+    ],
+    [
+      "The fridge is now open.",
+      true
+    ],
+    [
+      "The metal door to the old warehouse is now open.",
+      true
+    ],
+    [
+      "You look at the metal stand. It is now free of contents.",
+      true
+    ],
+    [
+      "You look at the metal door. It is now open.",
+      true
+    ],
+    [
+      "You look at the metal door. It is now open.",
+      true
+    ],
+    [
+      "You are looking at the metal door.",
+      true
+    ],
+    [
+      "You are looking at the metal door.",
+      true
+    ],
+    [
+      "The metal door is now open.",
+      true
+    ],
+    [
+      "The other room is now open. The door to the west opens.",
+      true
+    ],
+    [
+      "You place the metal spoon in the metal pan.",
+      true
+    ],
+    [
+      "You focus on the metal jar.",
+      true
+    ],
+    [
+      "You focus on the reactant, and it turns out to be a pure substance. You can now remove it from the inventory and place it in the observation area.",
+      true
+    ],
+    [
+      "You focus on the reactant, and it turns out to be a pure substance. You can now freely move it to the next area.",
+      true
+    ],
+    [
+      "You focus on the reactant, and it turns out to be a pure substance. You can now freely move between the two rooms.",
+      true
+    ],
+    [
+      "You focus on the yellow metal.",
+      true
+    ],
+    [
+      "You focus on the ingredient.",
+      true
+    ],
+    [
+      "The other item is now on the counter.",
+      true
+    ],
+    [
+      "You place the copper ore in the inventory.",
+      true
+    ],
+    [
+      "You pour the liquid into the metal pot.",
+      true
+    ],
+    [
+      "You focus on the metal door.",
+      true
+    ],
+    [
+      "You focus on the reactant.",
+      true
+    ],
+    [
+      "You focus on the reactant.",
+      true
+    ],
+    [
+      "You focus on the reactant.",
+      true
+    ],
+    [
+      "You focus on the reactant.",
+      true
+    ],
+    [
+      "You focus on the ingredient.",
+      true
+    ],
+    [
+      "You place the metal mug on the shelf.",
+      true
+    ],
+    [
+      "You move the iron door.",
+      true
+    ],
+    [
+      "You move the metal pot to the inventory.",
+      true
+    ],
+    [
+      "You focus on the metal door.",
+      true
+    ],
+    [
+      "You move to the kitchen.",
+      true
+    ],
+    [
+      "You move to the kitchen.",
+      true
+    ],
+    [
+      "You focus on the mercury thermometer.",
+      true
+    ],
+    [
+      "You move to the kitchen.",
+      true
+    ],
+    [
+      "You look at the metal door. It is now open.",
+      true
+    ],
+    [
+      "You place the copper pan on the shelf.",
+      true
+    ],
+    [
+      "You move the metal pot to the inventory.",
+      true
+    ],
+    [
+      "You move the metal pot to the inventory.",
+      true
+    ],
+    [
+      "You move the metal pot to the inventory.",
+      true
+    ],
+    [
+      "You move the metal pot to the inventory.",
+      true
+    ],
+    [
+      "You move the metal pot to the stove.",
+      true
+    ],
+    [
+      "You move to the kitchen.",
+      true
+    ],
+    [
+      "The metal pot is now ready to be moved.",
+      true
+    ],
+    [
+      "The metal door is now open.",
+      true
+    ],
+    [
+      "The metal door is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "You move the object to the metal door.",
+      true
+    ],
+    [
+      "A substance called water.",
+      true
+    ],
+    [
+      "a substance called water",
+      true
+    ],
+    [
+      "a substance called water",
+      true
+    ],
+    [
+      "a substance called water",
+      true
+    ],
+    [
+      "a substance called water",
+      true
+    ],
+    [
+      "a substance called water",
+      true
+    ],
+    [
+      "a substance called moisture",
+      true
+    ],
+    [
+      "The oven is now set to 100\u00b0C.",
+      true
+    ],
+    [
+      "the thermometer indicates that the temperature is 65 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer indicates a temperature of 45 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer indicates a temperature of 10 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer indicates a temperature of 10 degrees celsius",
+      true
+    ],
+    [
+      "the substance is the one that is measured by the thermometer",
+      true
+    ],
+    [
+      "the substance is the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of",
+      false
+    ],
+    [
+      "the substance is the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of",
+      false
+    ],
+    [
+      "You pour the liquid into the metal pot.",
+      true
+    ],
+    [
+      "The metal pot is now available.",
+      true
+    ],
+    [
+      "a substance called water",
+      true
+    ],
+    [
+      "a substance called water",
+      true
+    ],
+    [
+      "a substance called water",
+      true
+    ],
+    [
+      "a substance called water",
+      true
+    ],
+    [
+      "a substance called water",
+      true
+    ],
+    [
+      "a substance called water",
+      true
+    ],
+    [
+      "the thermometer indicates that the temperature is 32\u00b0C",
+      true
+    ],
+    [
+      "the thermometer indicates that the temperature is 35 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer indicates that the temperature is 103 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer indicates that the temperature is 83 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer indicates that the temperature is 83 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer indicates that the temperature is 123 degrees Celsius",
+      true
+    ],
+    [
+      "the thermometer indicates that the temperature is 12 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer indicates that the temperature is 63 degrees Celsius",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "You move to the kitchen.",
+      true
+    ],
+    [
+      "You move to the kitchen.",
+      true
+    ],
+    [
+      "You move to the kitchen.",
+      true
+    ],
+    [
+      "You move the thermometer to the inventory.",
+      true
+    ],
+    [
+      "You move the thermometer to the inventory.",
+      true
+    ],
+    [
+      "You move the thermometer to the inventory.",
+      true
+    ],
+    [
+      "You move the thermometer to the inventory.",
+      true
+    ],
+    [
+      "You move the thermometer to the inventory.",
+      true
+    ],
+    [
+      "You focus on the thermometer.",
+      true
+    ],
+    [
+      "You focus on the thermometer.",
+      true
+    ],
+    [
+      "You focus on the thermometer.",
+      true
+    ],
+    [
+      "You focus on the thermometer.",
+      true
+    ],
+    [
+      "You focus on the thermometer.",
+      true
+    ],
+    [
+      "You focus on the thermometer.",
+      true
+    ],
+    [
+      "You focus on the thermometer.",
+      true
+    ],
+    [
+      "This room is called the kitchen. There are 13 objects in this room. The objects are: \nThis room is called the kitchen. There are 13 objects in this room. The objects are: \nSofa, oven, sink, television, cupboard, coffee pot, chair, bowl, sugar, \nThe observer is sitting at the chair. The observer is facing north. The observer's hands are free. The observer's left hand is free. The observer's right hand is free. The observer's left hand is free. The observer's right hand is free. The observer's left hand is free. The observer's right hand is free. The observer's left hand is free. The observer's right hand is free. The observer's left hand is free. The observer's right hand is free. The observer's left hand is free. The observer's right hand is free. The observer's left hand is free. The observer's right hand is free. The observer's left hand is free. The observer's right hand is free. The observer's left hand is free. The observer's right hand is free. The observer's left hand is free. The observer's right hand is free. The observer's left hand is free. The observer's right hand is free. The observer's left hand is free. The observer's right hand is free. The observer's left hand is free. The observer's right hand is free. The observer's left hand is free. The observer's right hand is free. The observer's left hand is free. The observer's right hand is free. The observer's left hand is free. The observer's right hand is free. The observer's left hand is free. The observer's right hand is free. The observer's left hand is free. The observer's right hand is free. The observer's left hand is free. The observer's right hand",
+      false
+    ],
+    [
+      "This room has the following items:\n- 10 units of mercury\n- 10 units of lead\n- 10 units of sodium\n- 10 units of silver\n- 10 units of uranium\n- 10 units of zinc\n- a box (contains nothing)\n- a coffee cup (contains nothing)\n- a copper (contains nothing)\n- a drawer (contains nothing)\n- a glass jar (contains nothing)\n- a jar (contains nothing)\n- a kettle (contains nothing)\n- a liquid (contains nothing)\n- a oven (contains nothing)\n- a sink (contains nothing)\n- a stove (contains nothing)\n- a thermometer (contains nothing)\n- a window (contains nothing)\n- a yellow cup (contains nothing)\n- a zinc (contains nothing)\n- a bowl (contains nothing)\n- a cup (contains nothing)\n- a drawer (contains nothing)\n- a drawer (contains nothing)\n- a drawer (contains nothing)\n- a drawer (contains nothing)\n- a drawer (contains nothing)\n- a drawer (contains nothing)\n- a drawer (contains nothing)\n- a drawer (contains nothing)\n- a drawer (contains nothing)\n- a drawer (contains nothing)\n- a drawer (contains nothing)\n- a drawer (contains nothing)\n- a drawer (contains nothing)\n- a drawer (contains nothing)\n- a drawer (contains nothing)\n- a drawer (contains nothing)\n- a drawer (contains nothing)\n- a drawer (contains nothing)\n- a drawer (contains nothing)\n- a drawer (contains nothing)\n- a drawer (contains nothing)\n- a drawer (contains nothing)\n- a drawer (contains nothing)\n- a drawer (contains nothing)\n- a drawer (contains nothing)\n- a drawer (contains nothing)\n- a drawer (contains nothing)\n- a drawer (contains nothing)\n- a drawer (contains nothing)\n- a drawer (contains nothing)\n",
+      false
+    ],
+    [
+      "This room has the following items:\n- 10 units of mercury\n- 10 units of lead\n- 10 units of sodium\n- 10 units of silver\n- 10 units of uranium\n- 10 units of zinc\n- a box (contains nothing)\n- a coffee cup (contains nothing)\n- a copper (contains nothing)\n- a drawer (contains nothing)\n- a flask (contains 10 units of lead, 10 units of sodium)\n- a glass bowl (contains nothing)\n- a ice cube (contains nothing)\n- a knife (contains nothing)\n- a oven (contains nothing)\n- a radiator (contains nothing)\n- a sink (contains nothing)\n- a thermometer (contains nothing)\n- a window (opens to the outside)\n\nThe surrounding area has the following:\n- 10 units of silver\n- 10 units of uranium\n- 10 units of zinc\n- a box (contains nothing)\n- a coffee cup (contains nothing)\n- a copper (contains nothing)\n- a drawer (contains nothing)\n- a flask (contains 10 units of lead, 10 units of sodium)\n- a glass bowl (contains nothing)\n- a ice cube (contains nothing)\n- a knife (contains nothing)\n- a oven (contains nothing)\n- a radiator (contains nothing)\n- a sink (contains nothing)\n- a thermometer (contains nothing)\n- a window (opens to the outside)\n\nThe substances in the environment are:\n- mercury\n- lead\n- sodium\n- silver\n- uranium\n- zinc\n\nThe substances in the environment that are not in the room are:\n- mercury\n- lead\n- sodium\n- silver\n- uranium\n- zinc\n\nThe substances in the room that are not in the environment are:\n- mercury\n- lead\n- sodium\n- silver\n- uranium\n-",
+      false
+    ],
+    [
+      "This room has the following items:\n- 10 units of mercury\n- 10 units of lead\n- 10 units of sodium\n- 10 units of silver\n- 10 units of uranium\n- 10 units of zinc\n- a box (contains nothing)\n- a coffee cup (contains nothing)\n- a copper (contains nothing)\n- a flask (contains 10 units of lead)\n- a glass jar (contains 10 units of sodium)\n- a ice cube (contains nothing)\n- a knife (contains nothing)\n- a oven (contains nothing)\n- a radiator (contains nothing)\n- a sink (contains nothing)\n- a thermometer (contains nothing)\n- a window (contains nothing)\n- a yellow cup (contains nothing)\n- a yellow jar (contains 10 units of sodium)\n- a yellow liquid (contains nothing)\n- a yellow solid (contains nothing)\n- a yellow solid (contains nothing)\n- a yellow solid (contains nothing)\n- a yellow solid (contains nothing)\n- a yellow solid (contains nothing)\n- a yellow solid (contains nothing)\n- a yellow solid (contains nothing)\n- a yellow solid (contains nothing)\n- a yellow solid (contains nothing)\n- a yellow solid (contains nothing)\n- a yellow solid (contains nothing)\n- a yellow solid (contains nothing)\n- a yellow solid (contains nothing)\n- a yellow solid (contains nothing)\n- a yellow solid (contains nothing)\n- a yellow solid (contains nothing)\n- a yellow solid (contains nothing)\n- a yellow solid (contains nothing)\n- a yellow solid (contains nothing)\n- a yellow solid (contains nothing)\n- a yellow solid (contains nothing)\n- a yellow solid (contains nothing)\n- a yellow solid (contains nothing)\n- a yellow solid (contains nothing)\n- a yellow solid (contains nothing)\n- a yellow solid (contains",
+      false
+    ]
+  ]
+}

@@ -1,0 +1,150 @@
+{
+  "recipe": {
+    "qwen_path": "/home/ubuntu/Text-JEPA/.cache/runtime/hf-home/hub/models--Qwen--Qwen3-4B/snapshots/1cfa9a7208912126459214e8b04321603b3df60c",
+    "backbone": "/home/ubuntu/Text-JEPA/.cache/runtime/hf-home/hub/models--answerdotai--ModernBERT-base/snapshots/8949b909ec900327062f0ebf497f51aef5e6f0c8",
+    "encoder_weights_sha256": "340ac08b74eef0d7bdec2d7981a6a3d4249bf0e6aab60634b72ad02c2b8023a9",
+    "split_sha256": "9708c77b5d9711db9a06df2f826a0f3bf5a5cd7779a1584fda40fd8f470b1283",
+    "state_manifest_sha256": "f49720b4644fa628704a313f61c484b500deed7e774879d0d5439b8c411642af",
+    "dataset_manifest_sha256": "fd6bd494e203669c7a1a17808bb80f36ef59bf11918896af88e4e9e5d6b00c82",
+    "reconstruction_features_sha256": "c1c651352e7adbb3e439d1684cf5e679d8cae712b1bcc708b6f0b13c42b28953",
+    "seed": 42,
+    "steps": 3000,
+    "batch_size": 64,
+    "lr": 0.001,
+    "warmup": 100,
+    "final_lr": 1e-05,
+    "family_sampling": "21 per family plus 1 rotating; state QA sampled uniformly by subtype",
+    "initialization": "fresh",
+    "source_sha256": "fdaa2398d3fae3787185f71b96e71e6ef6ba1445822153e5c750906793422eb2",
+    "current_only": true,
+    "masked_inverse_views_sha256": "c581b6a67ffe5f748599a216009309b2ce9a73fe5ffc2a48ce4aef43f1e3c558",
+    "reconstruction_sampling": "shuffled complete epochs before repeats"
+  },
+  "trainable_parameters": 854784,
+  "projection_sha256": "71600df08043189c1d44df7805f611c3e0a431e11ad456a48f912128e35286a9",
+  "counts": {
+    "reconstruction": 64000,
+    "agent_location": 15962,
+    "previous_valid": 15891,
+    "holding": 16047,
+    "object_location": 16100,
+    "inverse": 64000
+  },
+  "coverage": {
+    "train_frames": 52773,
+    "draws": 64000,
+    "unique_frames": 52773,
+    "repeated_draws": 11227
+  },
+  "masked_inverse_counts": {
+    "train": 47761,
+    "dev": 5451,
+    "test": 952
+  },
+  "dev_loss_by_step": {
+    "0000": {
+      "holding": 8.449982762336731,
+      "previous_valid": 10.021241910755634,
+      "agent_location": 9.436992675065994,
+      "reconstruction": 6.19492351077497,
+      "object_location": 10.997475869953632,
+      "inverse": 7.317428465932608
+    },
+    "0250": {
+      "holding": 0.8482278902025939,
+      "previous_valid": 0.149841413393915,
+      "agent_location": 0.6434516817323583,
+      "reconstruction": 0.8748591667972505,
+      "object_location": 0.7553044792730361,
+      "inverse": 0.8339489398058504
+    },
+    "0500": {
+      "holding": 0.6290568865205586,
+      "previous_valid": 0.06751349712996557,
+      "agent_location": 0.5016721815236451,
+      "reconstruction": 0.579191206023097,
+      "object_location": 0.48708137607900426,
+      "inverse": 0.49053383895079605
+    },
+    "0750": {
+      "holding": 0.3863840124519129,
+      "previous_valid": 0.06406489203910581,
+      "agent_location": 0.42946808403121395,
+      "reconstruction": 0.4629732887551654,
+      "object_location": 0.4628253254923038,
+      "inverse": 0.3600397945519944
+    },
+    "1000": {
+      "holding": 0.2596637550622489,
+      "previous_valid": 0.025899065702240875,
+      "agent_location": 0.4395800839074582,
+      "reconstruction": 0.40905973517146776,
+      "object_location": 0.47535638551198645,
+      "inverse": 0.25570909196721914
+    },
+    "1250": {
+      "holding": 0.28295493217096634,
+      "previous_valid": 0.024971685883372174,
+      "agent_location": 0.3877744341803009,
+      "reconstruction": 0.36355630265461514,
+      "object_location": 0.47233790856262203,
+      "inverse": 0.22937293490849697
+    },
+    "1500": {
+      "holding": 0.2600824636009875,
+      "previous_valid": 0.02627587438087886,
+      "agent_location": 0.36714931685594365,
+      "reconstruction": 0.346513814831269,
+      "object_location": 0.38178507564043684,
+      "inverse": 0.19212505377345224
+    },
+    "1750": {
+      "holding": 0.2524889423269059,
+      "previous_valid": 0.022243302440536183,
+      "agent_location": 0.3442192637671724,
+      "reconstruction": 0.30539040169469445,
+      "object_location": 0.3370654844438832,
+      "inverse": 0.1827005136083244
+    },
+    "2000": {
+      "holding": 0.17797858243461917,
+      "previous_valid": 0.0301939842614658,
+      "agent_location": 0.32415883770886467,
+      "reconstruction": 0.2962063971290263,
+      "object_location": 0.3429114451514579,
+      "inverse": 0.1738033438664388
+    },
+    "2250": {
+      "holding": 0.18041585622053447,
+      "previous_valid": 0.025612285238299393,
+      "agent_location": 0.2947985121663521,
+      "reconstruction": 0.2781551928433146,
+      "object_location": 0.3598360535042957,
+      "inverse": 0.14283010247754646
+    },
+    "2500": {
+      "holding": 0.17701579975140902,
+      "previous_valid": 0.01878853640439715,
+      "agent_location": 0.29781048949712385,
+      "reconstruction": 0.26556547998688984,
+      "object_location": 0.3347364499204559,
+      "inverse": 0.13107978669836484
+    },
+    "2750": {
+      "holding": 0.17713129647426484,
+      "previous_valid": 0.01743585855784957,
+      "agent_location": 0.29233460833910385,
+      "reconstruction": 0.2655275315341896,
+      "object_location": 0.3087876084405252,
+      "inverse": 0.12891156490036337
+    },
+    "3000": {
+      "holding": 0.17475923513673308,
+      "previous_valid": 0.014764395863611668,
+      "agent_location": 0.2828956224132071,
+      "reconstruction": 0.2633223985201312,
+      "object_location": 0.3128060555400225,
+      "inverse": 0.12820121961749464
+    }
+  }
+}

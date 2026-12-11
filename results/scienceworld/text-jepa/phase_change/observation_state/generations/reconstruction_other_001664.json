@@ -1,0 +1,517 @@
+{
+  "inputs_sha256": "2d375633b5399960dba861b2f666c47c70fb7b43ed2f4c662e4c3b19396966b5",
+  "values": [
+    [
+      "You move the solid unknown substance B to the metal pot.",
+      true
+    ],
+    [
+      "You move the solid unknown substance G to the metal pot.",
+      true
+    ],
+    [
+      "You move the solid unknown substance G to the metal pot.",
+      true
+    ],
+    [
+      "You move the solid unknown substance D to the metal pot.",
+      true
+    ],
+    [
+      "You move the solid unknown substance D to the metal pot.",
+      true
+    ],
+    [
+      "You move the metal pot to the inventory.",
+      true
+    ],
+    [
+      "You move the metal pot to the inventory.",
+      true
+    ],
+    [
+      "You move the metal pot to the inventory.",
+      true
+    ],
+    [
+      "You move the metal pot to the inventory.",
+      true
+    ],
+    [
+      "You move the metal pot to the inventory.",
+      true
+    ],
+    [
+      "You move the metal pot to the inventory.",
+      true
+    ],
+    [
+      "You move the metal pot to the inventory.",
+      true
+    ],
+    [
+      "You move the metal pot to the inventory.",
+      true
+    ],
+    [
+      "You move the metal pot to the stove.",
+      true
+    ],
+    [
+      "You move the metal pot to the stove.",
+      true
+    ],
+    [
+      "You move the metal pot to the stove.",
+      true
+    ],
+    [
+      "You move the metal pot to the stove.",
+      true
+    ],
+    [
+      "You move the metal pot to the stove.",
+      true
+    ],
+    [
+      "You move the metal pot to the stove.",
+      true
+    ],
+    [
+      "You move the metal pot to the stove.",
+      true
+    ],
+    [
+      "You move the metal pot to the stove.",
+      true
+    ],
+    [
+      "The stove is now activated.",
+      true
+    ],
+    [
+      "The stove is now activated.",
+      true
+    ],
+    [
+      "The stove is now activated.",
+      true
+    ],
+    [
+      "The stove is now activated.",
+      true
+    ],
+    [
+      "The stove is now activated.",
+      true
+    ],
+    [
+      "The stove is now activated.",
+      true
+    ],
+    [
+      "The stove is now activated.",
+      true
+    ],
+    [
+      "The stove is now activated.",
+      true
+    ],
+    [
+      "solid unknown substance B",
+      true
+    ],
+    [
+      "solid unknown substance B",
+      true
+    ],
+    [
+      "solid unknown substance B",
+      true
+    ],
+    [
+      "solid unknown substance B",
+      true
+    ],
+    [
+      "solid unknown substance B",
+      true
+    ],
+    [
+      "solid unknown substance B",
+      true
+    ],
+    [
+      "solid unknown substance B",
+      true
+    ],
+    [
+      "solid unknown substance B",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 16 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 14 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 14 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 14 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 16 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 14 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 16 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 14 degrees celsius",
+      true
+    ],
+    [
+      "solid unknown substance B",
+      true
+    ],
+    [
+      "solid unknown substance B",
+      true
+    ],
+    [
+      "solid unknown substance B",
+      true
+    ],
+    [
+      "solid unknown substance G",
+      true
+    ],
+    [
+      "solid unknown substance B",
+      true
+    ],
+    [
+      "solid unknown substance B",
+      true
+    ],
+    [
+      "solid unknown substance B",
+      true
+    ],
+    [
+      "solid unknown substance B",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 27 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 27 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 27 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 27 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 27 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 27 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 27 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 27 degrees celsius",
+      true
+    ],
+    [
+      "solid unknown substance B",
+      true
+    ],
+    [
+      "solid unknown substance B",
+      true
+    ],
+    [
+      "solid unknown substance B",
+      true
+    ],
+    [
+      "solid unknown substance B",
+      true
+    ],
+    [
+      "solid unknown substance B",
+      true
+    ],
+    [
+      "solid unknown substance B",
+      true
+    ],
+    [
+      "solid unknown substance B",
+      true
+    ],
+    [
+      "solid unknown substance B",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 40 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 40 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 40 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 40 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 40 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 40 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 40 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 40 degrees celsius",
+      true
+    ],
+    [
+      "You focus on the blue box.",
+      true
+    ],
+    [
+      "You focus on the blue box.",
+      true
+    ],
+    [
+      "You decide to observe the unknown object with the solid blue object.",
+      true
+    ],
+    [
+      "You focus on the orange box.",
+      true
+    ],
+    [
+      "You hold a thermometer.",
+      true
+    ],
+    [
+      "You should hold the object with the color of the majority.",
+      true
+    ],
+    [
+      "The observation is: \"thermal\"",
+      true
+    ],
+    [
+      "You focus on the orange box.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "You move to the hallway.",
+      true
+    ],
+    [
+      "You move to the hallway.",
+      true
+    ],
+    [
+      "You move to the hallway.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "You move to the kitchen.",
+      true
+    ],
+    [
+      "You move to the kitchen.",
+      true
+    ],
+    [
+      "You move to the kitchen.",
+      true
+    ],
+    [
+      "You move to the kitchen.",
+      true
+    ],
+    [
+      "You move to the kitchen.",
+      true
+    ],
+    [
+      "You move the thermometer to the inventory.",
+      true
+    ],
+    [
+      "You move the thermometer to the inventory.",
+      true
+    ],
+    [
+      "You move the thermometer to the inventory.",
+      true
+    ],
+    [
+      "You move the thermometer to the inventory.",
+      true
+    ],
+    [
+      "You move the thermometer to the inventory.",
+      true
+    ],
+    [
+      "You move the thermometer to the inventory.",
+      true
+    ],
+    [
+      "You move the thermometer to the inventory.",
+      true
+    ],
+    [
+      "You focus on the thermometer.",
+      true
+    ],
+    [
+      "You focus on the thermometer.",
+      true
+    ],
+    [
+      "You focus on the thermometer.",
+      true
+    ],
+    [
+      "You focus on the thermometer.",
+      true
+    ],
+    [
+      "You focus on the thermometer.",
+      true
+    ],
+    [
+      "You focus on the thermometer.",
+      true
+    ],
+    [
+      "You focus on the thermometer.",
+      true
+    ],
+    [
+      "You focus on the thermometer.",
+      true
+    ],
+    [
+      "You focus on the solid unknown substance G.",
+      true
+    ],
+    [
+      "You are now aware of the following information:\n\n- You are in a room called the kitchen.\n- The objects in the kitchen are: Agar, a drawer (closed), a freezer (closed), a fridge (closed), a glass jar (closed), a\n  unknown substance (solid, b), a ondulator (closed), a oven (closed), a\n  sink (closed), a stool, a table, and a thermometer.\n- The substances you have are: nothing.\n- The surrounding area (outside the kitchen) contains an airvent, a\n  fireplace, and a unknown substance (solid, a).\n- The substances you have are: nothing.\n- You can see through the kitchen's walls.\n- The kitchen has a door (closed) leading to the outside.\n- The drawer is closed.\n- The freezer is closed.\n- The fridge is closed.\n- The glass jar is closed.\n- The ondulator is closed.\n- The oven is closed.\n- The sink is closed.\n- The table is open.\n- The thermometer is open.\n- You can hear sounds in the kitchen.\n- You can see the following substances in the kitchen: a\n  unknown substance (solid, b).\n- You can see the following substances in the surrounding area (outside the kitchen): an\n  unknown substance (solid, a).\n- You can see the following substances in the surrounding area (outside the kitchen): an\n  unknown substance (solid, a).",
+      true
+    ],
+    [
+      "You focus on the solid unknown substance B.",
+      true
+    ],
+    [
+      "You focus on the solid unknown substance B.",
+      true
+    ],
+    [
+      "You focus on the solid unknown substance B.",
+      true
+    ],
+    [
+      "You focus on the solid unknown substance G.",
+      true
+    ],
+    [
+      "You focus on the solid unknown substance G.",
+      true
+    ],
+    [
+      "You focus on the solid unknown substance G.",
+      true
+    ],
+    [
+      "The cupboard is now open.",
+      true
+    ],
+    [
+      "The cupboard is now open.",
+      true
+    ],
+    [
+      "The cupboard is now open.",
+      true
+    ],
+    [
+      "The cupboard is now open.",
+      true
+    ],
+    [
+      "The cupboard is now open.",
+      true
+    ],
+    [
+      "The cupboard is now open.",
+      true
+    ]
+  ]
+}

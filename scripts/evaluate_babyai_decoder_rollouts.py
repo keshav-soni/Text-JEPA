@@ -27,18 +27,19 @@ from decoder_task_io import rows
 from infer_decoder_tasks import task_prompt
 from observation_decoder import INSTRUCTION, StateToken, seed
 from models.text_jepa import TextJEPA
+from prepare_portable_training_babyai import frozen_backbone
 from state_probe_common import digest, save
 
 DATA = ROOT / "data/decoder_tasks/babyai"
 VIEWS = ROOT / "runs/babyai_decoder_views"
 DECODER = ROOT / "runs/babyai_mixed_decoder_3k"
-WORLD = ROOT / "runs/babyai_world_model_v3"
+WORLD = ROOT / "runs/babyai_fixed_mean"
 CHECKPOINT = WORLD / "checkpoints/step_006000.pt"
 PRIOR = DECODER / "test_predictions.jsonl"
 PRIOR_META = DECODER / "test_predictions.meta.json"
 RESULTS = ROOT / "results/babyai/text-jepa/decoder_tasks"
 METHODS = ("encoded", "rollout", "persistence")
-MAX_HORIZON = 3
+MAX_HORIZON = 10
 
 
 def load(path: Path):
@@ -55,13 +56,14 @@ def test_frames():
     return traces
 
 
-def rollout_states(traces, world_meta, checkpoint):
-    model = TextJEPA(model_name=world_meta["backbone"], **world_meta["model"]).cuda().eval()
+def rollout_states(traces, world_meta, checkpoint, max_horizon=MAX_HORIZON):
+    backbone = frozen_backbone(world_meta)
+    model = TextJEPA(model_name=backbone, **world_meta["model"]).cuda().eval()
     model.encoders.action_head.load_state_dict(checkpoint["modules"]["action"])
     model.predictor.load_state_dict(checkpoint["modules"]["predictor"])
     for p in model.parameters():
         p.requires_grad_(False)
-    tokenizer = AutoTokenizer.from_pretrained(world_meta["backbone"], local_files_only=True)
+    tokenizer = AutoTokenizer.from_pretrained(backbone, local_files_only=True)
     frames = [f for trace in traces.values() for f in trace]
     commands = sorted({f["action"] for f in frames if f["action"] is not None})
     vectors = {}
@@ -79,7 +81,7 @@ def rollout_states(traces, world_meta, checkpoint):
         )
     table = np.load(VIEWS / "current.npy", mmap_mode="r")
     z = {(f["current"], 0): torch.tensor(table[f["current"]]) for f in frames}
-    for h in range(1, MAX_HORIZON + 1):
+    for h in range(1, max_horizon + 1):
         pairs = [
             (start["current"], end["action"])
             for trace in traces.values()
@@ -95,14 +97,14 @@ def rollout_states(traces, world_meta, checkpoint):
     return z
 
 
-def assignments(traces, tasks):
+def assignments(traces, tasks, max_horizon=MAX_HORIZON):
     for tid, trace in traces.items():
         for t, endpoint in enumerate(trace):
             items = [
                 dict(task="reconstruction", prompt=INSTRUCTION, answers=[endpoint["obs"]]),
                 *tasks[tid, t],
             ]
-            for h in range(min(t, MAX_HORIZON) + 1):
+            for h in range(min(t, max_horizon) + 1):
                 s = t - h
                 start = trace[s]["current"]
                 direct = (endpoint["current"], 0)
@@ -130,6 +132,7 @@ def assignments(traces, tasks):
                             task=item["task"],
                             prompt=item["prompt"],
                             answers=item["answers"],
+                            **item.get("memory", {}),
                         ),
                         keys,
                     )
@@ -144,29 +147,46 @@ def evaluate(args):
     recipe = load(decoder / "run.json")
     vm = load(VIEWS / "manifest.json")
     dm = load(DATA / "manifest.json")
-    prior = load(prior_meta)
+    state_only = recipe.get("families") == ["reconstruction", "state"]
+    families = ("state",) if state_only else ("state", "inverse")
     world = load(WORLD / "run.json")
     assert digest(DATA / "manifest.json") == recipe["dataset_manifest_sha256"] == vm[
         "dataset_manifest_sha256"
     ]
     assert digest(VIEWS / "manifest.json") == recipe["state_manifest_sha256"]
     assert digest(VIEWS / "current.npy") == vm["sha256"]["current.npy"]
-    assert digest(decoder / "projection.pt") == prior["projection_sha256"]
-    assert digest(prior_path) == prior["predictions_sha256"]
-    assert Path(recipe["qwen_path"]).name == prior["qwen_snapshot"]
-    for name in ["frames.jsonl.gz", "state_test.jsonl.gz", "inverse_test.jsonl.gz"]:
+    projection_sha = digest(decoder / "projection.pt")
+    snapshot = Path(recipe["qwen_path"]).name
+    prior_gen = {}
+    prior_sha = None
+    qa_cap = 192
+    if state_only:
+        fitted = torch.load(decoder / "adapter.pt", map_location="cpu", weights_only=False)
+        weights = torch.load(decoder / "projection.pt", map_location="cpu", weights_only=True)
+        counts = fitted["seen"]
+        assert set(counts) == {"reconstruction", *recipe["qa_tasks"]}
+        assert fitted["step"] == recipe["steps"] == 3000
+        assert counts["reconstruction"] == sum(counts[t] for t in recipe["qa_tasks"]) == 96000
+        assert weights.keys() == fitted["adapter"].keys()
+        assert all(torch.equal(v, fitted["adapter"][k]) for k,v in weights.items())
+    else:
+        prior = load(prior_meta)
+        prior_sha = digest(prior_path)
+        assert projection_sha == prior["projection_sha256"]
+        assert prior_sha == prior["predictions_sha256"] and snapshot == prior["qwen_snapshot"]
+        prior_gen = {r["id"]:r for r in map(json.loads, prior_path.read_text().splitlines())}
+        assert len(prior_gen) == prior["rows"]
+        qa_cap = prior["max_new_tokens"]
+    for name in ["frames.jsonl.gz", *(f"{f}_test.jsonl.gz" for f in families)]:
         assert digest(DATA / name) == dm["sha256"][name]
 
     traces = test_frames()
     checkpoint = torch.load(CHECKPOINT, map_location="cpu", weights_only=False)
-    z = rollout_states(traces, world, checkpoint)
+    z = rollout_states(traces, world, checkpoint, args.max_horizon)
 
-    prior_gen = {
-        r["id"]: r for r in map(json.loads, prior_path.read_text().splitlines())
-    }
     tasks = defaultdict(list)
     predictions = {}
-    for family in ("state", "inverse"):
+    for family in families:
         for r in rows(DATA / f"{family}_test.jsonl.gz"):
             trace, t = traces[r["trajectory_id"]], r["timestep"]
             inputs = r["inputs"]
@@ -175,14 +195,16 @@ def evaluate(args):
                 f["current"] for f in trace[t + 1 - len(inputs) : t + 1]
             ]
             key = (r["prompt"], tuple((v["row"], 0) for v in inputs))
-            pred = prior_gen[r["id"]]
-            predictions[key] = (pred["prediction"], pred["terminated"])
+            if prior_gen:
+                pred = prior_gen[r["id"]]
+                predictions[key] = (pred["prediction"], pred["terminated"])
             tasks[r["trajectory_id"], t].append(
-                dict(task=r["task"], prompt=r["prompt"], answers=r["answers"])
+                dict(task=r["task"], prompt=r["prompt"], answers=r["answers"],
+                     memory={k: r[k] for k in ("landmark", "last_seen", "recency") if k in r})
             )
-    assert len(prior_gen) == len(predictions) == prior["rows"]
+    assert len(prior_gen) == len(predictions)
 
-    examples = list(assignments(traces, tasks))
+    examples = list(assignments(traces, tasks, args.max_horizon))
     jobs = {}
     for row, keys in examples:
         for key in keys:
@@ -232,7 +254,7 @@ def evaluate(args):
                 torch.stack(vectors).cuda()
             )[:, 0].to(embeds.dtype)
             reconstruction = kind == "reconstruction"
-            limit = 256 if reconstruction else prior["max_new_tokens"]
+            limit = 256 if reconstruction else qa_cap
             generated = llm.generate(
                 inputs_embeds=embeds,
                 attention_mask=tokens.attention_mask,
@@ -276,20 +298,20 @@ def evaluate(args):
         dict(
             split="test",
             games=len(traces),
-            horizons=list(range(MAX_HORIZON + 1)),
+            horizons=list(range(args.max_horizon + 1)),
             task_windows=len(examples),
             new_generations=len(jobs),
             direct_qa_generations=len(prior_gen),
             batch_size=args.batch_size,
-            projection_sha256=prior["projection_sha256"],
+            projection_sha256=projection_sha,
             dynamics_checkpoint_sha256=digest(CHECKPOINT),
             dataset_sha256=recipe["dataset_manifest_sha256"],
             state_manifest_sha256=recipe["state_manifest_sha256"],
-            direct_predictions_sha256=prior["predictions_sha256"],
-            qwen_snapshot=prior["qwen_snapshot"],
+            direct_predictions_sha256=prior_sha,
+            qwen_snapshot=snapshot,
             decoding="greedy",
             reconstruction_token_cap=256,
-            qa_token_cap=prior["max_new_tokens"],
+            qa_token_cap=qa_cap,
             source_sha256=digest(Path(__file__)),
             predictions_sha256=digest(path),
         ),
@@ -305,4 +327,5 @@ if __name__ == "__main__":
     )
     parser.add_argument("--out", type=Path, default=RESULTS / "heldout_rollouts_3k")
     parser.add_argument("--batch-size", type=int, default=64)
+    parser.add_argument("--max-horizon", type=int, choices=range(1, MAX_HORIZON+1), default=MAX_HORIZON)
     evaluate(parser.parse_args())

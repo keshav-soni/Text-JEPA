@@ -1,0 +1,52 @@
+{
+  "source": "30325205d555b0a665a12e95173fa1de23575631d9f388cd2f34c203cdb60b1f",
+  "latent_predictions": "60ddc7804a2bd7d1325bea56bbc8c15e8b88824878716ee94817402a9cd2cceb",
+  "projection_sha256": "f542eac33a96146053f708362e738575d6e46aa53d6decacd5aaa5e02adba206",
+  "generative_files": {
+    "zero": {
+      "horizon_01.jsonl.gz": "487c49b6ebd29f14d4fe440c3db365139ac2595f529cacc5a00a8e8d436b50a3",
+      "horizon_02.jsonl.gz": "9e46dfcec6f6622fbf08e3cc2af1fda77c7b518584d14e4b1979f7f0da7982f8",
+      "horizon_03.jsonl.gz": "eb8017d618344c9f7bb5c917846f2d6e85de99f4cc0f8cf8d584f355598d4951",
+      "horizon_04.jsonl.gz": "3828bd9d3c58e1c3d28a9a71bde5718d7efef3c6d2dd31f29d2d1e9f2cb692dc",
+      "horizon_05.jsonl.gz": "8b00073a9dc0b50301e7d09d338356b2c024acc6961a69a32285d168aa83327d",
+      "horizon_06.jsonl.gz": "34f38dca4bd421a5740962e0c4396d8af38e69baab7ee8ef9c037f495c09e1da",
+      "horizon_07.jsonl.gz": "de6e67c5caf99f4dc2f0f767b08d50dd4131ee27d104ef2eb2e450ae38c591bc"
+    },
+    "icl": {
+      "horizon_01.jsonl.gz": "9649b9a8d8c9d3e72b972afe6440f7824252f5acafd77ee57d28235a2f234254",
+      "horizon_02.jsonl.gz": "bf26f9cfc81e828eb0b980b219c00da505b75f5535c0ebbe63f86a6bd9d6325a",
+      "horizon_03.jsonl.gz": "bc6012eaf5ef0882804fdf3f9b91e64626f4fb3c43343875903c8877e7c9878f",
+      "horizon_04.jsonl.gz": "0953ebdec9525e099dc0f8511ec53edc8c619d8ee5ade8e4f720c0b17fa39bfc",
+      "horizon_05.jsonl.gz": "d619ce46093575d966f34ccd68501c807ebafa330e8d12083d50e3d0158fa8c4",
+      "horizon_06.jsonl.gz": "3c28c663d6651797b121319bc2a7587fc66adb4a170519a0ed786de4d0bf20ba",
+      "horizon_07.jsonl.gz": "5de038651b792e58d9255054186acf1a72d98924b8e62a7dd5e8744789149031"
+    },
+    "sft": {
+      "horizon_01.jsonl.gz": "26d3a43e35812a535da3600ad42840505e9c8f0b32f714f1fd001e4423d24fca",
+      "horizon_02.jsonl.gz": "35fc95114fca100afd854a9c1aaf55b922ba8dc07ef54a99dcee651d5e886a4e",
+      "horizon_03.jsonl.gz": "5bbc3409f57d1bf9ad3a125f122b4a218c1dcb650981ea803d40c79b8765b87f",
+      "horizon_04.jsonl.gz": "e144174a608b33b22b44e014e29d82c05a84fb76dff5ba241e6f89dead9423c5",
+      "horizon_05.jsonl.gz": "dcee19ea76b2442d9798693339b531ea6bbd3cf0bffcf595ff120bc0a269ca12",
+      "horizon_06.jsonl.gz": "2f0c72daa8d533703c1120b69f3c39330efebceb3d7285ce53d95240bd7c43b0",
+      "horizon_07.jsonl.gz": "8d334a689ca78a76dd62ddaeb6064b4e1a388bb2ba5730dfa34b529d20b11a1c"
+    }
+  },
+  "metrics_sha256": "e2ac02206351827076e47c1d04e892358080666281ab22a776271de2fe0601c7",
+  "figure_sha256": "2d15b8010e4a030352ef7967fef6316be744c38cd3419bae5474f1be89e9381e",
+  "horizons": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "tasks": [
+    "agent_location",
+    "inventory_set",
+    "reconstruction",
+    "temperature"
+  ],
+  "paired_windows": 98161
+}

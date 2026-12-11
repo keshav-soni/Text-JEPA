@@ -22,7 +22,9 @@ from infer_decoder_tasks import task_prompt
 from observation_decoder import Decoder, INSTRUCTION, atomic_torch, evaluate, seed
 from state_probe_common import digest, save
 
-QA = ("holding", "holding_correct", "dist_to_target")
+from babyai_decoder_labels import PROMPTS
+
+QA = tuple(PROMPTS)
 FAMILIES = ("reconstruction", "state", "inverse")
 
 
@@ -330,7 +332,7 @@ if __name__ == "__main__":
         type=Path,
         default=ROOT / "runs/babyai_mixed_decoder_3k",
     )
-    p.add_argument("--steps", type=int, default=1000)
+    p.add_argument("--steps", type=int, default=3000)
     p.add_argument(
         "--full-reconstruction",
         action="store_true",

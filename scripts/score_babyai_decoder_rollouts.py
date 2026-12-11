@@ -18,7 +18,7 @@ import numpy as np
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
 
-from evaluate_babyai_decoder_rollouts import METHODS, RESULTS
+from evaluate_babyai_decoder_rollouts import MAX_HORIZON, METHODS, RESULTS
 from score_babyai_decoder_tasks import normalized
 from state_probe_common import digest
 
@@ -28,7 +28,8 @@ def word_f1(text, target):
     return 2 * sum((a & b).values()) / max(1, sum(a.values()) + sum(b.values()))
 
 
-def scores(out):
+def scores(out, variants=()):
+    methods = (*METHODS, *variants)
     path = out / "predictions.jsonl.gz"
     manifest = json.loads((out / "provenance.json").read_text())
     assert digest(path) == manifest["predictions_sha256"]
@@ -44,10 +45,15 @@ def scores(out):
     windows = defaultdict(list)
     for r in rows:
         h, task, preds, refs = r["horizon"], r["task"], r["predictions"], r["answers"]
-        assert h == r["end"] - r["start"] and set(preds) == set(METHODS)
+        assert h == r["end"] - r["start"] and set(preds) == set(methods)
         if h == 0:
             assert all(preds[m] == preds["encoded"] for m in METHODS)
-        texts = [preds[m]["text"] for m in METHODS]
+            for m in variants:
+                if task == "reconstruction":
+                    assert preds[m]["text"] == refs[0]
+                else:
+                    assert preds[m] == preds["encoded"]
+        texts = [preds[m]["text"] for m in methods]
         outputs = [normalized(p) for p in texts]
         answers = [normalized(a) for a in refs]
         metrics = {"exact_match": [float(x in answers) for x in outputs]}
@@ -55,28 +61,20 @@ def scores(out):
             metrics["exact_match"] = [float(p == refs[0]) for p in texts]
             metrics["word_f1"] = [word_f1(p, refs[0]) for p in texts]
             metrics["hit_token_cap"] = [
-                float(not preds[m]["terminated"]) for m in METHODS
+                float(not preds[m]["terminated"]) for m in methods
             ]
             windows[h].append(r["game"])
         if task == "inverse":
             metrics["verb_match"] = [
                 float(x.split()[:1] == answers[0].split()[:1]) for x in outputs
             ]
-        if task == "holding":
-            metrics[
-                "empty" if answers == ["none"] else "named_object"
-            ] = metrics["exact_match"]
-        if task == "holding_correct":
-            metrics["recall_" + answers[0]] = metrics["exact_match"]
-        if task == "dist_to_target":
-            errs = []
-            for x in outputs:
-                try:
-                    errs.append(float(abs(int(x) - int(answers[0]))))
-                except ValueError:
-                    errs.append(99.0)
-            metrics["mae"] = errs
-        if task in ("holding", "holding_correct", "dist_to_target") and refs != origins[
+        if "recency" in r:
+            metrics["recency_" + r["recency"]] = metrics["exact_match"]
+            if r["recency"] not in ("now", "not seen"):
+                metrics["hidden_previously_seen"] = metrics["exact_match"]
+                if r["last_seen"] <= r["start"]:
+                    metrics["hidden_seen_by_origin"] = metrics["exact_match"]
+        if task in ("front_tile", "relative_heading") and refs != origins[
             r["trajectory_id"], r["start"], task
         ]:
             metrics["changed"] = metrics["exact_match"]
@@ -96,7 +94,7 @@ def scores(out):
                 metric=metric,
                 n=n,
                 games=ngame,
-                **dict(zip(METHODS, avg, strict=True)),
+                **dict(zip(methods, avg, strict=True)),
             )
             for name, col in [("encoded", 0), ("persistence", 2)]:
                 effect = replicates[:, 1] - replicates[:, col]
@@ -108,6 +106,12 @@ def scores(out):
                         f"vs_{name}_high95_pp": 100 * high,
                     }
                 )
+            for col, name in enumerate(variants, start=len(METHODS)):
+                effect = 100 * (replicates[:, col] - replicates[:, 1])
+                low, high = np.nanquantile(effect, [0.025, 0.975])
+                row[f"{name}_minus_rollout_pp"] = 100 * (avg[col] - avg[1])
+                row[f"{name}_vs_rollout_low95_pp"] = low
+                row[f"{name}_vs_rollout_high95_pp"] = high
             stats.append(row)
 
         for (horizon, task, metric), data in sorted(groups.items()):
@@ -115,7 +119,7 @@ def scores(out):
                 continue
             indices = [ids[g] for g, _ in data]
             values = np.array([v for _, v in data])
-            totals = np.zeros((len(games), len(METHODS)))
+            totals = np.zeros((len(games), len(methods)))
             np.add.at(totals, indices, values)
             counts = np.bincount(indices, minlength=len(games))
             boot_counts = counts[draws].sum(axis=1)[:, None]
@@ -123,22 +127,6 @@ def scores(out):
                 boot = totals[draws].sum(axis=1) / boot_counts
             avg = values.mean(axis=0)
             append(task, metric, len(data), np.count_nonzero(counts), avg, boot)
-        # holding_correct balanced accuracy
-        yes = groups.get((h, "holding_correct", "recall_yes"))
-        no = groups.get((h, "holding_correct", "recall_no"))
-        if yes and no:
-            # recompute from already-appended style using group means
-            y = np.array([v for _, v in yes]).mean(0)
-            n = np.array([v for _, v in no]).mean(0)
-            # bootstrap roughly via game aggregation already in loop; store simple mean
-            append(
-                "holding_correct",
-                "balanced_accuracy",
-                len(yes) + len(no),
-                len(games),
-                (y + n) / 2,
-                np.zeros((2000, 3)),
-            )
     with (out / "metrics.csv").open("w") as stream:
         w = csv.DictWriter(stream, fieldnames=list(stats[0]))
         w.writeheader()
@@ -146,29 +134,33 @@ def scores(out):
     return stats, windows
 
 
-def plot(out, stats, windows):
+def plot(out, stats, windows, variants=()):
     panels = [
         ("reconstruction", "word_f1", "Observation word F1"),
-        ("holding", "exact_match", "Held object"),
-        ("holding_correct", "exact_match", "Holding correct"),
-        ("dist_to_target", "exact_match", "Distance exact"),
-        ("dist_to_target", "mae", "Distance MAE (lower better)"),
+        ("front_tile", "exact_match", "Front tile"),
+        ("last_sighting_recency", "exact_match", "Last-sighting recency"),
+        ("remembered_landmark_position", "exact_match", "Remembered landmark position"),
+        ("relative_heading", "exact_match", "Heading from episode start"),
         ("inverse", "exact_match", "Inverse action"),
     ]
     fig, axes = plt.subplots(2, 3, figsize=(12, 6.5), sharex=True)
+    styles = {
+        "encoded": ("Encoded endpoint", "#176497", "--"),
+        "rollout": ("Latent WM + decoder", "#ba441d", "-"),
+        "persistence": ("Unchanged start", "#53665a", "-."),
+        "sft": ("Generative SFT", "#007f82", "-"),
+        "zero_shot": ("Zero-shot", "#8463ab", "--"),
+        "three_shot": ("Three-shot", "#ae7626", ":"),
+    }
+    methods = ("rollout", "persistence", *variants) if variants else METHODS
     for ax, (task, metric, title) in zip(axes.flat, panels, strict=True):
-        points = [r for r in stats if (r["task"], r["metric"]) == (task, metric)]
-        scale = 1.0 if metric == "mae" else 100.0
-        for method, label, color, style in zip(
-            METHODS,
-            ["Encoded endpoint", "Dynamics rollout", "Unchanged start"],
-            ["#176497", "#ba441d", "#53665a"],
-            ["--", "-", "-."],
-            strict=True,
-        ):
+        points = [r for r in stats if (r["task"], r["metric"]) == (task, metric)
+                  and (r["horizon"] > 0 or not variants)]
+        for method in methods:
+            label, color, style = styles[method]
             ax.plot(
                 [r["horizon"] for r in points],
-                [scale * r[method] for r in points],
+                [100 * r[method] for r in points],
                 style,
                 marker="o",
                 ms=3,
@@ -176,18 +168,17 @@ def plot(out, stats, windows):
                 label=label,
             )
         ax.set_title(title)
-        if metric != "mae":
-            ax.set_ylim(-3, 103)
-        ax.set_xticks(range(0, MAX_H + 1))
+        ax.set_ylim(-3, 103)
+        ax.set_xticks(range(0, MAX_HORIZON + 1))
         ax.grid(alpha=0.18)
     fig.legend(
         *axes.flat[0].get_legend_handles_labels(),
         loc="upper center",
-        ncol=3,
+        ncol=len(methods),
         frameon=False,
     )
     fig.supxlabel("Environment steps ahead", y=0.085)
-    fig.supylabel("Score")
+    fig.supylabel("Score (%)")
     counts = "   ·   ".join(f"{h}: {len(ws)}" for h, ws in sorted(windows.items()))
     fig.text(0.5, 0.022, "Eligible windows by horizon   " + counts, ha="center", fontsize=9)
     fig.tight_layout(rect=[0.02, 0.12, 1, 0.92])
@@ -195,12 +186,9 @@ def plot(out, stats, windows):
     plt.close(fig)
 
 
-MAX_H = 3
-
-
 if __name__ == "__main__":
     p = argparse.ArgumentParser(description=__doc__)
-    p.add_argument("--out", type=Path, default=RESULTS / "heldout_rollouts")
+    p.add_argument("--out", type=Path, default=RESULTS / "heldout_rollouts_3k")
     out = p.parse_args().out
     stats, windows = scores(out)
     plot(out, stats, windows)
@@ -208,12 +196,7 @@ if __name__ == "__main__":
     for h in (0, 1, 3):
         print(f"==== horizon {h}")
         for r in stats:
-            if r["horizon"] == h and r["metric"] in (
-                "exact_match",
-                "word_f1",
-                "mae",
-                "balanced_accuracy",
-            ):
+            if r["horizon"] == h and r["metric"] in ("exact_match", "word_f1"):
                 print(
                     f"{r['task']:18} {r['metric']:18} "
                     f"enc={r['encoded']:.3f} roll={r['rollout']:.3f} pers={r['persistence']:.3f} n={r['n']}"

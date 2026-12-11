@@ -1,0 +1,20 @@
+{
+  "dataset_manifest_sha256": "57fc359ff6bcc3de8ec6d775ef272b3423c194db0f52f9bfcf6774969e730150",
+  "reference_sha256": "e70440eff1b7bea59f462fde85693834f88c13da49d676c829150db7c096cc04",
+  "projection_sha256": "5c12a510e7dfda2ece161aaa79b7bf3d9108a7e8b2b4a758c8f67b4691e76e97",
+  "predictions_sha256": "cd3eafbaf4eff36b329e9fe0b47759d65cae2850a3fd8043a80dd30f6b9e0d20",
+  "task_windows": 196927,
+  "forecast_windows": 41230,
+  "forecast_config_sha256": "73b8fab69ce40537f60d3c8f7aceca8d5563a45836feff488083af0c9ee4b8f9",
+  "reader_config_sha256": "0658e9e3bc9ba71ee45dcf1509cedcecc76b0c62325525a4062f0eb5659d8f52",
+  "sft_config_sha256": "0793360d5dbb13e76955e17c606d5a50ed7c9957c5100dc290cd48619efd399a",
+  "comparison_source_sha256": "76c97236170b4a86c46cdd339f114d201446f8ee3e3667fd9d0988f5eef6d5dc",
+  "epoch5_weights": {
+    "model-00001-of-00005.safetensors": "7ef58e7879e874c05e23f7ae73c1c0ef4175fd37cd6473b47586bfb5a899bd6d",
+    "model-00002-of-00005.safetensors": "6f9137dbb988626c6c140a54f84d8278512b742761bf12f0a842d1f96ca2e388",
+    "model-00003-of-00005.safetensors": "224707ade01a49f9b4d15ded0928508cdca843a27bb02a4b9dd3c8889ac38d63",
+    "model-00004-of-00005.safetensors": "bbb06bd16f8bc799a7de174aef51250a490d854d4e685ab465d7465517c4ea61",
+    "model-00005-of-00005.safetensors": "2d7578412fca25e7791d47aa67f9d31ac780bdb873206dcaba5de2d311272383"
+  },
+  "scorer_sha256": "8443e8a4396be3d489af9e1826ce306bd0868168978dfd56382033fcdf7e5ec1"
+}

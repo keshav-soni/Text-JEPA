@@ -1,6 +1,6 @@
 # ALFWorld decoder transfer tasks
 
-The starting point is the projection trained to reconstruct the current observation. Each input state is the 768-dimensional mean of the non-padding ModernBERT tokens for the ordinary Text-JEPA history, including the goal, prior observations and commands, and the current observation. Each vector becomes one soft token for frozen Qwen3-4B. The new task instruction is supplied to Qwen as text. The reconstruction checkpoint can be evaluated directly on these prompts. [Reconstruction baseline and mixed-decoder comparison](../../results/alfworld/text-jepa/decoder_tasks/README.md)
+The starting point is the projection trained to reconstruct the current observation. Each input state is the 768-dimensional mean of the non-padding ModernBERT tokens for the ordinary Text-JEPA history, including the goal, prior observations and commands, and the current observation. Each vector becomes one soft token for frozen Qwen3-4B. The new task instruction is supplied to Qwen as text. The reconstruction checkpoint can be evaluated directly on these prompts. [Reconstruction baseline and mixed-decoder comparison](../../results/alfworld/text-jepa/decoder_tasks/original_projector/current_state/README.md)
 
 ## Task definitions
 
@@ -64,4 +64,4 @@ All inverse references matched the recorded command between adjacent rows of the
 
 The reconstruction-only checkpoint also completed a 28-example development smoke test, four per task. It matched three of four validity answers and had zero strict reference matches on the other six tasks. None of its four plans won. Some short-answer responses contained prose, which the label-only scorer rejects. This sample checks the inference path and answer format. A model comparison requires a larger panel. [Development outputs](../../runs/decoder_tasks/dev_smoke.jsonl) · [Scores and denominators](../../runs/decoder_tasks/dev_smoke_scores.json)
 
-[3,000-update mixed decoder results and baseline comparisons](../../results/alfworld/text-jepa/decoder_tasks/README.md)
+[3,000-update mixed decoder results and baseline comparisons](../../results/alfworld/text-jepa/decoder_tasks/original_projector/current_state/README.md)

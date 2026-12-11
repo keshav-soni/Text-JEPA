@@ -1,0 +1,517 @@
+{
+  "inputs_sha256": "b4047897625a6bd1c1f3abc16491b74589914a3398ce5f8d698930870618a43e",
+  "values": [
+    [
+      "The substance is focused on.",
+      true
+    ],
+    [
+      "The substance is focused on.",
+      true
+    ],
+    [
+      "The substance is focused on.",
+      true
+    ],
+    [
+      "The cupboard is now open.",
+      true
+    ],
+    [
+      "The cupboard is already open.",
+      true
+    ],
+    [
+      "The substance is focused on.",
+      true
+    ],
+    [
+      "The substance is focused on.",
+      true
+    ],
+    [
+      "The substance is observed to be focused on.",
+      true
+    ],
+    [
+      "The substance is focused on.",
+      true
+    ],
+    [
+      "The cupboard is now open.",
+      true
+    ],
+    [
+      "The cupboard is already open.",
+      true
+    ],
+    [
+      "The freezer is now open.",
+      true
+    ],
+    [
+      "The freezer is already activated.",
+      true
+    ],
+    [
+      "You decide to move the metal spoon to the freezer.",
+      true
+    ],
+    [
+      "you decide to move the aluminium spoon to the refrigerator.",
+      true
+    ],
+    [
+      "You decide to examine the thermostat.",
+      true
+    ],
+    [
+      "You decide to melt the lead.",
+      true
+    ],
+    [
+      "You decide to move the metal spoon to the freezer.",
+      true
+    ],
+    [
+      "You move the metal pot to the freezer.",
+      true
+    ],
+    [
+      "a substance called sodium chloride",
+      true
+    ],
+    [
+      "a substance called sodium hydroxide",
+      true
+    ],
+    [
+      "a substance called sodium hydroxide",
+      true
+    ],
+    [
+      "a substance called sodium",
+      true
+    ],
+    [
+      "a substance called solidified water",
+      true
+    ],
+    [
+      "a substance called mercury",
+      true
+    ],
+    [
+      "a substance called undissociated hydrogen substance",
+      true
+    ],
+    [
+      "a substance called undissociated hydrogen substance",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 9 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 9 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 9 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 9 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 9 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 9 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 9 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 9 degrees celsius",
+      true
+    ],
+    [
+      "a substance called mercury",
+      true
+    ],
+    [
+      "a substance called mercury",
+      true
+    ],
+    [
+      "a substance called mercury",
+      true
+    ],
+    [
+      "a substance called mercury",
+      true
+    ],
+    [
+      "a substance called mercury",
+      true
+    ],
+    [
+      "a substance called mercury",
+      true
+    ],
+    [
+      "a substance called mercury",
+      true
+    ],
+    [
+      "a substance called mercury",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 7 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 8 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 8 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 8 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 8 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 8 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 8 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 8 degrees celsius",
+      true
+    ],
+    [
+      "a substance called 'distillated water'",
+      true
+    ],
+    [
+      "a substance called distillated water",
+      true
+    ],
+    [
+      "a substance called mercury",
+      true
+    ],
+    [
+      "a substance called mercury",
+      true
+    ],
+    [
+      "a substance called mercury",
+      true
+    ],
+    [
+      "a substance called mercury",
+      true
+    ],
+    [
+      "a substance called mercury",
+      true
+    ],
+    [
+      "a substance called mercury",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 5 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 5 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 6 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 8 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 8 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 8 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 8 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 8 degrees celsius",
+      true
+    ],
+    [
+      "a substance called \"thermometer\"",
+      true
+    ],
+    [
+      "a substance called mercury",
+      true
+    ],
+    [
+      "a substance called mercury",
+      true
+    ],
+    [
+      "a substance called mercury",
+      true
+    ],
+    [
+      "a substance called mercury",
+      true
+    ],
+    [
+      "a substance called mercury",
+      true
+    ],
+    [
+      "a substance called mercury",
+      true
+    ],
+    [
+      "a substance called mercury",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 5 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 37 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 4 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 4 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 5 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 5 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 5 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 6 degrees celsius",
+      true
+    ],
+    [
+      "a substance called 'thermometer'",
+      true
+    ],
+    [
+      "a substance called 'thermometer'",
+      true
+    ],
+    [
+      "a substance called mercury",
+      true
+    ],
+    [
+      "a substance called mercury",
+      true
+    ],
+    [
+      "a substance called mercury",
+      true
+    ],
+    [
+      "a substance called mercury",
+      true
+    ],
+    [
+      "a substance called mercury",
+      true
+    ],
+    [
+      "a substance called mercury",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 37 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 37 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 37 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 37 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 37 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 37 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 4 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 5 degrees celsius",
+      true
+    ],
+    [
+      "a substance called 'thermometer'",
+      true
+    ],
+    [
+      "a substance called 'thermometer'",
+      true
+    ],
+    [
+      "a substance called mercury",
+      true
+    ],
+    [
+      "a substance called mercury",
+      true
+    ],
+    [
+      "a substance called mercury",
+      true
+    ],
+    [
+      "a substance called mercury",
+      true
+    ],
+    [
+      "a substance called mercury",
+      true
+    ],
+    [
+      "a substance called 'thermometer'",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 40 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 37 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 37 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 37 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 37 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 37 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 37 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 37 degrees celsius",
+      true
+    ],
+    [
+      "a substance called 'thermos' is found in the kitchen.",
+      true
+    ],
+    [
+      "a substance called 'thermometer'",
+      true
+    ],
+    [
+      "a substance called 'thermometer'",
+      true
+    ],
+    [
+      "a substance called mercury",
+      true
+    ],
+    [
+      "a substance called mercury",
+      true
+    ],
+    [
+      "a substance called mercury",
+      true
+    ],
+    [
+      "a substance called mercury",
+      true
+    ],
+    [
+      "a substance called mercury",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 4 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 40 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 37 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 37 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 2 degrees celsius",
+      true
+    ]
+  ]
+}

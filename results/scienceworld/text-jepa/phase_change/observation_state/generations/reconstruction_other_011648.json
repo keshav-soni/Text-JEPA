@@ -1,0 +1,517 @@
+{
+  "inputs_sha256": "423771330112089476baa5a09b237fc21da7a6cabc84750370795d0d8dff870c",
+  "values": [
+    [
+      "The environment observation is: \"The focus is on the 'light' object.\"",
+      true
+    ],
+    [
+      "The environment observation is: \"The focus is on the 'light'.\"",
+      true
+    ],
+    [
+      "You focus on the lead.",
+      true
+    ],
+    [
+      "The only thing that is observed in the environment is the agent's action, which is to \"focus on the agent\". Therefore, the observation text is:\n\n\"focus on the agent\"",
+      true
+    ],
+    [
+      "This room has the following items:\n- A focus (the only thing in the room)\n- A substance called \"lead\" (a solid)\n- A substance called \"sugar\" (a solid)\n- A substance called \"silver\" (a solid)\n- A substance called \"uva-ube\" (a solid)\n- A substance called \"zinc\" (a solid)\n- A thermometer\n- A transparent cube called \"lead\" (a solid)\n- A transparent cube called \"sugar\" (a solid)\n- A transparent cube called \"silver\" (a solid)\n- A transparent cube called \"uva-ube\" (a solid)\n- A transparent cube called \"zinc\" (a solid)\n- A wall\n- A window, which is closed and has a fog\n- A door to the north, which is closed\n- A door to the south, which is closed\n- A door to the east, which is closed\n- A door to the west, which is open\n- The substances in the surroundings are: lead, sugar, silver, uva-ube, zinc\n- The substances in the room are: lead (a solid), sugar (a solid), silver (a solid), uva-ube (a solid), zinc (a solid)\n- The substances that can be seen through the window are: lead (a solid), sugar (a solid), silver (a solid), uva-ube (a solid), zinc (a solid)\n- The environment is at a temperature of 23.0 degrees Celsius.",
+      true
+    ],
+    [
+      "This room has the following objects:\n- A substance called Agfa (it is transparent)\n- A substance called Agnos (it is transparent)\n- A substance called Beryllium (it is transparent)\n- A substance called Cadmium(II)sulphide (it is transparent)\n- A substance called Cream of broccoli (it is transparent)\n- A substance called D (it is transparent)\n- A substance called Earth (it is transparent)\n- A substance called Ginger (it is transparent)\n- A substance called Lead(II)iodide (it is transparent)\n- A substance called Nickel (it is transparent)\n- A substance called Oxygen gas (it is transparent)\n- A substance called Radon (it is transparent)\n- A substance called Salt (it is transparent)\n- A substance called Silver (it is transparent)\n- A substance called Water (it is transparent)\n- A substance called Yolk of broccoli (it is transparent)\n- The observer is standing in a room with a door to the north, a door to the south, a door to the west, and a door to the east. The room has a chair, a fridge, and a oven. The chair is covered in a blue cloth. The fridge is open. The oven is closed. The oven has a handle. The oven is made of metal. The oven is on the north wall. The oven is to the north of the chair. The chair is to the south of the fridge. The chair is to the west of the oven. The chair is to the east of the fridge. The chair is to the south of the oven. The chair is to the west of the oven. The chair is to the east of the fridge. The chair is to the south of the oven. The chair is to the west of the oven. The chair is to the east of the fridge. The chair is to the south of the oven",
+      false
+    ],
+    [
+      "This room has the following items:\n- A focus (the agent)\n- A lightbulb (the agent is facing it)\n- A chair\n- A television\n- A fridge\n- A spoon\n- A bowl\n- A cup\n- A knife\n- A chair\n- A window\n- A thermometer\n- A clock\n- A wall\n- A door (closed)\n- A sink\n- A stove\n- A chair\n- A table\n- A chair\n- A chair\n- A chair\n- A chair\n- A chair\n- A chair\n- A chair\n- A chair\n- A chair\n- A chair\n- A chair\n- A chair\n- A chair\n- A chair\n- A chair\n- A chair\n- A chair\n- A chair\n- A chair\n- A chair\n- A chair\n- A chair\n- A chair\n- A chair\n- A chair\n- A chair\n- A chair\n- A chair\n- A chair\n- A chair\n- A chair\n- A chair\n- A chair\n- A chair\n- A chair\n- A chair\n- A chair\n- A chair\n- A chair\n- A chair\n- A chair\n- A chair\n- A chair\n- A chair\n- A chair\n- A chair\n- A chair\n- A chair\n- A chair\n- A chair\n- A chair\n- A chair\n- A chair\n- A chair\n- A chair\n- A chair\n- A chair\n- A chair\n- A chair\n- A chair\n- A chair\n- A chair\n- A chair\n- A chair\n- A chair\n- A chair\n- A chair\n- A chair\n- A chair\n- A chair\n- A chair\n- A chair\n- A chair",
+      false
+    ],
+    [
+      "The cupboard is now open.",
+      true
+    ],
+    [
+      "The cupboard is now open.",
+      true
+    ],
+    [
+      "The cupboard is now open.",
+      true
+    ],
+    [
+      "The cupboard is now open.",
+      true
+    ],
+    [
+      "The cupboard is now open.",
+      true
+    ],
+    [
+      "The cupboard is now open.",
+      true
+    ],
+    [
+      "The cupboard is now open.",
+      true
+    ],
+    [
+      "The cupboard is now open.",
+      true
+    ],
+    [
+      "You move the metal pot to the inventory.",
+      true
+    ],
+    [
+      "You move the glass of mercury to the inventory.",
+      true
+    ],
+    [
+      "You move the glass of lead to the inventory.",
+      true
+    ],
+    [
+      "You focus on the lead.",
+      true
+    ],
+    [
+      "You move the lead to the center of the pan.",
+      true
+    ],
+    [
+      "You move the lead to the metal pot.",
+      true
+    ],
+    [
+      "You move the lead to the center of the pan.",
+      true
+    ],
+    [
+      "You focus on the mercury.",
+      true
+    ],
+    [
+      "You move the metal pot to the inventory.",
+      true
+    ],
+    [
+      "You move the metal pot to the inventory.",
+      true
+    ],
+    [
+      "You move the metal pot to the inventory.",
+      true
+    ],
+    [
+      "You move the metal pot to the inventory.",
+      true
+    ],
+    [
+      "You move the metal pot to the inventory.",
+      true
+    ],
+    [
+      "You move the metal pot to the inventory.",
+      true
+    ],
+    [
+      "You move the metal pot to the inventory.",
+      true
+    ],
+    [
+      "You move the metal pot to the inventory.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "You move to the outside.",
+      true
+    ],
+    [
+      "You move to the outside.",
+      true
+    ],
+    [
+      "You move to the outside.",
+      true
+    ],
+    [
+      "You move to the outside.",
+      true
+    ],
+    [
+      "You move to the outside.",
+      true
+    ],
+    [
+      "You move to the outside.",
+      true
+    ],
+    [
+      "You move to the outside.",
+      true
+    ],
+    [
+      "You move to the outside.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "You move to the foundry.",
+      true
+    ],
+    [
+      "You move to the foundry.",
+      true
+    ],
+    [
+      "You move to the foundry.",
+      true
+    ],
+    [
+      "You move to the foundry.",
+      true
+    ],
+    [
+      "You move to the foundry.",
+      true
+    ],
+    [
+      "You move to the foundry.",
+      true
+    ],
+    [
+      "You move to the foundry.",
+      true
+    ],
+    [
+      "You move to the foundry.",
+      true
+    ],
+    [
+      "The blast furnace is now open.",
+      true
+    ],
+    [
+      "The blast furnace is now open.",
+      true
+    ],
+    [
+      "The blast furnace is now open.",
+      true
+    ],
+    [
+      "The blast furnace is now open.",
+      true
+    ],
+    [
+      "The blast furnace is now open.",
+      true
+    ],
+    [
+      "The blast furnace is now open.",
+      true
+    ],
+    [
+      "The blast furnace is now open.",
+      true
+    ],
+    [
+      "The blast furnace is now open.",
+      true
+    ],
+    [
+      "You move the metal pot to the blast furnace.",
+      true
+    ],
+    [
+      "You move the metal pot to the blast furnace.",
+      true
+    ],
+    [
+      "You move the metal pot to the blast furnace.",
+      true
+    ],
+    [
+      "You move the metal pot to the blast furnace.",
+      true
+    ],
+    [
+      "You move the metal pot to the blast furnace.",
+      true
+    ],
+    [
+      "You move the metal pot to the blast furnace.",
+      true
+    ],
+    [
+      "You move the metal pot to the blast furnace.",
+      true
+    ],
+    [
+      "You move the metal pot to the blast furnace.",
+      true
+    ],
+    [
+      "The blast furnace is now activated.",
+      true
+    ],
+    [
+      "The blast furnace is now activated.",
+      true
+    ],
+    [
+      "The blast furnace is now activated.",
+      true
+    ],
+    [
+      "The blast furnace is now activated.",
+      true
+    ],
+    [
+      "The blast furnace is now activated.",
+      true
+    ],
+    [
+      "The blast furnace is now activated.",
+      true
+    ],
+    [
+      "The blast furnace is now activated.",
+      true
+    ],
+    [
+      "The blast furnace is now activated.",
+      true
+    ],
+    [
+      "a substance called lead",
+      true
+    ],
+    [
+      "a substance called lead",
+      true
+    ],
+    [
+      "a substance called lead",
+      true
+    ],
+    [
+      "a substance called lead",
+      true
+    ],
+    [
+      "a substance called lead",
+      true
+    ],
+    [
+      "a substance called lead",
+      true
+    ],
+    [
+      "a substance called lead",
+      true
+    ],
+    [
+      "a substance called lead",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 83 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 83 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 83 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 83 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 83 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 83 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 83 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 83 degrees celsius",
+      true
+    ],
+    [
+      "a substance called lead",
+      true
+    ],
+    [
+      "a substance called lead",
+      true
+    ],
+    [
+      "a substance called lead",
+      true
+    ],
+    [
+      "a substance called water",
+      true
+    ],
+    [
+      "a substance called water",
+      true
+    ],
+    [
+      "a substance called water",
+      true
+    ],
+    [
+      "a substance called lead",
+      true
+    ],
+    [
+      "a substance called water",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 368 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 253 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 258 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 233 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 25 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 25 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 25 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 25 degrees celsius",
+      true
+    ],
+    [
+      "a substance called lead",
+      true
+    ],
+    [
+      "a substance called lead",
+      true
+    ],
+    [
+      "a substance called lead",
+      true
+    ],
+    [
+      "a substance called lead",
+      true
+    ],
+    [
+      "a substance called lead",
+      true
+    ],
+    [
+      "a substance called lead",
+      true
+    ],
+    [
+      "a substance called lead",
+      true
+    ],
+    [
+      "a substance called lead",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 368 degrees celsius",
+      true
+    ]
+  ]
+}

@@ -5,7 +5,7 @@
       "cls",
       "masked_mean"
     ],
-    "backbone": "/home/ubuntu/Text-JEPA/.cache/runtime/hf-home/hub/models--answerdotai--ModernBERT-base/snapshots/8949b909ec900327062f0ebf497f51aef5e6f0c8",
+    "backbone": "/home/ubuntu/text-wm/Text-JEPA/.cache/runtime/hf-home/hub/models--answerdotai--ModernBERT-base/snapshots/8949b909ec900327062f0ebf497f51aef5e6f0c8",
     "model": {
       "latent_dim": 768
     },
@@ -33,7 +33,7 @@
     "seed": 42
   },
   "reference_checkpoint": {
-    "checkpoint": "/home/ubuntu/Text-JEPA/runs/modernbert_b64_6k/checkpoints/step_006000.pt",
+    "checkpoint": "/home/ubuntu/text-wm/Text-JEPA/runs/modernbert_b64_6k/checkpoints/step_006000.pt",
     "checkpoint_sha256": "b09b7c9c4aa095d518b54da3421fb31b259e214509e8c3ea793b6781c7d51840",
     "encoder_updates": 6000
   },

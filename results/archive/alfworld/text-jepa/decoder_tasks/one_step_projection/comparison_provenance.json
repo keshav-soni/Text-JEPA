@@ -1,0 +1,177 @@
+{
+  "training": {
+    "encoded_control": {
+      "recipe": {
+        "qwen_path": "/home/ubuntu/Text-JEPA/.cache/runtime/hf-home/hub/models--Qwen--Qwen3-4B/snapshots/1cfa9a7208912126459214e8b04321603b3df60c",
+        "backbone": "/home/ubuntu/Text-JEPA/.cache/runtime/hf-home/hub/models--answerdotai--ModernBERT-base/snapshots/8949b909ec900327062f0ebf497f51aef5e6f0c8",
+        "encoder_weights_sha256": "340ac08b74eef0d7bdec2d7981a6a3d4249bf0e6aab60634b72ad02c2b8023a9",
+        "split_sha256": "9708c77b5d9711db9a06df2f826a0f3bf5a5cd7779a1584fda40fd8f470b1283",
+        "state_manifest_sha256": "f49720b4644fa628704a313f61c484b500deed7e774879d0d5439b8c411642af",
+        "dataset_manifest_sha256": "fd6bd494e203669c7a1a17808bb80f36ef59bf11918896af88e4e9e5d6b00c82",
+        "reconstruction_features_sha256": "c1c651352e7adbb3e439d1684cf5e679d8cae712b1bcc708b6f0b13c42b28953",
+        "seed": 42,
+        "steps": 3000,
+        "batch_size": 64,
+        "lr": 0.001,
+        "warmup": 100,
+        "final_lr": 1e-05,
+        "family_sampling": "21 per family plus 1 rotating; state QA sampled uniformly by subtype",
+        "initialization": "fresh",
+        "source_sha256": "2f3a891f7ff77e7a05d12c78fd08a7afda80f1ee2951474868349bb0b6376229",
+        "current_only": true,
+        "masked_inverse_views_sha256": "c581b6a67ffe5f748599a216009309b2ce9a73fe5ffc2a48ce4aef43f1e3c558",
+        "reconstruction_sampling": "shuffled complete epochs before repeats",
+        "observation_training_input": "encoded_successor",
+        "observation_targets": "successor observations of recorded transitions"
+      },
+      "counts": {
+        "reconstruction": 64000,
+        "agent_location": 15962,
+        "previous_valid": 15891,
+        "holding": 16047,
+        "object_location": 16100,
+        "inverse": 64000
+      },
+      "coverage": {
+        "train_frames": 47761,
+        "draws": 64000,
+        "unique_frames": 47761,
+        "repeated_draws": 16239
+      }
+    },
+    "forecast": {
+      "recipe": {
+        "qwen_path": "/home/ubuntu/Text-JEPA/.cache/runtime/hf-home/hub/models--Qwen--Qwen3-4B/snapshots/1cfa9a7208912126459214e8b04321603b3df60c",
+        "backbone": "/home/ubuntu/Text-JEPA/.cache/runtime/hf-home/hub/models--answerdotai--ModernBERT-base/snapshots/8949b909ec900327062f0ebf497f51aef5e6f0c8",
+        "encoder_weights_sha256": "340ac08b74eef0d7bdec2d7981a6a3d4249bf0e6aab60634b72ad02c2b8023a9",
+        "split_sha256": "9708c77b5d9711db9a06df2f826a0f3bf5a5cd7779a1584fda40fd8f470b1283",
+        "state_manifest_sha256": "f49720b4644fa628704a313f61c484b500deed7e774879d0d5439b8c411642af",
+        "dataset_manifest_sha256": "fd6bd494e203669c7a1a17808bb80f36ef59bf11918896af88e4e9e5d6b00c82",
+        "reconstruction_features_sha256": "c1c651352e7adbb3e439d1684cf5e679d8cae712b1bcc708b6f0b13c42b28953",
+        "seed": 42,
+        "steps": 3000,
+        "batch_size": 64,
+        "lr": 0.001,
+        "warmup": 100,
+        "final_lr": 1e-05,
+        "family_sampling": "21 per family plus 1 rotating; state QA sampled uniformly by subtype",
+        "initialization": "fresh",
+        "source_sha256": "2f3a891f7ff77e7a05d12c78fd08a7afda80f1ee2951474868349bb0b6376229",
+        "current_only": true,
+        "masked_inverse_views_sha256": "c581b6a67ffe5f748599a216009309b2ce9a73fe5ffc2a48ce4aef43f1e3c558",
+        "reconstruction_sampling": "shuffled complete epochs before repeats",
+        "one_step_manifest_sha256": "2bb48be29ec7b7c617e06d077b58eca01cac6472d56138328a3319c649254ea5",
+        "dynamics_checkpoint_sha256": "4b5d0f43c9023a28bcd5e0e52d99460804db1e72ffd2b191b20f53b955393ca2",
+        "observation_training_input": "one_step_forecast",
+        "observation_targets": "successor observations of recorded transitions"
+      },
+      "counts": {
+        "reconstruction": 64000,
+        "agent_location": 15962,
+        "previous_valid": 15891,
+        "holding": 16047,
+        "object_location": 16100,
+        "inverse": 64000
+      },
+      "coverage": {
+        "train_frames": 47761,
+        "draws": 64000,
+        "unique_frames": 47761,
+        "repeated_draws": 16239
+      }
+    }
+  },
+  "verified_evaluations": {
+    "figure2": {
+      "projection_sha256": "71600df08043189c1d44df7805f611c3e0a431e11ad456a48f912128e35286a9",
+      "source_sha256": "0f0504b94240c30573d129a526fc7fe53b006a604c10a6768aec74d0f46a8697",
+      "batch_size": 96,
+      "masked_inverse_views_sha256": "c581b6a67ffe5f748599a216009309b2ce9a73fe5ffc2a48ce4aef43f1e3c558",
+      "dynamics_checkpoint_sha256": "4b5d0f43c9023a28bcd5e0e52d99460804db1e72ffd2b191b20f53b955393ca2",
+      "split": "test",
+      "games": 140,
+      "horizons": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "task_windows": 29394,
+      "unique_generations": 32863,
+      "dataset_sha256": "fd6bd494e203669c7a1a17808bb80f36ef59bf11918896af88e4e9e5d6b00c82",
+      "predictions_sha256": "12bbee11277a6e5d0dccdc2db922dac02cc1401dbd17cde97211e47f49d4f3bb",
+      "qwen_snapshot": "1cfa9a7208912126459214e8b04321603b3df60c",
+      "qa_token_cap": 192,
+      "reconstruction_token_cap": 387
+    },
+    "encoded_control": {
+      "projection_sha256": "026bcf5d9639b99b99472e92ae5bdc456c27f60ecfe5cf5f578e40d2d8c209ba",
+      "source_sha256": "0f0504b94240c30573d129a526fc7fe53b006a604c10a6768aec74d0f46a8697",
+      "batch_size": 96,
+      "masked_inverse_views_sha256": "c581b6a67ffe5f748599a216009309b2ce9a73fe5ffc2a48ce4aef43f1e3c558",
+      "dynamics_checkpoint_sha256": "4b5d0f43c9023a28bcd5e0e52d99460804db1e72ffd2b191b20f53b955393ca2",
+      "split": "test",
+      "games": 140,
+      "horizons": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "task_windows": 29394,
+      "unique_generations": 32863,
+      "dataset_sha256": "fd6bd494e203669c7a1a17808bb80f36ef59bf11918896af88e4e9e5d6b00c82",
+      "predictions_sha256": "b96f02e8483dd9049b4132452f7179b0634baaa3818dbc323a779ed6478a0603",
+      "qwen_snapshot": "1cfa9a7208912126459214e8b04321603b3df60c",
+      "qa_token_cap": 192,
+      "reconstruction_token_cap": 387
+    },
+    "forecast": {
+      "projection_sha256": "174f4fe96273c5b49db0645ae122285d3e8fcb1191395e4c86ccd0e50fd5b88a",
+      "source_sha256": "0f0504b94240c30573d129a526fc7fe53b006a604c10a6768aec74d0f46a8697",
+      "batch_size": 96,
+      "masked_inverse_views_sha256": "c581b6a67ffe5f748599a216009309b2ce9a73fe5ffc2a48ce4aef43f1e3c558",
+      "dynamics_checkpoint_sha256": "4b5d0f43c9023a28bcd5e0e52d99460804db1e72ffd2b191b20f53b955393ca2",
+      "split": "test",
+      "games": 140,
+      "horizons": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "task_windows": 29394,
+      "unique_generations": 32863,
+      "dataset_sha256": "fd6bd494e203669c7a1a17808bb80f36ef59bf11918896af88e4e9e5d6b00c82",
+      "predictions_sha256": "a0dcd88edd3090d8847c5cf5832c32ba792f0ae3e25e458569cbfc5513779a8b",
+      "qwen_snapshot": "1cfa9a7208912126459214e8b04321603b3df60c",
+      "qa_token_cap": 192,
+      "reconstruction_token_cap": 387
+    }
+  },
+  "score_sha256": "1dce96b3ff0b0fbaf290c1e2a1a226c94e4bf0f77ec9e1c16a976001045e38f0",
+  "pairing": "identical trajectory, start, end, task, prompt and answers",
+  "bootstrap": "2000 paired game resamples within each horizon",
+  "source_sha256": "934b78da4ecdbeed39f049905e1be3968d0b81d17579807c210daffbf17abba6"
+}

@@ -1,0 +1,517 @@
+{
+  "inputs_sha256": "6cb0497d8c0dc6e434f87ac428f34fa1952e4391efc201d7494469cd055a1cd3",
+  "values": [
+    [
+      "the thermometer measures a temperature of 34 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 34 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 35 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 343 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 343 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 358 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 34 degrees celsius",
+      true
+    ],
+    [
+      "You move the object to the 'green' location.",
+      true
+    ],
+    [
+      "The door is already open.",
+      true
+    ],
+    [
+      "The door is already open.",
+      true
+    ],
+    [
+      "The door is already open.",
+      true
+    ],
+    [
+      "The door is already open.",
+      true
+    ],
+    [
+      "a substance called 'med'",
+      true
+    ],
+    [
+      "The door is already open.",
+      true
+    ],
+    [
+      "The door is already open.",
+      true
+    ],
+    [
+      "You move to the outside.",
+      true
+    ],
+    [
+      "You move to the outside.",
+      true
+    ],
+    [
+      "You move to the outside.",
+      true
+    ],
+    [
+      "You move to the outside.",
+      true
+    ],
+    [
+      "You move to the outside.",
+      true
+    ],
+    [
+      "You move to the outside.",
+      true
+    ],
+    [
+      "You move to the outside.",
+      true
+    ],
+    [
+      "You move to the outside.",
+      true
+    ],
+    [
+      "You move to the outside.",
+      true
+    ],
+    [
+      "You move to the outside.",
+      true
+    ],
+    [
+      "You move to the outside.",
+      true
+    ],
+    [
+      "You move to the outside.",
+      true
+    ],
+    [
+      "You move to the kitchen.",
+      true
+    ],
+    [
+      "You move to the outside.",
+      true
+    ],
+    [
+      "You move to the kitchen.",
+      true
+    ],
+    [
+      "You move to the kitchen.",
+      true
+    ],
+    [
+      "You move to the kitchen.",
+      true
+    ],
+    [
+      "You move to the kitchen.",
+      true
+    ],
+    [
+      "You focus on the red box.",
+      true
+    ],
+    [
+      "You move to the kitchen.",
+      true
+    ],
+    [
+      "You move to the kitchen.",
+      true
+    ],
+    [
+      "You focus on the yellow box.",
+      true
+    ],
+    [
+      "You move to the kitchen.",
+      true
+    ],
+    [
+      "You focus on the green box.",
+      true
+    ],
+    [
+      "You focus on the orange box.",
+      true
+    ],
+    [
+      "You focus on the red box.",
+      true
+    ],
+    [
+      "You focus on the yellow box.",
+      true
+    ],
+    [
+      "You focus on the yellow box.",
+      true
+    ],
+    [
+      "You focus on the yellow box.",
+      true
+    ],
+    [
+      "You focus on the yellow box.",
+      true
+    ],
+    [
+      "You focus on the yellow box.",
+      true
+    ],
+    [
+      "You focus on the yellow box.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "You move to the hallway.",
+      true
+    ],
+    [
+      "You move to the hallway.",
+      true
+    ],
+    [
+      "You move to the hallway.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "You move to the kitchen.",
+      true
+    ],
+    [
+      "You move to the kitchen.",
+      true
+    ],
+    [
+      "You move to the kitchen.",
+      true
+    ],
+    [
+      "You move to the kitchen.",
+      true
+    ],
+    [
+      "You move to the kitchen.",
+      true
+    ],
+    [
+      "You move the thermometer to the inventory.",
+      true
+    ],
+    [
+      "You move the thermometer to the inventory.",
+      true
+    ],
+    [
+      "You move the thermometer to the inventory.",
+      true
+    ],
+    [
+      "You move the thermometer to the inventory.",
+      true
+    ],
+    [
+      "You move the thermometer to the inventory.",
+      true
+    ],
+    [
+      "You move the thermometer to the inventory.",
+      true
+    ],
+    [
+      "You move the thermometer to the inventory.",
+      true
+    ],
+    [
+      "You focus on the thermometer.",
+      true
+    ],
+    [
+      "You focus on the thermometer.",
+      true
+    ],
+    [
+      "You focus on the thermometer.",
+      true
+    ],
+    [
+      "You focus on the thermometer.",
+      true
+    ],
+    [
+      "You focus on the thermometer.",
+      true
+    ],
+    [
+      "You focus on the thermometer.",
+      true
+    ],
+    [
+      "You focus on the thermometer.",
+      true
+    ],
+    [
+      "You focus on the thermometer.",
+      true
+    ],
+    [
+      "You focus on the solid unknown substance B.",
+      true
+    ],
+    [
+      "You place the agent in the container.",
+      true
+    ],
+    [
+      "You focus on the solid unknown substance (B) and the solid substance (C).",
+      true
+    ],
+    [
+      "You focus on the unknown substance 'other' in compartment A.",
+      true
+    ],
+    [
+      "You focus on the unknown substance 'other' in compartment 1. You notice that the unknown substance 'other' is a liquid. You also notice that the surrounding area is dark. You hear a knocking sound. You hear a loud noise. You notice that the thermometer is in the drawer. You notice that the object in compartment 2 is a solid, and that it is not a substance. You notice that the object in compartment 2 is not a substance. You notice that the object in compartment 2 is not a substance. You notice that the object in compartment 2 is not a substance. You notice that the object in compartment 2 is not a substance. You notice that the object in compartment 2 is not a substance. You notice that the object in compartment 2 is not a substance. You notice that the object in compartment 2 is not a substance. You notice that the object in compartment 2 is not a substance. You notice that the object in compartment 2 is not a substance. You notice that the object in compartment 2 is not a substance. You notice that the object in compartment 2 is not a substance. You notice that the object in compartment 2 is not a substance. You notice that the object in compartment 2 is not a substance. You notice that the object in compartment 2 is not a substance. You notice that the object in compartment 2 is not a substance. You notice that the object in compartment 2 is not a substance. You notice that the object in compartment 2 is not a substance. You notice that the object in compartment 2 is not a substance. You notice that the object in compartment 2 is not a substance. You notice that the object in compartment 2 is not a substance. You notice that the object in compartment 2 is not a substance. You notice that the object in compartment 2 is not a substance",
+      false
+    ],
+    [
+      "You focus on the substance unknown (lead(II) oxide) and the thermometer.",
+      true
+    ],
+    [
+      "You focus on the solid unknown substance (1) and the solid unknown substance (2).",
+      true
+    ],
+    [
+      "You focus on the solid unknown substance G.",
+      true
+    ],
+    [
+      "The cupboard is now open.",
+      true
+    ],
+    [
+      "The cupboard is now open.",
+      true
+    ],
+    [
+      "The cupboard is now open.",
+      true
+    ],
+    [
+      "The cupboard is now open.",
+      true
+    ],
+    [
+      "The cupboard is now open.",
+      true
+    ],
+    [
+      "The cupboard is now open.",
+      true
+    ],
+    [
+      "The cupboard is now open.",
+      true
+    ],
+    [
+      "The cupboard is now open.",
+      true
+    ],
+    [
+      "You move the solid unknown substance B to the metal pot.",
+      true
+    ],
+    [
+      "You move the solid unknown substance B to the metal pot.",
+      true
+    ],
+    [
+      "You move the solid unknown substance B to the metal pot.",
+      true
+    ],
+    [
+      "You move the solid unknown substance B to the metal pot.",
+      true
+    ],
+    [
+      "You move the solid unknown substance G to the metal pot.",
+      true
+    ],
+    [
+      "You move the solid unknown substance G to the metal pot.",
+      true
+    ],
+    [
+      "You move the solid unknown substance G to the metal pot.",
+      true
+    ],
+    [
+      "You move the solid unknown substance G to the metal pot.",
+      true
+    ],
+    [
+      "You move the metal pot to the inventory.",
+      true
+    ],
+    [
+      "You move the metal pot to the inventory.",
+      true
+    ],
+    [
+      "You move the metal pot to the inventory.",
+      true
+    ],
+    [
+      "You move the metal pot to the inventory.",
+      true
+    ],
+    [
+      "You move the metal pot to the inventory.",
+      true
+    ],
+    [
+      "You move the metal pot to the inventory.",
+      true
+    ],
+    [
+      "You move the metal pot to the inventory.",
+      true
+    ],
+    [
+      "You move the metal pot to the inventory.",
+      true
+    ],
+    [
+      "You move the metal pot to the stove.",
+      true
+    ],
+    [
+      "You move the metal pot to the stove.",
+      true
+    ],
+    [
+      "You move the metal pot to the stove.",
+      true
+    ],
+    [
+      "You move the metal pot to the stove.",
+      true
+    ],
+    [
+      "You move the metal pot to the stove.",
+      true
+    ],
+    [
+      "You move the metal pot to the stove.",
+      true
+    ],
+    [
+      "You move the metal pot to the stove.",
+      true
+    ],
+    [
+      "You move the metal pot to the stove.",
+      true
+    ],
+    [
+      "The stove is now activated.",
+      true
+    ],
+    [
+      "The stove is now activated.",
+      true
+    ],
+    [
+      "The stove is now activated.",
+      true
+    ],
+    [
+      "The stove is now activated.",
+      true
+    ],
+    [
+      "The stove is now activated.",
+      true
+    ],
+    [
+      "The stove is now activated.",
+      true
+    ],
+    [
+      "The stove is now activated.",
+      true
+    ],
+    [
+      "The stove is now activated.",
+      true
+    ],
+    [
+      "solid unknown substance H",
+      true
+    ],
+    [
+      "solid unknown substance H",
+      true
+    ],
+    [
+      "solid unknown substance H",
+      true
+    ],
+    [
+      "solid unknown substance H",
+      true
+    ]
+  ]
+}

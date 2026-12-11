@@ -1,0 +1,517 @@
+{
+  "inputs_sha256": "4324036d5393c108d1e85f117fd7fe8b2babaecf520e2d4e87f242c58cf4360e",
+  "values": [
+    [
+      "metallic cup, oven mitts, plastic cup, thermometer, wooden box",
+      true
+    ],
+    [
+      "bathroom, copper, copper pot, flask, greenhouse, ice, iron, mirror, oven, paper, plastic, raincoat, rubber, shower, soap, stone, sunshade, umbrella, water, window, yellow, zinc",
+      true
+    ],
+    [
+      "bottle, copper_rimmed_cup, flask, glass_cup, iron_rimmed_cup, liquid, oven, thermometer",
+      true
+    ],
+    [
+      "bathroom, copper_rimmed_cup, doctor's_son, glass_cup, ice_cream, iron_rimmed_cup, kitchen_sink, liquid, mirror, oven, plastic_cup, refrigerator, sink, stove, thermometer, window, yellow_rock",
+      true
+    ],
+    [
+      "metallic mug, wooden bowl",
+      true
+    ],
+    [
+      "metallic cup, oven, water bottle",
+      true
+    ],
+    [
+      "metallic_bottle, mirror, oven, plastic_bottle, thermometer",
+      true
+    ],
+    [
+      "bathroom, copper, glass, iron, lead, mercury, nickel, silver, tin, zinc",
+      true
+    ],
+    [
+      "metal spoon, plastic spoon, water bottle",
+      true
+    ],
+    [
+      "metal spoon, plastic spoon, water bottle",
+      true
+    ],
+    [
+      "bathroom, copper_rimmed_cup, doctor's_son, glass_cup, iron_rimmed_cup, key, locker, locker_key, locker_key_2, locker_key_3, locker_key_4, locker_key_5, locker_key_6, locker_key_7, locker_key_8, locker_key_9, locker_key_10, locker_key_11, locker_key_12, locker_key_13, locker_key_14, locker_key_15, locker_key_16, locker_key_17, locker_key_18, locker_key_19, locker_key_20, locker_key_21, locker_key_22, locker_key_23, locker_key_24, locker_key_25, locker_key_26, locker_key_27, locker_key_28, locker_key_29",
+      false
+    ],
+    [
+      "none",
+      true
+    ],
+    [
+      "metallic spoon, wooden bowl",
+      true
+    ],
+    [
+      "metal pot, wooden bowl",
+      true
+    ],
+    [
+      "metallic cup, oven, plastic cup, water bottle",
+      true
+    ],
+    [
+      "metallic cup, oven, thermometer",
+      true
+    ],
+    [
+      "metal Spoon, wooden bowl, wooden box",
+      true
+    ],
+    [
+      "bottle, copper_rimmed_cup, ethanol, glass_cup, iron_rimmed_cup, liquid, mercury, nickel, potassium, sodium, water, zinc",
+      true
+    ],
+    [
+      "bottle, copper_rimmed_cup, ethanol, glass_cup, liquid, mercury, nickel, oven, potassium, sodium, water, zinc",
+      true
+    ],
+    [
+      "bottle, copper_rimmed_cup, iron_rimmed_cup, liquid, oven, water, yellow_rock",
+      true
+    ],
+    [
+      "metallic_torch, thermometer",
+      true
+    ],
+    [
+      "metallic spoon, wooden bowl",
+      true
+    ],
+    [
+      "metallic cup, wooden bowl",
+      true
+    ],
+    [
+      "metallic cup, oven gloves",
+      true
+    ],
+    [
+      "bathroom, copper, glass, mirror, oven, sink, toilet, window, wooden",
+      true
+    ],
+    [
+      "bathroom, copper, copper pot, flask, glass container, iron, mirror, oven, paper, potassium, silver, water, wooden crate",
+      true
+    ],
+    [
+      "bottle, copper_rimmed_cup, copper_rimmed_cup_with_liquid, glass_cup, liquid, oven, potassium, thermometer, water, yellow_rock",
+      true
+    ],
+    [
+      "bathroom, copper, glass, iron, mirror, oven, sink, stove, toilet, window, wooden",
+      true
+    ],
+    [
+      "metallic spoon, wooden bowl",
+      true
+    ],
+    [
+      "metallic_bottle, oven, plastic_bottle, refractory_cup, wooden_box",
+      true
+    ],
+    [
+      "metallic cup, oven, purple glass sphere, thermometer, water bottle",
+      true
+    ],
+    [
+      "metallic_bottle, note_book, oven, paper_bottle, plastic_bottle, refrigerator, wooden_box",
+      true
+    ],
+    [
+      "metal spoon, plastic spoon, mirror, oven, red cup, red bowl, green cup, green bowl, blue cup, blue bowl, yellow cup, yellow bowl, orange cup, orange bowl, white cup, white bowl, water bottle, alcohol, copper, copper pot, copper pan, copper bowl, copper cup, copper spoon, copper knife, copper fork, copper knife, copper fork, copper knife, copper fork, copper knife, copper fork, copper knife, copper fork, copper knife, copper fork, copper knife, copper fork, copper knife, copper fork, copper knife, copper fork, copper knife, copper fork, copper knife, copper fork, copper knife, copper fork, copper knife, copper fork, copper knife, copper fork, copper knife, copper fork, copper knife, copper fork, copper knife, copper fork, copper knife, copper fork, copper knife, copper fork, copper knife, copper fork, copper knife, copper",
+      false
+    ],
+    [
+      "bathroom, copper, glass, iron, lead, silver, tin, zinc",
+      true
+    ],
+    [
+      "bathroom, copper, glass, iron, lead, silver, tin, zinc",
+      true
+    ],
+    [
+      "none",
+      true
+    ],
+    [
+      "metallic_torch, thermometer",
+      true
+    ],
+    [
+      "metal pot, wooden bowl",
+      true
+    ],
+    [
+      "metallic_bottle, oven_paper, plastic_bottle, thermometer",
+      true
+    ],
+    [
+      "metallic cup, oven, purple glass sphere",
+      true
+    ],
+    [
+      "metal Spoon, wooden bowl",
+      true
+    ],
+    [
+      "bathroom, copper, glass, iron, mirror, oven, sink, toilet, window, wooden",
+      true
+    ],
+    [
+      "bathroom, copper, glass, iron, lead, silver, tin, zinc",
+      true
+    ],
+    [
+      "bathroom, copper, glass, iron, lead, silver, tin, zinc",
+      true
+    ],
+    [
+      "metallic_mirror, oven_mit, thermometer",
+      true
+    ],
+    [
+      "metallic_torch, oven, shovel, thermometer",
+      true
+    ],
+    [
+      "metal pot, wooden bowl",
+      true
+    ],
+    [
+      "bathroom, door, flashlight, mirror, oven, refrigerator, sink, stove, toilet, window, wooden crate",
+      true
+    ],
+    [
+      "metal Spoon, wooden bowl",
+      true
+    ],
+    [
+      "bathroom, copper, dented, flashlight, glass, mirror, oven, refrigerator, shower, sink, toilet, window, wooden",
+      true
+    ],
+    [
+      "bathroom, door, glass, key, locker, mirror, oven, refrigerator, sink, stove, toilet, window",
+      true
+    ],
+    [
+      "bathroom, copper, glass, iron, lead, silver, steel, water, zinc",
+      true
+    ],
+    [
+      "metallic mirror, oven mitts, purple glass cup",
+      true
+    ],
+    [
+      "metalloid, oven, thermometer",
+      true
+    ],
+    [
+      "bathroom, door, flashlight, mirror, oven, refrigerator, shower, sink, toilet, wardrobe, window, yellow, zinc, zinc oxide, zinc sulphate",
+      true
+    ],
+    [
+      "bathroom, copper, glass, mirror, oven, sink, toilet, window, wooden door",
+      true
+    ],
+    [
+      "bathroom, copper, glass, iron, lead, mercury, silver, steel, tin, zinc",
+      true
+    ],
+    [
+      "bathroom, door, glass, key, locker, mirror, oven, refrigerator, sink, stove, toilet, window",
+      true
+    ],
+    [
+      "bathroom, copper, glass, iron, lead, silver, steel, zinc",
+      true
+    ],
+    [
+      "none",
+      true
+    ],
+    [
+      "metallic mirror, oven mitts, parchment paper, plastic container, potassium, potassium hydroxide, potassium nitrate, potassium sulfate, potassium sulfite, potassium sulfite, potassium sulfite, potassium sulfite, potassium sulfite, potassium sulfite, potassium sulfite, potassium sulfite, potassium sulfite, potassium sulfite, potassium sulfite, potassium sulfite, potassium sulfite, potassium sulfite, potassium sulfite, potassium sulfite, potassium sulfite, potassium sulfite, potassium sulfite, potassium sulfite, potassium sulfite, potassium sulfite, potassium sulfite, potassium sulfite, potassium sulfite, potassium sulfite, potassium sulfite, potassium sulfite, potassium sulfite, potassium sulfite, potassium sulfite, potassium sulfite, potassium sulfite, potassium sulfite, potassium sulfite, potassium sulfite, potassium sulfite, potassium sulfite, potassium sulfite, potassium sulfite, potassium sulfite,",
+      false
+    ],
+    [
+      "metallic mirror, wooden bowl, zinc, alcohol, copper, iron, silver, lead, mercury, gold, platinum, nickel, tin, uranium, radon, helium, argon, neon, krypton, xenon, fluorine, chlorine, bromine, iodine, astatine, radium, thorium, protactinium, uranium, neptunium, plutonium, americium, curium, berkelium, californium, einsteinium, fermium, mendelevium, nobelium, lawrencium, rutherfordium, dubnium, seaborgium, moscovium, livermorium, fluorine, chlorine, bromine, iodine, astatine, radium, thorium, protactinium, uranium, neptunium, plutonium, americium, curium, berkelium, californium, einsteinium, fermium,",
+      false
+    ],
+    [
+      "metallic cup, wooden bowl",
+      true
+    ],
+    [
+      "metallic cup, wooden bowl",
+      true
+    ],
+    [
+      "bathroom, thermometer, window glass",
+      true
+    ],
+    [
+      "bathroom, cup, drawer, glass, mirror, oven, sink, toilet, towel, wall, window, yellow, zinc",
+      true
+    ],
+    [
+      "metal Spoon, wooden bowl",
+      true
+    ],
+    [
+      "bathroom, door, flashlight, mirror, oven, refrigerator, shower, sink, toilet, wardrobe, window, yellow, zinc",
+      true
+    ],
+    [
+      "metallic mirror, oven mitts, shovel, thermometer, wooden bowl",
+      true
+    ],
+    [
+      "metallic mirror, oven mitts, parchment paper, plastic container, potassium, salt, silver, sodium, sulfur, thermometer, zinc",
+      true
+    ],
+    [
+      "metallic cup, wooden crate",
+      true
+    ],
+    [
+      "metallic cup, oven gloves, parchment paper, purple glass sphere, thermometer, wooden box",
+      true
+    ],
+    [
+      "metallic cup, wooden bowl",
+      true
+    ],
+    [
+      "metallic_bottle, wooden_box",
+      true
+    ],
+    [
+      "bathroom, cup, drawer, glass, mirror, oven, refrigerator, sink, stove, toilet, washing machine",
+      true
+    ],
+    [
+      "metal Spoon, wooden bowl",
+      true
+    ],
+    [
+      "metallic spoon, wooden bowl",
+      true
+    ],
+    [
+      "metallic mirror, oven mitts, shovel, thermometer, wooden bowl",
+      true
+    ],
+    [
+      "metallic mirror, oven mitts, shovel, thermometer, wooden bowl",
+      true
+    ],
+    [
+      "metallic mirror, oven mitts, purple glass cup",
+      true
+    ],
+    [
+      "metallic spoon, wooden bowl",
+      true
+    ],
+    [
+      "metallic_bottle, note_book, oven, parchment_paper, purple_cup, thermometer, wooden_box",
+      true
+    ],
+    [
+      "bathroom, door, flashlight, mirror, oven, shower, toilet, towel, vacuum, window, shower curtain, shower screen, toilet paper, toilet seat, towel rack, vacuum cleaner, window screen, window shade, shower head, shower tray, toilet paper holder, towel hanger, vacuum hose, shower curtain rod, toilet seat cover, towel rack cover, vacuum cleaner bag, shower screen cover, toilet paper roll, towel hanger cover, vacuum cleaner filter, shower head cover, toilet paper holder cover, towel rack cover, vacuum cleaner bag, shower screen cover, toilet paper roll, towel hanger cover, vacuum cleaner filter, shower head cover, toilet paper holder cover, towel rack cover, vacuum cleaner bag, shower screen cover, toilet paper roll, towel hanger cover, vacuum cleaner filter, shower head cover, toilet paper holder cover, towel rack cover, vacuum cleaner bag, shower screen cover, toilet paper roll, towel hanger cover",
+      false
+    ],
+    [
+      "bathroom, door, flashlight, mirror, oven, refrigerator, shower, sink, toilet, wardrobe, window, yellow, zinc",
+      true
+    ],
+    [
+      "metallic spoon, wooden bowl",
+      true
+    ],
+    [
+      "metallic mirror, oven mitts, wooden bowl",
+      true
+    ],
+    [
+      "metallic mirror, oven mitts, shovel, thermometer, wooden bowl",
+      true
+    ],
+    [
+      "metallic mirror, oven mitts, shovel, thermometer, wooden bowl",
+      true
+    ],
+    [
+      "metallic mirror, oven mitts, purple glass cup",
+      true
+    ],
+    [
+      "metallic_bottle, note_book, oven, parchment_paper, telescope, wooden_box",
+      true
+    ],
+    [
+      "metallic_bottle, note_book, oven, parchment_paper, photograph, thermometer, window_curtain",
+      true
+    ],
+    [
+      "none",
+      true
+    ],
+    [
+      "metallic mirror, oven mitts, shovel, thermometer, wooden bowl",
+      true
+    ],
+    [
+      "metallic spoon, wooden bowl",
+      true
+    ],
+    [
+      "metal pot, wooden bowl",
+      true
+    ],
+    [
+      "metallic mirror, oven mitts, shovel, thermometer, wooden bowl",
+      true
+    ],
+    [
+      "metallic mirror, oven mitts, shovel, thermometer, wooden bowl",
+      true
+    ],
+    [
+      "metallic mirror, oven mitts, purple glass cup",
+      true
+    ],
+    [
+      "metallic_bottle, note_book, oven, parchment_paper, thermometer",
+      true
+    ],
+    [
+      "none",
+      true
+    ],
+    [
+      "metallic mirror, oven mitts, potassium, silver, sunscreen, thermometer, vitamin c, wooden bowl",
+      true
+    ],
+    [
+      "metallic mirror, oven mitts, purple glass cup",
+      true
+    ],
+    [
+      "metallic mirror, oven mitts, thermometer",
+      true
+    ],
+    [
+      "metal pot, wooden bowl",
+      true
+    ],
+    [
+      "metallic mirror, oven mitts, potassium, silver, thermometer, zinc",
+      true
+    ],
+    [
+      "metallic mirror, oven mitts, purple bowl",
+      true
+    ],
+    [
+      "metallic mirror, oven mitts, purple curtain",
+      true
+    ],
+    [
+      "metallic_bottle, note_book, oven, parchment_paper, thermometer",
+      true
+    ],
+    [
+      "metallic spoon, wooden bowl",
+      true
+    ],
+    [
+      "metallic mirror, oven mitts, shovel, thermometer, wooden bowl",
+      true
+    ],
+    [
+      "metallic mirror, oven mitts, plastic container, thermometer, wooden bowl",
+      true
+    ],
+    [
+      "metal pot, wooden bowl",
+      true
+    ],
+    [
+      "metal pot, wooden bowl",
+      true
+    ],
+    [
+      "metal pot, oven mitts",
+      true
+    ],
+    [
+      "metal spoon, wooden bowl",
+      true
+    ],
+    [
+      "metal spoon, wooden bowl",
+      true
+    ],
+    [
+      "metallic mirror, oven mitts, shovel, thermometer, wooden bowl",
+      true
+    ],
+    [
+      "metallic mirror, oven mitts, purple glass",
+      true
+    ],
+    [
+      "metallic cup, oven mitts",
+      true
+    ],
+    [
+      "metal jug, wooden crate",
+      true
+    ],
+    [
+      "metal pot, wooden crate",
+      true
+    ],
+    [
+      "metal pot, wooden crate",
+      true
+    ],
+    [
+      "metal pot, wooden crate",
+      true
+    ],
+    [
+      "none",
+      true
+    ],
+    [
+      "metallic spoon, oven mitts, wooden bowl",
+      true
+    ],
+    [
+      "metallic mirror, oven mitts, thermometer",
+      true
+    ],
+    [
+      "metal pot, wooden crate",
+      true
+    ],
+    [
+      "metal pot, wooden crate",
+      true
+    ]
+  ]
+}

@@ -36,20 +36,15 @@ def score(data: Path, split: str, predictions: dict[str, str]) -> dict:
         metrics = measurements[task]
         exact = guess in answers
         metrics["reference_match"].append(exact)
-        if task == "holding":
-            metrics[
-                "match_empty" if answers == ["none"] else "match_held_object"
-            ].append(exact)
-        elif task == "holding_correct":
-            metrics["recall_" + answers[0]].append(exact)
-        elif task == "dist_to_target":
-            try:
-                metrics["abs_error"].append(abs(int(guess) - int(answers[0])))
-            except ValueError:
-                metrics["abs_error"].append(99)
-                metrics["parse_fail"].append(1.0)
-            else:
-                metrics["parse_fail"].append(0.0)
+        if "recency" in row:
+            metrics["recency_" + row["recency"]].append(exact)
+            if row["recency"] not in ("now", "not seen"):
+                metrics["hidden_previously_seen"].append(exact)
+        elif task == "front_tile":
+            kind = answers[0] if answers[0] in ("empty", "wall") else "object"
+            metrics["tile_" + kind].append(exact)
+        elif task == "relative_heading":
+            metrics["heading_" + answers[0]].append(exact)
         elif task == "inverse":
             verb = answers[0].split()[0]
             metrics["verb_match"].append(bool(guess) and guess.split()[0] == verb)
@@ -59,14 +54,7 @@ def score(data: Path, split: str, predictions: dict[str, str]) -> dict:
         scores = {
             k: dict(n=len(v), score=mean(v))
             for k, v in metrics.items()
-            if k != "abs_error"
         }
-        if "abs_error" in metrics:
-            scores["mae"] = dict(n=len(metrics["abs_error"]), score=mean(metrics["abs_error"]))
-        if task == "holding_correct" and "recall_yes" in metrics and "recall_no" in metrics:
-            scores["balanced_accuracy"] = mean(
-                scores[k]["score"] for k in ("recall_yes", "recall_no")
-            )
         if task == "inverse":
             verb_keys = [k for k in metrics if k.startswith("command_match_verb_")]
             if verb_keys:

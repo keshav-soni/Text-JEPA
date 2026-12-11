@@ -1,0 +1,92 @@
+[
+  {
+    "task": "agent_location",
+    "metric": "exact",
+    "baseline": "encoded",
+    "games": 94,
+    "difference": 0.007801743919229004,
+    "low95": 0.003698293910113252,
+    "high95": 0.012188937493870093
+  },
+  {
+    "task": "agent_location",
+    "metric": "exact",
+    "baseline": "persistence",
+    "games": 94,
+    "difference": 0.1156493804497476,
+    "low95": 0.09228512490597293,
+    "high95": 0.14478388720379884
+  },
+  {
+    "task": "inventory_set",
+    "metric": "exact",
+    "baseline": "encoded",
+    "games": 94,
+    "difference": 0.007113354749885268,
+    "low95": 0.0023519292704569537,
+    "high95": 0.01254768136187939
+  },
+  {
+    "task": "inventory_set",
+    "metric": "exact",
+    "baseline": "persistence",
+    "games": 94,
+    "difference": 0.13010555300596605,
+    "low95": 0.11163571745167411,
+    "high95": 0.15237177569837
+  },
+  {
+    "task": "inverse",
+    "metric": "exact",
+    "baseline": "encoded",
+    "games": 94,
+    "difference": -0.006883891693437357,
+    "low95": -0.011777543601426734,
+    "high95": -0.0021012877850249455
+  },
+  {
+    "task": "inverse",
+    "metric": "exact",
+    "baseline": "persistence",
+    "games": 94,
+    "difference": 0.21776044056906838,
+    "low95": 0.18456883685023162,
+    "high95": 0.25844183066440535
+  },
+  {
+    "task": "reconstruction",
+    "metric": "word_f1",
+    "baseline": "encoded",
+    "games": 94,
+    "difference": 0.03834698877341008,
+    "low95": 0.028316028985837464,
+    "high95": 0.04794402484769088
+  },
+  {
+    "task": "reconstruction",
+    "metric": "word_f1",
+    "baseline": "persistence",
+    "games": 94,
+    "difference": 0.5647892802974234,
+    "low95": 0.5148539046564092,
+    "high95": 0.6105682301708628
+  },
+  {
+    "task": "temperature",
+    "metric": "exact",
+    "baseline": "encoded",
+    "games": 92,
+    "difference": -0.043866774979691305,
+    "low95": -0.07388538452613604,
+    "high95": -0.015031480473785424
+  },
+  {
+    "task": "temperature",
+    "metric": "exact",
+    "baseline": "persistence",
+    "games": 92,
+    "difference": 0.23639317627944761,
+    "low95": 0.20165924086796816,
+    "high95": 0.27171859726295206
+  }
+]

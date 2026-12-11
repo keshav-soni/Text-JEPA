@@ -1,0 +1,517 @@
+{
+  "inputs_sha256": "0d4ddda6d6e47bfd521d211ed480a7204a4b4c91734f442c23bfecba9ba56b9b",
+  "values": [
+    [
+      "solid unknown substance E",
+      true
+    ],
+    [
+      "solid unknown substance E",
+      true
+    ],
+    [
+      "You focus on the blue box.",
+      true
+    ],
+    [
+      "You focus on the blue box.",
+      true
+    ],
+    [
+      "solid unknown substance E",
+      true
+    ],
+    [
+      "You focus on the thermometer.",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 243 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 243 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 243 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 243 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 243 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 243 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 245 degrees celsius",
+      true
+    ],
+    [
+      "You focus on the orange box.",
+      true
+    ],
+    [
+      "You focus on the orange box.",
+      true
+    ],
+    [
+      "You focus on the blue box.",
+      true
+    ],
+    [
+      "You focus on the blue box.",
+      true
+    ],
+    [
+      "You focus on the blue box.",
+      true
+    ],
+    [
+      "You focus on the blue box.",
+      true
+    ],
+    [
+      "You focus on the blue box.",
+      true
+    ],
+    [
+      "You focus on the blue box.",
+      true
+    ],
+    [
+      "You focus on the thermometer.",
+      true
+    ],
+    [
+      "you have a thermometer that reads 243\u00b0C",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 245 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 243 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 243 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 243 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 243 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 246 degrees celsius",
+      true
+    ],
+    [
+      "You focus on the orange box.",
+      true
+    ],
+    [
+      "You focus on the orange box.",
+      true
+    ],
+    [
+      "You focus on the blue box.",
+      true
+    ],
+    [
+      "You focus on the blue box.",
+      true
+    ],
+    [
+      "You focus on the blue box.",
+      true
+    ],
+    [
+      "You focus on the blue box.",
+      true
+    ],
+    [
+      "You focus on the blue box.",
+      true
+    ],
+    [
+      "You focus on the blue box.",
+      true
+    ],
+    [
+      "You focus on the red box.",
+      true
+    ],
+    [
+      "you have a thermometer that reads 243\u00b0C",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 246 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 245 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 245 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 246 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 245 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 246 degrees celsius",
+      true
+    ],
+    [
+      "You focus on the blue box.",
+      true
+    ],
+    [
+      "You focus on the orange box.",
+      true
+    ],
+    [
+      "You focus on the blue box.",
+      true
+    ],
+    [
+      "You focus on the yellow box.",
+      true
+    ],
+    [
+      "You focus on the blue box.",
+      true
+    ],
+    [
+      "You focus on the yellow box.",
+      true
+    ],
+    [
+      "You focus on the blue box.",
+      true
+    ],
+    [
+      "You focus on the blue box.",
+      true
+    ],
+    [
+      "You focus on the thermometer.",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 245 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 243 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 246 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 245 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 245 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 246 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 246 degrees celsius",
+      true
+    ],
+    [
+      "You focus on the orange box.",
+      true
+    ],
+    [
+      "You focus on the red box.",
+      true
+    ],
+    [
+      "You focus on the orange box.",
+      true
+    ],
+    [
+      "You focus on the red box.",
+      true
+    ],
+    [
+      "You focus on the red box.",
+      true
+    ],
+    [
+      "You focus on the red box.",
+      true
+    ],
+    [
+      "You focus on the red box.",
+      true
+    ],
+    [
+      "You focus on the red box.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "You move to the hallway.",
+      true
+    ],
+    [
+      "You move to the hallway.",
+      true
+    ],
+    [
+      "You move to the hallway.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "You move to the kitchen.",
+      true
+    ],
+    [
+      "You move to the kitchen.",
+      true
+    ],
+    [
+      "You move to the kitchen.",
+      true
+    ],
+    [
+      "You move to the kitchen.",
+      true
+    ],
+    [
+      "You move to the kitchen.",
+      true
+    ],
+    [
+      "You move the thermometer to the inventory.",
+      true
+    ],
+    [
+      "You move the thermometer to the inventory.",
+      true
+    ],
+    [
+      "You move the thermometer to the inventory.",
+      true
+    ],
+    [
+      "You move the thermometer to the inventory.",
+      true
+    ],
+    [
+      "You move the thermometer to the inventory.",
+      true
+    ],
+    [
+      "You move the thermometer to the inventory.",
+      true
+    ],
+    [
+      "You move the thermometer to the inventory.",
+      true
+    ],
+    [
+      "You focus on the thermometer.",
+      true
+    ],
+    [
+      "You focus on the thermometer.",
+      true
+    ],
+    [
+      "You focus on the thermometer.",
+      true
+    ],
+    [
+      "You focus on the thermometer.",
+      true
+    ],
+    [
+      "You focus on the thermometer.",
+      true
+    ],
+    [
+      "You focus on the thermometer.",
+      true
+    ],
+    [
+      "You focus on the thermometer.",
+      true
+    ],
+    [
+      "You focus on the thermometer.",
+      true
+    ],
+    [
+      "You focus on the lead.",
+      true
+    ],
+    [
+      "You focus on the lead.",
+      true
+    ],
+    [
+      "You focus on the lead.",
+      true
+    ],
+    [
+      "You focus on the lead.",
+      true
+    ],
+    [
+      "You focus on the lead.",
+      true
+    ],
+    [
+      "This room has the following items:\n- Agnes\n- a focusable object (the focus is on the agent)\n- a glass jar (empty)\n- a wooden box (empty)\n- a yellow cube\n- a red cube\n- a green cube\n- a blue cube\n- a grey cube\n- a white cube\n- a silver cube\n- a silver spoon\n- a silver fork\n- a silver knife\n- a silver plate\n- a silver bowl\n- a silver cup\n- a silver glass\n- a silver mug\n- a silver bowl\n- a silver cup\n- a silver glass\n- a silver mug\n- a silver bowl\n- a silver cup\n- a silver glass\n- a silver mug\n- a silver bowl\n- a silver cup\n- a silver glass\n- a silver mug\n- a silver bowl\n- a silver cup\n- a silver glass\n- a silver mug\n- a silver bowl\n- a silver cup\n- a silver glass\n- a silver mug\n- a silver bowl\n- a silver cup\n- a silver glass\n- a silver mug\n- a silver bowl\n- a silver cup\n- a silver glass\n- a silver mug\n- a silver bowl\n- a silver cup\n- a silver glass\n- a silver mug\n- a silver bowl\n- a silver cup\n- a silver glass\n- a silver mug\n- a silver bowl\n- a silver cup\n- a silver glass\n- a silver mug\n- a silver bowl\n- a silver cup\n- a silver glass\n- a silver mug\n- a silver bowl\n- a silver cup\n- a silver glass\n- a silver mug\n- a silver bowl\n- a silver cup\n- a silver glass\n- a silver mug\n- a silver bowl\n- a silver cup\n- a silver glass",
+      false
+    ],
+    [
+      "This room has the following items:\n- Agnes: a person who is waiting for you to open the door to the next room.\n- a drawer containing:\n   - a key\n- a fridge containing:\n   - a cup of sugar\n   - a jar of copper\n   - a jar of sodium\n- a gallon of mercury\n- a glass container (transparent) containing:\n   - a silver spoon\n- a green light\n- a heavy door to the north, which is closed\n- a heavy door to the west, which is closed\n- a mirror\n- a thermometer\n- a window to the east, which is closed\n- a window to the south, which is open\nThe substances in this room are: Agnes, cup of sugar, copper, jar, mercury, glass container, silver spoon, sodium, green light, heavy door, heavy door, mirror, thermometer, window, window.",
+      true
+    ],
+    [
+      "This room contains the following items: \n- A thermometer (its bulb is in a transparent container with a red liquid)\n- A chair\n- A door (label: 'that is not a door') \n- A window (label: 'that is not a window')\n- A sink (label: 'that is not a sink')\n- A fridge (label: 'that is not a fridge')\n- A television (label: 'that is not a television')\n- A radiation detector (label: 'that is not a radiation detector')\n- A stove (label: 'that is not a stove')\n- A drawer (label: 'that is not a drawer')\n- A television (label: 'that is not a television')\n- A wall (label: 'that is not a wall')\n- A ceiling (label: 'that is not a ceiling')\n- A floor (label: 'that is not a floor')\n- A wall (label: 'that is not a wall')\n- A wall (label: 'that is not a wall')\n- A wall (label: 'that is not a wall')\n- A wall (label: 'that is not a wall')\n- A wall (label: 'that is not a wall')\n- A wall (label: 'that is not a wall')\n- A wall (label: 'that is not a wall')\n- A wall (label: 'that is not a wall')\n- A wall (label: 'that is not a wall')\n- A wall (label: 'that is not a wall')\n- A wall (label: 'that is not a wall')\n- A wall (label: 'that is not a wall')\n- A wall (label: 'that is not a wall')\n- A wall (label: 'that is not a wall')\n- A wall (label: 'that is not a wall')\n- A wall (label",
+      false
+    ],
+    [
+      "The cupboard is now open.",
+      true
+    ],
+    [
+      "The cupboard is now open.",
+      true
+    ],
+    [
+      "The cupboard is now open.",
+      true
+    ],
+    [
+      "The cupboard is now open.",
+      true
+    ],
+    [
+      "The cupboard is now open.",
+      true
+    ],
+    [
+      "The cupboard is now open.",
+      true
+    ],
+    [
+      "The cupboard is now open.",
+      true
+    ],
+    [
+      "The cupboard is now open.",
+      true
+    ],
+    [
+      "You move the lead to the metal pot.",
+      true
+    ],
+    [
+      "You move the lead to the metal pot.",
+      true
+    ],
+    [
+      "You move the lead to the metal pot.",
+      true
+    ],
+    [
+      "You move the lead to the other side.",
+      true
+    ],
+    [
+      "You focus on the lead.",
+      true
+    ],
+    [
+      "You move the lead to the pot.",
+      true
+    ],
+    [
+      "You move the lead to the left.",
+      true
+    ],
+    [
+      "You move the lead to the left.",
+      true
+    ],
+    [
+      "You move the metal pot to the inventory.",
+      true
+    ],
+    [
+      "You move the metal pot to the inventory.",
+      true
+    ],
+    [
+      "You move the metal pot to the inventory.",
+      true
+    ],
+    [
+      "You move the metal pot to the inventory.",
+      true
+    ],
+    [
+      "You move the metal pot to the inventory.",
+      true
+    ],
+    [
+      "You move the metal pot to the inventory.",
+      true
+    ]
+  ]
+}

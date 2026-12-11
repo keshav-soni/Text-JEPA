@@ -1,0 +1,517 @@
+{
+  "inputs_sha256": "fb4de9b6538ecfbba40608cd8677402339a201834bc4a5feac714d4f0430fad2",
+  "values": [
+    [
+      "You have just observed the state: \"sofa\".",
+      true
+    ],
+    [
+      "You have just observed the following environment:\n\nYou are in a room with a solid object called \"sofa\" and a liquid object called \"unknown liquid\". The liquid \"unknown liquid\" is in a beaker with label \"beaker B\". The solid \"sofa\" is on a table. You can see the following objects:\n- solid objects: sofa, unknown solid\n- liquid objects: unknown liquid, water\n- containers: beaker B, box, cabinet, drawer, drawer, drawer, drawer, drawer, drawer, drawer, drawer, drawer, drawer, drawer, drawer, drawer, drawer, drawer, drawer, drawer, drawer, drawer, drawer, drawer, drawer, drawer, drawer, drawer, drawer, drawer, drawer, drawer, drawer, drawer, drawer, drawer, drawer, drawer, drawer, drawer, drawer, drawer, drawer, drawer, drawer, drawer, drawer, drawer, drawer, drawer, drawer, drawer, drawer, drawer, drawer, drawer, drawer, drawer, drawer, drawer, drawer, drawer, drawer, drawer, drawer, drawer, drawer, drawer, drawer, drawer, drawer, drawer, drawer, drawer, drawer, drawer, drawer, drawer, drawer, drawer, drawer, drawer, drawer, drawer, drawer, drawer, drawer, drawer, drawer, drawer, drawer, drawer, drawer, drawer, drawer, drawer, drawer, drawer, drawer, drawer, drawer, drawer, drawer, drawer, drawer, drawer, drawer, drawer, drawer, drawer, drawer, drawer, drawer, drawer, drawer, drawer, drawer, drawer, drawer, drawer, drawer, drawer, drawer, drawer, drawer, drawer, drawer, drawer, drawer, drawer, drawer, drawer, drawer, drawer, drawer, drawer, drawer, drawer, drawer, drawer, drawer, drawer, drawer, drawer, drawer, drawer, drawer, drawer,",
+      false
+    ],
+    [
+      "You have just observed the following environment:\n\nYou are in a room with the following items:\n- A thermometer (which is not a solid, liquid, or gas)\n- A solid, liquid, or gas container (which is not a thermometer)\n- A sink (which is not a solid, liquid, or gas)\n- A stove (which is not a solid, liquid, or gas)\n- A drawer (which is not a solid, liquid, or gas)\n- A solid, liquid, or gas container (which is not a thermometer)\n- A solid, liquid, or gas container (which is not a thermometer)\n- A solid, liquid, or gas container (which is not a thermometer)\n- A solid, liquid, or gas container (which is not a thermometer)\n- A solid, liquid, or gas container (which is not a thermometer)\n- A solid, liquid, or gas container (which is not a thermometer)\n- A solid, liquid, or gas container (which is not a thermometer)\n- A solid, liquid, or gas container (which is not a thermometer)\n- A solid, liquid, or gas container (which is not a thermometer)\n- A solid, liquid, or gas container (which is not a thermometer)\n- A solid, liquid, or gas container (which is not a thermometer)\n- A solid, liquid, or gas container (which is not a thermometer)\n- A solid, liquid, or gas container (which is not a thermometer)\n- A solid, liquid, or gas container (which is not a thermometer)\n- A solid, liquid, or gas container (which is not a thermometer)\n- A solid, liquid, or gas container (which is not a thermometer)\n- A solid, liquid, or gas container (which is not a thermometer)\n- A solid, liquid, or gas container (which is not a thermometer)\n- A solid, liquid",
+      false
+    ],
+    [
+      "You are now facing the following observation:\n\n**So, you are now in the following environment:**\n\nYou are in a room called \"Kitchen\". The objects in this room are:\n- 1 substance called \"sofa\" (which is solid, opaque, and doesn't transmit light)\n- 1 substance called \"sink\"\n- 1 substance called \"cabinet\" (which is solid, opaque, and doesn't transmit light)\n- 1 substance called \"table\" (which is solid, opaque, and doesn't transmit light)\n- 1 substance called \"unknown substance D\" (which is solid, opaque, and doesn't transmit light)\n- 1 substance called \"unknown substance E\" (which is solid, opaque, and doesn't transmit light)\n- 1 substance called \"unknown substance F\" (which is solid, opaque, and doesn't transmit light)\n- 1 substance called \"unknown substance G\" (which is solid, opaque, and doesn't transmit light)\n- 1 substance called \"unknown substance H\" (which is solid, opaque, and doesn't transmit light)\n- 1 substance called \"unknown substance I\" (which is solid, opaque, and doesn't transmit light)\n- 1 substance called \"unknown substance J\" (which is solid, opaque, and doesn't transmit light)\n- 1 substance called \"unknown substance K\" (which is solid, opaque, and doesn't transmit light)\n- 1 substance called \"unknown substance L\" (which is solid, opaque, and doesn't transmit light)\n- 1 substance called \"unknown substance M\" (which is solid, opaque, and doesn't transmit light)\n- 1 substance called \"unknown substance N\" (which is solid, opaque, and doesn't transmit light)\n- 1 substance called \"unknown substance O\" (which is solid, opaque, and doesn't transmit light)\n",
+      false
+    ],
+    [
+      "The cupboard is now open.",
+      true
+    ],
+    [
+      "The cupboard is now open.",
+      true
+    ],
+    [
+      "The cupboard is now open.",
+      true
+    ],
+    [
+      "The cupboard is now open.",
+      true
+    ],
+    [
+      "The cupboard is now open.",
+      true
+    ],
+    [
+      "The cupboard is now open.",
+      true
+    ],
+    [
+      "The cupboard is now open.",
+      true
+    ],
+    [
+      "You move the solid unknown substance B to the metal pot.",
+      true
+    ],
+    [
+      "You move the solid copper pot to the metal pot rack.",
+      true
+    ],
+    [
+      "You move the solid unknown metal to the metal pot.",
+      true
+    ],
+    [
+      "You move the solid unknown metal to the metal pot.",
+      true
+    ],
+    [
+      "You move the solid unknown metal to the metal pot.",
+      true
+    ],
+    [
+      "You move the solid unknown substance B to the metal pot.",
+      true
+    ],
+    [
+      "You move the solid unknown substance B to the metal pot.",
+      true
+    ],
+    [
+      "You move the solid unknown substance B to the metal pot.",
+      true
+    ],
+    [
+      "You move the metal pot to the inventory.",
+      true
+    ],
+    [
+      "You move the metal pot to the inventory.",
+      true
+    ],
+    [
+      "You move the metal pot to the inventory.",
+      true
+    ],
+    [
+      "You move the metal pot to the inventory.",
+      true
+    ],
+    [
+      "You move the metal pot to the inventory.",
+      true
+    ],
+    [
+      "You move the metal pot to the inventory.",
+      true
+    ],
+    [
+      "You move the metal pot to the inventory.",
+      true
+    ],
+    [
+      "You move the metal pot to the inventory.",
+      true
+    ],
+    [
+      "You move the metal pot to the stove.",
+      true
+    ],
+    [
+      "You move the metal pot to the stove.",
+      true
+    ],
+    [
+      "You move the metal pot to the stove.",
+      true
+    ],
+    [
+      "You move the metal pot to the stove.",
+      true
+    ],
+    [
+      "You move the metal pot to the stove.",
+      true
+    ],
+    [
+      "You move the metal pot to the stove.",
+      true
+    ],
+    [
+      "You move the metal pot to the stove.",
+      true
+    ],
+    [
+      "You move the metal pot to the stove.",
+      true
+    ],
+    [
+      "The stove is now activated.",
+      true
+    ],
+    [
+      "The stove is now activated.",
+      true
+    ],
+    [
+      "The stove is now activated.",
+      true
+    ],
+    [
+      "The stove is now activated.",
+      true
+    ],
+    [
+      "The stove is now activated.",
+      true
+    ],
+    [
+      "The stove is now activated.",
+      true
+    ],
+    [
+      "The stove is now activated.",
+      true
+    ],
+    [
+      "The stove is now activated.",
+      true
+    ],
+    [
+      "solid unknown substance B",
+      true
+    ],
+    [
+      "solid unknown substance B",
+      true
+    ],
+    [
+      "solid unknown substance B",
+      true
+    ],
+    [
+      "solid unknown substance B",
+      true
+    ],
+    [
+      "solid unknown substance B",
+      true
+    ],
+    [
+      "solid unknown substance G",
+      true
+    ],
+    [
+      "solid unknown substance F",
+      true
+    ],
+    [
+      "solid unknown substance G",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 16 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 16 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 16 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 16 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 16 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 16 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 16 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 16 degrees celsius",
+      true
+    ],
+    [
+      "solid unknown substance B",
+      true
+    ],
+    [
+      "solid unknown substance G",
+      true
+    ],
+    [
+      "solid unknown substance G",
+      true
+    ],
+    [
+      "solid unknown substance G",
+      true
+    ],
+    [
+      "solid unknown substance G",
+      true
+    ],
+    [
+      "solid unknown substance G",
+      true
+    ],
+    [
+      "solid unknown substance G",
+      true
+    ],
+    [
+      "solid unknown substance G",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 27 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 27 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 27 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 27 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 27 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 27 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 27 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 27 degrees celsius",
+      true
+    ],
+    [
+      "solid unknown substance B",
+      true
+    ],
+    [
+      "solid unknown substance B",
+      true
+    ],
+    [
+      "solid unknown substance B",
+      true
+    ],
+    [
+      "solid unknown substance B",
+      true
+    ],
+    [
+      "solid unknown substance B",
+      true
+    ],
+    [
+      "liquid unknown substance B",
+      true
+    ],
+    [
+      "solid unknown substance B",
+      true
+    ],
+    [
+      "solid unknown substance B",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 40 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 40 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 40 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 40 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 40 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 40 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 40 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 40 degrees celsius",
+      true
+    ],
+    [
+      "solid unknown substance B",
+      true
+    ],
+    [
+      "solid unknown substance B",
+      true
+    ],
+    [
+      "solid unknown substance B",
+      true
+    ],
+    [
+      "solid unknown substance B",
+      true
+    ],
+    [
+      "solid unknown substance B",
+      true
+    ],
+    [
+      "solid unknown substance B",
+      true
+    ],
+    [
+      "liquid unknown substance B",
+      true
+    ],
+    [
+      "liquid unknown substance B",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 54 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 54 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 54 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 54 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 54 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 54 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 54 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 54 degrees celsius",
+      true
+    ],
+    [
+      "solid unknown substance B",
+      true
+    ],
+    [
+      "solid unknown substance B",
+      true
+    ],
+    [
+      "solid unknown substance B",
+      true
+    ],
+    [
+      "solid unknown substance B",
+      true
+    ],
+    [
+      "solid unknown substance B",
+      true
+    ],
+    [
+      "solid unknown substance B",
+      true
+    ],
+    [
+      "solid unknown substance B",
+      true
+    ],
+    [
+      "solid unknown substance B",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 67 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 67 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 67 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 67 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 67 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 54 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 54 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 67 degrees celsius",
+      true
+    ],
+    [
+      "solid unknown substance B",
+      true
+    ],
+    [
+      "solid unknown substance B",
+      true
+    ],
+    [
+      "solid unknown substance B",
+      true
+    ],
+    [
+      "solid unknown substance B",
+      true
+    ],
+    [
+      "solid unknown substance B",
+      true
+    ]
+  ]
+}

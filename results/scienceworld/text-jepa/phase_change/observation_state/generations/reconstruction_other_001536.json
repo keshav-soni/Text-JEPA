@@ -1,0 +1,517 @@
+{
+  "inputs_sha256": "11fc2d66fe4843fa312668f108ca3abb4dcbcb30f290e60059e2d16f052fbcc1",
+  "values": [
+    [
+      "The metal door swings open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "You look at the oven and realize it is currently free. You can now place the metal on the oven.",
+      true
+    ],
+    [
+      "The blast furnace is now open.",
+      true
+    ],
+    [
+      "The blast furnace is now open.",
+      true
+    ],
+    [
+      "The blast furnace is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The metal door is now open.",
+      true
+    ],
+    [
+      "The blast furnace is now open, allowing the player to see what is happening inside.",
+      true
+    ],
+    [
+      "The blast furnace is now operational.",
+      true
+    ],
+    [
+      "The blast furnace is now operational.",
+      true
+    ],
+    [
+      "The blast furnace is now open.",
+      true
+    ],
+    [
+      "The metal door is now open.",
+      true
+    ],
+    [
+      "The blast furnace is now open.",
+      true
+    ],
+    [
+      "The blast furnace is now open.",
+      true
+    ],
+    [
+      "The metal door is now open.",
+      true
+    ],
+    [
+      "The blast furnace is now operational.",
+      true
+    ],
+    [
+      "The blast furnace is now open, allowing the player to place the metal in the furnace.",
+      true
+    ],
+    [
+      "The blast furnace is now operational.",
+      true
+    ],
+    [
+      "The blast furnace is now operational.",
+      true
+    ],
+    [
+      "The blast furnace is now open, allowing the player to place the metal in the furnace.",
+      true
+    ],
+    [
+      "The metal door is now open.",
+      true
+    ],
+    [
+      "The blast furnace is now open.",
+      true
+    ],
+    [
+      "The blast furnace is now operational.",
+      true
+    ],
+    [
+      "The blast furnace is now operational.",
+      true
+    ],
+    [
+      "The blast furnace is now operational.",
+      true
+    ],
+    [
+      "The blast furnace is now operational.",
+      true
+    ],
+    [
+      "The blast furnace is now operational.",
+      true
+    ],
+    [
+      "The blast furnace is now operational.",
+      true
+    ],
+    [
+      "The blast furnace is now operational.",
+      true
+    ],
+    [
+      "The blast furnace is now operational.",
+      true
+    ],
+    [
+      "a substance called water",
+      true
+    ],
+    [
+      "The water is now in the pan.",
+      true
+    ],
+    [
+      "The substance is now known to be water.",
+      true
+    ],
+    [
+      "The substance is now known to be water.",
+      true
+    ],
+    [
+      "a substance called water is being melted",
+      true
+    ],
+    [
+      "A substance called water.",
+      true
+    ],
+    [
+      "A substance called water.",
+      true
+    ],
+    [
+      "a substance called water",
+      true
+    ],
+    [
+      "The oven is now set to 100\u00b0C.",
+      true
+    ],
+    [
+      "the thermometer indicates a temperature of 55 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer indicates a temperature of 85 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer indicates a temperature of 65\u00b0C",
+      true
+    ],
+    [
+      "the thermometer indicates a temperature of 10 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer indicates that the temperature is 63 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer indicates a temperature of 63 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer indicates that the temperature is 12 degrees celsius",
+      true
+    ],
+    [
+      "A substance called water is being measured.",
+      true
+    ],
+    [
+      "The substance is now the object of attention (antagonist).",
+      true
+    ],
+    [
+      "a substance called water",
+      true
+    ],
+    [
+      "a substance called water",
+      true
+    ],
+    [
+      "a substance called water",
+      true
+    ],
+    [
+      "a substance that can be measured by a thermometer",
+      true
+    ],
+    [
+      "a substance called water",
+      true
+    ],
+    [
+      "a substance called water",
+      true
+    ],
+    [
+      "The oven is now set to 500\u00b0C.",
+      true
+    ],
+    [
+      "the thermometer indicates a temperature of 45\u00b0C",
+      true
+    ],
+    [
+      "the thermometer indicates that the temperature is 103\u00b0C",
+      true
+    ],
+    [
+      "the thermometer measures 83\u00b0C",
+      true
+    ],
+    [
+      "the thermometer indicates that the temperature is 83 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer indicates that the temperature is 93 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer indicates that the temperature is 11 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 93 degrees celsius",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "You move to the hallway.",
+      true
+    ],
+    [
+      "You move to the hallway.",
+      true
+    ],
+    [
+      "You move to the hallway.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "You move to the kitchen.",
+      true
+    ],
+    [
+      "You move to the kitchen.",
+      true
+    ],
+    [
+      "You move to the kitchen.",
+      true
+    ],
+    [
+      "You move to the kitchen.",
+      true
+    ],
+    [
+      "You move to the kitchen.",
+      true
+    ],
+    [
+      "You move the thermometer to the inventory.",
+      true
+    ],
+    [
+      "You move the thermometer to the inventory.",
+      true
+    ],
+    [
+      "You move the thermometer to the inventory.",
+      true
+    ],
+    [
+      "You move the thermometer to the inventory.",
+      true
+    ],
+    [
+      "You move the thermometer to the inventory.",
+      true
+    ],
+    [
+      "You move the thermometer to the inventory.",
+      true
+    ],
+    [
+      "You move the thermometer to the inventory.",
+      true
+    ],
+    [
+      "You focus on the thermometer.",
+      true
+    ],
+    [
+      "You focus on the thermometer.",
+      true
+    ],
+    [
+      "You focus on the thermometer.",
+      true
+    ],
+    [
+      "You focus on the thermometer.",
+      true
+    ],
+    [
+      "You focus on the thermometer.",
+      true
+    ],
+    [
+      "You focus on the thermometer.",
+      true
+    ],
+    [
+      "You focus on the thermometer.",
+      true
+    ],
+    [
+      "You focus on the thermometer.",
+      true
+    ],
+    [
+      "You focus on the solid unknown substance D.",
+      true
+    ],
+    [
+      "You focus on the solid unknown substance B.",
+      true
+    ],
+    [
+      "You focus on the solid unknown substance B and the solid unknown substance C.",
+      true
+    ],
+    [
+      "You focus on the solid unknown substance B.",
+      true
+    ],
+    [
+      "You focus on the solid unknown substance D.",
+      true
+    ],
+    [
+      "You focus on the solid unknown substance B.",
+      true
+    ],
+    [
+      "You focus on the solid unknown substance B.",
+      true
+    ],
+    [
+      "You focus on the solid unknown substance B.",
+      true
+    ],
+    [
+      "The cupboard is now open.",
+      true
+    ],
+    [
+      "The cupboard is now open.",
+      true
+    ],
+    [
+      "The cupboard is now open.",
+      true
+    ],
+    [
+      "The cupboard is now open.",
+      true
+    ],
+    [
+      "The cupboard is now open.",
+      true
+    ],
+    [
+      "The cupboard is now open.",
+      true
+    ],
+    [
+      "The cupboard is now open.",
+      true
+    ],
+    [
+      "The cupboard contains the flask.",
+      true
+    ],
+    [
+      "You move the solid unknown substance D to the metal pot.",
+      true
+    ],
+    [
+      "You move the solid unknown substance D to the metal pot.",
+      true
+    ],
+    [
+      "You move the solid unknown substance D to the metal pot.",
+      true
+    ]
+  ]
+}

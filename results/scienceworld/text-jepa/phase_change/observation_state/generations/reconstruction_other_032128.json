@@ -1,0 +1,517 @@
+{
+  "inputs_sha256": "47e5a5e6afb4ef0affecaffb6b4b44eb5ff6e4dfa7eb0b5d01f8d09a5c0341c3",
+  "values": [
+    [
+      "a substance called 'thermometer' is observed.",
+      true
+    ],
+    [
+      "You move to the outside.",
+      true
+    ],
+    [
+      "You move to the outside.",
+      true
+    ],
+    [
+      "You move to the outside.",
+      true
+    ],
+    [
+      "You move the object to the yellow box.",
+      true
+    ],
+    [
+      "You move to the outside.",
+      true
+    ],
+    [
+      "You move to the outside.",
+      true
+    ],
+    [
+      "You move to the outside.",
+      true
+    ],
+    [
+      "You move the object to the green area.",
+      true
+    ],
+    [
+      "You move the object to the yellow box.",
+      true
+    ],
+    [
+      "You move to the outside.",
+      true
+    ],
+    [
+      "You move to the outside.",
+      true
+    ],
+    [
+      "You move to the outside.",
+      true
+    ],
+    [
+      "You move the object to the yellow box.",
+      true
+    ],
+    [
+      "The door is already open.",
+      true
+    ],
+    [
+      "You move the object to the green box.",
+      true
+    ],
+    [
+      "You move to the kitchen.",
+      true
+    ],
+    [
+      "You move to the kitchen.",
+      true
+    ],
+    [
+      "You move the object to the red box.",
+      true
+    ],
+    [
+      "You focus on the green box.",
+      true
+    ],
+    [
+      "You focus on the blue box.",
+      true
+    ],
+    [
+      "You move to the kitchen.",
+      true
+    ],
+    [
+      "You focus on the green box.",
+      true
+    ],
+    [
+      "You move to the kitchen.",
+      true
+    ],
+    [
+      "You focus on the green box.",
+      true
+    ],
+    [
+      "You focus on the yellow box.",
+      true
+    ],
+    [
+      "You focus on the green box.",
+      true
+    ],
+    [
+      "You focus on the blue box.",
+      true
+    ],
+    [
+      "You focus on the green box.",
+      true
+    ],
+    [
+      "You focus on the green box.",
+      true
+    ],
+    [
+      "You focus on the blue box.",
+      true
+    ],
+    [
+      "You focus on the green box.",
+      true
+    ],
+    [
+      "You focus on the green box.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "You move to the hallway.",
+      true
+    ],
+    [
+      "You move to the hallway.",
+      true
+    ],
+    [
+      "You move to the hallway.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "You move to the kitchen.",
+      true
+    ],
+    [
+      "You move to the kitchen.",
+      true
+    ],
+    [
+      "You move to the kitchen.",
+      true
+    ],
+    [
+      "You move to the kitchen.",
+      true
+    ],
+    [
+      "You move to the kitchen.",
+      true
+    ],
+    [
+      "You move the thermometer to the inventory.",
+      true
+    ],
+    [
+      "You move the thermometer to the inventory.",
+      true
+    ],
+    [
+      "You move the thermometer to the inventory.",
+      true
+    ],
+    [
+      "You move the thermometer to the inventory.",
+      true
+    ],
+    [
+      "You move the thermometer to the inventory.",
+      true
+    ],
+    [
+      "You move the thermometer to the inventory.",
+      true
+    ],
+    [
+      "You move the thermometer to the inventory.",
+      true
+    ],
+    [
+      "You focus on the thermometer.",
+      true
+    ],
+    [
+      "You focus on the thermometer.",
+      true
+    ],
+    [
+      "You focus on the thermometer.",
+      true
+    ],
+    [
+      "You focus on the thermometer.",
+      true
+    ],
+    [
+      "You focus on the thermometer.",
+      true
+    ],
+    [
+      "You focus on the thermometer.",
+      true
+    ],
+    [
+      "You focus on the thermometer.",
+      true
+    ],
+    [
+      "You focus on the thermometer.",
+      true
+    ],
+    [
+      "You move the thermometer to the left.",
+      true
+    ],
+    [
+      "This experiment is now in the end state. The following observation is made:\n\nYou have moved the thermometer to the lower left corner of the container.",
+      true
+    ],
+    [
+      "You have a thermometer. You can move the thermometer to a new location. The thermometer is currently in the kitchen. The thermometer is not in a container. The thermometer is not blocked by anything. You can see the thermometer. The thermometer is not frozen. The thermometer is not in the freezer. The thermometer is not in the refrigerator. The thermometer is not in the oven. The thermometer is not in the microwave. The thermometer is not in the sink. The thermometer is not in the stove. The thermometer is not in the cupboard. The thermometer is not in the hallway. The thermometer is not in the bedroom. The thermometer is not in the living room. The thermometer is not in the pantry. The thermometer is not in the basement. The thermometer is not in the dining room. The thermometer is not in the guest bathroom. The thermometer is not in the kitchen. The thermometer is not in the bathroom. The thermometer is not in the pantry. The thermometer is not in the hallway. The thermometer is not in the basement. The thermometer is not in the dining room. The thermometer is not in the guest bathroom. The thermometer is not in the kitchen. The thermometer is not in the bathroom. The thermometer is not in the pantry. The thermometer is not in the hallway. The thermometer is not in the basement. The thermometer is not in the dining room. The thermometer is not in the guest bathroom. The thermometer is not in the kitchen. The thermometer is not in the bathroom. The thermometer is not in the pantry. The thermometer is not in the hallway. The thermometer is not in the basement. The thermometer is not in the dining room. The thermometer is not in the guest bathroom. The thermometer is not in the kitchen. The thermometer is not in the bathroom. The thermometer is not in the pantry. The thermometer is not in the hallway. The thermometer is not in the basement. The thermometer is not in the dining",
+      false
+    ],
+    [
+      "You have a thermometer. You have a bowl. You have a cup. You have a drawer. You have a frying pan. You have a knife. You have a chair. You have a window. The substances in the kitchen are: alcohol, sugar. The substances in the living room are: nothing. The substances in the basement are: nothing. The substances in the pantry are: nothing. The substances in the bedroom are: nothing. The substances in the hallway are: nothing. The substances in the bathroom are: nothing. The substances in the other room are: nothing. The substances in the kitchen sink are: nothing. The substances in the living room sink are: nothing. The substances in the basement sink are: nothing. The substances in the pantry sink are: nothing. The substances in the bedroom sink are: nothing. The substances in the hallway sink are: nothing. The substances in the bathroom sink are: nothing. The substances in the other room sink are: nothing. The substances in the oven are: nothing. The substances in the freezer are: nothing. The substances in the refrigerator are: nothing. The substances in the cup are: nothing. The substances in the bowl are: nothing. The substances in the drawer are: nothing. The substances in the frying pan are: nothing. The substances in the chair are: nothing. The substances in the window are: nothing. The substances in the thermometer are: nothing. The substances in the knife are: nothing.",
+      true
+    ],
+    [
+      "You have a thermometer. You can move the thermometer to a new location. The thermometer is currently in the kitchen. The thermometer is not in a container. The thermometer is not blocked by any object. You can see the thermometer. The thermometer is not frozen. The thermometer is not in the oven. The thermometer is not in the fridge. The thermometer is not in the sink. The thermometer is not in the cupboard. The thermometer is not in the pantry. The thermometer is not in the freezer. The thermometer is not in the hallway. The thermometer is not in the bedroom. The thermometer is not in the living room. The thermometer is not in the basement. The thermometer is not in the pantry. The thermometer is not in the kitchen. The thermometer is not in the dining room. The thermometer is not in the pantry. The thermometer is not in the pantry. The thermometer is not in the pantry. The thermometer is not in the pantry. The thermometer is not in the pantry. The thermometer is not in the pantry. The thermometer is not in the pantry. The thermometer is not in the pantry. The thermometer is not in the pantry. The thermometer is not in the pantry. The thermometer is not in the pantry. The thermometer is not in the pantry. The thermometer is not in the pantry. The thermometer is not in the pantry. The thermometer is not in the pantry. The thermometer is not in the pantry. The thermometer is not in the pantry. The thermometer is not in the pantry. The thermometer is not in the pantry. The thermometer is not in the pantry. The thermometer is not in the pantry. The thermometer is not in the pantry. The thermometer is not in the pantry. The thermometer is not in the pantry. The thermometer is not in the pantry. The thermometer is not in the pantry. The thermometer is not in the pantry. The thermometer is not in the pantry. The thermometer is not in",
+      false
+    ],
+    [
+      "This room has the following items:\n- 10 objects (10 units of liquid) of Silver\n- 10 objects (10 units of liquid) of Lead\n- 10 objects (10 units of liquid) of Tin\n- 10 objects (10 units of liquid) of Copper\n- 10 objects (10 units of liquid) of Zinc\n- 10 objects (10 units of liquid) of Nickel\n- 10 objects (10 units of liquid) of Platinum\n- 10 objects (10 units of liquid) of Uranium\n- 10 objects (10 units of liquid) of Sodium\n- 10 objects (10 units of liquid) of Calcium\n- A thermometer\n- A freezer\n- A bowl\n- A chair\n- A stove\n- A sink\n- A window\n- A fridge\n- A oven\n- A wall\n- A floor\n\nThe following items are in the environment:\n- Air\n- Lead\n- Tin\n- Copper\n- Zinc\n- Nickel\n- Platinum\n- Uranium\n- Sodium\n- Calcium\n- Silver\n- Glass cup\n- Paper bag\n- Paper\n- Apple\n- Sugar\n- Salt\n- Water\n- Milk\n- Coffee\n- Oven\n- Fridge\n- Window\n- Wall\n- Floor\n- Chair\n- Bowl\n- Thermometer\n- Freezer\n- Sink\n- Stove\n\nThe substances in the environment are:\n- Air\n- Lead\n- Tin\n- Copper\n- Zinc\n- Nickel\n- Platinum\n- Uranium\n- Sodium\n- Calcium\n- Silver\n- Glass cup\n- Paper bag\n- Paper\n- Apple\n- Sugar\n- Salt\n- Water\n- Milk\n- Coffee\n- Oven\n- Fridge\n",
+      false
+    ],
+    [
+      "You have 1 more move to make. The environment observation is:\n\nYou hear a loud noise. The oven is cold. The fridge is cold. The sink is cold. The stove is cold. The cupboard is cold. The walls are cold. The floor is cold. You see 1 unit of mercury in the\u5769\u57da. The mercury is in the\u5769\u57da. The objects in the kitchen are: cabinet (cold), fridge (cold), oven (cold), sink (cold), stove (cold), and the walls and floor are cold. You see 1 unit of mercury in the\u5769\u57da. The mercury is in the\u5769\u57da. The objects in the kitchen are: cabinet (cold), fridge (cold), oven (cold), sink (cold), stove (cold), and the walls and floor are cold. You see 1 unit of mercury in the\u5769\u57da. The mercury is in the\u5769\u57da.",
+      true
+    ],
+    [
+      "You have 1 more move to make. The environment observation is: \n\nThis is the last move. You have completed the task. The environment observation is: \n\nYou have successfully completed the task.",
+      true
+    ],
+    [
+      "The oven is now focused on.",
+      true
+    ],
+    [
+      "The drawer is now open.",
+      true
+    ],
+    [
+      "The freezer is now open.",
+      true
+    ],
+    [
+      "The freezer is now open.",
+      true
+    ],
+    [
+      "The freezer is now open.",
+      true
+    ],
+    [
+      "The freezer is now open.",
+      true
+    ],
+    [
+      "The freezer is now open.",
+      true
+    ],
+    [
+      "The freezer is now open.",
+      true
+    ],
+    [
+      "The cupboard is now open.",
+      true
+    ],
+    [
+      "The cupboard is now open.",
+      true
+    ],
+    [
+      "The cupboard is now open.",
+      true
+    ],
+    [
+      "The cupboard is now open.",
+      true
+    ],
+    [
+      "The cupboard is now open.",
+      true
+    ],
+    [
+      "The freezer is now open.",
+      true
+    ],
+    [
+      "The cupboard is now open.",
+      true
+    ],
+    [
+      "The oven is now focused on.",
+      true
+    ],
+    [
+      "The freezer is already activated.",
+      true
+    ],
+    [
+      "The pot is now focused on.",
+      true
+    ],
+    [
+      "The freezer is now open.",
+      true
+    ],
+    [
+      "The freezer is now open.",
+      true
+    ],
+    [
+      "The freezer is now open.",
+      true
+    ],
+    [
+      "The freezer is now open.",
+      true
+    ],
+    [
+      "The freezer is now open.",
+      true
+    ],
+    [
+      "The freezer is now open.",
+      true
+    ],
+    [
+      "The kettle is already focused on.",
+      true
+    ],
+    [
+      "a focus on the substance 'undecided'",
+      true
+    ],
+    [
+      "a substance called copper is focused on",
+      true
+    ],
+    [
+      "focus on the unknown substance 'undiscovered'",
+      true
+    ],
+    [
+      "focus on the unknown substance 'undiscovered'",
+      true
+    ],
+    [
+      "The focus is on the 'undecided' item.",
+      true
+    ],
+    [
+      "The substance is focused on.",
+      true
+    ],
+    [
+      "The substance is focused on.",
+      true
+    ],
+    [
+      "The cupboard is already open.",
+      true
+    ],
+    [
+      "The cupboard is already open.",
+      true
+    ],
+    [
+      "observed: focus on the 'focus' object.",
+      true
+    ],
+    [
+      "The substance is focused on.",
+      true
+    ],
+    [
+      "The substance is focused on.",
+      true
+    ],
+    [
+      "The substance is focused on.",
+      true
+    ],
+    [
+      "The cupboard is already open.",
+      true
+    ],
+    [
+      "The cupboard is already open.",
+      true
+    ],
+    [
+      "You move the metal pot to the freezer.",
+      true
+    ],
+    [
+      "You move the metal pot to the freezer.",
+      true
+    ],
+    [
+      "You decide to move the metal spoon to the freezer.",
+      true
+    ],
+    [
+      "you decide to focus on the thermometer.",
+      true
+    ],
+    [
+      "You decide to observe the thermometer.",
+      true
+    ],
+    [
+      "You decide to focus on the temperature of the milk.",
+      true
+    ],
+    [
+      "You decide to focus on the 'thermometer' and observe its state.",
+      true
+    ],
+    [
+      "You decide to move the metal spoon to the freezer.",
+      true
+    ],
+    [
+      "a substance called ice",
+      true
+    ],
+    [
+      "a substance called amalgamated sulfuric acid",
+      true
+    ],
+    [
+      "a substance called ice",
+      true
+    ],
+    [
+      "a substance called mercury",
+      true
+    ],
+    [
+      "a substance called mercury",
+      true
+    ],
+    [
+      "a substance called mercury",
+      true
+    ],
+    [
+      "a substance called hydrogen and a substance called oxygen",
+      true
+    ],
+    [
+      "a substance called hydrogen and a substance called oxygen",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 9 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 9 degrees celsius",
+      true
+    ]
+  ]
+}

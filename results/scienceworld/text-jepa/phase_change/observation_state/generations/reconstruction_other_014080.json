@@ -1,0 +1,517 @@
+{
+  "inputs_sha256": "dd2a73b3853713a161d09d2525c448c3b972fba771f733929af731b63c419fa6",
+  "values": [
+    [
+      "The metal door is now open.",
+      true
+    ],
+    [
+      "The metal door is now open.",
+      true
+    ],
+    [
+      "The metal door is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The blast furnace is now operational.",
+      true
+    ],
+    [
+      "The blast furnace is now operational.",
+      true
+    ],
+    [
+      "You look at the metal door. It is now open.",
+      true
+    ],
+    [
+      "You look at the object and realize it is a metal jar.",
+      true
+    ],
+    [
+      "You focus on the substance.",
+      true
+    ],
+    [
+      "A substance called 'moisture' is present.",
+      true
+    ],
+    [
+      "You focus on the substance.",
+      true
+    ],
+    [
+      "You focus on the object.",
+      true
+    ],
+    [
+      "You focus on the object.",
+      true
+    ],
+    [
+      "You focus on the object.",
+      true
+    ],
+    [
+      "The metal door is now open.",
+      true
+    ],
+    [
+      "The metal pot is placed on the counter.",
+      true
+    ],
+    [
+      "The substance is a liquid.",
+      true
+    ],
+    [
+      "The substance is a liquid.",
+      true
+    ],
+    [
+      "The substance is a liquid.",
+      true
+    ],
+    [
+      "The substance is a liquid.",
+      true
+    ],
+    [
+      "The substance is a liquid.",
+      true
+    ],
+    [
+      "The substance is a liquid.",
+      true
+    ],
+    [
+      "You place the object in front of the metal door.",
+      true
+    ],
+    [
+      "You look at the metal door. It is now open.",
+      true
+    ],
+    [
+      "The metal cup is now in the inventory.",
+      true
+    ],
+    [
+      "A substance called water is produced.",
+      true
+    ],
+    [
+      "A substance called water is produced.",
+      true
+    ],
+    [
+      "A substance called water is produced.",
+      true
+    ],
+    [
+      "A substance called water.",
+      true
+    ],
+    [
+      "A substance called water.",
+      true
+    ],
+    [
+      "The oven is now set to 250\u00b0C.",
+      true
+    ],
+    [
+      "The laboratory's door is closed.",
+      true
+    ],
+    [
+      "The metal pot is placed on the counter.",
+      true
+    ],
+    [
+      "The thermometer indicates that the temperature is 110 degrees.",
+      true
+    ],
+    [
+      "the thermometer indicates that the temperature is 113\u00b0C",
+      true
+    ],
+    [
+      "The thermometer indicates a temperature of 103\u00b0C.",
+      true
+    ],
+    [
+      "the thermometer indicates that the temperature is 123\u00b0C",
+      true
+    ],
+    [
+      "The thermometer indicates a temperature of 103\u00b0C.",
+      true
+    ],
+    [
+      "You place the object in front of the metal door.",
+      true
+    ],
+    [
+      "You look at the metal door.",
+      true
+    ],
+    [
+      "You place the object in the metal container.",
+      true
+    ],
+    [
+      "You look at the metal door.",
+      true
+    ],
+    [
+      "You look at the experiment and realize that the liquid in the beaker is turning into a liquid that is only a substance called \"liquid\".",
+      true
+    ],
+    [
+      "You look at the main door of the house.",
+      true
+    ],
+    [
+      "You look at the main door.",
+      true
+    ],
+    [
+      "A mixture of substances.",
+      true
+    ],
+    [
+      "The oven is now set to 250\u00b0C.",
+      true
+    ],
+    [
+      "The metal pot is placed on the counter.",
+      true
+    ],
+    [
+      "The metal pot is placed on the counter.",
+      true
+    ],
+    [
+      "You hear the sound of the metal container being placed on the counter.",
+      true
+    ],
+    [
+      "You hear the sound of a metal container being placed on the counter.",
+      true
+    ],
+    [
+      "The test tube is placed on the lab bench.",
+      true
+    ],
+    [
+      "The test tube is a liquid.",
+      true
+    ],
+    [
+      "The metal pot is a liquid.",
+      true
+    ],
+    [
+      "The metal door is now open.",
+      true
+    ],
+    [
+      "You move the object to the blast furnace.",
+      true
+    ],
+    [
+      "You move the metal pot to the blast furnace.",
+      true
+    ],
+    [
+      "You move the metal pot to the front door.",
+      true
+    ],
+    [
+      "You move the metal object to the front of the oven.",
+      true
+    ],
+    [
+      "You move the metal pot to the oven.",
+      true
+    ],
+    [
+      "You move the metal mug to the oven.",
+      true
+    ],
+    [
+      "You move the metal mug to the oven.",
+      true
+    ],
+    [
+      "The metal door is now open.",
+      true
+    ],
+    [
+      "The blast furnace is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "You move the metal door to the front of the house.",
+      true
+    ],
+    [
+      "You move the metal door to the front of the room.",
+      true
+    ],
+    [
+      "You move to the front door.",
+      true
+    ],
+    [
+      "You move to the kitchen.",
+      true
+    ],
+    [
+      "You move the metal jar to the front of the room.",
+      true
+    ],
+    [
+      "The metal door is now open.",
+      true
+    ],
+    [
+      "The blast furnace is now open, allowing the player to see what is inside. The player can see that the metal is being melted, and the liquid metal is being poured into a mold. The player can now see the metal being cast into a new shape.",
+      true
+    ],
+    [
+      "The blast furnace is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "You move the metal door to the front of the room.",
+      true
+    ],
+    [
+      "You move to the kitchen.",
+      true
+    ],
+    [
+      "You move to the kitchen.",
+      true
+    ],
+    [
+      "You move to the kitchen.",
+      true
+    ],
+    [
+      "The metal door is now open.",
+      true
+    ],
+    [
+      "The metal door is now open.",
+      true
+    ],
+    [
+      "The blast furnace is now operational.",
+      true
+    ],
+    [
+      "The blast furnace is now open.",
+      true
+    ],
+    [
+      "You move the metal oven door to the front of the oven.",
+      true
+    ],
+    [
+      "You move the metal pot to the inventory.",
+      true
+    ],
+    [
+      "You move the metal oven door to the front of the oven.",
+      true
+    ],
+    [
+      "You move the metal oven door to the front of the oven.",
+      true
+    ],
+    [
+      "You place the object in front of the metal door.",
+      true
+    ],
+    [
+      "You look at the metal door. It is now open.",
+      true
+    ],
+    [
+      "You look at the object and realize it is a metal door.",
+      true
+    ],
+    [
+      "You look at the metal door.",
+      true
+    ],
+    [
+      "You look at the oven and realize it's a metal object. You note that the oven is now in your inventory.",
+      true
+    ],
+    [
+      "You look at the object and realize it is a metal cabinet.",
+      true
+    ],
+    [
+      "You look at the object and realize it is a metal cabinet.",
+      true
+    ],
+    [
+      "You look at the object and realize it is a metal container.",
+      true
+    ],
+    [
+      "The oven is now set to 100\u00b0C.",
+      true
+    ],
+    [
+      "The metal pot is now in the inventory.",
+      true
+    ],
+    [
+      "You hear the sound of a metal container being slammed shut. You look around and see a large, heavy metal container with a glass window. You notice that the container is being held by a person in front of you. The person is holding a metal container with a glass window and is slamming it shut. You hear the sound of the container being slammed shut. You look around and see that the container is being held by a person in front of you. The person is holding a metal container with a glass window and is slamming it shut. You hear the sound of the container being slammed shut. You look around and see that the container is being held by a person in front of you. The person is holding a metal container with a glass window and is slamming it shut. You hear the sound of the container being slammed shut. You look around and see that the container is being held by a person in front of you. The person is holding a metal container with a glass window and is slamming it shut. You hear the sound of the container being slammed shut. You look around and see that the container is being held by a person in front of you. The person is holding a metal container with a glass window and is slamming it shut. You hear the sound of the container being slammed shut. You look around and see that the container is being held by a person in front of you. The person is holding a metal container with a glass window and is slamming it shut. You hear the sound of the container being slammed shut. You look around and see that the container is being held by a person in front of you. The person is holding a metal container with a glass window and is slamming it shut. You hear the sound of the container being slammed shut. You look around and see that the container is being held by a person in front of you. The person is holding a metal container with a glass window and is slamming",
+      false
+    ],
+    [
+      "The metal pot is placed on the counter.",
+      true
+    ],
+    [
+      "The metal pot is placed on the counter.",
+      true
+    ],
+    [
+      "You hear the sound of a metal container being slammed shut.",
+      true
+    ],
+    [
+      "You hear the sound of a metal container being placed on the counter.",
+      true
+    ],
+    [
+      "You pour the contents of the white mug into the metal pan.",
+      true
+    ],
+    [
+      "The blast furnace is now operational and is melting the iron ore into molten iron. The heat from the furnace causes the iron to melt and become a liquid, which can then be poured into molds to create iron products. The process involves carefully controlling the temperature and the amount of fuel added to the furnace to ensure the iron melts properly without overheating or burning the materials. The melted iron is then cooled and solidified into the desired shape.",
+      true
+    ],
+    [
+      "The blast furnace is now operational and ready to melt the metal.",
+      true
+    ],
+    [
+      "You pour the contents of the blue metal pot into the metal pan.",
+      true
+    ],
+    [
+      "You focus on the metal door.",
+      true
+    ],
+    [
+      "You look at the metal door. It is now open.",
+      true
+    ],
+    [
+      "You move the object to the metal door.",
+      true
+    ],
+    [
+      "You move the object to the metal door.",
+      true
+    ],
+    [
+      "You move the metal pot to the inventory.",
+      true
+    ],
+    [
+      "The metal door is now open.",
+      true
+    ],
+    [
+      "You look at the metal door.",
+      true
+    ],
+    [
+      "You focus on the liquid metal.",
+      true
+    ],
+    [
+      "You focus on the chemical substance in the beaker. It turns out to be a liquid, so you pour it into the large pot.",
+      true
+    ],
+    [
+      "You focus on the liquid metal.",
+      true
+    ],
+    [
+      "You focus on the experiment. You determine that the only thing affecting the experiment is the substance being tested. You record your observation: 'metal' (the substance is a metal).",
+      true
+    ],
+    [
+      "You look at the object and realize it is a metal cabinet.",
+      true
+    ],
+    [
+      "You focus on the experiment. You determine what is being measured. You learn that the substance is a liquid. You learn that the substance is mainly composed of a substance called 'something'. You learn that the substance is a liquid. You learn that the substance is mainly composed of a substance called 'something'.",
+      true
+    ],
+    [
+      "You pour the contents of the crucible into the metal pot.",
+      true
+    ],
+    [
+      "The metal pot is now in the inventory.",
+      true
+    ],
+    [
+      "You hear the sound of a metal container being placed on the counter.",
+      true
+    ],
+    [
+      "The metal pot is a liquid.",
+      true
+    ],
+    [
+      "You pour the contents of the beaker into the crucible.",
+      true
+    ],
+    [
+      "You pour the liquid into the beaker.",
+      true
+    ],
+    [
+      "You pour the contents of the beaker into the crucible.",
+      true
+    ],
+    [
+      "You pour the contents of the beaker into the crucible.",
+      true
+    ],
+    [
+      "The blast furnace is now operational and is melting the metal.",
+      true
+    ]
+  ]
+}

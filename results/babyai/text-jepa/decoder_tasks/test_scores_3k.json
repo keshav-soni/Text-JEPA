@@ -1,57 +1,24 @@
 {
-  "dist_to_target": {
+  "front_tile": {
     "scored": 4650,
     "available": 4650,
     "metrics": {
       "reference_match": {
         "n": 4650,
-        "score": 0.47913978494623655
+        "score": 0.7926881720430108
       },
-      "parse_fail": {
-        "n": 4650,
-        "score": 0.0
+      "tile_empty": {
+        "n": 3412,
+        "score": 0.9788980070339977
       },
-      "mae": {
-        "n": 4650,
-        "score": 0.9313978494623656
+      "tile_object": {
+        "n": 964,
+        "score": 0.1483402489626556
+      },
+      "tile_wall": {
+        "n": 274,
+        "score": 0.7408759124087592
       }
-    }
-  },
-  "holding": {
-    "scored": 4650,
-    "available": 4650,
-    "metrics": {
-      "reference_match": {
-        "n": 4650,
-        "score": 0.9739784946236559
-      },
-      "match_empty": {
-        "n": 3628,
-        "score": 0.9920066152149944
-      },
-      "match_held_object": {
-        "n": 1022,
-        "score": 0.9099804305283757
-      }
-    }
-  },
-  "holding_correct": {
-    "scored": 4650,
-    "available": 4650,
-    "metrics": {
-      "reference_match": {
-        "n": 4650,
-        "score": 0.990752688172043
-      },
-      "recall_no": {
-        "n": 3628,
-        "score": 0.9911797133406836
-      },
-      "recall_yes": {
-        "n": 1022,
-        "score": 0.9892367906066536
-      },
-      "balanced_accuracy": 0.9902082519736686
     }
   },
   "inverse": {
@@ -60,29 +27,123 @@
     "metrics": {
       "reference_match": {
         "n": 4150,
-        "score": 0.9272289156626506
+        "score": 0.9701204819277108
       },
       "verb_match": {
         "n": 4150,
-        "score": 0.9727710843373494
+        "score": 0.9939759036144579
       },
       "command_match_verb_go": {
         "n": 2246,
-        "score": 0.9786286731967943
+        "score": 0.9964381121994658
       },
       "command_match_verb_turn": {
         "n": 1405,
-        "score": 0.8220640569395018
+        "score": 0.9195729537366548
       },
       "command_match_verb_pick": {
         "n": 333,
-        "score": 1
+        "score": 0.996996996996997
       },
       "command_match_verb_drop": {
         "n": 166,
-        "score": 0.9759036144578314
+        "score": 0.9879518072289156
       },
-      "macro_command_match_by_verb": 0.9441490861485319
+      "macro_command_match_by_verb": 0.9752399675405083
+    }
+  },
+  "last_sighting_recency": {
+    "scored": 4650,
+    "available": 4650,
+    "metrics": {
+      "reference_match": {
+        "n": 4650,
+        "score": 0.3739784946236559
+      },
+      "recency_not seen": {
+        "n": 1825,
+        "score": 0.30246575342465754
+      },
+      "recency_now": {
+        "n": 1479,
+        "score": 0.7599729546991211
+      },
+      "recency_1-3": {
+        "n": 955,
+        "score": 0.06492146596858639
+      },
+      "hidden_previously_seen": {
+        "n": 1346,
+        "score": 0.046805349182763745
+      },
+      "recency_4-7": {
+        "n": 317,
+        "score": 0.0031545741324921135
+      },
+      "recency_8-15": {
+        "n": 74,
+        "score": 0
+      }
+    }
+  },
+  "relative_heading": {
+    "scored": 4650,
+    "available": 4650,
+    "metrics": {
+      "reference_match": {
+        "n": 4650,
+        "score": 0.6460215053763441
+      },
+      "heading_same": {
+        "n": 1343,
+        "score": 0.7751303052866716
+      },
+      "heading_right": {
+        "n": 1140,
+        "score": 0.5666666666666667
+      },
+      "heading_opposite": {
+        "n": 1071,
+        "score": 0.7012138188608776
+      },
+      "heading_left": {
+        "n": 1096,
+        "score": 0.5164233576642335
+      }
+    }
+  },
+  "remembered_landmark_position": {
+    "scored": 4650,
+    "available": 4650,
+    "metrics": {
+      "reference_match": {
+        "n": 4650,
+        "score": 0.3520430107526882
+      },
+      "recency_not seen": {
+        "n": 1825,
+        "score": 0.8876712328767123
+      },
+      "recency_now": {
+        "n": 1479,
+        "score": 0.006085192697768763
+      },
+      "recency_1-3": {
+        "n": 955,
+        "score": 0.008376963350785341
+      },
+      "hidden_previously_seen": {
+        "n": 1346,
+        "score": 0.005943536404160475
+      },
+      "recency_4-7": {
+        "n": 317,
+        "score": 0
+      },
+      "recency_8-15": {
+        "n": 74,
+        "score": 0
+      }
     }
   }
 }

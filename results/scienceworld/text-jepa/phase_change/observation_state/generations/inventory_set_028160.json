@@ -1,0 +1,517 @@
+{
+  "inputs_sha256": "e031d8a82af438549ea7747cd4057d3e0f0d57fbe9b2946b1da7ef277c16a8c2",
+  "values": [
+    [
+      "metallic cup, thermometer",
+      true
+    ],
+    [
+      "metallic cup, oven, thermometer",
+      true
+    ],
+    [
+      "metallic cup, oven, thermometer, water bottle",
+      true
+    ],
+    [
+      "metallic_tumbler, mirror, oven, plastic_tumbler, thermometer",
+      true
+    ],
+    [
+      "metal pot, wooden bowl",
+      true
+    ],
+    [
+      "metal pot, wooden bowl",
+      true
+    ],
+    [
+      "metal pot, thermometer",
+      true
+    ],
+    [
+      "metal pot, wooden bowl",
+      true
+    ],
+    [
+      "metal pot, wooden bowl",
+      true
+    ],
+    [
+      "metallic cup, wooden bowl",
+      true
+    ],
+    [
+      "metallic cup, oven, thermometer",
+      true
+    ],
+    [
+      "metallic cup, thermometer",
+      true
+    ],
+    [
+      "metal pot, wooden box",
+      true
+    ],
+    [
+      "metallic cup, wooden bowl",
+      true
+    ],
+    [
+      "metallic cup, wooden bowl",
+      true
+    ],
+    [
+      "metallic cup, thermometer",
+      true
+    ],
+    [
+      "metallic_bottle, mirror, oven, plastic_bottle, thermometer",
+      true
+    ],
+    [
+      "metallic cup, oven, thermometer, water bottle",
+      true
+    ],
+    [
+      "metallic_bottle, mirror, note_card, oven, plastic_bottle, thermometer",
+      true
+    ],
+    [
+      "metal spoon, wooden bowl",
+      true
+    ],
+    [
+      "metal pot, wooden bowl",
+      true
+    ],
+    [
+      "metal pot, wooden box",
+      true
+    ],
+    [
+      "metallic cup, wooden bowl",
+      true
+    ],
+    [
+      "metallic cup, wooden bowl",
+      true
+    ],
+    [
+      "metallic cup, wooden box",
+      true
+    ],
+    [
+      "metallic_bottle, plastic_bottle, wooden_box",
+      true
+    ],
+    [
+      "metallic cup, oven, thermometer",
+      true
+    ],
+    [
+      "metallic_bottle, mirror, note_card, oven, plastic_bottle, thermometer",
+      true
+    ],
+    [
+      "metal pot, wooden crate",
+      true
+    ],
+    [
+      "metal pot, wooden bowl",
+      true
+    ],
+    [
+      "metal pot, wooden bowl",
+      true
+    ],
+    [
+      "metallic cup, wooden bowl",
+      true
+    ],
+    [
+      "metallic cup, wooden bowl",
+      true
+    ],
+    [
+      "metallic cup, wooden box",
+      true
+    ],
+    [
+      "metallic cup, oven, thermometer",
+      true
+    ],
+    [
+      "metallic cup, oven, thermometer",
+      true
+    ],
+    [
+      "metallic mug, wooden bowl",
+      true
+    ],
+    [
+      "metallic cup, thermometer",
+      true
+    ],
+    [
+      "metallic cup, thermometer",
+      true
+    ],
+    [
+      "metallic cup, wooden box",
+      true
+    ],
+    [
+      "metallic cup, oven, potassium, silver, water, zinc",
+      true
+    ],
+    [
+      "metallic cup, oven, purple glass dish, thermometer, water bottle",
+      true
+    ],
+    [
+      "metal spoon, wooden bowl",
+      true
+    ],
+    [
+      "metal spoon, wooden spoon",
+      true
+    ],
+    [
+      "metal pot, wooden crate",
+      true
+    ],
+    [
+      "metal pot, wooden bowl",
+      true
+    ],
+    [
+      "metallic cup, thermometer",
+      true
+    ],
+    [
+      "metallic cup, wooden bowl",
+      true
+    ],
+    [
+      "metallic cup, wooden box",
+      true
+    ],
+    [
+      "metal spoon, wooden bowl",
+      true
+    ],
+    [
+      "metallic cup, oven, purple glass sphere",
+      true
+    ],
+    [
+      "bathroom, copper, glass, iron, lead, mercury, silver, water, zinc",
+      true
+    ],
+    [
+      "metallic mug, wooden crate",
+      true
+    ],
+    [
+      "metal pot, wooden bowl",
+      true
+    ],
+    [
+      "metal pot, wooden bowl",
+      true
+    ],
+    [
+      "metallic mug, wooden bowl",
+      true
+    ],
+    [
+      "metallic mug, wooden bowl",
+      true
+    ],
+    [
+      "metallic cup, wooden bowl, zinc mirror",
+      true
+    ],
+    [
+      "bathroom, door, glass, key, locker, mirror, oven, shower, sink, toilet, window",
+      true
+    ],
+    [
+      "bathroom, door, flashlight, mirror, oven, shower, sink, toilet, window, shower curtain, shower screen, toilet paper, toilet seat, window screen, window shade, shower door, shower curtain rod, shower screen, shower head, shower tray, shower bench, shower stool, shower chair, shower bench, shower stool, shower chair, shower tray, shower bench, shower stool, shower chair, shower tray, shower bench, shower stool, shower chair, shower tray, shower bench, shower stool, shower chair, shower tray, shower bench, shower stool, shower chair, shower tray, shower bench, shower stool, shower chair, shower tray, shower bench, shower stool, shower chair, shower tray, shower bench, shower stool, shower chair, shower tray, shower bench, shower stool, shower chair, shower tray, shower bench, shower stool, shower chair, shower tray, shower bench, shower stool, shower chair, shower",
+      false
+    ],
+    [
+      "metallic cup, thermometer",
+      true
+    ],
+    [
+      "metallic_torch, wooden_box",
+      true
+    ],
+    [
+      "metallic_torch, wood_bench",
+      true
+    ],
+    [
+      "metallic_tumbler, wooden_box",
+      true
+    ],
+    [
+      "metallic cup, oven, thermometer, water bottle",
+      true
+    ],
+    [
+      "metallic_bottle, mirror, oven, plaster_cast, psychic_spoon, thermometer, window",
+      true
+    ],
+    [
+      "metallic cup, oven, thermometer, water bottle",
+      true
+    ],
+    [
+      "metal spoon, wooden spoon",
+      true
+    ],
+    [
+      "metallic mirror, thermometer",
+      true
+    ],
+    [
+      "metal pot, wooden crate",
+      true
+    ],
+    [
+      "metallic cup, wooden box",
+      true
+    ],
+    [
+      "metallic mug, wooden bowl",
+      true
+    ],
+    [
+      "metallic cup, wooden box",
+      true
+    ],
+    [
+      "metallic cup, wooden box",
+      true
+    ],
+    [
+      "metallic cup, wooden box",
+      true
+    ],
+    [
+      "metallic cup, oven mitts, plaster cast, purple cup, thermometer, wooden box",
+      true
+    ],
+    [
+      "metal pot, wooden crate",
+      true
+    ],
+    [
+      "metal pot, wooden crate",
+      true
+    ],
+    [
+      "metallic cup, thermometer",
+      true
+    ],
+    [
+      "metallic cup, wooden box",
+      true
+    ],
+    [
+      "metallic cup, thermometer",
+      true
+    ],
+    [
+      "metallic cup, wooden box",
+      true
+    ],
+    [
+      "metallic cup, wooden box",
+      true
+    ],
+    [
+      "metallic cup, wooden box",
+      true
+    ],
+    [
+      "metal pot, wooden crate",
+      true
+    ],
+    [
+      "metal pot, wooden crate",
+      true
+    ],
+    [
+      "metal pot, wooden crate",
+      true
+    ],
+    [
+      "metallic mirror, oven mitts, plaster cast, potassium, silver, thermometer, zinc",
+      true
+    ],
+    [
+      "metallic cup, wooden bowl",
+      true
+    ],
+    [
+      "metallic mirror, wooden bowl",
+      true
+    ],
+    [
+      "metallic cup, wooden box",
+      true
+    ],
+    [
+      "metallic cup, oven mitts, plaster cast, purple cup",
+      true
+    ],
+    [
+      "metal pot, wooden crate",
+      true
+    ],
+    [
+      "metal pot, wooden crate",
+      true
+    ],
+    [
+      "metal pot, wooden crate",
+      true
+    ],
+    [
+      "metal pot, wooden crate",
+      true
+    ],
+    [
+      "metallic mirror, thermometer",
+      true
+    ],
+    [
+      "metallic mirror, wooden bowl",
+      true
+    ],
+    [
+      "metallic mirror, wooden bowl",
+      true
+    ],
+    [
+      "metallic cup, wooden bowl",
+      true
+    ],
+    [
+      "metallic cup, oven mitts, shovel, thermometer, wooden crate",
+      true
+    ],
+    [
+      "metal pot, wooden bowl",
+      true
+    ],
+    [
+      "metal pot, wooden bowl",
+      true
+    ],
+    [
+      "metal pot, wooden bowl",
+      true
+    ],
+    [
+      "metal pot, wooden crate",
+      true
+    ],
+    [
+      "metal pot, wooden bowl",
+      true
+    ],
+    [
+      "metallic_torch, wooden_bucket",
+      true
+    ],
+    [
+      "metallic spoon, wooden bowl",
+      true
+    ],
+    [
+      "metallic mirror, thermometer",
+      true
+    ],
+    [
+      "metal pot, wooden crate",
+      true
+    ],
+    [
+      "metal pot, wooden bowl",
+      true
+    ],
+    [
+      "metal pot, thermometer",
+      true
+    ],
+    [
+      "metal pot, thermometer",
+      true
+    ],
+    [
+      "metal pot, thermometer",
+      true
+    ],
+    [
+      "metal pot, thermometer",
+      true
+    ],
+    [
+      "metal spoon, wooden bowl",
+      true
+    ],
+    [
+      "metal pot, wooden crate",
+      true
+    ],
+    [
+      "metal pot, wooden crate",
+      true
+    ],
+    [
+      "metal pot, wooden crate",
+      true
+    ],
+    [
+      "metal pot, wooden bowl",
+      true
+    ],
+    [
+      "metal pot, thermometer",
+      true
+    ],
+    [
+      "metal pot, thermometer",
+      true
+    ],
+    [
+      "metal pot, thermometer",
+      true
+    ],
+    [
+      "metal pot, thermometer",
+      true
+    ],
+    [
+      "metal pot, wooden crate",
+      true
+    ],
+    [
+      "metal pot, wooden crate",
+      true
+    ],
+    [
+      "metal pot, wooden crate",
+      true
+    ],
+    [
+      "metal pot, wooden crate",
+      true
+    ]
+  ]
+}

@@ -1,0 +1,517 @@
+{
+  "inputs_sha256": "54d301e19a76a1b7cf48c10ab9dd3bbdbeffdaad9a6badbfea4a4fb01d8eee69",
+  "values": [
+    [
+      "You hear the sound of a metal container being heated.",
+      true
+    ],
+    [
+      "You hold a metal mug.",
+      true
+    ],
+    [
+      "You pick up the meat.",
+      true
+    ],
+    [
+      "You pick up the magnetron.",
+      true
+    ],
+    [
+      "you are holding a magnetizer",
+      true
+    ],
+    [
+      "The laboratory has a new object called a 'thermometer'.",
+      true
+    ],
+    [
+      "You are holding a metal mug.",
+      true
+    ],
+    [
+      "You are holding a metal mug.",
+      true
+    ],
+    [
+      "You are holding a metal mug.",
+      true
+    ],
+    [
+      "You are holding a metal mug.",
+      true
+    ],
+    [
+      "You are holding a metal beaker.",
+      true
+    ],
+    [
+      "You are holding a metal beaker.",
+      true
+    ],
+    [
+      "You are holding a metal container.",
+      true
+    ],
+    [
+      "liquid metal (probably sodium or potassium)",
+      true
+    ],
+    [
+      "You are holding a thermometer.",
+      true
+    ],
+    [
+      "You hear the sound of a metal container being heated.",
+      true
+    ],
+    [
+      "You hold a thermometer.",
+      true
+    ],
+    [
+      "You pick up the meat.",
+      true
+    ],
+    [
+      "You pick up the meat.",
+      true
+    ],
+    [
+      "You hold a thermometer.",
+      true
+    ],
+    [
+      "The laboratory has a new object: a medium-sized, shiny, red container.",
+      true
+    ],
+    [
+      "The laboratory has a mug.",
+      true
+    ],
+    [
+      "You look at the oven and realize it is not locked. You open the oven.",
+      true
+    ],
+    [
+      "You are holding a metal beaker.",
+      true
+    ],
+    [
+      "You are holding a metal mug.",
+      true
+    ],
+    [
+      "You are holding a metal beaker.",
+      true
+    ],
+    [
+      "You are holding a metal mug.",
+      true
+    ],
+    [
+      "You are holding a metal beaker.",
+      true
+    ],
+    [
+      "You are holding a metal beaker.",
+      true
+    ],
+    [
+      "You are holding a metal container with a liquid in it.",
+      true
+    ],
+    [
+      "You are holding a thermometer.",
+      true
+    ],
+    [
+      "You hear the sound of a metal container being heated.",
+      true
+    ],
+    [
+      "You hold a thermometer.",
+      true
+    ],
+    [
+      "You hold a thermometer.",
+      true
+    ],
+    [
+      "You hold a metal mug.",
+      true
+    ],
+    [
+      "You pick up the magnetron.",
+      true
+    ],
+    [
+      "you are holding a magnetizer",
+      true
+    ],
+    [
+      "you are holding a magnetizer",
+      true
+    ],
+    [
+      "You are holding a metal beaker.",
+      true
+    ],
+    [
+      "You are holding a metal mug.",
+      true
+    ],
+    [
+      "You are holding a metal mug.",
+      true
+    ],
+    [
+      "You are holding a metal beaker.",
+      true
+    ],
+    [
+      "You are holding a metal beaker.",
+      true
+    ],
+    [
+      "You are holding a metal beaker.",
+      true
+    ],
+    [
+      "You are holding a metal beaker.",
+      true
+    ],
+    [
+      "You are holding a metal beaker.",
+      true
+    ],
+    [
+      "You are holding a thermometer.",
+      true
+    ],
+    [
+      "You hear the sound of a metal container being heated.",
+      true
+    ],
+    [
+      "You hold a thermometer.",
+      true
+    ],
+    [
+      "You hold a thermometer.",
+      true
+    ],
+    [
+      "you are holding the meat thermometer",
+      true
+    ],
+    [
+      "You hold a thermometer.",
+      true
+    ],
+    [
+      "you are holding a magnetizer",
+      true
+    ],
+    [
+      "you are holding a magnetizer",
+      true
+    ],
+    [
+      "You are holding a thermometer.",
+      true
+    ],
+    [
+      "You are holding a metal beaker.",
+      true
+    ],
+    [
+      "You are holding a metal mug.",
+      true
+    ],
+    [
+      "You are holding a mug.",
+      true
+    ],
+    [
+      "You are holding a metal beaker.",
+      true
+    ],
+    [
+      "you are holding a test tube with a liquid in it.",
+      true
+    ],
+    [
+      "You are holding a mug.",
+      true
+    ],
+    [
+      "liquid metal (probably sodium or potassium)",
+      true
+    ],
+    [
+      "You hear the sound of a metal container being heated.",
+      true
+    ],
+    [
+      "You hear the sound of a metal container being heated.",
+      true
+    ],
+    [
+      "You hold a thermometer.",
+      true
+    ],
+    [
+      "You hold a thermometer.",
+      true
+    ],
+    [
+      "You hold a thermometer.",
+      true
+    ],
+    [
+      "You hold a thermometer.",
+      true
+    ],
+    [
+      "you are holding a thermometer",
+      true
+    ],
+    [
+      "you are holding a thermometer",
+      true
+    ],
+    [
+      "You are holding a thermometer.",
+      true
+    ],
+    [
+      "You are holding a metal mug.",
+      true
+    ],
+    [
+      "You are holding a metal mug.",
+      true
+    ],
+    [
+      "You are holding a chemical flask.",
+      true
+    ],
+    [
+      "You are holding a mug.",
+      true
+    ],
+    [
+      "You are holding a chemical flask.",
+      true
+    ],
+    [
+      "You are holding a mug.",
+      true
+    ],
+    [
+      "liquid metal (sodium)",
+      true
+    ],
+    [
+      "You receive a thermometer.",
+      true
+    ],
+    [
+      "You hear the sound of a metal container being heated.",
+      true
+    ],
+    [
+      "You hold a thermometer.",
+      true
+    ],
+    [
+      "You hold a thermometer.",
+      true
+    ],
+    [
+      "you have just poured the contents of the beaker into the kettle.",
+      true
+    ],
+    [
+      "You hold a thermometer.",
+      true
+    ],
+    [
+      "you are holding a thermometer",
+      true
+    ],
+    [
+      "you are holding a thermometer",
+      true
+    ],
+    [
+      "You are holding a thermometer.",
+      true
+    ],
+    [
+      "You are holding a mug.",
+      true
+    ],
+    [
+      "You are holding a chemical test tube.",
+      true
+    ],
+    [
+      "You are holding a chemical flask.",
+      true
+    ],
+    [
+      "You are holding a mug.",
+      true
+    ],
+    [
+      "you are holding a test tube with a liquid in it.",
+      true
+    ],
+    [
+      "You are holding a flask.",
+      true
+    ],
+    [
+      "liquid metal (sodium)",
+      true
+    ],
+    [
+      "You receive a thermometer.",
+      true
+    ],
+    [
+      "You hear the sound of a metal container being heated.",
+      true
+    ],
+    [
+      "You hold a thermometer.",
+      true
+    ],
+    [
+      "You hold a thermometer.",
+      true
+    ],
+    [
+      "You hold a thermometer.",
+      true
+    ],
+    [
+      "You hold a thermometer.",
+      true
+    ],
+    [
+      "you are holding a thermometer",
+      true
+    ],
+    [
+      "you are holding a thermometer",
+      true
+    ],
+    [
+      "You are holding a thermometer.",
+      true
+    ],
+    [
+      "You are holding a chemical test tube.",
+      true
+    ],
+    [
+      "You are holding a chemical test tube.",
+      true
+    ],
+    [
+      "You are holding a chemical flask.",
+      true
+    ],
+    [
+      "You are holding a chemical flask.",
+      true
+    ],
+    [
+      "You are holding a laboratory chemical called a chemical flask.",
+      true
+    ],
+    [
+      "You are holding a mug.",
+      true
+    ],
+    [
+      "liquid metal (sodium)",
+      true
+    ],
+    [
+      "You receive a thermometer.",
+      true
+    ],
+    [
+      "You hear the sound of a metal container being heated.",
+      true
+    ],
+    [
+      "You hold a thermometer.",
+      true
+    ],
+    [
+      "You hold a thermometer.",
+      true
+    ],
+    [
+      "you are holding the meat thermometer",
+      true
+    ],
+    [
+      "You hold a thermometer.",
+      true
+    ],
+    [
+      "you are holding a thermometer",
+      true
+    ],
+    [
+      "you are holding a thermometer",
+      true
+    ],
+    [
+      "You are holding a thermometer.",
+      true
+    ],
+    [
+      "You are holding a chemical flask.",
+      true
+    ],
+    [
+      "You are holding a chemical flask.",
+      true
+    ],
+    [
+      "You are holding a chemical flask.",
+      true
+    ],
+    [
+      "You are holding a mug.",
+      true
+    ],
+    [
+      "you are holding a chemical flask",
+      true
+    ],
+    [
+      "You are holding a flask.",
+      true
+    ],
+    [
+      "liquid metal (sodium)",
+      true
+    ],
+    [
+      "You are holding a thermometer.",
+      true
+    ],
+    [
+      "You hear the sound of a metal container being heated.",
+      true
+    ]
+  ]
+}

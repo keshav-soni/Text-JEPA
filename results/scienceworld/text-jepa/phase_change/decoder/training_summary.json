@@ -1,0 +1,150 @@
+{
+  "recipe": {
+    "qwen_path": "/home/ubuntu/text-wm/Text-JEPA/.cache/runtime/hf-home/hub/models--Qwen--Qwen3-4B/snapshots/1cfa9a7208912126459214e8b04321603b3df60c",
+    "backbone": "/home/ubuntu/text-wm/Text-JEPA/.cache/runtime/hf-home/hub/models--answerdotai--ModernBERT-base/snapshots/8949b909ec900327062f0ebf497f51aef5e6f0c8",
+    "encoder_weights_sha256": "340ac08b74eef0d7bdec2d7981a6a3d4249bf0e6aab60634b72ad02c2b8023a9",
+    "split_sha256": "3508f57b6d74422cf42184a14b3b8d8080d558a6ddd0c530b1425f9d7706d50b",
+    "state_manifest_sha256": "3ca2f79e88e6fa95f6778fedfa6e6966d0d7db46aca0eed18a5d3c5ed5fe86bc",
+    "dataset_manifest_sha256": "57fc359ff6bcc3de8ec6d775ef272b3423c194db0f52f9bfcf6774969e730150",
+    "reconstruction_features_sha256": "d19a95c1e12078814602a72b384c23ab09b9f377f4a7baa472b360e3e6fee664",
+    "seed": 42,
+    "steps": 3000,
+    "batch_size": 64,
+    "lr": 0.001,
+    "warmup": 100,
+    "final_lr": 1e-05,
+    "family_sampling": "21 per family plus 1 rotating; state QA sampled uniformly by subtype",
+    "initialization": "fresh",
+    "source_sha256": "a99af7159cc47d9ef2a57dd561992032ddaa6da57844cc144acb7a7ace925f26",
+    "current_only": true,
+    "reconstruction_sampling": "shuffled complete epochs before repeats",
+    "qa_tasks": [
+      "agent_location",
+      "inventory_set",
+      "temperature"
+    ],
+    "context": 8192
+  },
+  "draws": {
+    "reconstruction": 64000,
+    "temperature": 21278,
+    "agent_location": 21549,
+    "inventory_set": 21173,
+    "inverse": 64000
+  },
+  "trainable_parameters": 854784,
+  "projection_sha256": "5c12a510e7dfda2ece161aaa79b7bf3d9108a7e8b2b4a758c8f67b4691e76e97",
+  "split": {
+    "train": {
+      "episodes": 1056,
+      "variations": 410
+    },
+    "dev": {
+      "episodes": 85,
+      "variations": 85
+    },
+    "test": {
+      "episodes": 94,
+      "variations": 94
+    }
+  },
+  "reconstruction_coverage": {
+    "train_frames": 40920,
+    "draws": 64000,
+    "unique_frames": 40920,
+    "repeated_draws": 23080
+  },
+  "dev_loss_by_step": {
+    "0000": {
+      "agent_location": 1.2512734424817609,
+      "temperature": 7.409788396209478,
+      "reconstruction": 10.877982929348946,
+      "inverse": 12.27722803503275,
+      "inventory_set": 10.2059317342937
+    },
+    "0250": {
+      "agent_location": 0.02889474187190899,
+      "temperature": 1.5512775518000126,
+      "reconstruction": 1.0546496756069246,
+      "inverse": 1.4098042853584047,
+      "inventory_set": 0.15773221252311487
+    },
+    "0500": {
+      "agent_location": 0.06379196247416985,
+      "temperature": 1.79529288248159,
+      "reconstruction": 0.8347040824289707,
+      "inverse": 1.1989372362459108,
+      "inventory_set": 0.08665587314681034
+    },
+    "0750": {
+      "agent_location": 0.008035874439542567,
+      "temperature": 1.9048086953698657,
+      "reconstruction": 0.683325215640366,
+      "inverse": 1.0976548684025147,
+      "inventory_set": 0.07922089100065932
+    },
+    "1000": {
+      "agent_location": 0.020238369837557002,
+      "temperature": 1.222686648259696,
+      "reconstruction": 0.7151275925219807,
+      "inverse": 1.0501748401236455,
+      "inventory_set": 0.07476970293237173
+    },
+    "1250": {
+      "agent_location": 0.0160084839639012,
+      "temperature": 1.1354755142965587,
+      "reconstruction": 0.6512355543192143,
+      "inverse": 1.1732899273577004,
+      "inventory_set": 0.07213187718298286
+    },
+    "1500": {
+      "agent_location": 0.01082687631094359,
+      "temperature": 1.4490426837692212,
+      "reconstruction": 0.6326532303370698,
+      "inverse": 1.3142357435131657,
+      "inventory_set": 0.07299448579328782
+    },
+    "1750": {
+      "agent_location": 0.005803018426831841,
+      "temperature": 0.8821546870531165,
+      "reconstruction": 0.6539606500981989,
+      "inverse": 1.2155006320763846,
+      "inventory_set": 0.07356437055659626
+    },
+    "2000": {
+      "agent_location": 0.0009132445582054061,
+      "temperature": 1.3196755190510885,
+      "reconstruction": 0.627072473502821,
+      "inverse": 1.1815051782508021,
+      "inventory_set": 0.07523354142722383
+    },
+    "2250": {
+      "agent_location": 0.002163737333376048,
+      "temperature": 1.0282010236387578,
+      "reconstruction": 0.5630034408314302,
+      "inverse": 1.126128961953441,
+      "inventory_set": 0.07215813631364654
+    },
+    "2500": {
+      "agent_location": 0.0016467406762785686,
+      "temperature": 1.0347865170424484,
+      "reconstruction": 0.5859621933952042,
+      "inverse": 1.1508014992522249,
+      "inventory_set": 0.07884237855478204
+    },
+    "2750": {
+      "agent_location": 0.003128876922744439,
+      "temperature": 1.0543400633268902,
+      "reconstruction": 0.562709210098383,
+      "inverse": 1.1433438108915652,
+      "inventory_set": 0.08130675147549482
+    },
+    "3000": {
+      "agent_location": 0.0019010549794415965,
+      "temperature": 1.0892805088078603,
+      "reconstruction": 0.5661303186870157,
+      "inverse": 1.15009191622471,
+      "inventory_set": 0.08192519318049563
+    }
+  }
+}

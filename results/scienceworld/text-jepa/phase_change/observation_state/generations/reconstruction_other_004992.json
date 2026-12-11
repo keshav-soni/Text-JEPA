@@ -1,0 +1,517 @@
+{
+  "inputs_sha256": "2d746e34f9db279711b98db455f5be5c47b03d4d204ff73ae393c4a0d1eb59b5",
+  "values": [
+    [
+      "the thermometer measures a temperature of 93 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 93 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 93 degrees celsius",
+      true
+    ],
+    [
+      "solid unknown substance C",
+      true
+    ],
+    [
+      "solid unknown substance C",
+      true
+    ],
+    [
+      "solid unknown substance C",
+      true
+    ],
+    [
+      "solid unknown substance D",
+      true
+    ],
+    [
+      "solid unknown substance D",
+      true
+    ],
+    [
+      "solid unknown substance D",
+      true
+    ],
+    [
+      "solid unknown substance D",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 80 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 105 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 105 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 105 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 105 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 105 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 93 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 105 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 93 degrees celsius",
+      true
+    ],
+    [
+      "solid unknown substance D",
+      true
+    ],
+    [
+      "solid unknown substance D",
+      true
+    ],
+    [
+      "solid unknown substance D",
+      true
+    ],
+    [
+      "solid unknown substance D",
+      true
+    ],
+    [
+      "The observer is in a room with a variety of objects, including a set of tools and a few containers. The primary object of focus is a small, round device with a digital display showing the number 87. The device is likely a thermometer, given the context of the state \"thermometer\" and the numerical value displayed. The room is dimly lit, and the observer can see the device clearly on a small table. The surrounding area is cluttered with other items, but the thermometer is the main point of attention. The observer is standing in front of the table, facing the thermometer, and the device is the only object that is clearly visible and has a numerical value. The rest of the room is not in focus, and the observer is primarily concerned with the thermometer's reading. The device is likely in a state of being used or being prepared for use, given the context of the state \"thermometer\" and the numerical value displayed. The observer is likely trying to determine the temperature of something, and the thermometer is the tool being used for that purpose. The room is not in focus, and the observer is primarily concerned with the thermometer's reading. The device is the only object that is clearly visible and has a numerical value. The rest of the room is not in focus, and the observer is primarily concerned with the thermometer's reading. The device is likely in a state of being used or being prepared for use, given the context of the state \"thermometer\" and the numerical value displayed.",
+      true
+    ],
+    [
+      "the substance is a liquid with a density of 1.2 g/cm\u00b3 and a boiling point of 100\u00b0C.",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 89 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 89 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 125 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 105 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 105 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 105 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 105 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 105 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 105 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 105 degrees celsius",
+      true
+    ],
+    [
+      "solid unknown substance E",
+      true
+    ],
+    [
+      "solid unknown substance F",
+      true
+    ],
+    [
+      "solid unknown substance D",
+      true
+    ],
+    [
+      "solid unknown substance D",
+      true
+    ],
+    [
+      "solid unknown substance D",
+      true
+    ],
+    [
+      "the substance is a liquid with a density of 1.2 g/cm\u00b3 and a boiling point of 100\u00b0C.",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 93 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 120 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 125 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 125 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 125 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 123 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 123 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 116 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 116 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 105 degrees celsius",
+      true
+    ],
+    [
+      "solid unknown substance E",
+      true
+    ],
+    [
+      "solid unknown substance E",
+      true
+    ],
+    [
+      "solid unknown substance D",
+      true
+    ],
+    [
+      "solid unknown substance D",
+      true
+    ],
+    [
+      "solid unknown substance D",
+      true
+    ],
+    [
+      "the substance is a liquid with a density of 1.2 g/cm\u00b3 and a boiling point of 100\u00b0C.",
+      true
+    ],
+    [
+      "the substance is a liquid with a density of 1.2 g/cm\u00b3 and a boiling point of 100\u00b0C.",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 120 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 134 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 134 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 134 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 130 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 130 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 125 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 125 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 125 degrees celsius",
+      true
+    ],
+    [
+      "the substance is a liquid with a density of 1.2 g/cm\u00b3, it is a yellowish-brown color, and it has a faintly sweet smell.",
+      true
+    ],
+    [
+      "solid unknown substance E",
+      true
+    ],
+    [
+      "solid unknown substance D",
+      true
+    ],
+    [
+      "solid unknown substance D",
+      true
+    ],
+    [
+      "the substance is a liquid with a density of 1.2 g/cm\u00b3, it is a yellowish-brown color, and it has a faintly sweet smell.",
+      true
+    ],
+    [
+      "the substance is a liquid with a density of 1.2 g/cm\u00b3, it is a yellowish-brown color, and it has a faintly sweet smell.",
+      true
+    ],
+    [
+      "the substance is a liquid with a density of 1.2 g/cm\u00b3 and a boiling point of 100\u00b0C",
+      true
+    ],
+    [
+      "the substance is a liquid with a density of 1.2 g/cm\u00b3 and a boiling point of 100\u00b0C.",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 150 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 145 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 144 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 145 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 134 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 134 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 134 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 134 degrees celsius",
+      true
+    ],
+    [
+      "the substance is a solid",
+      true
+    ],
+    [
+      "solid unknown substance E",
+      true
+    ],
+    [
+      "solid unknown substance E",
+      true
+    ],
+    [
+      "solid unknown substance E",
+      true
+    ],
+    [
+      "the substance is a liquid with a density of 1.2 g/cm\u00b3, it is a yellowish-brown color, and it has a faintly sweet smell.",
+      true
+    ],
+    [
+      "the substance is a liquid with a density of 1.2 g/cm\u00b3, it is a yellowish-brown color, and it has a faintly sweet smell.",
+      true
+    ],
+    [
+      "the substance is a liquid with a density of 1.2 g/cm\u00b3, it is a yellowish-brown color, and it has a faintly sweet smell.",
+      true
+    ],
+    [
+      "the thermometer reads a temperature of 140 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 162 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 156 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 156 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 156 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 145 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 145 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 145 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 145 degrees celsius",
+      true
+    ],
+    [
+      "solid unknown substance E",
+      true
+    ],
+    [
+      "solid unknown substance F",
+      true
+    ],
+    [
+      "the substance is a liquid with a density of 1.2 g/cm\u00b3, it is a yellowish-brown color, and it has a faintly sweet smell.",
+      true
+    ],
+    [
+      "the substance is a liquid at standard temperature and pressure",
+      true
+    ],
+    [
+      "the substance is a liquid with a density of 1.2 g/cm\u00b3, it is a yellowish-brown color, and it has a faintly sweet smell.",
+      true
+    ],
+    [
+      "the substance is a liquid at standard temperature and pressure",
+      true
+    ],
+    [
+      "the substance is a liquid with a density of 1.2 g/cm\u00b3, it is a yellowish-brown color, and it has a faintly sweet smell.",
+      true
+    ],
+    [
+      "the substance is a liquid at standard temperature and pressure",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 164 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 164 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 164 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 164 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 162 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 162 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 156 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 156 degrees celsius",
+      true
+    ],
+    [
+      "the substance is a liquid at room temperature",
+      true
+    ],
+    [
+      "solid unknown substance F",
+      true
+    ],
+    [
+      "the substance is a liquid with a density of 1.2 g/cm\u00b3, it is a yellowish-brown color, and it has a faintly sweet smell.",
+      true
+    ],
+    [
+      "the substance is a liquid with a density of 1.2 g/cm\u00b3, it is a yellowish-brown color, and it has a faintly sweet smell.",
+      true
+    ],
+    [
+      "the substance is a liquid at standard temperature and pressure",
+      true
+    ],
+    [
+      "the substance is a liquid at room temperature",
+      true
+    ],
+    [
+      "the substance is a liquid with a density of 1.2 g/cm\u00b3, it is a yellowish-brown color, and it has a faintly sweet smell.",
+      true
+    ],
+    [
+      "the substance is a liquid at room temperature",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 177 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 177 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 177 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 177 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 167 degrees celsius",
+      true
+    ]
+  ]
+}

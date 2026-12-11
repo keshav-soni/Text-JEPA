@@ -1,0 +1,517 @@
+{
+  "inputs_sha256": "20b396c64a742bb4f15f5bc92c96c6bdb86aefb15ac7455f5c4be983d06d9b0b",
+  "values": [
+    [
+      "The blast furnace is now operational.",
+      true
+    ],
+    [
+      "The blast furnace is now open.",
+      true
+    ],
+    [
+      "The blast furnace is now open.",
+      true
+    ],
+    [
+      "The blast furnace is now operational.",
+      true
+    ],
+    [
+      "The blast furnace is now open.",
+      true
+    ],
+    [
+      "The blast furnace is now open.",
+      true
+    ],
+    [
+      "The metal door is now open.",
+      true
+    ],
+    [
+      "The metal door is now open.",
+      true
+    ],
+    [
+      "The blast furnace is now open, allowing the player to see the surroundings. The player can now see the other objects in the workshop, including the copper ore and the iron ore. The player can also see the other furnaces and the other tools. The player can now see the other objects in the workshop, including the copper ore and the iron ore. The player can also see the other furnaces and the other tools.",
+      true
+    ],
+    [
+      "The blast furnace is now operational.",
+      true
+    ],
+    [
+      "The blast furnace is now open, allowing the player to move freely.",
+      true
+    ],
+    [
+      "The blast furnace is now open.",
+      true
+    ],
+    [
+      "The blast furnace is now open.",
+      true
+    ],
+    [
+      "The blast furnace is now open.",
+      true
+    ],
+    [
+      "The blast furnace is now operational, and the sound of molten metal being poured into the furnace can be heard. The air is filled with the smell of hot metal and the sound of the furnace's bell ringing. The workers are busy monitoring the furnace and adjusting the temperature as needed. The environment is filled with the sounds of machinery and the sight of steam rising from the furnace.",
+      true
+    ],
+    [
+      "The blast furnace is now operational.",
+      true
+    ],
+    [
+      "The blast furnace is now operational.",
+      true
+    ],
+    [
+      "The blast furnace is now operational.",
+      true
+    ],
+    [
+      "The blast furnace is now operational.",
+      true
+    ],
+    [
+      "The blast furnace is now operational.",
+      true
+    ],
+    [
+      "The blast furnace is now operational.",
+      true
+    ],
+    [
+      "The blast furnace is now operational.",
+      true
+    ],
+    [
+      "a substance called water",
+      true
+    ],
+    [
+      "The main component is the alcohol.",
+      true
+    ],
+    [
+      "A substance called alcohol is being observed.",
+      true
+    ],
+    [
+      "A substance called water is produced.",
+      true
+    ],
+    [
+      "a substance called water (liquid)",
+      true
+    ],
+    [
+      "a substance called water (H2O) is formed when hydrogen and oxygen combine.",
+      true
+    ],
+    [
+      "a substance called water (liquid)",
+      true
+    ],
+    [
+      "a substance called water (liquid)",
+      true
+    ],
+    [
+      "The oven is now set to 50\u00b0C.",
+      true
+    ],
+    [
+      "the thermometer measures 103\u00b0F (40\u00b0C)",
+      true
+    ],
+    [
+      "the thermometer indicates a temperature of 63 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer indicates a temperature of 63 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer indicates that the temperature is 12 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures 63 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer indicates a temperature of 63 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer indicates that the temperature is 12 degrees celsius",
+      true
+    ],
+    [
+      "The substance is now being measured, and the result is that it is a metal.",
+      true
+    ],
+    [
+      "The metal pot is now ready to be used.",
+      true
+    ],
+    [
+      "a substance called water",
+      true
+    ],
+    [
+      "a substance called alcohol",
+      true
+    ],
+    [
+      "a substance called mercury",
+      true
+    ],
+    [
+      "a substance called water (liquid)",
+      true
+    ],
+    [
+      "a substance called water",
+      true
+    ],
+    [
+      "a substance called water (liquid)",
+      true
+    ],
+    [
+      "The thermometer indicates a temperature of 213\u00b0C.",
+      true
+    ],
+    [
+      "the thermometer indicates that the temperature is 53 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer indicates that the temperature is 63\u00b0C",
+      true
+    ],
+    [
+      "the thermometer indicates that the temperature is 63 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer indicates that the temperature is 83\u00b0C",
+      true
+    ],
+    [
+      "the thermometer indicates that the temperature is 113 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer indicates that the temperature is 113 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures 63 degrees celsius",
+      true
+    ],
+    [
+      "The metal pot is poured into the metal pan.",
+      true
+    ],
+    [
+      "The substance is now the main focus, which is the alcohol.",
+      true
+    ],
+    [
+      "A substance called 'water' is being measured.",
+      true
+    ],
+    [
+      "a substance called alcohol",
+      true
+    ],
+    [
+      "a substance called lead",
+      true
+    ],
+    [
+      "a substance called lead",
+      true
+    ],
+    [
+      "a substance called lead",
+      true
+    ],
+    [
+      "a substance called lead",
+      true
+    ],
+    [
+      "The thermometer indicates that the temperature is 32 degrees.",
+      true
+    ],
+    [
+      "the thermometer indicates that the temperature is 113 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer indicates that the temperature is 83\u00b0C",
+      true
+    ],
+    [
+      "the thermometer indicates that the temperature is 113 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer indicates that the temperature is 83\u00b0C",
+      true
+    ],
+    [
+      "the thermometer measures 87 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures 87 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 103\u00b0C",
+      true
+    ],
+    [
+      "The blast furnace is now operational, and the iron is being melted. The temperature inside the furnace is rising, and the sound of molten metal flowing is becoming more distinct. The air around the furnace is filled with the smell of hot metal and the sight of steam rising from the opening. The workers are monitoring the process, adjusting the fuel as needed to maintain the right temperature. The iron is being poured into molds, and the sound of the metal hitting the ground can be heard. The environment is filled with the energy of the industrial process, and the heat is palpable.",
+      true
+    ],
+    [
+      "You move the metal pot to the blast furnace.",
+      true
+    ],
+    [
+      "You move the metal pot to the right.",
+      true
+    ],
+    [
+      "You move the metal pot to the right.",
+      true
+    ],
+    [
+      "You move the metal pot to the inventory.",
+      true
+    ],
+    [
+      "You move the metal pot to the right.",
+      true
+    ],
+    [
+      "You pour the metal pot into the metal pan.",
+      true
+    ],
+    [
+      "You pour the metal pot into the metal pan.",
+      true
+    ],
+    [
+      "The blast furnace is now operational.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The door is already open.",
+      true
+    ],
+    [
+      "The door is already open.",
+      true
+    ],
+    [
+      "You move to the outside.",
+      true
+    ],
+    [
+      "You move to the outside.",
+      true
+    ],
+    [
+      "You move to the kitchen.",
+      true
+    ],
+    [
+      "You move to the kitchen.",
+      true
+    ],
+    [
+      "You move the object to the blast furnace.",
+      true
+    ],
+    [
+      "The blast furnace is now operational.",
+      true
+    ],
+    [
+      "You move to the outside.",
+      true
+    ],
+    [
+      "You move to the kitchen.",
+      true
+    ],
+    [
+      "You move to the kitchen.",
+      true
+    ],
+    [
+      "You move to the kitchen.",
+      true
+    ],
+    [
+      "You move to the kitchen.",
+      true
+    ],
+    [
+      "You move to the kitchen.",
+      true
+    ],
+    [
+      "The blast furnace is now operational.",
+      true
+    ],
+    [
+      "You move the object to the blast furnace.",
+      true
+    ],
+    [
+      "The blast furnace is now operational.",
+      true
+    ],
+    [
+      "You move to the kitchen.",
+      true
+    ],
+    [
+      "You move to the kitchen.",
+      true
+    ],
+    [
+      "You move to the kitchen.",
+      true
+    ],
+    [
+      "You move to the kitchen.",
+      true
+    ],
+    [
+      "You move to the kitchen.",
+      true
+    ],
+    [
+      "The blast furnace is now operational.",
+      true
+    ],
+    [
+      "The blast furnace is now operational.",
+      true
+    ],
+    [
+      "You move the object to the kitchen.",
+      true
+    ],
+    [
+      "You place the object on the main door.",
+      true
+    ],
+    [
+      "You move to the kitchen.",
+      true
+    ],
+    [
+      "You move to the kitchen.",
+      true
+    ],
+    [
+      "You move to the kitchen.",
+      true
+    ],
+    [
+      "You move to the kitchen.",
+      true
+    ],
+    [
+      "The blast furnace is now operational and can produce iron.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "You move to the kitchen.",
+      true
+    ],
+    [
+      "You move to the kitchen.",
+      true
+    ],
+    [
+      "You move to the kitchen.",
+      true
+    ],
+    [
+      "You move to the kitchen.",
+      true
+    ],
+    [
+      "You move to the kitchen.",
+      true
+    ],
+    [
+      "You move to the kitchen.",
+      true
+    ],
+    [
+      "The blast furnace is now operational and can produce iron.",
+      true
+    ],
+    [
+      "The blast furnace is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The blast furnace is now operational.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "You move to the kitchen.",
+      true
+    ],
+    [
+      "You move to the kitchen.",
+      true
+    ],
+    [
+      "You move to the kitchen.",
+      true
+    ],
+    [
+      "The blast furnace is now operational, and the smelting process is underway. The intense heat from the furnace is causing the iron ore to melt, and the molten iron is being drawn into the ingot mold. The workers are carefully monitoring the process to ensure the iron cools properly and solidifies into high-quality ingots. The sound of the molten metal flowing and the rhythmic tapping of the hammer on the anvil fill the air with a sense of progress and accomplishment.",
+      true
+    ],
+    [
+      "The blast furnace is now operational.",
+      true
+    ]
+  ]
+}

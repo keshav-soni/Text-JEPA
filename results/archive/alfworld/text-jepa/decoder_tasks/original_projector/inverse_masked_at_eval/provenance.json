@@ -1,0 +1,18 @@
+{
+  "section": "figure2",
+  "windows": 4844,
+  "split": "test",
+  "reference_predictions_sha256": "4a656a1278bc3cbb0e48f3b70d7df10c2bf281e66a375167b54106e31b200630",
+  "source_hashes": {
+    "common.py": "ceb0ab14a3cf436c4f14968754cab2c059b84d58a125eef4fae3ef972a3ab4a4",
+    "figure2.py": "17af603ed89e39aca987d940d6aa960c0379fe2465c985efcb82ede43225a56b",
+    "score.py": "a0d8e97aeeb3e22d198c65c98ee0184ec778d5d471a8d1ccd171a4b4a91d5e55"
+  },
+  "output_hashes": {
+    "metrics.csv": "986805688de9326e2720d2a3804236ddbd563aa64b43d6534a0d9d1ee1812f73",
+    "predictions.jsonl.gz": "7792150a0863c29a1a5644f04b5037e0ece97e9975a4d6a5c46784ccc53f92d1"
+  },
+  "masked_action": "zero 64-dimensional action latent for last transition only",
+  "horizon_zero": "shared observed pair with last command removed",
+  "persistence": "recorded unchanged-start readouts at horizons 1\u201310"
+}

@@ -83,13 +83,14 @@ def stratified_take(traces, limit, rng):
     return chosen
 
 
-def write_episode(trace, split, trajectories, labels):
-    episode_id = f"{trace['task']}/{trace['variation']}"
+def write_episode(trace, split, trajectories, labels, episode_id=None):
+    game_id = f"{trace['task']}/{trace['variation']}"
+    episode_id = episode_id or game_id
     frames = [trace["initial"], *trace["transitions"]]
     actions = [row["action"] for row in trace["transitions"]]
     episode = {
         "trajectory_id": episode_id,
-        "task_id": episode_id,
+        "task_id": game_id,
         "task_type": trace["task"],
         "task_desc": trace["goal"].removeprefix("Task Description:").strip(),
         "official_split": split,

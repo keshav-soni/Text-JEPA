@@ -1,0 +1,517 @@
+{
+  "inputs_sha256": "c2efad2ad921d365da488af0521d593c44aae3de131ae5b7106e69a7204c2ed3",
+  "values": [
+    [
+      "the thermometer measures a temperature of 1 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 1 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 2 degrees celsius",
+      true
+    ],
+    [
+      "a liquid substance called 'thermos'",
+      true
+    ],
+    [
+      "a substance called 'thermometer'",
+      true
+    ],
+    [
+      "a substance called mercury",
+      true
+    ],
+    [
+      "a substance called mercury",
+      true
+    ],
+    [
+      "a substance called mercury",
+      true
+    ],
+    [
+      "a substance called mercury",
+      true
+    ],
+    [
+      "a substance called mercury",
+      true
+    ],
+    [
+      "a substance called mercury",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 3 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 4 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 1 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 1 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 1 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 1 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 1 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 1 degrees celsius",
+      true
+    ],
+    [
+      "a liquid form of hydrogen chloride",
+      true
+    ],
+    [
+      "a substance called mercury",
+      true
+    ],
+    [
+      "a substance called mercury",
+      true
+    ],
+    [
+      "a substance called mercury",
+      true
+    ],
+    [
+      "a substance called mercury",
+      true
+    ],
+    [
+      "a substance called mercury",
+      true
+    ],
+    [
+      "a substance called mercury",
+      true
+    ],
+    [
+      "a substance called mercury",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 3 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 4 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of -2 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of -3 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of -3 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 0 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 0 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 0 degrees celsius",
+      true
+    ],
+    [
+      "a liquid form of hydrogen chloride",
+      true
+    ],
+    [
+      "a substance called mercury",
+      true
+    ],
+    [
+      "a substance called mercury",
+      true
+    ],
+    [
+      "a substance called mercury",
+      true
+    ],
+    [
+      "a substance called mercury",
+      true
+    ],
+    [
+      "a substance called mercury",
+      true
+    ],
+    [
+      "a substance called mercury",
+      true
+    ],
+    [
+      "a substance called mercury",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 3 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of -4 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of -3 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of -3 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of -3 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of -3 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of -3 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of -3 degrees celsius",
+      true
+    ],
+    [
+      "a substance called 'thermometer' is observed.",
+      true
+    ],
+    [
+      "a substance called mercury",
+      true
+    ],
+    [
+      "a substance called mercury",
+      true
+    ],
+    [
+      "a substance called mercury",
+      true
+    ],
+    [
+      "a substance called mercury",
+      true
+    ],
+    [
+      "a substance called mercury",
+      true
+    ],
+    [
+      "a substance called mercury",
+      true
+    ],
+    [
+      "a substance called mercury",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of -4 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of -5 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of -4 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of -4 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of -4 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of -4 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of -4 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of -4 degrees celsius",
+      true
+    ],
+    [
+      "The observation is: \"the thermometer measures a value of 3.\"",
+      true
+    ],
+    [
+      "a substance called 'thermometer' is observed.",
+      true
+    ],
+    [
+      "You focus on the green box.",
+      true
+    ],
+    [
+      "a substance called amber spectrometer",
+      true
+    ],
+    [
+      "a substance called mercury",
+      true
+    ],
+    [
+      "a substance called amber spectrophotometer",
+      true
+    ],
+    [
+      "a substance called mercury",
+      true
+    ],
+    [
+      "a substance called amber spectrometer",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "You move to the kitchen.",
+      true
+    ],
+    [
+      "You move to the kitchen.",
+      true
+    ],
+    [
+      "You move to the kitchen.",
+      true
+    ],
+    [
+      "You move the thermometer to the inventory.",
+      true
+    ],
+    [
+      "You move the thermometer to the inventory.",
+      true
+    ],
+    [
+      "You move the thermometer to the inventory.",
+      true
+    ],
+    [
+      "You move the thermometer to the inventory.",
+      true
+    ],
+    [
+      "You move the thermometer to the inventory.",
+      true
+    ],
+    [
+      "You focus on the thermometer.",
+      true
+    ],
+    [
+      "You focus on the thermometer.",
+      true
+    ],
+    [
+      "You focus on the thermometer.",
+      true
+    ],
+    [
+      "You focus on the thermometer.",
+      true
+    ],
+    [
+      "You focus on the thermometer.",
+      true
+    ],
+    [
+      "You focus on the thermometer.",
+      true
+    ],
+    [
+      "You focus on the solid unknown substance B.",
+      true
+    ],
+    [
+      "You see a substance called AgNO3 (aq) in the container. You see a substance called lead(II) nitrate in the container. You see a substance called lead(II) metal in the surrounding area. You see a substance called sodium chloride in the surrounding area. You see a substance called water. You see a substance called sugar. You see a thermometer. You see a drawer containing a substance called substance unknown B. You see a door labelled \"door to kitchen\". You see a solid object called solid object. You see a man named Uroos. You see a clock. You see a chair. You see a sink. You see a stove. You see a wall. You see a door. You see a window. You see a thermometer. You see a chair. You see a table. You see a cup. You see a drawer. You see a door labelled \"door to kitchen\". You see a door labelled \"door to outside\". You see a substance called lead(II) nitrate. You see a substance called lead(II) metal. You see a substance called sodium chloride. You see a substance called water. You see a substance called sugar. You see a substance called AgNO3 (aq). You see a substance called lead(II) nitrate. You see a substance called lead(II) metal. You see a substance called sodium chloride. You see a substance called water. You see a substance called sugar. You see a substance called AgNO3 (aq). You see a substance called lead(II) nitrate. You see a substance called lead(II) metal. You see a substance called sodium chloride. You see a substance called water. You see a substance called sugar. You see a substance called AgNO3 (aq). You see a substance called lead(II) nitrate. You see a substance called lead(II) metal.",
+      false
+    ],
+    [
+      "This room is the kitchen. It contains:\n\nObjects:\nAgaric (clear)\nA jar (transparent) containing nothing\nA liquid unknown substance B (clear)\nA liquid unknown substance D (clear)\nA liquid unknown substance E (clear)\nA liquid unknown substance F (clear)\nA liquid unknown substance G (clear)\nA liquid unknown substance H (clear)\nA liquid unknown substance I (clear)\nA liquid unknown substance J (clear)\nA liquid unknown substance K (clear)\nA liquid unknown substance L (clear)\nA liquid unknown substance M (clear)\nA liquid unknown substance N (clear)\nA liquid unknown substance O (clear)\nA liquid unknown substance P (clear)\nA liquid unknown substance Q (clear)\nA liquid unknown substance R (clear)\nA liquid unknown substance S (clear)\nA liquid unknown substance T (clear)\nA liquid unknown substance U (clear)\nA liquid unknown substance V (clear)\nA liquid unknown substance W (clear)\nA liquid unknown substance X (clear)\nA liquid unknown substance Y (clear)\nA liquid unknown substance Z (clear)\nA sink (with a lid)\nA substance unknown J (clear)\nA substance unknown K (clear)\nA substance unknown L (clear)\nA substance unknown M (clear)\nA substance unknown N (clear)\nA substance unknown O (clear)\nA substance unknown P (clear)\nA substance unknown Q (clear)\nA substance unknown R (clear)\nA substance unknown S (clear)\nA substance unknown T (clear)\nA substance unknown U (clear)\nA substance unknown V (clear)\nA substance unknown W (clear)\nA substance unknown X (clear)\nA substance unknown Y (clear)\nA substance unknown Z (clear)\nA unknown solid substance (clear)\nA unknown solid substance (clear)\nA unknown solid substance (clear)\nA unknown solid substance (clear)\nA unknown solid substance (clear)\nA unknown solid substance (clear)\nA unknown",
+      false
+    ],
+    [
+      "You focus on the substance unknown (B) and the thermometer.",
+      true
+    ],
+    [
+      "You focus on the unknown substance A.",
+      true
+    ],
+    [
+      "This room is called the kitchen. In it, the following items are present: \n- a substance called Agar (clear liquid)\n- a substance called earth (solid)\n- a substance called flesh (solid)\n- a substance called fumifier (transparent, soft, flexible, and has a strange smell)\n- a substance called glisten (clear liquid)\n- a substance called haphazard (clear liquid)\n- a substance called iodine (solid)\n- the substance called nothing (solid)\n- the object called bowl (transparent, has a smooth surface)\n- the object called cupboard\n- the object called drawer\n- the object called earthpot\n- the object called foggen\n- the object called gas stove\n- the object called glass jar (clear, with a lid)\n- the object called heater\n- the object called knife\n- the object called liquid unknown substance (unknown substance)\n- the object called oven\n- the object called pacifier\n- the object called radiator\n- the object called sink\n- the object called solid unknown substance (unknown substance)\n- the object called stove\n- the object called table\n- the object called unknown substance (unknown substance)\n- the object called wall oven\n- the object called window (closed)\n- the object called you\nThe following substance is available in the environment, but not in the room: \n- ammonia (clear liquid)\nIn this room, there is also a substance called solid unknown substance (unknown substance) in the surroundings. \nThe surrounding area contains a door (closed) labelled with a red light, and a sink.",
+      true
+    ],
+    [
+      "This room is called the kitchen. It contains the following items: \n- a substance called Agar (solid)\n- a substance called earth (solid)\n- a substance called Filler (liquid)\n- a substance called glass bowl (solid)\n- a substance called water (liquid)\n- a substance called yellow powder (solid)\nThe room also contains the following objects:\n- a drawer (closed)\n- a fridge (closed)\n- a thermometer\n- a unknown substance (solid) called nothing\n- a sink (closed)\n- a solid unknown substance called unknown13\n- a solid unknown substance called unknown3\n- a solid unknown substance called unknown6\n- a solid unknown substance called unknown7\n- a solid unknown substance called unknown8\n- a solid unknown substance called unknown9\n- a solid unknown substance called unknown10\n- a solid unknown substance called unknown11\n- a solid unknown substance called unknown12\nThe surrounding area has:\n- a door called back door leading to the back garden\n- a window called window1\nThe following substances are present in the surrounding area but not in the room:\n- a substance called a substance1 (solid)\n- a substance called a substance2 (solid)\n- a substance called a substance3 (solid)\n- a substance called a substance4 (solid)\n- a substance called a substance5 (solid)\n- a substance called a substance6 (solid)\n- a substance called a substance7 (solid)\n- a substance called a substance8 (solid)\n- a substance called a substance9 (solid)\n- a substance called a substance10 (solid)\n- a substance called a substance11 (solid)\n- a substance called a substance12 (solid)\n- a substance called a substance13 (solid)\n- a substance called a substance14 (solid)\n- a substance called a substance15 (solid)\n-",
+      false
+    ],
+    [
+      "This room is called the kitchen. It contains, among other things: \n- a substance called Agarisk (which is transparent, has no effect on the sight, and is solid)\n- a substance called Earthly (which is transparent, has no effect on the sight, and is solid)\n- a substance called Fizzical (which is transparent, has no effect on the sight, and is solid)\n- a substance called G (which is transparent, has no effect on the sight, and is solid)\n- a substance called J (which is transparent, has no effect on the sight, and is solid)\n- a substance called K (which is transparent, has no effect on the sight, and is solid)\n- a substance called L (which is transparent, has no effect on the sight, and is solid)\n- a substance called N (which is transparent, has no effect on the sight, and is solid)\n- a substance called O (which is transparent, has no effect on the sight, and is solid)\n- a substance called P (which is transparent, has no effect on the sight, and is solid)\n- a substance called Q (which is transparent, has no effect on the sight, and is solid)\n- a substance called R (which is transparent, has no effect on the sight, and is solid)\n- a substance called S (which is transparent, has no effect on the sight, and is solid)\n- a substance called T (which is transparent, has no effect on the sight, and is solid)\n- a substance called U (which is transparent, has no effect on the sight, and is solid)\n- a substance called V (which is transparent, has no effect on the sight, and is solid)\n- a substance called W (which is transparent, has no effect on the sight, and is solid)\n- a substance called X (which is transparent,",
+      false
+    ],
+    [
+      "The cupboard is now open.",
+      true
+    ],
+    [
+      "The cupboard is now open.",
+      true
+    ],
+    [
+      "The cupboard is now open.",
+      true
+    ],
+    [
+      "The cupboard is now open.",
+      true
+    ],
+    [
+      "The cupboard is now open.",
+      true
+    ],
+    [
+      "The cupboard is now open.",
+      true
+    ],
+    [
+      "The cupboard is now open.",
+      true
+    ],
+    [
+      "The cupboard is now open.",
+      true
+    ],
+    [
+      "You move the solid unknown substance B to the metal pot.",
+      true
+    ],
+    [
+      "You move the solid unknown substance B to the metal pot.",
+      true
+    ],
+    [
+      "You move the solid unknown substance B to the metal pot.",
+      true
+    ],
+    [
+      "You move the solid unknown substance B to the metal pot.",
+      true
+    ],
+    [
+      "You move the solid unknown substance G to the metal pot.",
+      true
+    ],
+    [
+      "You focus on the solid unknown substance G.",
+      true
+    ],
+    [
+      "You focus on the solid unknown substance B.",
+      true
+    ],
+    [
+      "You move the solid unknown substance G to the metal pot.",
+      true
+    ],
+    [
+      "You move the metal pot to the inventory.",
+      true
+    ],
+    [
+      "You move the metal pot to the inventory.",
+      true
+    ],
+    [
+      "You move the metal pot to the inventory.",
+      true
+    ],
+    [
+      "You move the metal pot to the inventory.",
+      true
+    ],
+    [
+      "You move the metal pot to the inventory.",
+      true
+    ],
+    [
+      "You move the metal pot to the inventory.",
+      true
+    ],
+    [
+      "You move the metal pot to the inventory.",
+      true
+    ],
+    [
+      "You move the metal pot to the inventory.",
+      true
+    ],
+    [
+      "You move the metal pot to the stove.",
+      true
+    ],
+    [
+      "You move the metal pot to the stove.",
+      true
+    ],
+    [
+      "You move the metal pot to the stove.",
+      true
+    ],
+    [
+      "You move the metal pot to the stove.",
+      true
+    ],
+    [
+      "You move the metal pot to the stove.",
+      true
+    ]
+  ]
+}

@@ -1,0 +1,517 @@
+{
+  "inputs_sha256": "e090fc5fc625c54bd66466a6a6be86ceb1bcbde5d2c5cc502205a8b93bb57f3d",
+  "values": [
+    [
+      "The metal door is now open.",
+      true
+    ],
+    [
+      "The blast furnace is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "You pour the liquid from the wooden bucket into the metal pot.",
+      true
+    ],
+    [
+      "A substance called 'metal' is produced in the mixture.",
+      true
+    ],
+    [
+      "A substance called water is produced.",
+      true
+    ],
+    [
+      "A substance called water.",
+      true
+    ],
+    [
+      "A substance called water.",
+      true
+    ],
+    [
+      "a substance called water",
+      true
+    ],
+    [
+      "a substance called water",
+      true
+    ],
+    [
+      "a substance called mercury",
+      true
+    ],
+    [
+      "The oven is now set to 120\u00b0C.",
+      true
+    ],
+    [
+      "the thermometer indicates that the temperature is 12 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer indicates a temperature of 35\u00b0C",
+      true
+    ],
+    [
+      "the thermometer indicates a temperature of 10 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer indicates a temperature of 10 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer indicates a temperature of 12 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer indicates a temperature of 10 degrees celsius",
+      true
+    ],
+    [
+      "the substance is the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of the substance of",
+      false
+    ],
+    [
+      "You pour the liquid into the metal pot.",
+      true
+    ],
+    [
+      "The metal pot is now ready to be moved.",
+      true
+    ],
+    [
+      "a mixture of liquid metal and liquid water",
+      true
+    ],
+    [
+      "a substance called water",
+      true
+    ],
+    [
+      "a substance called water",
+      true
+    ],
+    [
+      "a substance called water",
+      true
+    ],
+    [
+      "a substance called mercury",
+      true
+    ],
+    [
+      "a substance called mercury",
+      true
+    ],
+    [
+      "The thermometer indicates a temperature of 22\u00b0C.",
+      true
+    ],
+    [
+      "the thermometer indicates that the temperature is 35\u00b0C",
+      true
+    ],
+    [
+      "the thermometer indicates that the temperature is 103\u00b0F (40\u00b0C)",
+      true
+    ],
+    [
+      "the thermometer indicates that the temperature is 63 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer indicates that the temperature is 63\u00b0C",
+      true
+    ],
+    [
+      "the thermometer indicates that the temperature is 12 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer indicates that the air temperature is 11 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer indicates that the temperature is 12 degrees celsius",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "You move to the hallway.",
+      true
+    ],
+    [
+      "You move to the hallway.",
+      true
+    ],
+    [
+      "You move to the hallway.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "You move to the kitchen.",
+      true
+    ],
+    [
+      "You move to the kitchen.",
+      true
+    ],
+    [
+      "You move to the kitchen.",
+      true
+    ],
+    [
+      "You move to the kitchen.",
+      true
+    ],
+    [
+      "You move to the kitchen.",
+      true
+    ],
+    [
+      "You move the thermometer to the inventory.",
+      true
+    ],
+    [
+      "You move the thermometer to the inventory.",
+      true
+    ],
+    [
+      "You move the thermometer to the inventory.",
+      true
+    ],
+    [
+      "You move the thermometer to the inventory.",
+      true
+    ],
+    [
+      "You move the thermometer to the inventory.",
+      true
+    ],
+    [
+      "You move the thermometer to the inventory.",
+      true
+    ],
+    [
+      "You move the thermometer to the inventory.",
+      true
+    ],
+    [
+      "You focus on the thermometer.",
+      true
+    ],
+    [
+      "You focus on the thermometer.",
+      true
+    ],
+    [
+      "You focus on the thermometer.",
+      true
+    ],
+    [
+      "You focus on the thermometer.",
+      true
+    ],
+    [
+      "You focus on the thermometer.",
+      true
+    ],
+    [
+      "You focus on the thermometer.",
+      true
+    ],
+    [
+      "You focus on the thermometer.",
+      true
+    ],
+    [
+      "You focus on the thermometer.",
+      true
+    ],
+    [
+      "You have chosen to move the object unknown substance A (1 cup) to the right.",
+      true
+    ],
+    [
+      "You focus on the solid unknown substance A.",
+      true
+    ],
+    [
+      "The solid substance changes from being a liquid to a solid.",
+      true
+    ],
+    [
+      "The solid substance changes from being a mixture to a pure substance.",
+      true
+    ],
+    [
+      "You focus on the solid unknown substance B.",
+      true
+    ],
+    [
+      "You focus on the solid unknown substance H.",
+      true
+    ],
+    [
+      "You focus on the solid unknown substance H.",
+      true
+    ],
+    [
+      "You focus on the solid unknown substance H.",
+      true
+    ],
+    [
+      "The cupboard is now open.",
+      true
+    ],
+    [
+      "The cupboard is now open.",
+      true
+    ],
+    [
+      "The cupboard is now open.",
+      true
+    ],
+    [
+      "The cupboard is now open.",
+      true
+    ],
+    [
+      "The cupboard is now open.",
+      true
+    ],
+    [
+      "The cupboard is now open.",
+      true
+    ],
+    [
+      "The cupboard is now open.",
+      true
+    ],
+    [
+      "The cupboard is now open.",
+      true
+    ],
+    [
+      "You move the solid unknown substance B to the metal pot.",
+      true
+    ],
+    [
+      "You move the solid unknown substance B to the metal pot.",
+      true
+    ],
+    [
+      "You move the solid unknown substance B to the metal pot.",
+      true
+    ],
+    [
+      "You move the solid unknown substance B to the metal pot.",
+      true
+    ],
+    [
+      "You move the solid unknown substance B to the metal pot.",
+      true
+    ],
+    [
+      "You move the solid unknown substance B to the metal pot.",
+      true
+    ],
+    [
+      "You move the solid unknown substance H to the metal pot.",
+      true
+    ],
+    [
+      "You move the solid unknown substance H to the solid unknown substance I.",
+      true
+    ],
+    [
+      "You move the metal pot to the inventory.",
+      true
+    ],
+    [
+      "You move the metal pot to the inventory.",
+      true
+    ],
+    [
+      "You move the metal pot to the inventory.",
+      true
+    ],
+    [
+      "You move the metal pot to the inventory.",
+      true
+    ],
+    [
+      "You move the metal pot to the inventory.",
+      true
+    ],
+    [
+      "You move the metal pot to the inventory.",
+      true
+    ],
+    [
+      "You move the metal pot to the inventory.",
+      true
+    ],
+    [
+      "You move the metal pot to the inventory.",
+      true
+    ],
+    [
+      "You move the metal pot to the stove.",
+      true
+    ],
+    [
+      "You move the metal pot to the stove.",
+      true
+    ],
+    [
+      "You move the metal pot to the stove.",
+      true
+    ],
+    [
+      "You move the metal pot to the stove.",
+      true
+    ],
+    [
+      "You move the metal pot to the stove.",
+      true
+    ],
+    [
+      "You move the metal pot to the stove.",
+      true
+    ],
+    [
+      "You move the metal pot to the inventory.",
+      true
+    ],
+    [
+      "You move the metal pot to the inventory.",
+      true
+    ],
+    [
+      "The stove is now activated.",
+      true
+    ],
+    [
+      "The stove is now activated.",
+      true
+    ],
+    [
+      "The stove is now activated.",
+      true
+    ],
+    [
+      "The stove is now activated.",
+      true
+    ],
+    [
+      "The stove is now activated.",
+      true
+    ],
+    [
+      "The stove is now activated.",
+      true
+    ],
+    [
+      "The stove is now activated.",
+      true
+    ],
+    [
+      "The stove is now activated.",
+      true
+    ],
+    [
+      "solid unknown substance H",
+      true
+    ],
+    [
+      "solid unknown substance H",
+      true
+    ],
+    [
+      "solid unknown substance H",
+      true
+    ],
+    [
+      "solid unknown substance H",
+      true
+    ],
+    [
+      "solid unknown substance H",
+      true
+    ],
+    [
+      "solid unknown substance H",
+      true
+    ],
+    [
+      "solid unknown substance H",
+      true
+    ],
+    [
+      "solid unknown substance C",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 16 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 16 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 16 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 16 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 16 degrees celsius",
+      true
+    ]
+  ]
+}
