@@ -1,0 +1,47 @@
+[
+  {
+    "task": "agent_location",
+    "metric": "exact",
+    "games": 94,
+    "windows": 4358,
+    "generative_minus_latent": -0.007801743919229004,
+    "low95": -0.012491381274801962,
+    "high95": -0.003715199078749635
+  },
+  {
+    "task": "inventory_set",
+    "metric": "exact",
+    "games": 94,
+    "windows": 4358,
+    "generative_minus_latent": -0.015374024782010096,
+    "low95": -0.02634134629806262,
+    "high95": -0.005774714003780414
+  },
+  {
+    "task": "inverse",
+    "metric": "exact",
+    "games": 94,
+    "windows": 4358,
+    "generative_minus_latent": 0.006195502524093621,
+    "low95": 0.0008757387586326651,
+    "high95": 0.011464115331862361
+  },
+  {
+    "task": "reconstruction",
+    "metric": "word_f1",
+    "games": 94,
+    "windows": 4358,
+    "generative_minus_latent": 0.3015692421864459,
+    "low95": 0.27246062050962105,
+    "high95": 0.3307203401471049
+  },
+  {
+    "task": "temperature",
+    "metric": "exact",
+    "games": 92,
+    "windows": 1231,
+    "generative_minus_latent": 0.03330625507717303,
+    "low95": 0.005277948875885433,
+    "high95": 0.06101362358764961
+  }
+]

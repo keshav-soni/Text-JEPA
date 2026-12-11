@@ -1,0 +1,180 @@
+{
+  "sample_size": 200,
+  "raw_answer_agreement": 181,
+  "exact_match_judgment_agreement": 198,
+  "seed": 42,
+  "sampling": "40 matched windows per task at horizon 3",
+  "differences": [
+    {
+      "task": "agent_location",
+      "prompt_id": "217dc4032a203bad30f384af91e36e28f5874acbf174f0bdcb4b085ac5c6f028",
+      "transformers": "None.",
+      "vllm": "",
+      "answers": [
+        "dresser 1"
+      ]
+    },
+    {
+      "task": "agent_location",
+      "prompt_id": "70affa990500ee6be9b3834667e1ce2a47c6e3367de1bd9811fef348550aeb65",
+      "transformers": "Nothing.",
+      "vllm": "none",
+      "answers": [
+        "sinkbasin 1"
+      ]
+    },
+    {
+      "task": "agent_location",
+      "prompt_id": "02cdd35ab32ea3dbd4c7318d2c151bb520f40bf762744f179bcb64376efce47e",
+      "transformers": "Nothing happens.",
+      "vllm": "Nothing.",
+      "answers": [
+        "desk 1"
+      ]
+    },
+    {
+      "task": "agent_location",
+      "prompt_id": "ae7c6935efb76cc50348a76e416d1a742dd3db839bffe12ed0728ba61225f088",
+      "transformers": "Nothing.",
+      "vllm": "",
+      "answers": [
+        "countertop 2"
+      ]
+    },
+    {
+      "task": "agent_location",
+      "prompt_id": "f15500d74950cc5023412deddee02b0045a88214dc7fd23ae4f18eaafbc29935",
+      "transformers": "Nothing happens.",
+      "vllm": "Nothing.",
+      "answers": [
+        "toilet 1"
+      ]
+    },
+    {
+      "task": "agent_location",
+      "prompt_id": "bb5aac7847b310bbfe73befc29f5e9ea25b4fbe77730e9d4d2843fe4676bf7fe",
+      "transformers": "Nothing happens.",
+      "vllm": "Nothing.",
+      "answers": [
+        "fridge 1"
+      ]
+    },
+    {
+      "task": "holding",
+      "prompt_id": "036ee5866e4fa8fcf25c8fae79f6f43187646dd98c7963f9ab02082c92a73c52",
+      "transformers": "None.",
+      "vllm": "",
+      "answers": [
+        "none"
+      ]
+    },
+    {
+      "task": "holding",
+      "prompt_id": "583c45f24a2d7bf2d17743c59685c953a930e7aad5cd5e1b465d498dd74b4293",
+      "transformers": "",
+      "vllm": "none",
+      "answers": [
+        "cup 1"
+      ]
+    },
+    {
+      "task": "holding",
+      "prompt_id": "996e8adc6511b3edc72e4a34638e90f7147b53f68783a747bf8185c3e24bfeeb",
+      "transformers": "Nothing.",
+      "vllm": "1. bowl 2.",
+      "answers": [
+        "bowl 2"
+      ]
+    },
+    {
+      "task": "holding",
+      "prompt_id": "2f94af6727aacc72b422457d4751d99af6f907080a7ab60491fec2f90fae2f07",
+      "transformers": "",
+      "vllm": "Nothing is being held.",
+      "answers": [
+        "none"
+      ]
+    },
+    {
+      "task": "holding",
+      "prompt_id": "bef2606487ad06d423791cad2b774d7a38d2264b6add44141fe19c707a8a8d64",
+      "transformers": "Nothing.",
+      "vllm": "",
+      "answers": [
+        "pot 1"
+      ]
+    },
+    {
+      "task": "inverse",
+      "prompt_id": "387cb42ba9ce069893558deb62234591a1e0b2dcedc53b8fcca79f9bf226edb8",
+      "transformers": "open cabinet 5",
+      "vllm": "open the cabinet 5",
+      "answers": [
+        "open cabinet 5"
+      ]
+    },
+    {
+      "task": "object_location",
+      "prompt_id": "ce2cba8bd5a88fe8fd151e490ba90626e32c881ef9316d601d0d9e60b0f4a9d7",
+      "transformers": "Nothing happens.",
+      "vllm": "You pick up the pan 1 from the cabinet 9.",
+      "answers": [
+        "inventory"
+      ]
+    },
+    {
+      "task": "object_location",
+      "prompt_id": "a4f47a08f4503b48e8149eb038fd3e652596e410fadcaee03fe85bb14d78faa9",
+      "transformers": "On the shelf 1, newspaper 3 is.",
+      "vllm": "Nothing happens.",
+      "answers": [
+        "shelf 1"
+      ]
+    },
+    {
+      "task": "object_location",
+      "prompt_id": "3a9f159ecd330697e0968acb1f955868c6e2c6737a27e651385ea2a258a68a04",
+      "transformers": "Nothing happens.",
+      "vllm": "Nothing.",
+      "answers": [
+        "cabinet 2"
+      ]
+    },
+    {
+      "task": "object_location",
+      "prompt_id": "69811e8842a3ed54736da2eebaf255c36f10182e1e1f630e4bc9af06628c4c46",
+      "transformers": "On the shelf 3, you see a spraybottle 1, and a tissuebox 2.",
+      "vllm": "On the shelf 3, the spraybottle 1 is.",
+      "answers": [
+        "shelf 3"
+      ]
+    },
+    {
+      "task": "previous_valid",
+      "prompt_id": "94eff81bc8b7bbecf83c2e75a8b82197066c847b876bf01ac7741b923bfa8c78",
+      "transformers": "open the drawer 2.",
+      "vllm": "Wait.",
+      "answers": [
+        "yes"
+      ]
+    },
+    {
+      "task": "previous_valid",
+      "prompt_id": "3775a501f3ebb1e926ba0dd107cdfddf3613247b85ca41ce3424ea1a1e078f74",
+      "transformers": "",
+      "vllm": "You move to fridge 1. On the fridge 1, you see a apple 1, a bowl 1, a cup 1, and a lettuce 1.",
+      "answers": [
+        "yes"
+      ]
+    },
+    {
+      "task": "previous_valid",
+      "prompt_id": "2bf44b0011ddc2d322ba57ff182cd6a3480234c2c72d6056551575c7e8254bb7",
+      "transformers": "You arrive at cabinet 1. The cabinet 1 is open. In it, you see a bowl 1.",
+      "vllm": "You open the cabinet 1.",
+      "answers": [
+        "yes"
+      ]
+    }
+  ]
+}

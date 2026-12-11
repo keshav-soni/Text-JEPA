@@ -1,0 +1,517 @@
+{
+  "inputs_sha256": "80205ddf8ab261ca4f94256a1a507446b92f0df8e238936dd7275bc74240521f",
+  "values": [
+    [
+      "the thermometer measures a temperature of 237 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 241 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 241 degrees celsius",
+      true
+    ],
+    [
+      "You focus on the blue box.",
+      true
+    ],
+    [
+      "You focus on the blue box.",
+      true
+    ],
+    [
+      "You focus on the blue box.",
+      true
+    ],
+    [
+      "You focus on the blue box.",
+      true
+    ],
+    [
+      "You focus on the blue box.",
+      true
+    ],
+    [
+      "You focus on the blue box.",
+      true
+    ],
+    [
+      "You focus on the blue box.",
+      true
+    ],
+    [
+      "You focus on the blue box.",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 243 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 243 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 243 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 243 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 243 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 243 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 243 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 241 degrees celsius",
+      true
+    ],
+    [
+      "You focus on the red box.",
+      true
+    ],
+    [
+      "You focus on the blue box.",
+      true
+    ],
+    [
+      "You focus on the blue box.",
+      true
+    ],
+    [
+      "You focus on the blue box.",
+      true
+    ],
+    [
+      "You focus on the blue box.",
+      true
+    ],
+    [
+      "You focus on the blue box.",
+      true
+    ],
+    [
+      "You focus on the blue box.",
+      true
+    ],
+    [
+      "You focus on the blue box.",
+      true
+    ],
+    [
+      "The thermometer shows a temperature of 245 degrees Celsius.",
+      true
+    ],
+    [
+      "The thermometer shows a temperature of 246 degrees.",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 243 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 243 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 243 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 243 degrees celsius",
+      true
+    ],
+    [
+      "The thermometer shows a temperature of 246 degrees.",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 243 degrees celsius",
+      true
+    ],
+    [
+      "You focus on the red box.",
+      true
+    ],
+    [
+      "You focus on the blue box.",
+      true
+    ],
+    [
+      "You focus on the red box.",
+      true
+    ],
+    [
+      "You focus on the blue box.",
+      true
+    ],
+    [
+      "You focus on the red box.",
+      true
+    ],
+    [
+      "You focus on the blue box.",
+      true
+    ],
+    [
+      "You focus on the blue box.",
+      true
+    ],
+    [
+      "You focus on the blue box.",
+      true
+    ],
+    [
+      "The thermometer shows a temperature of 245 degrees Celsius.",
+      true
+    ],
+    [
+      "The thermometer shows a temperature of 246 degrees.",
+      true
+    ],
+    [
+      "The thermometer shows a temperature of 246 degrees.",
+      true
+    ],
+    [
+      "The thermometer shows a temperature of 246 degrees Celsius.",
+      true
+    ],
+    [
+      "The thermometer shows a temperature of 246 degrees.",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 243 degrees celsius",
+      true
+    ],
+    [
+      "The thermometer shows a temperature of 246 degrees.",
+      true
+    ],
+    [
+      "The thermometer shows a temperature of 246 degrees.",
+      true
+    ],
+    [
+      "You focus on the red box.",
+      true
+    ],
+    [
+      "You focus on the blue box.",
+      true
+    ],
+    [
+      "You focus on the red box.",
+      true
+    ],
+    [
+      "You focus on the blue box.",
+      true
+    ],
+    [
+      "You focus on the yellow box.",
+      true
+    ],
+    [
+      "You focus on the blue box.",
+      true
+    ],
+    [
+      "You focus on the blue box.",
+      true
+    ],
+    [
+      "You focus on the blue box.",
+      true
+    ],
+    [
+      "The thermometer shows a temperature of 246 degrees Celsius.",
+      true
+    ],
+    [
+      "The thermometer shows a temperature of 246 degrees Celsius.",
+      true
+    ],
+    [
+      "The thermometer shows a temperature of 246 degrees.",
+      true
+    ],
+    [
+      "The thermometer shows a temperature of 246 degrees Celsius.",
+      true
+    ],
+    [
+      "The thermometer shows a temperature of 246 degrees Celsius.",
+      true
+    ],
+    [
+      "The thermometer shows a temperature of 246 degrees Celsius.",
+      true
+    ],
+    [
+      "The thermometer shows a temperature of 246 degrees.",
+      true
+    ],
+    [
+      "The thermometer shows a temperature of 246 degrees.",
+      true
+    ],
+    [
+      "You focus on the red box.",
+      true
+    ],
+    [
+      "You focus on the yellow box.",
+      true
+    ],
+    [
+      "You focus on the red box.",
+      true
+    ],
+    [
+      "You focus on the blue box.",
+      true
+    ],
+    [
+      "You focus on the red box.",
+      true
+    ],
+    [
+      "You focus on the yellow box.",
+      true
+    ],
+    [
+      "You focus on the red box.",
+      true
+    ],
+    [
+      "You focus on the blue box.",
+      true
+    ],
+    [
+      "The thermometer shows a temperature of 246 degrees Celsius.",
+      true
+    ],
+    [
+      "The thermometer shows a temperature of 247 degrees Celsius.",
+      true
+    ],
+    [
+      "The thermometer shows a temperature of 246 degrees Celsius.",
+      true
+    ],
+    [
+      "The thermometer shows a temperature of 246 degrees Celsius.",
+      true
+    ],
+    [
+      "The thermometer shows a temperature of 246 degrees Celsius.",
+      true
+    ],
+    [
+      "The thermometer shows a temperature of 246 degrees Celsius.",
+      true
+    ],
+    [
+      "The thermometer shows a temperature of 246 degrees Celsius.",
+      true
+    ],
+    [
+      "The thermometer shows a temperature of 246 degrees Celsius.",
+      true
+    ],
+    [
+      "You focus on the red box.",
+      true
+    ],
+    [
+      "You focus on the red box.",
+      true
+    ],
+    [
+      "You focus on the red box.",
+      true
+    ],
+    [
+      "You focus on the yellow box.",
+      true
+    ],
+    [
+      "You focus on the red box.",
+      true
+    ],
+    [
+      "You focus on the yellow box.",
+      true
+    ],
+    [
+      "You focus on the red box.",
+      true
+    ],
+    [
+      "You focus on the yellow box.",
+      true
+    ],
+    [
+      "The temperature of the furnace is 247\u00b0C.",
+      true
+    ],
+    [
+      "The thermometer shows a temperature of 247 degrees Celsius.",
+      true
+    ],
+    [
+      "The thermometer shows a temperature of 246 degrees Celsius.",
+      true
+    ],
+    [
+      "The thermometer shows a temperature of 246 degrees Celsius.",
+      true
+    ],
+    [
+      "The thermometer shows a temperature of 246 degrees Celsius.",
+      true
+    ],
+    [
+      "The thermometer shows a temperature of 247 degrees Celsius.",
+      true
+    ],
+    [
+      "The thermometer shows a temperature of 247 degrees Celsius.",
+      true
+    ],
+    [
+      "The thermometer shows a temperature of 247 degrees Celsius.",
+      true
+    ],
+    [
+      "You focus on the red box.",
+      true
+    ],
+    [
+      "You focus on the red box.",
+      true
+    ],
+    [
+      "You focus on the red box.",
+      true
+    ],
+    [
+      "You focus on the red box.",
+      true
+    ],
+    [
+      "You focus on the red box.",
+      true
+    ],
+    [
+      "You focus on the red box.",
+      true
+    ],
+    [
+      "You focus on the red box.",
+      true
+    ],
+    [
+      "You focus on the yellow box.",
+      true
+    ],
+    [
+      "You focus on the red box.",
+      true
+    ],
+    [
+      "The temperature of the environment is extremely high, and the object is a thermometer.",
+      true
+    ],
+    [
+      "The temperature of the furnace is 247\u00b0C.",
+      true
+    ],
+    [
+      "The thermometer shows a temperature of 247 degrees Celsius.",
+      true
+    ],
+    [
+      "The thermometer shows a temperature of 246 degrees Celsius.",
+      true
+    ],
+    [
+      "The thermometer shows a temperature of 247 degrees Celsius.",
+      true
+    ],
+    [
+      "The thermometer shows a temperature of 247 degrees Celsius.",
+      true
+    ],
+    [
+      "The thermometer shows a temperature of 247 degrees Celsius.",
+      true
+    ],
+    [
+      "You focus on the red box.",
+      true
+    ],
+    [
+      "You focus on the yellow box.",
+      true
+    ],
+    [
+      "You focus on the yellow box.",
+      true
+    ],
+    [
+      "You focus on the yellow box.",
+      true
+    ],
+    [
+      "You focus on the red box.",
+      true
+    ],
+    [
+      "You focus on the yellow box.",
+      true
+    ],
+    [
+      "You focus on the yellow box.",
+      true
+    ],
+    [
+      "You focus on the red box.",
+      true
+    ],
+    [
+      "The observation is: \"thermometer\"",
+      true
+    ],
+    [
+      "The thermometer shows a temperature of 25 degrees Celsius.",
+      true
+    ],
+    [
+      "The temperature of the furnace is 255.0\u00b0C.",
+      true
+    ],
+    [
+      "The thermometer shows a temperature of 253 degrees Celsius.",
+      true
+    ],
+    [
+      "The temperature of the environment is extremely high, and the object is a thermometer.",
+      true
+    ]
+  ]
+}

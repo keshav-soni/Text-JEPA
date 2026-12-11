@@ -1,0 +1,77 @@
+{
+  "environment": "scienceworld",
+  "dataset_sha256": "55075c58b2a40a15d511ef2eecdd0c4ae99c3effd3586ebcad7cc60a2d11928c",
+  "split_sha256": "3508f57b6d74422cf42184a14b3b8d8080d558a6ddd0c530b1425f9d7706d50b",
+  "views": {
+    "current": 50068,
+    "forecast": 13074
+  },
+  "context": 8192,
+  "counts": {
+    "reconstruction_train": {
+      "reconstruction": 40920
+    },
+    "state_train": {
+      "agent_location": 40920,
+      "inventory_set": 40920,
+      "temperature": 10881
+    },
+    "inverse_train": {
+      "inverse": 39864
+    },
+    "reconstruction_dev": {
+      "reconstruction": 4508
+    },
+    "state_dev": {
+      "agent_location": 4508,
+      "inventory_set": 4508,
+      "temperature": 1558
+    },
+    "inverse_dev": {
+      "inverse": 4423
+    },
+    "reconstruction_test": {
+      "reconstruction": 4640
+    },
+    "state_test": {
+      "agent_location": 4640,
+      "inventory_set": 4640,
+      "temperature": 1231
+    },
+    "inverse_test": {
+      "inverse": 4546
+    },
+    "rollout_test": {
+      "reconstruction": 4358,
+      "agent_location": 4358,
+      "inventory_set": 4358,
+      "temperature": 1231,
+      "inverse": 4358
+    }
+  },
+  "sha256": {
+    "frames.jsonl.gz": "4f470c65c68a00e41bf3098a7dc4502c6654455aa3f95d162fea055fe4e96e85",
+    "inverse_dev.jsonl.gz": "420b9f5038c5f095c67b127a4c8f902c19e8469edf47de9c8dfb670a1fa6a76d",
+    "inverse_test.jsonl.gz": "d8909a988092c65bbfba2a63de27bc9a6d2c21fb0ce71a45aee524e5321bab41",
+    "inverse_train.jsonl.gz": "53674805a3a47a69d726e634b1afb9623e890ad9a8f1b2fe132894f9571133a5",
+    "reconstruction_dev.jsonl.gz": "64bbb81c08cedcb6f3350c9f6fb498fe8eef58daced4c311b85971217a73f0ee",
+    "reconstruction_test.jsonl.gz": "a482cb3c6e387d0102b48ea8c1d4e38bb7ceaf1349c3eef494c6485270c27fc6",
+    "reconstruction_train.jsonl.gz": "341f805350057d42db476bf0ca454fc5f918420bf8944d787caf7a36699e3968",
+    "rollout_test.jsonl.gz": "76a4fe5d48d10457712b4a61fbde1241a2b7bf8569f52395e3d7d71e63b132c4",
+    "state_dev.jsonl.gz": "83a3f12d65f85c166ce3c145cce417ce5aadca837cd4aebf1df7b33e01827302",
+    "state_test.jsonl.gz": "881a291ea0df58314015b32bc9364a068c70a46aa2eeee963b72d26abd6f03f2",
+    "state_train.jsonl.gz": "a64fe44f6e89718cb3f0d00a7aac4603ef796ed28c26b03e6954cc73eb442a81"
+  },
+  "rollout": {
+    "split": "test",
+    "horizon": 3,
+    "smoke": false,
+    "updates": 6000,
+    "checkpoint_sha256": "d9bb59fc76e8a4d1451cce82ea99960b89952630b76eff57af0fb8f6d3226c18"
+  },
+  "state_qa": [
+    "agent_location",
+    "inventory_set",
+    "temperature"
+  ]
+}

@@ -1,0 +1,517 @@
+{
+  "inputs_sha256": "388f7fea8830e1f8d7a279d45925d0cbdde365191a6775aae31598b17dccde49",
+  "values": [
+    [
+      "the thermometer measures a temperature of 343 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 343 degrees celsius",
+      true
+    ],
+    [
+      "The door is already open.",
+      true
+    ],
+    [
+      "The door is already open.",
+      true
+    ],
+    [
+      "The door is already open.",
+      true
+    ],
+    [
+      "The door is already open.",
+      true
+    ],
+    [
+      "a substance called 'med' is observed.",
+      true
+    ],
+    [
+      "a substance called 'med'",
+      true
+    ],
+    [
+      "a substance called lead",
+      true
+    ],
+    [
+      "a substance called 'medicinal'",
+      true
+    ],
+    [
+      "You move to the outside.",
+      true
+    ],
+    [
+      "You move to the outside.",
+      true
+    ],
+    [
+      "You move to the outside.",
+      true
+    ],
+    [
+      "You move to the outside.",
+      true
+    ],
+    [
+      "You move to the outside.",
+      true
+    ],
+    [
+      "You move to the outside.",
+      true
+    ],
+    [
+      "You move to the location of the object called \"something\".",
+      true
+    ],
+    [
+      "You move to the location marked with the label \"meditation hall\".",
+      true
+    ],
+    [
+      "You move the object to the yellow box.",
+      true
+    ],
+    [
+      "You move to the outside.",
+      true
+    ],
+    [
+      "You move to the outside.",
+      true
+    ],
+    [
+      "You move to the outside.",
+      true
+    ],
+    [
+      "You move to the kitchen.",
+      true
+    ],
+    [
+      "The door is already open.",
+      true
+    ],
+    [
+      "You move to the kitchen.",
+      true
+    ],
+    [
+      "The door is already open.",
+      true
+    ],
+    [
+      "You move to the kitchen.",
+      true
+    ],
+    [
+      "You move to the kitchen.",
+      true
+    ],
+    [
+      "You move to the kitchen.",
+      true
+    ],
+    [
+      "You move to the kitchen.",
+      true
+    ],
+    [
+      "You move to the kitchen.",
+      true
+    ],
+    [
+      "You move to the kitchen.",
+      true
+    ],
+    [
+      "You move to the kitchen.",
+      true
+    ],
+    [
+      "You focus on the green box.",
+      true
+    ],
+    [
+      "You focus on the orange box.",
+      true
+    ],
+    [
+      "You focus on the red box.",
+      true
+    ],
+    [
+      "You focus on the yellow box.",
+      true
+    ],
+    [
+      "You focus on the yellow box.",
+      true
+    ],
+    [
+      "You focus on the yellow box.",
+      true
+    ],
+    [
+      "You focus on the yellow box.",
+      true
+    ],
+    [
+      "You focus on the yellow box.",
+      true
+    ],
+    [
+      "You focus on the yellow box.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "You move to the hallway.",
+      true
+    ],
+    [
+      "You move to the hallway.",
+      true
+    ],
+    [
+      "You move to the hallway.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "You move to the kitchen.",
+      true
+    ],
+    [
+      "You move to the kitchen.",
+      true
+    ],
+    [
+      "You move to the kitchen.",
+      true
+    ],
+    [
+      "You move to the kitchen.",
+      true
+    ],
+    [
+      "You move to the kitchen.",
+      true
+    ],
+    [
+      "You move the thermometer to the inventory.",
+      true
+    ],
+    [
+      "You move the thermometer to the inventory.",
+      true
+    ],
+    [
+      "You move the thermometer to the inventory.",
+      true
+    ],
+    [
+      "You move the thermometer to the inventory.",
+      true
+    ],
+    [
+      "You move the thermometer to the inventory.",
+      true
+    ],
+    [
+      "You move the thermometer to the inventory.",
+      true
+    ],
+    [
+      "You move the thermometer to the inventory.",
+      true
+    ],
+    [
+      "You focus on the thermometer.",
+      true
+    ],
+    [
+      "You focus on the thermometer.",
+      true
+    ],
+    [
+      "You focus on the thermometer.",
+      true
+    ],
+    [
+      "You focus on the thermometer.",
+      true
+    ],
+    [
+      "You focus on the thermometer.",
+      true
+    ],
+    [
+      "You focus on the thermometer.",
+      true
+    ],
+    [
+      "You focus on the thermometer.",
+      true
+    ],
+    [
+      "You focus on the thermometer.",
+      true
+    ],
+    [
+      "The cupboard is now open.",
+      true
+    ],
+    [
+      "The environment observation is: \"You hear a knock on the door.\"",
+      true
+    ],
+    [
+      "You focus on the agent.",
+      true
+    ],
+    [
+      "This room is called the kitchen. In it, you see: \n- a substance, AglowingCup\n- a substance, AglassJar containing nothing\n- a substance, Ajar\n- a substance, Afloor\n- a substance, Aflower\n- a substance, AgoldenCup\n- a substance, AgoldenSpoon\n- a substance, AgroundCoffeeBean\n- a substance, Ajar\n- a substance, Akey\n- a substance, Amirror\n- a substance, Anewspaper\n- a substance, AnonglowCup\n- a substance, Aplant\n- a substance, AredCup\n- a substance, Arock\n- a substance, AsilverSpoon\n- a substance, AsmallCup\n- a substance, AsmallGlassJar\n- a substance, AsmallMetalCup\n- a substance, AsmallWoodenCup\n- a substance, Astone\n- a substance, Atable\n- a substance, AteaBag\n- a substance, AtransparentCup\n- a substance, Awall\n- a substance, AwoodenCup\n- a substance, AwoodenTable\n- a substance, AyellowCup\n- the agent\n- the device, a thermometer\n- the object, a box (which is covered)\n- the object, a cup\n- the object, a door, which is closed\n- the object, a drawer, which is closed\n- the object, a fridge, which is closed\n- the object, a glass jar (which is open)\n- the object, a label, which is covered\n- the object, a light switch\n- the object, a mirror\n- the object, a oven, which is closed\n- the object, a sink, which is open\n-",
+      false
+    ],
+    [
+      "This room is called the kitchen. In it, you see: \n- a substance called agas (which is transparent, and has a density of 0.16 g/cm3)\n- a substance called substance agj (which is transparent, and has a density of 0.75 g/cm3)\n- a substance called substance b (which is transparent, and has a density of 0.75 g/cm3)\n- a substance called substance c (which is transparent, and has a density of 0.75 g/cm3)\n- a substance called substance d (which is transparent, and has a density of 0.75 g/cm3)\n- a substance called substance e (which is transparent, and has a density of 0.75 g/cm3)\n- a substance called substance f (which is transparent, and has a density of 0.75 g/cm3)\n- a substance called substance g (which is transparent, and has a density of 0.75 g/cm3)\n- a substance called substance h (which is transparent, and has a density of 0.75 g/cm3)\n- a substance called substance i (which is transparent, and has a density of 0.75 g/cm3)\n- a substance called substance j (which is transparent, and has a density of 0.75 g/cm3)\n- a substance called substance k (which is transparent, and has a density of 0.75 g/cm3)\n- a substance called substance l (which is transparent, and has a density of 0.75 g/cm3)\n- a substance called substance m (which is transparent, and has a density of 0.75 g/cm3)\n- a substance called substance n (which is transparent, and has a density of 0.75 g",
+      false
+    ],
+    [
+      "This room is called the kitchen. In it, you see: \n\tthe agent\n\ta substance called agle\n\ta substance called fluid D\n\ta substance called soil\n\ta substance called substance B\n\ta substance called substance T\n\ta substance called substance Z\n\ta substance called water (which is transparent, and has no colour)\n\ta substance called you\n\ta substance called zoom\n\ta substance called zooms\n\ta substance called zooms\n\ta substance called zooms\n\ta substance called zooms\n\ta substance called zooms\n\ta substance called zooms\n\ta substance called zooms\n\ta substance called zooms\n\ta substance called zooms\n\ta substance called zooms\n\ta substance called zooms\n\ta substance called zooms\n\ta substance called zooms\n\ta substance called zooms\n\ta substance called zooms\n\ta substance called zooms\n\ta substance called zooms\n\ta substance called zooms\n\ta substance called zooms\n\ta substance called zooms\n\ta substance called zooms\n\ta substance called zooms\n\ta substance called zooms\n\ta substance called zooms\n\ta substance called zooms\n\ta substance called zooms\n\ta substance called zooms\n\ta substance called zooms\n\ta substance called zooms\n\ta substance called zooms\n\ta substance called zooms\n\ta substance called zooms\n\ta substance called zooms\n\ta substance called zooms\n\ta substance called zooms\n\ta substance called zooms\n\ta substance called zooms\n\ta substance called zooms\n\ta substance called zooms\n\ta substance called zooms\n\ta substance called zooms\n\ta substance called zooms\n\ta substance called zooms\n\ta substance called zooms\n\ta substance called zooms\n\ta substance called zooms\n\ta substance called zooms\n\ta substance called zooms\n\ta substance called zooms\n\ta substance called zooms\n\ta substance called zooms\n\ta substance called zooms",
+      false
+    ],
+    [
+      "This room has the following items:\n- A substance called agas, which is transparent, and is in a container (the container is closed).\n- A substance called lead(II) chloride, which is transparent, and is in a container (the container is closed).\n- A substance called oil, which is transparent, and is in a container (the container is closed).\n- A substance called sand, which is transparent, and is in a container (the container is closed).\n- A substance called water, which is transparent, and is in a container (the container is closed).\n- A substance called you, which is opaque, and is in a container (the container is closed).\n- A substance called zinc, which is transparent, and is in a container (the container is closed).\n- A substance called zinc oxide, which is transparent, and is in a container (the container is closed).\n- A substance called your mother, which is opaque, and is in a container (the container is closed).\n- The container (the container is closed) is on the west wall.\n- There is a counter, which is to the east of the container.\n- There is a fridge. The fridge has a door (closed) and inside there is a substance called lead(II) chloride (transparent), and a substance called sand (transparent).\n- There is a glass container (closed) that is on the counter. Inside the glass container is a substance called agas (transparent).\n- There is a wooden box (open) that is on the counter. Inside the wooden box is a substance called water (transparent).\n- There is a painting (closed) that is on the counter. Inside the painting is a substance called you (opaque).\n- There is a sink. The sink has a liquid (the liquid is transparent).\n- There is a thermostat, which is set to 45 \u00b0C.\n- There is a",
+      false
+    ],
+    [
+      "This room contains the following items: \nA: a container with nothing in it (can be opened/ closed)\nA drawer (it is closed) which contains: nothing\nA fridge (it is closed) which contains: apple, banana, chocolate bar, salt, soy sauce\nA gas stove (it is off) with burner 1 on off, burner 2 on off\nA grey container which contains: nothing\nA green cube labelled U (it is solid)\nA green cube labelled V (it is solid)\nA hanger (it is closed) which contains: nothing\nA icecube tray (it is full) which contains: 3 water(liquid)\nA jar (it is closed) which contains: nothing\nA kitchen counter (it is empty)\nA liquid liquid (it is open) which contains: nothing\nA light switch (it is on)\nA lock (it is locked) which contains: nothing\nA lock (it is locked) which contains: nothing\nA mirror (it is closed) which contains: nothing\nA oven (it is off) which contains: nothing\nA paper (it is folded) which contains: nothing\nA pan (it is on the counter) which contains: nothing\nA piece of paper (it is open) which contains: nothing\nA plant (it is closed) which contains: nothing\nA previous room door (it is closed) which leads to Previous room\nA refrigerator (it is closed) which contains: apple, banana, chocolate bar, salt, soy sauce\nA right door (it is closed) which leads to Kitchen\nA sink (it is open) which contains: nothing\nA solid object (it is solid) which contains: nothing\nA solid object (it is solid) which contains: nothing\nA solid object (it is solid) which contains: nothing\nA solid object (it is solid)",
+      false
+    ],
+    [
+      "The cupboard is now open.",
+      true
+    ],
+    [
+      "The cupboard is now open.",
+      true
+    ],
+    [
+      "The cupboard is now open.",
+      true
+    ],
+    [
+      "The cupboard is now open.",
+      true
+    ],
+    [
+      "The cupboard is now open.",
+      true
+    ],
+    [
+      "The cupboard is now open.",
+      true
+    ],
+    [
+      "The cupboard is now open.",
+      true
+    ],
+    [
+      "The cupboard is now open.",
+      true
+    ],
+    [
+      "You move the lead to the metal pot.",
+      true
+    ],
+    [
+      "You move the mercury.",
+      true
+    ],
+    [
+      "You move the mercury.",
+      true
+    ],
+    [
+      "The cupboard is now open.",
+      true
+    ],
+    [
+      "You focus on the lead.",
+      true
+    ],
+    [
+      "You focus on the lead.",
+      true
+    ],
+    [
+      "You move the lead.",
+      true
+    ],
+    [
+      "You focus on the lead.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The metal pot is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "You move to the outside.",
+      true
+    ],
+    [
+      "You move to the outside.",
+      true
+    ],
+    [
+      "You move to the outside.",
+      true
+    ],
+    [
+      "You move to the outside.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "You move to the outside.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "You move to the foundry.",
+      true
+    ]
+  ]
+}

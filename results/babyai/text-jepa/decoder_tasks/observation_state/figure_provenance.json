@@ -1,0 +1,26 @@
+{
+  "source": "83e33f042ba3a917c66656d25c9993ad80f58fef20d83bfe3dd46d5ec677fd64",
+  "latent_predictions": "75656bdf5b049f12ef85b7f4a55b7ed40761c90079cf3df96f321fedebf1aabb",
+  "projection_sha256": "07b407727b3edd7489a544bbfe9e0c2c298027579d5fc17492c1a2038508895a",
+  "generative_files": {},
+  "metrics_sha256": "9f687f5bf24a244b7406bb621bb8cbe6ead1f4ab4025557ce192c8812f165d2d",
+  "figure_sha256": "17ae8b51e10d6c47f30d48344c3e306bccda011ec86bdd747e460cbfd4c3be70",
+  "horizons": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "tasks": [
+    "front_tile",
+    "last_sighting_recency",
+    "reconstruction",
+    "relative_heading",
+    "remembered_landmark_position"
+  ],
+  "paired_windows": 118655
+}

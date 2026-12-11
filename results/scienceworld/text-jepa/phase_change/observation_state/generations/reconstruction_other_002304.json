@@ -1,0 +1,517 @@
+{
+  "inputs_sha256": "28680e72185a9eae2edcf1997f232ef9ac59e764c79fad7c4511e2a75fef6b67",
+  "values": [
+    [
+      "You move to the outside.",
+      true
+    ],
+    [
+      "You move to the outside.",
+      true
+    ],
+    [
+      "You move to the outside.",
+      true
+    ],
+    [
+      "You move the object to the yellow box.",
+      true
+    ],
+    [
+      "You move to the outside.",
+      true
+    ],
+    [
+      "You move to the outside.",
+      true
+    ],
+    [
+      "You move to the outside.",
+      true
+    ],
+    [
+      "You move to the outside.",
+      true
+    ],
+    [
+      "You move the object to the yellow box.",
+      true
+    ],
+    [
+      "You move to the outside.",
+      true
+    ],
+    [
+      "You move to the outside.",
+      true
+    ],
+    [
+      "You move to the outside.",
+      true
+    ],
+    [
+      "You move the object to the yellow box.",
+      true
+    ],
+    [
+      "You move to the outside.",
+      true
+    ],
+    [
+      "You move the object to the green door.",
+      true
+    ],
+    [
+      "You move to the kitchen.",
+      true
+    ],
+    [
+      "You move to the kitchen.",
+      true
+    ],
+    [
+      "You move the object to the red box.",
+      true
+    ],
+    [
+      "You focus on the blue box.",
+      true
+    ],
+    [
+      "You move to the kitchen.",
+      true
+    ],
+    [
+      "You move to the kitchen.",
+      true
+    ],
+    [
+      "You focus on the green box.",
+      true
+    ],
+    [
+      "You move to the kitchen.",
+      true
+    ],
+    [
+      "You focus on the green box.",
+      true
+    ],
+    [
+      "You focus on the orange box.",
+      true
+    ],
+    [
+      "You focus on the green box.",
+      true
+    ],
+    [
+      "You focus on the blue box.",
+      true
+    ],
+    [
+      "You focus on the yellow box.",
+      true
+    ],
+    [
+      "You focus on the green box.",
+      true
+    ],
+    [
+      "You focus on the green box.",
+      true
+    ],
+    [
+      "You focus on the green box.",
+      true
+    ],
+    [
+      "You focus on the green box.",
+      true
+    ],
+    [
+      "You move the thermometer to the inventory.",
+      true
+    ],
+    [
+      "You move the thermometer to the inventory.",
+      true
+    ],
+    [
+      "You move the thermometer to the inventory.",
+      true
+    ],
+    [
+      "You focus on the thermometer.",
+      true
+    ],
+    [
+      "You focus on the thermometer.",
+      true
+    ],
+    [
+      "You focus on the thermometer.",
+      true
+    ],
+    [
+      "You focus on the thermometer.",
+      true
+    ],
+    [
+      "You move the lead to the fridge.",
+      true
+    ],
+    [
+      "This room is called the kitchen. In it, you see: \n- a Box (containing nothing)\n- a Camera (containing nothing)\n- a Counter (containing nothing)\n- a Drawer (closed)\n- a FrostedGlassWindow (closed)\n- a Freezer (closed)\n- a Spoon (containing nothing)\n- a Thermometer\n- a Tray (containing nothing)\n- a You (at the center of the room)\nYou also see:\n- a Backdoor (closed) to the backyard\n- a Bathroom (closed)\n- a Kitchen (closed) to the kitchen\n- a Pan (closed) to the pantry\n- a Window (open) to the outside\nThe following items are in the room:\n- 10 units of Agar\n- 1 unit of Aluminiumfoil\n- 1 unit of Buckets (closed)\n- 1 unit of Copperfoil\n- 1 unit of Detergent\n- 1 unit of Glasscup (containing nothing)\n- 1 unit of Gingerroot\n- 1 unit of Leadfoil\n- 1 unit of Maple syrup (containing nothing)\n- 1 unit of Nickelfoil\n- 1 unit of Plasticcup (containing nothing)\n- 1 unit of Potassiumiodide\n- 1 unit of Salt\n- 1 unit of Sugar\n- 1 unit of Zincfoil\nThe only item in the Backdoor's room is: \n- a Backyard (closed)\nThe only item in the Bathroom's room is: \n- a Bathroom (closed)\nThe only item in the Kitchen's room is: \n- a Kitchen (closed)\nThe only item in the Pan's room is: \n- a Pantry (closed)\nYou see a sink (open) in the kitchen. In the sink, you see: \n- 1 unit of Water (at 2",
+      false
+    ],
+    [
+      "This room is called the kitchen. It contains: \nYou can see 10 items: \n- a thermometer (which is currently showing 23\u00b0C)\n- a cup (which is currently empty)\n- a bowl (which is currently empty)\n- a chair\n- a drawer (which is currently closed)\n- a fridge (which is currently closed)\n- a sink (which is currently empty)\n- a stove (which is currently empty)\n- a table\n- a window\n\nThe substances in this room are: \n- air\n- aluminium pot (which is currently empty)\n- glass jar (which is currently empty)\n\nThe substances outside of this room are: \n- earth\n- mercury\n- oxygen\n\nYou can hear nothing.\n\nThe agent is standing at the kitchen's centre. The agent is not blinded. The agent is not deaf. The agent is not in a cage. The agent is not in a locked room. The agent is not in a locked drawer. The agent is not in a locked fridge. The agent is not in a locked sink. The agent is not in a locked stove. The agent is not in a locked table. The agent is not in a locked window. The agent is not in a locked cupboard. The agent is not in a locked cellar. The agent is not in a locked room. The agent is not in a locked room. The agent is not in a locked room. The agent is not in a locked room. The agent is not in a locked room. The agent is not in a locked room. The agent is not in a locked room. The agent is not in a locked room. The agent is not in a locked room. The agent is not in a locked room. The agent is not in a locked room. The agent is not in a locked room. The agent is not in a locked room. The agent is not in a locked room",
+      false
+    ],
+    [
+      "This room has the following items:\n- 10 units of lead\n- 10 units of mercury\n- 10 units of nickel\n- 10 units of silver\n- 10 units of uranium\n- A cabinet (closed)\n- A drawer (closed)\n- A freezer (closed)\n- A fridge (closed)\n- A glass beaker (closed)\n- A thermometer (closed)\n- The environment has a 10x10 grid of cells.\n- The environment has a 10x10 grid of cells.\n- The environment has a 10x10 grid of cells.\n- The environment has a 10x10 grid of cells.\n- The environment has a 10x10 grid of cells.\n- The environment has a 10x10 grid of cells.\n- The environment has a 10x10 grid of cells.\n- The environment has a 10x10 grid of cells.\n- The environment has a 10x10 grid of cells.\n- The environment has a 10x10 grid of cells.\n- The environment has a 10x10 grid of cells.\n- The environment has a 10x10 grid of cells.\n- The environment has a 10x10 grid of cells.\n- The environment has a 10x10 grid of cells.\n- The environment has a 10x10 grid of cells.\n- The environment has a 10x10 grid of cells.\n- The environment has a 10x10 grid of cells.\n- The environment has a 10x10 grid of cells.\n- The environment has a 10x10 grid of cells.\n- The environment has a 10x10 grid of cells.\n- The",
+      false
+    ],
+    [
+      "You have a thermometer. You have a red cup, a blue cup, a green cup, a yellow cup, a purple cup, a sink, a freezer, a fridge, a microwave, a oven, a stove, a drawer, a wooden box, a cardboard box, a window, a chair, a sooty substance, a chair, a chair, a chair, a chair, a chair, a chair, a chair, a chair, a chair, a chair, a chair, a chair, a chair, a chair, a chair, a chair, a chair, a chair, a chair, a chair, a chair, a chair, a chair, a chair, a chair, a chair, a chair, a chair, a chair, a chair, a chair, a chair, a chair, a chair, a chair, a chair, a chair, a chair, a chair, a chair, a chair, a chair, a chair, a chair, a chair, a chair, a chair, a chair, a chair, a chair, a chair, a chair, a chair, a chair, a chair, a chair, a chair, a chair, a chair, a chair, a chair, a chair, a chair, a chair, a chair, a chair, a chair, a chair, a chair, a chair, a chair, a chair, a chair, a chair, a chair, a chair, a chair, a chair, a chair, a chair, a chair, a chair, a chair, a chair, a chair, a chair, a chair, a chair, a chair, a chair, a chair, a chair, a chair, a chair, a chair, a chair, a chair, a chair, a chair, a chair, a chair, a chair, a chair, a chair, a chair, a chair, a",
+      false
+    ],
+    [
+      "This room is called the kitchen. It contains: \nYou can see 10 items: \n- a thermometer (which is currently showing 23\u00b0C)\n- a cup (which is currently empty)\n- a bowl (which is currently empty)\n- a pot (which is currently empty)\n- a pan (which is currently empty)\n- a jar of Agar (empty)\n- a jar of Agar (empty)\n- a jar of Agar (empty)\n- a jar of Agar (empty)\n- a jar of Agar (empty)\nYou can also see a man (who is currently at the kitchen door). \nThe man is holding: nothing. \nThe substances you can see are: \n- Agar (in a jar)\n- Agar (in a jar)\n- Agar (in a jar)\n- Agar (in a jar)\n- Agar (in a jar)\nThe surrounding area has:\n- a thermometer (which is currently showing 23\u00b0C)\n- a window (which is closed)\n- a door (which is closed)\n- a sink (which is empty)\n- a fridge (which is closed)\n- a oven (which is closed)\nThe environment has:\n- 10 jars of Agar (empty)\n- 10 cups (empty)\n- 10 bowls (empty)\n- 10 pots (empty)\n- 10 pans (empty)\n- 10 other items (empty)\nThe substances in the environment are: \n- Agar (in a jar)\n- Agar (in a jar)\n- Agar (in a jar)\n- Agar (in a jar)\n- Agar (in a jar)\nThe substances in the environment are: \n- Agar (in a jar)\n- Agar (in a jar)\n- Agar (in a jar)\n- Agar (in a jar",
+      false
+    ],
+    [
+      "The drawer is now open.",
+      true
+    ],
+    [
+      "The freezer is now open.",
+      true
+    ],
+    [
+      "The freezer is now open.",
+      true
+    ],
+    [
+      "The freezer is now open.",
+      true
+    ],
+    [
+      "The freezer is now open.",
+      true
+    ],
+    [
+      "The freezer is now open.",
+      true
+    ],
+    [
+      "The freezer is now free of the mercury.",
+      true
+    ],
+    [
+      "The focus is on the 'age' element.",
+      true
+    ],
+    [
+      "The drawer is now open.",
+      true
+    ],
+    [
+      "The drawer is now open.",
+      true
+    ],
+    [
+      "The fridge is now open.",
+      true
+    ],
+    [
+      "The fridge is now open.",
+      true
+    ],
+    [
+      "The freezer is now open.",
+      true
+    ],
+    [
+      "The freezer is now open.",
+      true
+    ],
+    [
+      "The freezer is now free of any items.",
+      true
+    ],
+    [
+      "The freezer is now open.",
+      true
+    ],
+    [
+      "The pot is now liquid.",
+      true
+    ],
+    [
+      "The freezer is now open.",
+      true
+    ],
+    [
+      "The freezer is now open.",
+      true
+    ],
+    [
+      "The freezer is now open.",
+      true
+    ],
+    [
+      "The freezer is now open.",
+      true
+    ],
+    [
+      "The freezer is now open.",
+      true
+    ],
+    [
+      "The freezer is now open.",
+      true
+    ],
+    [
+      "The kettle is focused on.",
+      true
+    ],
+    [
+      "unknown substance 'focus'",
+      true
+    ],
+    [
+      "unknown substance 'focus'",
+      true
+    ],
+    [
+      "unknown substance 'focus'",
+      true
+    ],
+    [
+      "The substance is observed to be focused on.",
+      true
+    ],
+    [
+      "The focus is on the unknown substance.",
+      true
+    ],
+    [
+      "The focus is on the 'unknown' object.",
+      true
+    ],
+    [
+      "The focus is on the unknown substance.",
+      true
+    ],
+    [
+      "The cupboard is now open.",
+      true
+    ],
+    [
+      "The kettle is already focused on.",
+      true
+    ],
+    [
+      "The observed environment is: \"focus on the unknown\".",
+      true
+    ],
+    [
+      "The observed environment is: \"focus\" (or \"undecided\" depending on the context, but in this case, \"focus\" is the correct term).",
+      true
+    ],
+    [
+      "The contents of the beaker are now unknown.",
+      true
+    ],
+    [
+      "The ice is melted.",
+      true
+    ],
+    [
+      "The freezer is now open.",
+      true
+    ],
+    [
+      "The freezer is now open.",
+      true
+    ],
+    [
+      "The freezer is now open.",
+      true
+    ],
+    [
+      "The freezer is now open.",
+      true
+    ],
+    [
+      "You move the ice to the freezer.",
+      true
+    ],
+    [
+      "You decide to move the ice cream towards the freezer.",
+      true
+    ],
+    [
+      "You decide to move the ice cream container to the freezer.",
+      true
+    ],
+    [
+      "The freezer is now open.",
+      true
+    ],
+    [
+      "The freezer is now open.",
+      true
+    ],
+    [
+      "You decide to move the freezer to the mental.",
+      true
+    ],
+    [
+      "a substance called mercury",
+      true
+    ],
+    [
+      "a substance called mercury",
+      true
+    ],
+    [
+      "a substance called mercury",
+      true
+    ],
+    [
+      "a substance called mercury",
+      true
+    ],
+    [
+      "a substance called mercury",
+      true
+    ],
+    [
+      "a substance called mercury",
+      true
+    ],
+    [
+      "a substance called mercury",
+      true
+    ],
+    [
+      "a substance called unknown, but it is a substance that can be observed.",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 9 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 9 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 9 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 9 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 9 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 9 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 9 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 9 degrees celsius",
+      true
+    ],
+    [
+      "a substance called mercury",
+      true
+    ],
+    [
+      "a substance called mercury",
+      true
+    ],
+    [
+      "a substance called mercury",
+      true
+    ],
+    [
+      "a substance called mercury",
+      true
+    ],
+    [
+      "a substance called mercury",
+      true
+    ],
+    [
+      "a substance called mercury",
+      true
+    ],
+    [
+      "a substance called mercury",
+      true
+    ],
+    [
+      "a substance called mercury",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 15 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 10 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 8 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 10 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 8 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 8 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 8 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 8 degrees celsius",
+      true
+    ],
+    [
+      "a substance called liquid mercury",
+      true
+    ],
+    [
+      "a substance called distillated water",
+      true
+    ],
+    [
+      "a substance called mercury",
+      true
+    ],
+    [
+      "a substance called mercury",
+      true
+    ]
+  ]
+}

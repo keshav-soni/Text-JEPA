@@ -1,0 +1,30 @@
+{
+  "qwen_path": "/home/ubuntu/text-wm/Text-JEPA/.cache/runtime/hf-home/hub/models--Qwen--Qwen3-4B/snapshots/1cfa9a7208912126459214e8b04321603b3df60c",
+  "backbone": "/home/ubuntu/text-wm/Text-JEPA/.cache/runtime/hf-home/hub/models--answerdotai--ModernBERT-base/snapshots/8949b909ec900327062f0ebf497f51aef5e6f0c8",
+  "encoder_weights_sha256": "340ac08b74eef0d7bdec2d7981a6a3d4249bf0e6aab60634b72ad02c2b8023a9",
+  "split_sha256": "3508f57b6d74422cf42184a14b3b8d8080d558a6ddd0c530b1425f9d7706d50b",
+  "state_manifest_sha256": "3ca2f79e88e6fa95f6778fedfa6e6966d0d7db46aca0eed18a5d3c5ed5fe86bc",
+  "dataset_manifest_sha256": "57fc359ff6bcc3de8ec6d775ef272b3423c194db0f52f9bfcf6774969e730150",
+  "reconstruction_features_sha256": "d19a95c1e12078814602a72b384c23ab09b9f377f4a7baa472b360e3e6fee664",
+  "seed": 42,
+  "steps": 3000,
+  "batch_size": 64,
+  "lr": 0.001,
+  "warmup": 100,
+  "final_lr": 1e-05,
+  "family_sampling": "32 observation and 32 state QA; uniform state subtype",
+  "initialization": "fresh",
+  "source_sha256": "b570efa5ec576100e72c610b187b00c9a0fad048cd97d70d2728d8c84fc48ac6",
+  "current_only": true,
+  "families": [
+    "reconstruction",
+    "state"
+  ],
+  "qa_tasks": [
+    "agent_location",
+    "inventory_set",
+    "temperature"
+  ],
+  "reconstruction_sampling": "shuffled complete epochs before repeats",
+  "context": 8192
+}

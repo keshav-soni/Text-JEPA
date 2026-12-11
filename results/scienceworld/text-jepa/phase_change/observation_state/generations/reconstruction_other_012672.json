@@ -1,0 +1,517 @@
+{
+  "inputs_sha256": "cb307ce843db2cb2d0138710eeda6dfae86413f1f3e5b6d2de006446f6b4ebd1",
+  "values": [
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The metal door swings open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "You look at the metal door. It is closed.",
+      true
+    ],
+    [
+      "You look at the metal door. It is now open.",
+      true
+    ],
+    [
+      "The window is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The door opens.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The window is now open.",
+      true
+    ],
+    [
+      "You look at the door. It is now open.",
+      true
+    ],
+    [
+      "The window is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "You look at the door. It is now open.",
+      true
+    ],
+    [
+      "You are facing the glass door.",
+      true
+    ],
+    [
+      "You are now inside the bathroom.",
+      true
+    ],
+    [
+      "You are now inside the bathroom.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The window is now open.",
+      true
+    ],
+    [
+      "The window is now open.",
+      true
+    ],
+    [
+      "The window is now open.",
+      true
+    ],
+    [
+      "You are now inside the bathroom.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "You look at the metal door. It is closed.",
+      true
+    ],
+    [
+      "You look at the metal door. It is now open.",
+      true
+    ],
+    [
+      "The window is now open.",
+      true
+    ],
+    [
+      "The window is now open.",
+      true
+    ],
+    [
+      "You are being affected by the smell of the smelting furnace.",
+      true
+    ],
+    [
+      "You are being affected by the smell of the orange.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The metal door swings open.",
+      true
+    ],
+    [
+      "The metal door is now open.",
+      true
+    ],
+    [
+      "The metal door is now open.",
+      true
+    ],
+    [
+      "The metal door is now open.",
+      true
+    ],
+    [
+      "The metal door is now open.",
+      true
+    ],
+    [
+      "The metal door is now open.",
+      true
+    ],
+    [
+      "The metal door is now open.",
+      true
+    ],
+    [
+      "The metal door swings open.",
+      true
+    ],
+    [
+      "The metal door opens.",
+      true
+    ],
+    [
+      "The metal door is now open.",
+      true
+    ],
+    [
+      "The metal door is now open.",
+      true
+    ],
+    [
+      "The metal door is now open.",
+      true
+    ],
+    [
+      "The metal door is now open.",
+      true
+    ],
+    [
+      "The metal door is now open.",
+      true
+    ],
+    [
+      "The metal door is now open.",
+      true
+    ],
+    [
+      "The metal door is now open.",
+      true
+    ],
+    [
+      "The metal door opens.",
+      true
+    ],
+    [
+      "The window is now open.",
+      true
+    ],
+    [
+      "The window is now open.",
+      true
+    ],
+    [
+      "The metal door is now open.",
+      true
+    ],
+    [
+      "The window is now open.",
+      true
+    ],
+    [
+      "The metal door is now open.",
+      true
+    ],
+    [
+      "The blast furnace is now operational.",
+      true
+    ],
+    [
+      "The blast furnace is now operational.",
+      true
+    ],
+    [
+      "You place the object on the metal table.",
+      true
+    ],
+    [
+      "The substance is now known to be alcohol.",
+      true
+    ],
+    [
+      "The main substance is liquid.",
+      true
+    ],
+    [
+      "The substance is liquid.",
+      true
+    ],
+    [
+      "The substance is liquid.",
+      true
+    ],
+    [
+      "A substance with a clear, liquid form that is a metal.",
+      true
+    ],
+    [
+      "A substance with a clear, liquid form that is being observed.",
+      true
+    ],
+    [
+      "The substance is now known to be a metal.",
+      true
+    ],
+    [
+      "The substance is a liquid.",
+      true
+    ],
+    [
+      "The substance is a liquid.",
+      true
+    ],
+    [
+      "The actual substance is the substance.",
+      true
+    ],
+    [
+      "The substance is a liquid.",
+      true
+    ],
+    [
+      "The substance is a liquid.",
+      true
+    ],
+    [
+      "The substance is a liquid.",
+      true
+    ],
+    [
+      "The substance is a liquid.",
+      true
+    ],
+    [
+      "The substance is a liquid.",
+      true
+    ],
+    [
+      "The substance is a liquid.",
+      true
+    ],
+    [
+      "The substance is now a liquid.",
+      true
+    ],
+    [
+      "A substance called 'water' is being measured.",
+      true
+    ],
+    [
+      "The substance is liquid.",
+      true
+    ],
+    [
+      "The main substance is water.",
+      true
+    ],
+    [
+      "The substance is liquid.",
+      true
+    ],
+    [
+      "The substance is a liquid.",
+      true
+    ],
+    [
+      "A substance with a mass of 100 grams.",
+      true
+    ],
+    [
+      "The oven is now set to 100\u00b0C.",
+      true
+    ],
+    [
+      "The substance is a liquid.",
+      true
+    ],
+    [
+      "The actual substance is a metal.",
+      true
+    ],
+    [
+      "the thermometer reads 103 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer indicates a temperature of 103\u00b0C",
+      true
+    ],
+    [
+      "the thermometer indicates a temperature of 113 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer reads 103\u00b0C",
+      true
+    ],
+    [
+      "the thermometer indicates a temperature of 123\u00b0C",
+      true
+    ],
+    [
+      "The window is now open.",
+      true
+    ],
+    [
+      "The main substance is a liquid.",
+      true
+    ],
+    [
+      "The substance is liquid.",
+      true
+    ],
+    [
+      "The main substance is liquid.",
+      true
+    ],
+    [
+      "a substance called water (liquid)",
+      true
+    ],
+    [
+      "The main substance is the actual substance.",
+      true
+    ],
+    [
+      "The main substance is the actual substance.",
+      true
+    ],
+    [
+      "a substance that is a liquid at standard temperature and pressure",
+      true
+    ],
+    [
+      "The oven is now set to 100.",
+      true
+    ],
+    [
+      "The oven is now set to 120\u00b0C.",
+      true
+    ],
+    [
+      "The actual substance is a metal.",
+      true
+    ],
+    [
+      "The thermometer measures a temperature of 113\u00b0C.",
+      true
+    ],
+    [
+      "the thermometer indicates a temperature of 103\u00b0C",
+      true
+    ],
+    [
+      "the thermometer reads 113 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer indicates a temperature of 103\u00b0C",
+      true
+    ],
+    [
+      "the thermometer reads 113 degrees celsius",
+      true
+    ],
+    [
+      "You move towards the door.",
+      true
+    ],
+    [
+      "The main ingredient is the main ingredient.",
+      true
+    ],
+    [
+      "The metal pot is on the counter.",
+      true
+    ],
+    [
+      "The substance is a liquid.",
+      true
+    ],
+    [
+      "The substance is a liquid.",
+      true
+    ],
+    [
+      "The substance is a liquid.",
+      true
+    ],
+    [
+      "a mixture of substances containing only a liquid substance with a specific gravity of 1.40 and a boiling point of 110\u00b0C",
+      true
+    ],
+    [
+      "The main ingredient in the recipe is the actual substance, which is the main ingredient.",
+      true
+    ],
+    [
+      "The oven is now set to 500\u00b0C.",
+      true
+    ],
+    [
+      "The thermometer indicates a temperature of 113\u00b0C.",
+      true
+    ],
+    [
+      "The thermometer indicates a temperature of 113\u00b0C.",
+      true
+    ]
+  ]
+}

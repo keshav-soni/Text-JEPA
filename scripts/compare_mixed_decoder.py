@@ -97,7 +97,7 @@ def compare(args, *, other_mixed=False):
 
 if __name__=='__main__':
     p=argparse.ArgumentParser(description=__doc__)
-    base=ROOT/'results/alfworld/text-jepa/decoder_tasks'
+    base=ROOT/'results/alfworld/text-jepa/decoder_tasks/original_projector/current_state'
     p.add_argument('--baseline-results',type=Path,default=ROOT/'runs/modernbert_mean_observation_reconstruction')
     p.add_argument('--baseline',type=Path,default=ROOT/'runs/modernbert_mean_observation_reconstruction')
     p.add_argument('--run',type=Path,default=ROOT/'runs/modernbert_mixed_decoder_3k')

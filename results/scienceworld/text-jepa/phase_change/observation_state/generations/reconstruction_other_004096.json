@@ -1,0 +1,517 @@
+{
+  "inputs_sha256": "7f2c15ec043b406954c742f9483e047d48b8c6805484a04531e0c2c79f55bef9",
+  "values": [
+    [
+      "You focus on the yellow box.",
+      true
+    ],
+    [
+      "You focus on the yellow box.",
+      true
+    ],
+    [
+      "You focus on the thermometer.",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 245 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 245 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 245 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 245 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 246 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 245 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 246 degrees celsius",
+      true
+    ],
+    [
+      "You focus on the red box.",
+      true
+    ],
+    [
+      "You focus on the red box.",
+      true
+    ],
+    [
+      "You focus on the orange box.",
+      true
+    ],
+    [
+      "You focus on the red box.",
+      true
+    ],
+    [
+      "You focus on the red box.",
+      true
+    ],
+    [
+      "You focus on the red box.",
+      true
+    ],
+    [
+      "You focus on the red box.",
+      true
+    ],
+    [
+      "You focus on the red box.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "You move to the hallway.",
+      true
+    ],
+    [
+      "You move to the hallway.",
+      true
+    ],
+    [
+      "You move to the hallway.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "You move to the kitchen.",
+      true
+    ],
+    [
+      "You move to the kitchen.",
+      true
+    ],
+    [
+      "You move to the kitchen.",
+      true
+    ],
+    [
+      "You move to the kitchen.",
+      true
+    ],
+    [
+      "You move to the kitchen.",
+      true
+    ],
+    [
+      "You move the thermometer to the inventory.",
+      true
+    ],
+    [
+      "You move the thermometer to the inventory.",
+      true
+    ],
+    [
+      "You move the thermometer to the inventory.",
+      true
+    ],
+    [
+      "You move the thermometer to the inventory.",
+      true
+    ],
+    [
+      "You move the thermometer to the inventory.",
+      true
+    ],
+    [
+      "You move the thermometer to the inventory.",
+      true
+    ],
+    [
+      "You move the thermometer to the inventory.",
+      true
+    ],
+    [
+      "You focus on the thermometer.",
+      true
+    ],
+    [
+      "You focus on the thermometer.",
+      true
+    ],
+    [
+      "You focus on the thermometer.",
+      true
+    ],
+    [
+      "You focus on the thermometer.",
+      true
+    ],
+    [
+      "You focus on the thermometer.",
+      true
+    ],
+    [
+      "You focus on the thermometer.",
+      true
+    ],
+    [
+      "You focus on the thermometer.",
+      true
+    ],
+    [
+      "You focus on the thermometer.",
+      true
+    ],
+    [
+      "You focus on the lead.",
+      true
+    ],
+    [
+      "This room is called the kitchen. In it, you see: \nagreement\na drawer (open)\na fridge (open, containing a substance called anything but not a substance called bismuth)\na scale\na substance called bismuth (solid, transparent, shiny)\na substance called lead (solid, transparent, shiny)\na substance called uranium (solid, transparent, shiny)\nAlso in this room, you see: \na lightbulb\na oven (open, containing a substance called sodium)\na thermometer\nsome objects that are not in this room: \nbutterfly\nfrying pan\nThe room is not sealed. There is a door to the kitchen's north, and a door to the kitchen's east. The room's south is a sink. The room's west is a hallway.",
+      true
+    ],
+    [
+      "This room is called the kitchen. In it, you see: \n   Agnes (a agent). \n   a substance called nothing else (the substance is clear, and has no effect). \n   a fridge. The fridge has: \n      elements: \n         Aluminium (Al)\n         Salt (NaCl)\n   a glass cabinet. The glass cabinet has: \n      Agnes (a agent). \n      nothing else (a substance)\n   a grey box. The grey box has: \n      a substance called Soy sauce (a liquid)\n   a heater. \n   a lightbulb. \n   a mirror. \n   a oven. The oven has: \n      nothing in it. \n   a stool. \n   a table. The table has: \n      a cup (transparent), which contains nothing. \n      a substance called Agnes (a agent). \n      a substance called nothing else (a substance)\n   a drawer. The drawer has: \n      a substance called Agnes (a agent). \n      a substance called nothing else (a substance)\nYou also see: \n   a door to the bathroom (which is to the north)\n   a door to the hallway (which is to the south)\n   a door to the kitchen (which is to the west)\n   a door to the living room (which is to the east)",
+      true
+    ],
+    [
+      "This room is called the kitchen. In it, you see: \n   Agnes (a agent). \n   a substance called nothing (it is transparent, and has no effect)\n   a substance called substance X (it is transparent, and has no effect)\n   a substance called substance Y (it is transparent, and has no effect)\n   a substance called substance Z (it is transparent, and has no effect)\nYou see a light bulb. The bulb is on. \nYou see a fridge. In that fridge, you see: \n   a substance B (it is transparent, and has no effect)\n   a substance Y (it is transparent, and has no effect)\nYou see a oven. The oven is closed. The oven's door is closed. \nYou see a stool. \nYou see a window, which is closed. \nYou see a thermometer. \nYou see a unknown substance (it is transparent, and has no effect). \nYou see a camera. \nYou see a wall. \nTo the north of the kitchen, you see a hallway. \nTo the east of the kitchen, you see a bathroom. \nTo the west of the kitchen, you see a closet. \nTo the south of the kitchen, you see a sink. \nIn the sink, you see: \n   a liquid, water, which is clear. \nYou see a door to the west, which leads to a closet. \nYou see a door to the north, which leads to a hallway. \nYou see a door to the east, which leads to a bathroom. \nYou see a door to the south, which leads to a kitchen.",
+      true
+    ],
+    [
+      "This room is called the kitchen. In it, you see: \n\tAgent\n\t\ta drawer containing:\n\t\t \ta silver spoon\n\t\tabox containing: \n\t\t  \tnothing\n\t\ta chair\n\t\ta fridge containing: \n\t\t  \tOxygen\n\t\ta glass jar\n\t\ta thermostat\n\t\tA light bulb\n\t\tA medium blue table. On the table you see: \n\t\t  \ta beaker (containing nothing)\n\t\t  \ta jar (containing nothing)\n\t\tAlso present:\n\t\t  \tNothing\n\t\t  \tNothing\n\t\tYou also see a door connecting to the kitchen sink, and a door connecting to the living room.",
+      true
+    ],
+    [
+      "This room is called the kitchen. In it, you see: \n\tAgent\n\t\ta drawer containing:\n\t\t  silverware\n\t\ta fridge containing:\n\t\t   nothing\n\t\ta glass jar (transparent) containing:\n\t\t   nothing\n\t\ta liquid (clear) (probably mercury)\n\t\ta note (yellow)\n\t\ta oven (on the stove)\n\t\ta chair\n\t\ta clock\n\t\ta desk\n\t\ta door (closed) to the dining room\n\t\ta door (open) to the basement\n\t\ta sink\n\t\ta thermometer\n\t\ta wall clock\n\t\ta wooden box (transparent) containing:\n\t\t   a cup (transparent)\n\t\ta you\n\t\tAlso present:\n\t\t   a substance called nothing\n\t\t   a substance called nothing\n\t\tEverything else is in the room, but not visible: \n\t\t   a source of light (the sun)\n\t\t   a source of light (the sun)\n\t\tThe agent is now aware of the substances in the room:\n\t\t   substances that are solid: \n\t\t      silverware\n\t\t      a chair\n\t\t      a desk\n\t\t      a wooden box\n\t\t      a clock\n\t\t      a wall clock\n\t\t   substances that are liquid: \n\t\t      liquid (clear) (probably mercury)\n\t\t      a note (yellow)\n\t\t   substances that are gas: \n\t\t      a substance called nothing\n\t\t      a substance called nothing\n\t\t   substances that are other: \n\t\t      a drawer\n\t\t      a fridge\n\t\t      a oven (on the stove)\n\t\t      a door (closed) to the dining room\n\t\t      a door (open) to the basement\n\t\t      a sink\n\t\t      a thermometer\n\t\t      a wooden box (transparent)\n\t\t      a cup (transparent)\n\t\t      a you\n\t\t      a source of light (the sun)\n\t\t      a source of light (the sun)\n\t\tThe agent is not aware of the substances in the room:\n\t\t   substances that are solid: \n\t\t   substances that are liquid: \n\t\t   substances",
+      false
+    ],
+    [
+      "This room is called the kitchen. In it, you see: \n\tAgent\n\t\ta drawer (open) containing:\n\t\tsoil\n\t\ta gold spoon\n\t\ta jar of substance u (transparent, 13 cm tall, 10 cm wide)\n\t\tother objects (closed): \n\t\t\tblue jar\n\t\talso in this room: \n\t\t\t10 units of fluorine\n\t\t\ta chair\n\t\t\ta fridge (closed)\n\t\t\ta lighter\n\t\t\ta measuring cup (clear, empty)\n\t\t\ta oven (closed)\n\t\t\ta plastic cup (empty)\n\t\t\ta reading lamp\n\t\t\ta sink (open, with water)\n\t\t\ta stove (closed)\n\t\t\ta thermometer\n\t\t\ta white bowl (empty)\n\t\t\ta yellow bowl (empty)\n\t\t\tthe wall\n\t\tNot in this room: \n\t\t\tlead\n\t\t\tsodium\n\t\t\tthe bulb\n\t\t\tthe clock\n\t\t\tthe glass bowl\n\t\t\tthe jar of substance u (closed)\n\t\t\tthe knife\n\t\t\tthe lemon\n\t\t\tthe oven (open)\n\t\t\tthe plastic bowl\n\t\t\tthe remote control\n\t\t\tthe sink (closed)\n\t\t\tthe stove (open)\n\t\t\tthe table\n\t\t\tthe window\nYou hear:\n\tnothing\n\nThe room has a door to the hallway (to the north).",
+      true
+    ],
+    [
+      "This room is called the kitchen. In it, you see: \n\tAgent\n\t\ta drawer (open) containing:\n\t\tsoil\n\t\ta fridge (closed)\n\t\ta thermometer (pointing to 23 degrees Celsius)\n\t\ta spoon\n\t\ta lighter\n\t\ta microwave (closed)\n\t\ta stool\n\t\ta sink (open) containing: \n\t\t\ta cup (made of general material), which is transparent\n\t\t\ta fluid (the substance is clear)\n\t\ta stove (closed)\n\t\ta table\n\t\tA substance called nothing (nothing)\n\t\tA substance called nothing (nothing)\n\t\tA substance called nothing (nothing)\n\t\tA substance called nothing (nothing)\n\t\tA substance called nothing (nothing)\n\t\tA substance called nothing (nothing)\n\t\tA substance called nothing (nothing)\n\t\tA substance called nothing (nothing)\n\t\tA substance called nothing (nothing)\n\t\tA substance called nothing (nothing)\n\t\tA substance called nothing (nothing)\n\t\tA substance called nothing (nothing)\n\t\tA substance called nothing (nothing)\n\t\tA substance called nothing (nothing)\n\t\tA substance called nothing (nothing)\n\t\tA substance called nothing (nothing)\n\t\tA substance called nothing (nothing)\n\t\tA substance called nothing (nothing)\n\t\tA substance called nothing (nothing)\n\t\tA substance called nothing (nothing)\n\t\tA substance called nothing (nothing)\n\t\tA substance called nothing (nothing)\n\t\tA substance called nothing (nothing)\n\t\tA substance called nothing (nothing)\n\t\tA substance called nothing (nothing)\n\t\tA substance called nothing (nothing)\n\t\tA substance called nothing (nothing)\n\t\tA substance called nothing (nothing)\n\t\tA substance called nothing (nothing)\n\t\tA substance called nothing (nothing)\n\t\tA substance called nothing (nothing)\n\t\tA substance called nothing (nothing)\n\t\tA substance called nothing (nothing)\n\t\tA substance called nothing (nothing)\n\t\tA substance called nothing (nothing",
+      false
+    ],
+    [
+      "The cupboard is now open.",
+      true
+    ],
+    [
+      "The cupboard is now open.",
+      true
+    ],
+    [
+      "The cupboard is now open.",
+      true
+    ],
+    [
+      "The cupboard is now open.",
+      true
+    ],
+    [
+      "The cupboard is now open.",
+      true
+    ],
+    [
+      "The cupboard is now open.",
+      true
+    ],
+    [
+      "The cupboard is now open.",
+      true
+    ],
+    [
+      "The cupboard is now open.",
+      true
+    ],
+    [
+      "You move the metal pot to the inventory.",
+      true
+    ],
+    [
+      "You move the gallon of mercury to the inventory.",
+      true
+    ],
+    [
+      "You focus on the mercury.",
+      true
+    ],
+    [
+      "You focus on the lead.",
+      true
+    ],
+    [
+      "You focus on the lead.",
+      true
+    ],
+    [
+      "You focus on the lead.",
+      true
+    ],
+    [
+      "You focus on the lead.",
+      true
+    ],
+    [
+      "You focus on the mercury.",
+      true
+    ],
+    [
+      "You move the metal pot to the inventory.",
+      true
+    ],
+    [
+      "You move the metal pot to the inventory.",
+      true
+    ],
+    [
+      "You move the metal pot to the inventory.",
+      true
+    ],
+    [
+      "You move the metal pot to the inventory.",
+      true
+    ],
+    [
+      "You move the metal pot to the inventory.",
+      true
+    ],
+    [
+      "The metal pot is now open.",
+      true
+    ],
+    [
+      "You move the metal pot to the inventory.",
+      true
+    ],
+    [
+      "You move the metal pot to the inventory.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "You move to the outside.",
+      true
+    ],
+    [
+      "You move to the outside.",
+      true
+    ],
+    [
+      "You move to the outside.",
+      true
+    ],
+    [
+      "You move to the outside.",
+      true
+    ],
+    [
+      "You move to the outside.",
+      true
+    ],
+    [
+      "You move to the outside.",
+      true
+    ],
+    [
+      "You move to the outside.",
+      true
+    ],
+    [
+      "You move to the outside.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "You move to the foundry.",
+      true
+    ],
+    [
+      "You move to the foundry.",
+      true
+    ],
+    [
+      "You move to the foundry.",
+      true
+    ],
+    [
+      "You move to the foundry.",
+      true
+    ],
+    [
+      "You move to the foundry.",
+      true
+    ],
+    [
+      "You move to the foundry.",
+      true
+    ],
+    [
+      "You move to the foundry.",
+      true
+    ],
+    [
+      "You move to the foundry.",
+      true
+    ],
+    [
+      "The blast furnace is now open.",
+      true
+    ],
+    [
+      "The blast furnace is now open.",
+      true
+    ],
+    [
+      "The blast furnace is now open.",
+      true
+    ],
+    [
+      "The blast furnace is now open.",
+      true
+    ],
+    [
+      "The blast furnace is now open.",
+      true
+    ],
+    [
+      "The blast furnace is now open.",
+      true
+    ],
+    [
+      "The blast furnace is now open.",
+      true
+    ],
+    [
+      "The blast furnace is now open.",
+      true
+    ],
+    [
+      "You move the metal pot to the blast furnace.",
+      true
+    ],
+    [
+      "You move the metal pot to the blast furnace.",
+      true
+    ],
+    [
+      "You move the metal pot to the blast furnace.",
+      true
+    ],
+    [
+      "You move the metal pot to the blast furnace.",
+      true
+    ],
+    [
+      "You move the metal pot to the blast furnace.",
+      true
+    ],
+    [
+      "You move the metal pot to the blast furnace.",
+      true
+    ],
+    [
+      "You move the metal pot to the blast furnace.",
+      true
+    ],
+    [
+      "You move the metal pot to the blast furnace.",
+      true
+    ],
+    [
+      "The blast furnace is now activated.",
+      true
+    ]
+  ]
+}

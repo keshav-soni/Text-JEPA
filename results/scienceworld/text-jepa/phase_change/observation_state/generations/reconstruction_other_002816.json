@@ -1,0 +1,517 @@
+{
+  "inputs_sha256": "a30a2b6b4e75c77045c946bc6adb0ae4f12c544403fb4f8dec3eefedbcfa1891",
+  "values": [
+    [
+      "You focus on the solid matter around you. The only solid is the lead container, which is transparent. You see a solid, clear substance labelled 'lead'. You see a solid, clear substance labelled 'lead(II) chloride'. You see a solid, clear substance labelled 'lead(II) nitrate'. You see a solid, clear substance labelled 'lead(II) sulphide'. You see a solid, clear substance labelled 'lead(II) sulphate'. You see a solid, clear substance labelled 'lead(II) sulfate'. You see a solid, clear substance labelled 'lead(II) sulfide'. You see a solid, clear substance labelled 'lead(II) sulfite'. You see a solid, clear substance labelled 'lead(II) sulfate'. You see a solid, clear substance labelled 'lead(II) sulfate'. You see a solid, clear substance labelled 'lead(II) sulfate'. You see a solid, clear substance labelled 'lead(II) sulfate'. You see a solid, clear substance labelled 'lead(II) sulfate'. You see a solid, clear substance labelled 'lead(II) sulfate'. You see a solid, clear substance labelled 'lead(II) sulfate'. You see a solid, clear substance labelled 'lead(II) sulfate'. You see a solid, clear substance labelled 'lead(II) sulfate'. You see a solid, clear substance labelled 'lead(II) sulfate'. You see a solid, clear substance labelled 'lead(II) sulfate'. You see a solid, clear substance labelled 'lead(II) sulfate'. You see a solid, clear substance labelled 'lead(II) sulfate'. You see a solid, clear substance labelled 'lead(II) sulfate'. You see a solid, clear substance labelled 'lead(II) sulfate'. You see a solid, clear substance labelled 'lead(II) sulfate'. You see a solid,",
+      false
+    ],
+    [
+      "You focus on the solid unknown substance B.",
+      true
+    ],
+    [
+      "You focus on the solid unknown substance B.",
+      true
+    ],
+    [
+      "You focus on the lead.",
+      true
+    ],
+    [
+      "You focus on the solid unknown substance D.",
+      true
+    ],
+    [
+      "You focus on the lead.",
+      true
+    ],
+    [
+      "The cupboard is now open.",
+      true
+    ],
+    [
+      "The cupboard is now open.",
+      true
+    ],
+    [
+      "The cupboard is now open.",
+      true
+    ],
+    [
+      "The cupboard is now open.",
+      true
+    ],
+    [
+      "The cupboard is now open.",
+      true
+    ],
+    [
+      "The cupboard is now open.",
+      true
+    ],
+    [
+      "The cupboard is now open.",
+      true
+    ],
+    [
+      "The cupboard is now open.",
+      true
+    ],
+    [
+      "You move the solid unknown substance D to the metal pot.",
+      true
+    ],
+    [
+      "You move the solid unknown substance B to the metal pot.",
+      true
+    ],
+    [
+      "You move the solid unknown substance B to the metal pot.",
+      true
+    ],
+    [
+      "You move the solid unknown substance B to the metal pot.",
+      true
+    ],
+    [
+      "You move the solid unknown substance B to the metal pot.",
+      true
+    ],
+    [
+      "You move the solid unknown substance B to the metal pot.",
+      true
+    ],
+    [
+      "You move the solid unknown substance B to the metal pot.",
+      true
+    ],
+    [
+      "You move the solid unknown substance D to the metal pot.",
+      true
+    ],
+    [
+      "You move the metal pot to the inventory.",
+      true
+    ],
+    [
+      "You move the metal pot to the inventory.",
+      true
+    ],
+    [
+      "You move the metal pot to the inventory.",
+      true
+    ],
+    [
+      "You move the metal pot to the inventory.",
+      true
+    ],
+    [
+      "You move the metal pot to the inventory.",
+      true
+    ],
+    [
+      "You move the metal pot to the inventory.",
+      true
+    ],
+    [
+      "You move the metal pot to the inventory.",
+      true
+    ],
+    [
+      "You move the metal pot to the inventory.",
+      true
+    ],
+    [
+      "You move the metal pot to the stove.",
+      true
+    ],
+    [
+      "You move the metal pot to the stove.",
+      true
+    ],
+    [
+      "You move the metal pot to the stove.",
+      true
+    ],
+    [
+      "You move the metal pot to the stove.",
+      true
+    ],
+    [
+      "You move the metal pot to the stove.",
+      true
+    ],
+    [
+      "You move the metal pot to the stove.",
+      true
+    ],
+    [
+      "You move the metal pot to the stove.",
+      true
+    ],
+    [
+      "You move the metal pot to the stove.",
+      true
+    ],
+    [
+      "The stove is now activated.",
+      true
+    ],
+    [
+      "The stove is now activated.",
+      true
+    ],
+    [
+      "The stove is now activated.",
+      true
+    ],
+    [
+      "The stove is now activated.",
+      true
+    ],
+    [
+      "The stove is now activated.",
+      true
+    ],
+    [
+      "The stove is now activated.",
+      true
+    ],
+    [
+      "The stove is now activated.",
+      true
+    ],
+    [
+      "The stove is now activated.",
+      true
+    ],
+    [
+      "solid unknown substance C",
+      true
+    ],
+    [
+      "solid unknown substance B",
+      true
+    ],
+    [
+      "solid unknown substance B",
+      true
+    ],
+    [
+      "solid unknown substance D",
+      true
+    ],
+    [
+      "solid unknown substance D",
+      true
+    ],
+    [
+      "solid unknown substance D",
+      true
+    ],
+    [
+      "solid unknown substance D",
+      true
+    ],
+    [
+      "solid unknown substance D",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 16 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 16 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 16 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 16 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 16 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 16 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 16 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 16 degrees celsius",
+      true
+    ],
+    [
+      "solid unknown substance B",
+      true
+    ],
+    [
+      "solid unknown substance B",
+      true
+    ],
+    [
+      "solid unknown substance B",
+      true
+    ],
+    [
+      "solid unknown substance B",
+      true
+    ],
+    [
+      "solid unknown substance B",
+      true
+    ],
+    [
+      "solid unknown substance D",
+      true
+    ],
+    [
+      "solid unknown substance G",
+      true
+    ],
+    [
+      "solid unknown substance G",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 27 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 27 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 27 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 27 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 27 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 27 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 27 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 27 degrees celsius",
+      true
+    ],
+    [
+      "solid unknown substance B",
+      true
+    ],
+    [
+      "solid unknown substance B",
+      true
+    ],
+    [
+      "solid unknown substance B",
+      true
+    ],
+    [
+      "solid unknown substance B",
+      true
+    ],
+    [
+      "solid unknown substance B",
+      true
+    ],
+    [
+      "solid unknown substance B",
+      true
+    ],
+    [
+      "solid unknown substance B",
+      true
+    ],
+    [
+      "solid unknown substance B",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 40 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 27 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 40 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 40 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 40 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 40 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 40 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 40 degrees celsius",
+      true
+    ],
+    [
+      "You focus on the red box.",
+      true
+    ],
+    [
+      "You focus on the orange box.",
+      true
+    ],
+    [
+      "You focus on the orange box.",
+      true
+    ],
+    [
+      "You focus on the orange box.",
+      true
+    ],
+    [
+      "You determine that the agent is holding a 4.",
+      true
+    ],
+    [
+      "You focus on the thermometer.",
+      true
+    ],
+    [
+      "You hold a thermometer.",
+      true
+    ],
+    [
+      "You focus on the orange box.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "You move to the kitchen.",
+      true
+    ],
+    [
+      "You move to the kitchen.",
+      true
+    ],
+    [
+      "You move to the kitchen.",
+      true
+    ],
+    [
+      "You move the thermometer to the inventory.",
+      true
+    ],
+    [
+      "You move the thermometer to the inventory.",
+      true
+    ],
+    [
+      "You move the thermometer to the inventory.",
+      true
+    ],
+    [
+      "You move the thermometer to the inventory.",
+      true
+    ],
+    [
+      "You move the thermometer to the inventory.",
+      true
+    ],
+    [
+      "The cupboard is now open.",
+      true
+    ],
+    [
+      "The cupboard is now open.",
+      true
+    ],
+    [
+      "The cupboard is now open.",
+      true
+    ],
+    [
+      "The cupboard is now open.",
+      true
+    ],
+    [
+      "The cupboard is now open.",
+      true
+    ],
+    [
+      "The cupboard is now open.",
+      true
+    ],
+    [
+      "You move the metal pot to the inventory.",
+      true
+    ],
+    [
+      "You move the metal pot to the inventory.",
+      true
+    ],
+    [
+      "You move the metal pot to the inventory.",
+      true
+    ],
+    [
+      "You move the metal pot to the inventory.",
+      true
+    ],
+    [
+      "You move the metal pot to the inventory.",
+      true
+    ],
+    [
+      "You move the metal pot to the inventory.",
+      true
+    ],
+    [
+      "You move the metal pot to the inventory.",
+      true
+    ],
+    [
+      "The oven is now open.",
+      true
+    ],
+    [
+      "The oven is now open.",
+      true
+    ],
+    [
+      "The oven is now open.",
+      true
+    ]
+  ]
+}

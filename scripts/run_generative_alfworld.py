@@ -2,11 +2,14 @@
 
 import argparse
 from collections import Counter, defaultdict
+from functools import partial
+from importlib.metadata import version
 import gzip
 import hashlib
 import json
 from pathlib import Path
 
+import numpy as np
 import torch
 from transformers import AutoModelForCausalLM, AutoTokenizer
 
@@ -16,6 +19,7 @@ from generative_alfworld import (
     RUN,
     Chat,
     demonstrations,
+    environment_name,
     episodes,
     run_config,
     sample_games,
@@ -31,9 +35,13 @@ def weight_digest(path):
     return sha.hexdigest()
 
 
+def prompt_digest(token_ids):
+    return hashlib.sha256(np.asarray(token_ids,dtype='<i4').tobytes()).digest()
+
+
 @torch.inference_mode()
-def generate(model, tok, prompts, cap, batch_size):
-    order = sorted(range(len(prompts)), key=lambda i: len(prompts[i]))
+def generate(model, tok, prompts, cap, batch_size, groups=None):
+    order = sorted(range(len(prompts)), key=lambda i: (groups[i] if groups else 0, len(prompts[i])))
     output = [None] * len(order)
     eos = model.generation_config.eos_token_id
     stops = set(eos if isinstance(eos, (tuple, list)) else [eos])
@@ -85,8 +93,43 @@ def generate(model, tok, prompts, cap, batch_size):
     return output
 
 
+def vllm_generator(model_path, tok, batch_size):
+    """Use the existing Qwen token sequences, greedy stop IDs, and text decoding."""
+    from vllm import LLM, SamplingParams
+
+    engine = LLM(model=str(model_path), dtype="bfloat16", tensor_parallel_size=1,
+                 enable_prefix_caching=True, max_num_seqs=batch_size,
+                 max_num_batched_tokens=8192, gpu_memory_utilization=0.85,
+                 enforce_eager=True, seed=42)
+    eos = json.loads((model_path / "generation_config.json").read_text())["eos_token_id"]
+    stops = set(eos if isinstance(eos, list) else [eos])
+
+    def run(prompts, cap, groups=None):
+        if not prompts:
+            return []
+        settings = SamplingParams(temperature=0, max_tokens=cap, stop_token_ids=sorted(stops),
+                                  detokenize=False)
+        output = engine.generate([{"prompt_token_ids": ids} for ids in prompts],
+                                 settings, use_tqdm=False)
+        assert len(output) == len(prompts)
+        decoded = []
+        for ids, request in zip(prompts, output, strict=True):
+            assert list(request.prompt_token_ids) == ids
+            answer, = request.outputs
+            if answer.finish_reason not in ("stop", "length"):
+                raise ValueError(f"Incomplete forecast: {answer.finish_reason}")
+            tokens = list(answer.token_ids)
+            if tokens and tokens[-1] in stops:
+                tokens.pop()
+            text = tok.decode(tokens, skip_special_tokens=False, clean_up_tokenization_spaces=False)
+            decoded.append((text, answer.finish_reason == "stop"))
+        return decoded
+
+    return run
+
+
 def main(args):
-    data = episodes()
+    data = episodes(args.data)
     traces = data[args.split]
     tids = sample_games(traces, args.games_per_type, args.panel_seed)
     demos = demonstrations(data["train"], args.shots, args.demo_seed)
@@ -99,12 +142,14 @@ def main(args):
         cap=args.cap,
         batch_size=args.batch_size,
         horizon=args.horizon,
-        dataset=digest(DATA / "manifest.json"),
+        dataset=digest(args.data / "manifest.json"),
         source=[
             digest(__file__),
             digest(Path(__file__).with_name("generative_alfworld.py")),
         ],
     )
+    if args.backend == "vllm":
+        config["backend"] = {"name": "vllm", "version": version("vllm")}
     if not args.lookup:
         config["weights"] = {
             p.name: weight_digest(p) for p in sorted(args.model.glob("*.safetensors"))
@@ -124,15 +169,18 @@ def main(args):
         tok = AutoTokenizer.from_pretrained(
             BASE, local_files_only=True, padding_side="left"
         )
-        chat = Chat(tok, demos)
-        model = (
-            AutoModelForCausalLM.from_pretrained(
+        manifest = json.loads((args.data / "manifest.json").read_text())
+        chat = Chat(tok, demos, environment_name(manifest))
+        if args.backend == "vllm":
+            generate_prompts = vllm_generator(args.model, tok, args.batch_size)
+        else:
+            model = AutoModelForCausalLM.from_pretrained(
                 args.model, dtype=torch.bfloat16, local_files_only=True
-            )
-            .cuda()
-            .eval()
-        )
+            ).cuda().eval()
+            generate_prompts = partial(generate, model, tok, batch_size=args.batch_size)
     histories = {}
+    memo = {}
+    reuse_prefix = not args.lookup and manifest.get('environment') in ('scienceworld', 'babyai')
     for h in range(1, args.horizon + 1):
         keys = [
             (tid, s) for tid in tids for s in range(len(traces[tid].actions) - h + 1)
@@ -147,6 +195,7 @@ def main(args):
                     histories[tid, s].extend(
                         chat.user("Action: " + ep.actions[s + h - 1], False)
                     )
+        fingerprints = [prompt_digest(histories[k]) for k in keys] if reuse_prefix else []
         if path.exists():
             with gzip.open(path, "rt") as stream:
                 records = list(map(json.loads, stream))
@@ -158,9 +207,18 @@ def main(args):
                     for tid, s in keys
                 ]
             else:
-                outputs = generate(
-                    model, tok, [histories[k] for k in keys], args.cap, args.batch_size
-                )
+                # ScienceWorld's look commands typically return long room descriptions.
+                # Grouping by the supplied command reduces padding during greedy decoding.
+                if reuse_prefix:
+                    # Greedy outputs for token-identical prefixes are reusable across starts and horizons.
+                    missing = {fp:k for fp,k in zip(fingerprints,keys,strict=True) if fp not in memo}
+                    groups = [traces[t].actions[s+h-1].startswith(('look','inventory')) for t,s in missing.values()]
+                    values = generate_prompts([histories[k] for k in missing.values()],args.cap,groups=groups)
+                    memo.update(zip(missing,values,strict=True))
+                    outputs = [memo[fp] for fp in fingerprints]
+                    print(f'horizon {h}: generated {len(missing)} unique new prefixes',flush=True)
+                else:
+                    outputs = generate_prompts([histories[k] for k in keys],args.cap)
             records = [
                 dict(
                     trajectory_id=tid,
@@ -178,6 +236,9 @@ def main(args):
                     stream.write(json.dumps(r) + "\n")
             tmp.replace(path)
         if not args.lookup:
+            if reuse_prefix:
+                for fp,r in zip(fingerprints,records,strict=True):
+                    memo[fp]=(r['prediction'],r['terminated'])
             for k, r in zip(keys, records, strict=True):
                 histories[k].extend(chat.answer(r["prediction"]) + chat.newline)
         print(f"horizon {h}: {len(keys)} forecasts", flush=True)
@@ -196,8 +257,10 @@ def main(args):
 
 if __name__ == "__main__":
     p = argparse.ArgumentParser(description=__doc__)
+    p.add_argument("--data", type=Path, default=DATA)
     p.add_argument("--model", type=Path, default=BASE)
     p.add_argument("--out", type=Path, required=True)
+    p.add_argument("--backend", choices=("transformers", "vllm"), default="transformers")
     p.add_argument("--lookup", action="store_true")
     p.add_argument("--shots", type=int, default=0)
     p.add_argument("--demo-seed", type=int, default=42)

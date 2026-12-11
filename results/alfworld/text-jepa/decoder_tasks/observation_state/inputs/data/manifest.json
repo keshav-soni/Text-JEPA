@@ -1,0 +1,64 @@
+{
+  "counts": {
+    "train": {
+      "agent_location": 52773,
+      "holding": 52773,
+      "previous_valid": 47761,
+      "inverse": 47761,
+      "object_location": 44273,
+      "object_location_from_memory": 31808,
+      "trajectories": 5012,
+      "frames": 52773,
+      "previous_invalid": 1026
+    },
+    "dev": {
+      "agent_location": 6006,
+      "holding": 6006,
+      "next_action": 5451,
+      "plan": 5451,
+      "previous_valid": 5451,
+      "inverse": 5451,
+      "object_location": 5004,
+      "object_location_from_memory": 3598,
+      "previous_invalid": 104,
+      "trajectories": 555,
+      "frames": 6006
+    },
+    "test": {
+      "agent_location": 1092,
+      "holding": 1092,
+      "next_action": 952,
+      "plan": 952,
+      "previous_valid": 952,
+      "inverse": 952,
+      "object_location": 909,
+      "previous_invalid": 140,
+      "object_location_from_memory": 609,
+      "trajectories": 140,
+      "frames": 1092
+    }
+  },
+  "games": {
+    "train": 3202,
+    "dev": 351,
+    "test": 140
+  },
+  "views": {
+    "current": 59871
+  },
+  "dataset_sha256": "eda08a56f04ce52d73fcf600b9e2918f054977e467d247bde677cb03ae45f78f",
+  "split_sha256": "9708c77b5d9711db9a06df2f826a0f3bf5a5cd7779a1584fda40fd8f470b1283",
+  "test_manifest_sha256": "6275be8f7cec39f41b11ea247f426bd74b69d3b662c7fda11b86754dc2b658f9",
+  "generator_sha256": "938f17a6cccdf27bf96bf173f55aa1e6b3e82441ec5d0e9f954a17f8785a864c",
+  "sha256": {
+    "frames.jsonl.gz": "5a9dfce7e58b13f690007ec047c5fff83a0cb1f57c962c07479d0b5190de60f0",
+    "inverse_dev.jsonl.gz": "8ee5d035534ec95e51e79d949684663bdc7209d04e46e196314f1f30118e309d",
+    "inverse_test.jsonl.gz": "7e8f9a3dbf39bc164d29542f0a21287137c19651679b7ac0258cb3e0eb7549cd",
+    "inverse_train.jsonl.gz": "174de6583b640e6a5ec9316615b8f568415822027dea095705aae584abc39197",
+    "planning_dev.jsonl.gz": "2c77a24b1ab139b46054d98a24135c535f02be5bcc04ed9fcb04f5166d34a539",
+    "planning_test.jsonl.gz": "7e06ffa66fc16c066bc13c3d8754b9d6513ccd57fa1e315eda8f2e9f950717e9",
+    "state_dev.jsonl.gz": "12e819428b1bcaf1047b2d7c4d4319310f638ca5217ce2862855e48ded287959",
+    "state_test.jsonl.gz": "fc811b9a547b721fb590398cec63578771b82619dc8bd3bbf0afe7932b1ce2f4",
+    "state_train.jsonl.gz": "b63774f67b5bc833c55a0747cb74394a07cb4c5e09aad7fdaecbaf5407a688b6"
+  }
+}

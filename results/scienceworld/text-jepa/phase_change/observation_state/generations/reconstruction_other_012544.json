@@ -1,0 +1,517 @@
+{
+  "inputs_sha256": "a74db5b3cedabce3970a30db5fb72fc81ac53fd3a3e363bc01322dcd89ea9ce6",
+  "values": [
+    [
+      "The metal drawer containing the ingredients is now open. The glass container with the ingredients is now open. The glass container with the ingredients is now closed. The glass container with the ingredients is now open. The glass container with the ingredients is now closed. The glass container with the ingredients is now open. The glass container with the ingredients is now closed. The glass container with the ingredients is now open. The glass container with the ingredients is now closed. The glass container with the ingredients is now open. The glass container with the ingredients is now closed. The glass container with the ingredients is now open. The glass container with the ingredients is now closed. The glass container with the ingredients is now open. The glass container with the ingredients is now closed. The glass container with the ingredients is now open. The glass container with the ingredients is now closed. The glass container with the ingredients is now open. The glass container with the ingredients is now closed. The glass container with the ingredients is now open. The glass container with the ingredients is now closed. The glass container with the ingredients is now open. The glass container with the ingredients is now closed. The glass container with the ingredients is now open. The glass container with the ingredients is now closed. The glass container with the ingredients is now open. The glass container with the ingredients is now closed. The glass container with the ingredients is now open. The glass container with the ingredients is now closed. The glass container with the ingredients is now open. The glass container with the ingredients is now closed. The glass container with the ingredients is now open. The glass container with the ingredients is now closed. The glass container with the ingredients is now open. The glass container with the ingredients is now closed. The glass container with the ingredients is now open. The glass container with the ingredients is now closed. The glass container with the ingredients is now open. The glass container with the ingredients is",
+      false
+    ],
+    [
+      "The metal drawer contains the green cup. The wooden cabinet contains the green cup. The green cup is on the counter. The green cup is on the counter. The green cup is on the counter. The green cup is on the counter. The green cup is on the counter. The green cup is on the counter. The green cup is on the counter. The green cup is on the counter. The green cup is on the counter. The green cup is on the counter. The green cup is on the counter. The green cup is on the counter. The green cup is on the counter. The green cup is on the counter. The green cup is on the counter. The green cup is on the counter. The green cup is on the counter. The green cup is on the counter. The green cup is on the counter. The green cup is on the counter. The green cup is on the counter. The green cup is on the counter. The green cup is on the counter. The green cup is on the counter. The green cup is on the counter. The green cup is on the counter. The green cup is on the counter. The green cup is on the counter. The green cup is on the counter. The green cup is on the counter. The green cup is on the counter. The green cup is on the counter. The green cup is on the counter. The green cup is on the counter. The green cup is on the counter. The green cup is on the counter. The green cup is on the counter. The green cup is on the counter. The green cup is on the counter. The green cup is on the counter. The green cup is on the counter. The green cup is on the counter. The green cup is on the counter. The green cup is on the counter. The green cup is on the counter. The green cup is on the counter. The green cup",
+      false
+    ],
+    [
+      "The metal container (iron) is now in place. The air is still. The smell of the coffee is now detectable. The temperature is now 25\u00b0C. The smell of the coffee is now detectable. The metal container (iron) is now in place. The air is still. The temperature is now 25\u00b0C.",
+      true
+    ],
+    [
+      "The metal drawer containing the items in the room is now open. The drawer contains a cup, a bowl, and a spoon. The glass drawer is now closed. The wooden drawer is now closed. The other drawers are closed. The cabinet is now open. The cabinet contains a bottle, a jar, and a bowl. The air is fresh with the smell of cinnamon. The smell of cinnamon is strong. The smell of cinnamon is now detectable. The smell of cinnamon is now detectable. The smell of cinnamon is now detectable. The smell of cinnamon is now detectable. The smell of cinnamon is now detectable. The smell of cinnamon is now detectable. The smell of cinnamon is now detectable. The smell of cinnamon is now detectable. The smell of cinnamon is now detectable. The smell of cinnamon is now detectable. The smell of cinnamon is now detectable. The smell of cinnamon is now detectable. The smell of cinnamon is now detectable. The smell of cinnamon is now detectable. The smell of cinnamon is now detectable. The smell of cinnamon is now detectable. The smell of cinnamon is now detectable. The smell of cinnamon is now detectable. The smell of cinnamon is now detectable. The smell of cinnamon is now detectable. The smell of cinnamon is now detectable. The smell of cinnamon is now detectable. The smell of cinnamon is now detectable. The smell of cinnamon is now detectable. The smell of cinnamon is now detectable. The smell of cinnamon is now detectable. The smell of cinnamon is now detectable. The smell of cinnamon is now detectable. The smell of cinnamon is now detectable. The smell of cinnamon is now detectable. The smell of cinnamon is now detectable. The smell of cinnamon is now detectable. The smell of cinnamon is now detectable. The smell of cinnamon is now detectable",
+      false
+    ],
+    [
+      "The metal drawer containing the objects in the room is now open. The objects in the room are: the metal drawer, the wooden table, the chair, the window, the door, the bed, the sink, the fridge, the oven, the microwave, the coffee machine, the kettle, the ceramic bowl, the wooden crate, the wooden crate, the wooden crate, the wooden crate, the wooden crate, the wooden crate, the wooden crate, the wooden crate, the wooden crate, the wooden crate, the wooden crate, the wooden crate, the wooden crate, the wooden crate, the wooden crate, the wooden crate, the wooden crate, the wooden crate, the wooden crate, the wooden crate, the wooden crate, the wooden crate, the wooden crate, the wooden crate, the wooden crate, the wooden crate, the wooden crate, the wooden crate, the wooden crate, the wooden crate, the wooden crate, the wooden crate, the wooden crate, the wooden crate, the wooden crate, the wooden crate, the wooden crate, the wooden crate, the wooden crate, the wooden crate, the wooden crate, the wooden crate, the wooden crate, the wooden crate, the wooden crate, the wooden crate, the wooden crate, the wooden crate, the wooden crate, the wooden crate, the wooden crate, the wooden crate, the wooden crate, the wooden crate, the wooden crate, the wooden crate, the wooden crate, the wooden crate, the wooden crate, the wooden crate, the wooden crate, the wooden crate, the wooden crate, the wooden crate, the wooden crate, the wooden crate, the wooden crate, the wooden crate, the wooden crate, the wooden crate, the wooden crate, the wooden crate, the wooden crate, the wooden crate, the wooden crate, the wooden crate, the wooden crate, the wooden crate, the wooden crate, the wooden crate, the wooden crate,",
+      false
+    ],
+    [
+      "You are facing the metal door.",
+      true
+    ],
+    [
+      "The glass cabinet is now open.",
+      true
+    ],
+    [
+      "The metal drawer containing the ingredients for the \"new\" substance is now open. The glass container is now empty. The metal drawer is now closed. The glass container is now empty. The metal drawer is now closed. The glass container is now empty. The metal drawer is now closed. The glass container is now empty. The metal drawer is now closed. The glass container is now empty. The metal drawer is now closed. The glass container is now empty. The metal drawer is now closed. The glass container is now empty. The metal drawer is now closed. The glass container is now empty. The metal drawer is now closed. The glass container is now empty. The metal drawer is now closed. The glass container is now empty. The metal drawer is now closed. The glass container is now empty. The metal drawer is now closed. The glass container is now empty. The metal drawer is now closed. The glass container is now empty. The metal drawer is now closed. The glass container is now empty. The metal drawer is now closed. The glass container is now empty. The metal drawer is now closed. The glass container is now empty. The metal drawer is now closed. The glass container is now empty. The metal drawer is now closed. The glass container is now empty. The metal drawer is now closed. The glass container is now empty. The metal drawer is now closed. The glass container is now empty. The metal drawer is now closed. The glass container is now empty. The metal drawer is now closed. The glass container is now empty. The metal drawer is now closed. The glass container is now empty. The metal drawer is now closed. The glass container is now empty. The metal drawer is now closed. The glass container is now empty. The metal drawer is now closed. The glass container is now empty. The metal drawer is now closed. The glass container is now empty.",
+      false
+    ],
+    [
+      "The metal drawer containing the ingredients is now open. The glass container with the ingredients is now open. The glass container with the ingredients is now closed. The glass container with the ingredients is now open. The glass container with the ingredients is now closed. The glass container with the ingredients is now open. The glass container with the ingredients is now closed. The glass container with the ingredients is now open. The glass container with the ingredients is now closed. The glass container with the ingredients is now open. The glass container with the ingredients is now closed. The glass container with the ingredients is now open. The glass container with the ingredients is now closed. The glass container with the ingredients is now open. The glass container with the ingredients is now closed. The glass container with the ingredients is now open. The glass container with the ingredients is now closed. The glass container with the ingredients is now open. The glass container with the ingredients is now closed. The glass container with the ingredients is now open. The glass container with the ingredients is now closed. The glass container with the ingredients is now open. The glass container with the ingredients is now closed. The glass container with the ingredients is now open. The glass container with the ingredients is now closed. The glass container with the ingredients is now open. The glass container with the ingredients is now closed. The glass container with the ingredients is now open. The glass container with the ingredients is now closed. The glass container with the ingredients is now open. The glass container with the ingredients is now closed. The glass container with the ingredients is now open. The glass container with the ingredients is now closed. The glass container with the ingredients is now open. The glass container with the ingredients is now closed. The glass container with the ingredients is now open. The glass container with the ingredients is now closed. The glass container with the ingredients is now open. The glass container with the ingredients is",
+      false
+    ],
+    [
+      "The metal drawer contains: iron.",
+      true
+    ],
+    [
+      "The metal drawer containing the objects in the room is now open. The objects in the room are: a chair, a door, a floor, a glass jar, a metal drawer, a mirror, a window, and a wooden table. The metal drawer is open. The glass jar is closed. The wooden table is in the room. The glass jar is closed. The metal drawer is open. The objects in the room are: a chair, a door, a floor, a glass jar, a metal drawer, a mirror, a window, and a wooden table. The metal drawer is open. The glass jar is closed. The wooden table is in the room. The glass jar is closed. The metal drawer is open.",
+      true
+    ],
+    [
+      "The metal drawer containing the objects in the room is now open. The objects in the room are: the metal drawer, the wooden table, the chair, the window, the door, the bed, the mirror, the sink, the fridge, the oven, the stove, the microwave, the coffee machine, the toaster, the kettle, the bowl, the cup, the bowl, the cup, the bowl, the cup, the bowl, the cup, the bowl, the cup, the bowl, the cup, the bowl, the cup, the bowl, the cup, the bowl, the cup, the bowl, the cup, the bowl, the cup, the bowl, the cup, the bowl, the cup, the bowl, the cup, the bowl, the cup, the bowl, the cup, the bowl, the cup, the bowl, the cup, the bowl, the cup, the bowl, the cup, the bowl, the cup, the bowl, the cup, the bowl, the cup, the bowl, the cup, the bowl, the cup, the bowl, the cup, the bowl, the cup, the bowl, the cup, the bowl, the cup, the bowl, the cup, the bowl, the cup, the bowl, the cup, the bowl, the cup, the bowl, the cup, the bowl, the cup, the bowl, the cup, the bowl, the cup, the bowl, the cup, the bowl, the cup, the bowl, the cup, the bowl, the cup, the bowl, the cup, the bowl, the cup, the bowl, the cup, the bowl, the cup, the bowl, the cup, the bowl, the cup, the bowl, the cup, the bowl, the cup, the bowl, the cup, the bowl, the cup, the bowl, the cup, the bowl, the cup, the",
+      false
+    ],
+    [
+      "The metal drawer contains the following items: the metal drawer is open. The contents of the metal drawer are: a copper cup, a copper pan, a copper bowl, and a copper spoon. The glass drawer is closed. The other drawers are closed. The cabinet is closed. The window is open. The air is fresh. The smell of the smell of the smell of the smell of the smell of the smell of the smell of the smell of the smell of the smell of the smell of the smell of the smell of the smell of the smell of the smell of the smell of the smell of the smell of the smell of the smell of the smell of the smell of the smell of the smell of the smell of the smell of the smell of the smell of the smell of the smell of the smell of the smell of the smell of the smell of the smell of the smell of the smell of the smell of the smell of the smell of the smell of the smell of the smell of the smell of the smell of the smell of the smell of the smell of the smell of the smell of the smell of the smell of the smell of the smell of the smell of the smell of the smell of the smell of the smell of the smell of the smell of the smell of the smell of the smell of the smell of the smell of the smell of the smell of the smell of the smell of the smell of the smell of the smell of the smell of the smell of the smell of the smell of the smell of the smell of the smell of the smell of the smell of the smell of the smell of the smell of the smell of the smell of the smell of the smell of the smell of the smell of the smell of the smell of the smell of the smell of the smell of the smell of the smell of the smell of the smell of the smell of the smell of the smell of the smell of the smell of the smell of",
+      false
+    ],
+    [
+      "You are facing the metal door.",
+      true
+    ],
+    [
+      "You are facing the metal door.",
+      true
+    ],
+    [
+      "The glass cabinet is now empty.",
+      true
+    ],
+    [
+      "The metal drawer containing the ingredients is now open. The glass container with the ingredients is now open. The ingredients are now in the glass container. The glass container is now closed. The metal drawer is now closed. The glass container with the ingredients is now closed. The ingredients are now in the glass container. The glass container is now closed. The metal drawer is now closed. The glass container with the ingredients is now closed. The ingredients are now in the glass container. The glass container is now closed. The metal drawer is now closed. The glass container with the ingredients is now closed. The ingredients are now in the glass container. The glass container is now closed. The metal drawer is now closed. The glass container with the ingredients is now closed. The ingredients are now in the glass container. The glass container is now closed. The metal drawer is now closed. The glass container with the ingredients is now closed. The ingredients are now in the glass container. The glass container is now closed. The metal drawer is now closed. The glass container with the ingredients is now closed. The ingredients are now in the glass container. The glass container is now closed. The metal drawer is now closed. The glass container with the ingredients is now closed. The ingredients are now in the glass container. The glass container is now closed. The metal drawer is now closed. The glass container with the ingredients is now closed. The ingredients are now in the glass container. The glass container is now closed. The metal drawer is now closed. The glass container with the ingredients is now closed. The ingredients are now in the glass container. The glass container is now closed. The metal drawer is now closed. The glass container with the ingredients is now closed. The ingredients are now in the glass container. The glass container is now closed. The metal drawer is now closed. The glass container with the ingredients is now closed. The ingredients are now",
+      false
+    ],
+    [
+      "The metal drawer containing the ingredients is now open. The glass container with the ingredients is now open. The glass container with the ingredients is now closed. The glass container with the ingredients is now open. The glass container with the ingredients is now closed. The glass container with the ingredients is now open. The glass container with the ingredients is now closed. The glass container with the ingredients is now open. The glass container with the ingredients is now closed. The glass container with the ingredients is now open. The glass container with the ingredients is now closed. The glass container with the ingredients is now open. The glass container with the ingredients is now closed. The glass container with the ingredients is now open. The glass container with the ingredients is now closed. The glass container with the ingredients is now open. The glass container with the ingredients is now closed. The glass container with the ingredients is now open. The glass container with the ingredients is now closed. The glass container with the ingredients is now open. The glass container with the ingredients is now closed. The glass container with the ingredients is now open. The glass container with the ingredients is now closed. The glass container with the ingredients is now open. The glass container with the ingredients is now closed. The glass container with the ingredients is now open. The glass container with the ingredients is now closed. The glass container with the ingredients is now open. The glass container with the ingredients is now closed. The glass container with the ingredients is now open. The glass container with the ingredients is now closed. The glass container with the ingredients is now open. The glass container with the ingredients is now closed. The glass container with the ingredients is now open. The glass container with the ingredients is now closed. The glass container with the ingredients is now open. The glass container with the ingredients is now closed. The glass container with the ingredients is now open. The glass container with the ingredients is",
+      false
+    ],
+    [
+      "The metal drawer contains the mug. The wooden box contains the bowl. The oven is on the stove. The window is open. The smell of cinnamon is in the air. The items in the transparent basket are: banana, chives, ginger, lemon, onion, radish, and strawberry. The items in the opaque basket are: apple, carrot, and potato. The items in the glass cabinet are: cinnamon, salt, and sugar. The items in the wooden cabinet are: the bowl, the mug, and the chipped mug. The items in the metal cabinet are: the metal drawer. The items in the green bin are: the brown paper bag. The items in the blue bin are: the green paper bag. The items in the yellow bin are: the blue paper bag. The items in the red bin are: the white paper bag. The items in the white bin are: the orange paper bag. The items in the black bin are: the purple paper bag. The items in the transparent container are: the brown paper bag. The items in the opaque container are: the green paper bag. The items in the glass container are: the blue paper bag. The items in the wooden container are: the yellow paper bag. The items in the metal container are: the red bin. The items in the black container are: the white bin. The items in the transparent container are: the orange paper bag. The items in the opaque container are: the purple paper bag. The items in the glass container are: the brown paper bag. The items in the wooden container are: the green paper bag. The items in the metal container are: the blue paper bag. The items in the black container are: the red bin. The items in the transparent container are: the white bin. The items in the opaque container are: the orange paper bag. The items in the glass container are: the",
+      false
+    ],
+    [
+      "The metal drawer containing the objects in the room is now open. The objects in the room are: a chair, a table, a window, a door, a sink, a fridge, a oven, a stove, a microwave, a coffee machine, a cupboard, a bowl, a chair, a table, a window, a door, a sink, a fridge, a oven, a stove, a microwave, a coffee machine, a cupboard, a bowl, a chair, a table, a window, a door, a sink, a fridge, a oven, a stove, a microwave, a coffee machine, a cupboard, a bowl, a chair, a table, a window, a door, a sink, a fridge, a oven, a stove, a microwave, a coffee machine, a cupboard, a bowl, a chair, a table, a window, a door, a sink, a fridge, a oven, a stove, a microwave, a coffee machine, a cupboard, a bowl, a chair, a table, a window, a door, a sink, a fridge, a oven, a stove, a microwave, a coffee machine, a cupboard, a bowl, a chair, a table, a window, a door, a sink, a fridge, a oven, a stove, a microwave, a coffee machine, a cupboard, a bowl, a chair, a table, a window, a door, a sink, a fridge, a oven, a stove, a microwave, a coffee machine, a cupboard, a bowl, a chair, a table, a window, a door, a sink, a fridge, a oven, a stove, a microwave, a coffee machine, a cupboard, a bowl, a chair, a table, a window, a door, a sink, a fridge, a oven, a stove, a microwave, a coffee machine, a cupboard,",
+      false
+    ],
+    [
+      "The metal drawer containing the objects in the room is now open. The objects in the room are: the metal drawer, the wooden table, the chair, the window, the door, the bed, the mirror, the sink, the fridge, the oven, the stove, the microwave, the coffee machine, the cupboard, the bowl, the chair, the bed, the mirror, the sink, the fridge, the oven, the stove, the microwave, the coffee machine, the cupboard, the bowl, the chair, the bed, the mirror, the sink, the fridge, the oven, the stove, the microwave, the coffee machine, the cupboard, the bowl, the chair, the bed, the mirror, the sink, the fridge, the oven, the stove, the microwave, the coffee machine, the cupboard, the bowl, the chair, the bed, the mirror, the sink, the fridge, the oven, the stove, the microwave, the coffee machine, the cupboard, the bowl, the chair, the bed, the mirror, the sink, the fridge, the oven, the stove, the microwave, the coffee machine, the cupboard, the bowl, the chair, the bed, the mirror, the sink, the fridge, the oven, the stove, the microwave, the coffee machine, the cupboard, the bowl, the chair, the bed, the mirror, the sink, the fridge, the oven, the stove, the microwave, the coffee machine, the cupboard, the bowl, the chair, the bed, the mirror, the sink, the fridge, the oven, the stove, the microwave, the coffee machine, the cupboard, the bowl, the chair, the bed, the mirror, the sink, the fridge, the oven, the stove, the microwave, the coffee machine, the cupboard, the bowl, the chair, the bed, the mirror, the sink, the",
+      false
+    ],
+    [
+      "You are facing the metal door.",
+      true
+    ],
+    [
+      "You are now able to see what is behind the door.",
+      true
+    ],
+    [
+      "The metal door to the basement is now open.",
+      true
+    ],
+    [
+      "The metal door leads to the room with a view of the ocean.",
+      true
+    ],
+    [
+      "The metal container (iron container) is now being moved to the workbench.",
+      true
+    ],
+    [
+      "The metal drawer containing the objects in the room is now open. The objects in the room are: a chair, a door, a floor, a green cup, a green bowl, a green bowl, a green bowl, a green bowl, a green bowl, a green bowl, a green bowl, a green bowl, a green bowl, a green bowl, a green bowl, a green bowl, a green bowl, a green bowl, a green bowl, a green bowl, a green bowl, a green bowl, a green bowl, a green bowl, a green bowl, a green bowl, a green bowl, a green bowl, a green bowl, a green bowl, a green bowl, a green bowl, a green bowl, a green bowl, a green bowl, a green bowl, a green bowl, a green bowl, a green bowl, a green bowl, a green bowl, a green bowl, a green bowl, a green bowl, a green bowl, a green bowl, a green bowl, a green bowl, a green bowl, a green bowl, a green bowl, a green bowl, a green bowl, a green bowl, a green bowl, a green bowl, a green bowl, a green bowl, a green bowl, a green bowl, a green bowl, a green bowl, a green bowl, a green bowl, a green bowl, a green bowl, a green bowl, a green bowl, a green bowl, a green bowl, a green bowl, a green bowl, a green bowl, a green bowl, a green bowl, a green bowl, a green bowl, a green bowl, a green bowl, a green bowl, a green bowl, a green bowl, a green bowl, a green bowl, a green bowl, a green bowl, a green bowl, a green bowl, a green bowl, a green bowl, a green bowl, a green bowl, a green",
+      false
+    ],
+    [
+      "The metal drawer containing the objects in the room is now open. The objects in the room are: the metal drawer, the wooden table, the chair, the window, the door, the sink, the fridge, the oven, the stove, the microwave, the coffee machine, the toaster, the kettle, the bowl, the cup, the glass, the chair, the bed, the bookshelf, the mirror, the television, the computer, the desk, the chair, the chair, the chair, the chair, the chair, the chair, the chair, the chair, the chair, the chair, the chair, the chair, the chair, the chair, the chair, the chair, the chair, the chair, the chair, the chair, the chair, the chair, the chair, the chair, the chair, the chair, the chair, the chair, the chair, the chair, the chair, the chair, the chair, the chair, the chair, the chair, the chair, the chair, the chair, the chair, the chair, the chair, the chair, the chair, the chair, the chair, the chair, the chair, the chair, the chair, the chair, the chair, the chair, the chair, the chair, the chair, the chair, the chair, the chair, the chair, the chair, the chair, the chair, the chair, the chair, the chair, the chair, the chair, the chair, the chair, the chair, the chair, the chair, the chair, the chair, the chair, the chair, the chair, the chair, the chair, the chair, the chair, the chair, the chair, the chair, the chair, the chair, the chair, the chair, the chair, the chair, the chair, the chair, the chair, the chair, the chair, the chair, the chair,",
+      false
+    ],
+    [
+      "The environment observation is: \"You are now facing the unknown.\"",
+      true
+    ],
+    [
+      "You are now able to see what is behind the door.",
+      true
+    ],
+    [
+      "You are facing the metal door.",
+      true
+    ],
+    [
+      "You are now able to see what is behind the door.",
+      true
+    ],
+    [
+      "The metal door swings open.",
+      true
+    ],
+    [
+      "The glass cabinet is now empty. The oven is now empty. The room is now empty. The room has a door. The room has a window. The room has a wooden table. The room has a metal door. The room has a glass window. The room has a wooden table. The room has a glass cabinet. The room has a metal door. The room has a glass window. The room has a wooden table. The room has a glass cabinet. The room has a metal door. The room has a glass window. The room has a wooden table. The room has a glass cabinet. The room has a metal door. The room has a glass window. The room has a wooden table. The room has a glass cabinet. The room has a metal door. The room has a glass window. The room has a wooden table. The room has a glass cabinet. The room has a metal door. The room has a glass window. The room has a wooden table. The room has a glass cabinet. The room has a metal door. The room has a glass window. The room has a wooden table. The room has a glass cabinet. The room has a metal door. The room has a glass window. The room has a wooden table. The room has a glass cabinet. The room has a metal door. The room has a glass window. The room has a wooden table. The room has a glass cabinet. The room has a metal door. The room has a glass window. The room has a wooden table. The room has a glass cabinet. The room has a metal door. The room has a glass window. The room has a wooden table. The room has a glass cabinet. The room has a metal door. The room has a glass window. The room has a wooden table. The room has a glass cabinet. The room has a metal door. The room has a glass window",
+      false
+    ],
+    [
+      "The metal oven is now open.",
+      true
+    ],
+    [
+      "The metal oven door is open. The oven is empty. The items in the room are: a chair, a cot, a desk, a drawer, a fridge, a green bowl, a green cup, a green jug, a green plate, a green spoon, a green bowl, a green cup, a green jug, a green plate, a green spoon, a green bowl, a green cup, a green jug, a green plate, a green spoon, a green bowl, a green cup, a green jug, a green plate, a green spoon, a green bowl, a green cup, a green jug, a green plate, a green spoon, a green bowl, a green cup, a green jug, a green plate, a green spoon, a green bowl, a green cup, a green jug, a green plate, a green spoon, a green bowl, a green cup, a green jug, a green plate, a green spoon, a green bowl, a green cup, a green jug, a green plate, a green spoon, a green bowl, a green cup, a green jug, a green plate, a green spoon, a green bowl, a green cup, a green jug, a green plate, a green spoon, a green bowl, a green cup, a green jug, a green plate, a green spoon, a green bowl, a green cup, a green jug, a green plate, a green spoon, a green bowl, a green cup, a green jug, a green plate, a green spoon, a green bowl, a green cup, a green jug, a green plate, a green spoon, a green bowl, a green cup, a green jug, a green plate, a green spoon, a green bowl, a green cup, a green jug, a green plate, a green spoon, a green bowl, a green cup, a green jug, a",
+      false
+    ],
+    [
+      "The metal oven door is open.",
+      true
+    ],
+    [
+      "You are facing the metal door.",
+      true
+    ],
+    [
+      "You are now able to see what is behind the door.",
+      true
+    ],
+    [
+      "The glass jar (container) is now in the lab.",
+      true
+    ],
+    [
+      "The glass cabinet is now empty. The oven is now empty. The room is now empty. The room has a door. The room has a window. The room has a wooden table. The room has a metal door. The room has a glass window. The room has a wooden table. The room has a glass cabinet. The room has a metal oven. The room has a glass window. The room has a wooden table. The room has a glass cabinet. The room has a metal oven. The room has a glass window. The room has a wooden table. The room has a glass cabinet. The room has a metal oven. The room has a glass window. The room has a wooden table. The room has a glass cabinet. The room has a metal oven. The room has a glass window. The room has a wooden table. The room has a glass cabinet. The room has a metal oven. The room has a glass window. The room has a wooden table. The room has a glass cabinet. The room has a metal oven. The room has a glass window. The room has a wooden table. The room has a glass cabinet. The room has a metal oven. The room has a glass window. The room has a wooden table. The room has a glass cabinet. The room has a metal oven. The room has a glass window. The room has a wooden table. The room has a glass cabinet. The room has a metal oven. The room has a glass window. The room has a wooden table. The room has a glass cabinet. The room has a metal oven. The room has a glass window. The room has a wooden table. The room has a glass cabinet. The room has a metal oven. The room has a glass window. The room has a wooden table. The room has a glass cabinet. The room has a metal oven. The room has a glass window",
+      false
+    ],
+    [
+      "The glass cabinet (or cabinet) is now open. The cabinet contains: the objects in the cabinet. The objects in the cabinet are: the objects in the cabinet. The objects in the cabinet are: the objects in the cabinet. The objects in the cabinet are: the objects in the cabinet. The objects in the cabinet are: the objects in the cabinet. The objects in the cabinet are: the objects in the cabinet. The objects in the cabinet are: the objects in the cabinet. The objects in the cabinet are: the objects in the cabinet. The objects in the cabinet are: the objects in the cabinet. The objects in the cabinet are: the objects in the cabinet. The objects in the cabinet are: the objects in the cabinet. The objects in the cabinet are: the objects in the cabinet. The objects in the cabinet are: the objects in the cabinet. The objects in the cabinet are: the objects in the cabinet. The objects in the cabinet are: the objects in the cabinet. The objects in the cabinet are: the objects in the cabinet. The objects in the cabinet are: the objects in the cabinet. The objects in the cabinet are: the objects in the cabinet. The objects in the cabinet are: the objects in the cabinet. The objects in the cabinet are: the objects in the cabinet. The objects in the cabinet are: the objects in the cabinet. The objects in the cabinet are: the objects in the cabinet. The objects in the cabinet are: the objects in the cabinet. The objects in the cabinet are: the objects in the cabinet. The objects in the cabinet are: the objects in the cabinet. The objects in the cabinet are: the objects in the cabinet. The objects in the cabinet are: the objects in the cabinet. The objects in the cabinet are: the objects in the cabinet. The objects in the cabinet are: the objects in the cabinet. The objects",
+      false
+    ],
+    [
+      "The environment observation is: \"You smell the scent of the unknown substance, and you see the unknown substance is a liquid. You see a window through which the sun is shining. You see a door leading to the outside world. You hear the sound of the wind. You see a bottle of liquid unknown substance on the workbench. You see a chair. You see a window through which the sun is shining. You see a door leading to the outside world. You hear the sound of the wind. You see a bottle of liquid unknown substance on the workbench. You see a chair.\"",
+      true
+    ],
+    [
+      "The glass cabinet (or cabinet) is now open.",
+      true
+    ],
+    [
+      "The environment observation is: \"You are now facing the unknown.\"",
+      true
+    ],
+    [
+      "You are facing the metal door.",
+      true
+    ],
+    [
+      "You are facing the laboratory door.",
+      true
+    ],
+    [
+      "You are now able to see what is behind the door.",
+      true
+    ],
+    [
+      "The metal bowl is now in the kitchen.",
+      true
+    ],
+    [
+      "You are now inside the room. The room has a door to the north, which is closed. The door to the east is open. You see a green cup, a bowl, and a chair. The only other item in the room is a metal cabinet. The cabinet is closed. You see a window. The window is closed. You see a door to the south, which is open. The door to the west is closed. The air is fresh.",
+      true
+    ],
+    [
+      "The shower is now open.",
+      true
+    ],
+    [
+      "The environment observation is: \"You smell the scent of the unknown substance.\"",
+      true
+    ],
+    [
+      "The environment observation is: \"You smell the scent of the unknown substance, and you see the unknown substance is a liquid. You see a green glass container with a label 'salt' on it. You see a yellow glass container with a label 'unknown substance' on it. You see a green glass container with a label 'salt' on it. You see a green glass container with a label 'salt' on it. You see a green glass container with a label 'salt' on it. You see a green glass container with a label 'salt' on it. You see a green glass container with a label 'salt' on it. You see a green glass container with a label 'salt' on it. You see a green glass container with a label 'salt' on it. You see a green glass container with a label 'salt' on it. You see a green glass container with a label 'salt' on it. You see a green glass container with a label 'salt' on it. You see a green glass container with a label 'salt' on it. You see a green glass container with a label 'salt' on it. You see a green glass container with a label 'salt' on it. You see a green glass container with a label 'salt' on it. You see a green glass container with a label 'salt' on it. You see a green glass container with a label 'salt' on it. You see a green glass container with a label 'salt' on it. You see a green glass container with a label 'salt' on it. You see a green glass container with a label 'salt' on it. You see a green glass container with a label 'salt' on it. You see a green glass container with a label 'salt' on it. You see a green glass container with a label 'salt' on it. You",
+      false
+    ],
+    [
+      "You look at the inventory and see that the metal mug is now in your inventory.",
+      true
+    ],
+    [
+      "You focus on the experiment. You observe that the metal mug is now transparent. You also observe that the metal mug is now in front of the oven. You also observe that the metal mug is now in front of the oven. You also observe that the metal mug is now in front of the oven. You also observe that the metal mug is now in front of the oven. You also observe that the metal mug is now in front of the oven. You also observe that the metal mug is now in front of the oven. You also observe that the metal mug is now in front of the oven. You also observe that the metal mug is now in front of the oven. You also observe that the metal mug is now in front of the oven. You also observe that the metal mug is now in front of the oven. You also observe that the metal mug is now in front of the oven. You also observe that the metal mug is now in front of the oven. You also observe that the metal mug is now in front of the oven. You also observe that the metal mug is now in front of the oven. You also observe that the metal mug is now in front of the oven. You also observe that the metal mug is now in front of the oven. You also observe that the metal mug is now in front of the oven. You also observe that the metal mug is now in front of the oven. You also observe that the metal mug is now in front of the oven. You also observe that the metal mug is now in front of the oven. You also observe that the metal mug is now in front of the oven. You also observe that the metal mug is now in front of the oven. You also observe that the metal mug is now in front of the oven. You also observe that the metal mug is now in front of the oven. You also observe that the metal mug is now in front",
+      false
+    ],
+    [
+      "You are facing the glass cabinet.",
+      true
+    ],
+    [
+      "You are now able to see what is behind the door.",
+      true
+    ],
+    [
+      "You are now able to see what is behind the door.",
+      true
+    ],
+    [
+      "The metal oven door is open.",
+      true
+    ],
+    [
+      "The metal door opens.",
+      true
+    ],
+    [
+      "The glass cabinet contains the key.",
+      true
+    ],
+    [
+      "You look at the substances in the inventory. You see a single substance, which is a bottle of liquid.",
+      true
+    ],
+    [
+      "You look at the inventory. The metal door is now open. You see a new object, a glass door, in front of you. You see a new object, a wooden door, in front of you. You see a new object, a metal door, in front of you. You see a new object, a glass door, in front of you. You see a new object, a wooden door, in front of you. You see a new object, a metal door, in front of you. You see a new object, a glass door, in front of you. You see a new object, a wooden door, in front of you. You see a new object, a metal door, in front of you. You see a new object, a glass door, in front of you. You see a new object, a wooden door, in front of you. You see a new object, a metal door, in front of you. You see a new object, a glass door, in front of you. You see a new object, a wooden door, in front of you. You see a new object, a metal door, in front of you. You see a new object, a glass door, in front of you. You see a new object, a wooden door, in front of you. You see a new object, a metal door, in front of you. You see a new object, a glass door, in front of you. You see a new object, a wooden door, in front of you. You see a new object, a metal door, in front of you. You see a new object, a glass door, in front of you. You see a new object, a wooden door, in front of you. You see a new object, a metal door, in front of you. You see a new object, a glass door, in front of you",
+      false
+    ],
+    [
+      "You focus on the item you are currently working on. The item is a metal pan. It is already clean. You can now put the metal pan in the oven.",
+      true
+    ],
+    [
+      "The glass cabinet is now empty. The oven is now empty. The fridge is now empty. The sink is now empty. The wooden table is now empty. The metal shelf is now empty. The wooden shelf is now empty. The air is now clear. The window is now open. The door is now open. The liquid mercury is now in the oven. The liquid mercury is now in the oven. The liquid mercury is now in the oven. The liquid mercury is now in the oven. The liquid mercury is now in the oven. The liquid mercury is now in the oven. The liquid mercury is now in the oven. The liquid mercury is now in the oven. The liquid mercury is now in the oven. The liquid mercury is now in the oven. The liquid mercury is now in the oven. The liquid mercury is now in the oven. The liquid mercury is now in the oven. The liquid mercury is now in the oven. The liquid mercury is now in the oven. The liquid mercury is now in the oven. The liquid mercury is now in the oven. The liquid mercury is now in the oven. The liquid mercury is now in the oven. The liquid mercury is now in the oven. The liquid mercury is now in the oven. The liquid mercury is now in the oven. The liquid mercury is now in the oven. The liquid mercury is now in the oven. The liquid mercury is now in the oven. The liquid mercury is now in the oven. The liquid mercury is now in the oven. The liquid mercury is now in the oven. The liquid mercury is now in the oven. The liquid mercury is now in the oven. The liquid mercury is now in the oven. The liquid mercury is now in the oven. The liquid mercury is now in the oven. The liquid mercury is now in the oven. The liquid mercury is now in the oven. The liquid mercury is now in the oven",
+      false
+    ],
+    [
+      "The glass cabinet is now empty.",
+      true
+    ],
+    [
+      "The glass cabinet now contains the key.",
+      true
+    ],
+    [
+      "The metal door opens.",
+      true
+    ],
+    [
+      "The metal door opens.",
+      true
+    ],
+    [
+      "You look at the inventory and see that the metal mug is now in your inventory.",
+      true
+    ],
+    [
+      "You look at the contents of your basket. It is now empty.",
+      true
+    ],
+    [
+      "You look at the contents of your basket. It is now empty.",
+      true
+    ],
+    [
+      "You are facing the glass door.",
+      true
+    ],
+    [
+      "You are facing the glass door.",
+      true
+    ],
+    [
+      "You are now inside the room. The room has a door to the east. The door is closed. You see a window to the east. The window is closed. You see a door to the west. The door is closed. You see a door to the north. The door is closed. You see a door to the south. The door is closed. You see a locked metal door to the east. You see a locked wooden door to the west. You see a locked wooden door to the north. You see a locked wooden door to the south. You see a locked iron door to the east. You see a locked iron door to the west. You see a locked iron door to the north. You see a locked iron door to the south. You see a locked iron door to the east. You see a locked iron door to the west. You see a locked iron door to the north. You see a locked iron door to the south. You see a locked iron door to the east. You see a locked iron door to the west. You see a locked iron door to the north. You see a locked iron door to the south. You see a locked iron door to the east. You see a locked iron door to the west. You see a locked iron door to the north. You see a locked iron door to the south. You see a locked iron door to the east. You see a locked iron door to the west. You see a locked iron door to the north. You see a locked iron door to the south. You see a locked iron door to the east. You see a locked iron door to the west. You see a locked iron door to the north. You see a locked iron door to the south. You see a locked iron door to the east. You see a locked iron door to the west. You see a locked iron door to the north. You see a locked",
+      false
+    ],
+    [
+      "The glass cabinet now contains the key.",
+      true
+    ],
+    [
+      "The glass cabinet is now open.",
+      true
+    ],
+    [
+      "You look at the inventory and see that the metal mug is now in your inventory.",
+      true
+    ],
+    [
+      "You are looking at the metal door leading to the west.",
+      true
+    ],
+    [
+      "You look at the door. It is now open.",
+      true
+    ],
+    [
+      "You are facing the door.",
+      true
+    ],
+    [
+      "You are facing the door.",
+      true
+    ],
+    [
+      "The metal door swings open.",
+      true
+    ],
+    [
+      "The metal door swings open.",
+      true
+    ],
+    [
+      "The metal door opens.",
+      true
+    ],
+    [
+      "You look at the inventory and see that the metal mug is now in your inventory.",
+      true
+    ],
+    [
+      "You look at the inventory and see that the metal mug is now in your inventory.",
+      true
+    ],
+    [
+      "You are facing the door.",
+      true
+    ],
+    [
+      "You are facing the door.",
+      true
+    ],
+    [
+      "You are facing the door.",
+      true
+    ],
+    [
+      "You are facing the door.",
+      true
+    ],
+    [
+      "The metal door swings open.",
+      true
+    ],
+    [
+      "The other room is now open. The room has a door to the east. The room has a door to the west. The room has a door to the north. The room has a door to the south. There is a window in the room. The window is closed. The window is made of glass. There is a door in the room. The door is closed. The door is made of wood. There is a lock on the door. The lock is made of iron. There is a chair in the room. The chair is made of wood. There is a table in the room. The table is made of wood. There is a cabinet in the room. The cabinet is made of wood. The cabinet is open. There is a book on the table. The book is made of paper. There is a painting on the wall. The painting is made of canvas. There is a painting on the wall. The painting is made of canvas. There is a painting on the wall. The painting is made of canvas. There is a painting on the wall. The painting is made of canvas. There is a painting on the wall. The painting is made of canvas. There is a painting on the wall. The painting is made of canvas. There is a painting on the wall. The painting is made of canvas. There is a painting on the wall. The painting is made of canvas. There is a painting on the wall. The painting is made of canvas. There is a painting on the wall. The painting is made of canvas. There is a painting on the wall. The painting is made of canvas. There is a painting on the wall. The painting is made of canvas. There is a painting on the wall. The painting is made of canvas. There is a painting on the wall. The painting is made of canvas. There is a painting on the wall. The painting is made of canvas",
+      false
+    ],
+    [
+      "You look at the substances in the inventory. You see the following substances: the metal mug.",
+      true
+    ],
+    [
+      "You focus on the experiment.",
+      true
+    ],
+    [
+      "You look at the substance in the basket. It turns out to be a metal object that is transparent and has a greenish tint. You are able to see through it. You are also able to see the other substances in the room. You are able to see the other substances in the room. You are able to see the other substances in the room. You are able to see the other substances in the room. You are able to see the other substances in the room. You are able to see the other substances in the room. You are able to see the other substances in the room. You are able to see the other substances in the room. You are able to see the other substances in the room. You are able to see the other substances in the room. You are able to see the other substances in the room. You are able to see the other substances in the room. You are able to see the other substances in the room. You are able to see the other substances in the room. You are able to see the other substances in the room. You are able to see the other substances in the room. You are able to see the other substances in the room. You are able to see the other substances in the room. You are able to see the other substances in the room. You are able to see the other substances in the room. You are able to see the other substances in the room. You are able to see the other substances in the room. You are able to see the other substances in the room. You are able to see the other substances in the room. You are able to see the other substances in the room. You are able to see the other substances in the room. You are able to see the other substances in the room. You are able to see the other substances in the room. You are able to see the other substances in the room. You are able",
+      false
+    ],
+    [
+      "You look at the metal door. It is now open.",
+      true
+    ],
+    [
+      "You look at the door. It is a door that is closed.",
+      true
+    ],
+    [
+      "You are now able to see what is behind the door.",
+      true
+    ],
+    [
+      "You are now able to see what is behind the door.",
+      true
+    ],
+    [
+      "You are now inside the room. The door to the room is now open.",
+      true
+    ],
+    [
+      "You look at the inventory. The metal door is now open. You see a large mirror. You see a small mirror. You see a wooden box. You see a metal box. You see a glass box. You see a wooden door. You see a metal door. You see a glass door. You see a wooden window. You see a metal window. You see a glass window. You see a wooden table. You see a metal table. You see a glass table. You see a wooden chair. You see a metal chair. You see a glass chair. You see a wooden shelf. You see a metal shelf. You see a glass shelf. You see a wooden cabinet. You see a metal cabinet. You see a glass cabinet. You see a wooden bench. You see a metal bench. You see a glass bench. You see a wooden stool. You see a metal stool. You see a glass stool. You see a wooden ladder. You see a metal ladder. You see a glass ladder. You see a wooden pole. You see a metal pole. You see a glass pole. You see a wooden beam. You see a metal beam. You see a glass beam. You see a wooden plank. You see a metal plank. You see a glass plank. You see a wooden plank. You see a metal plank. You see a glass plank. You see a wooden plank. You see a metal plank. You see a glass plank. You see a wooden plank. You see a metal plank. You see a glass plank. You see a wooden plank. You see a metal plank. You see a glass plank. You see a wooden plank. You see a metal plank. You see a glass plank. You see a wooden plank. You see a metal plank. You see a glass plank. You see a wooden plank. You see a metal plank. You see a glass plank. You see",
+      false
+    ],
+    [
+      "You look at the metal door. It is now open.",
+      true
+    ],
+    [
+      "You focus on the metal door.",
+      true
+    ],
+    [
+      "You look at the metal door. It is now open.",
+      true
+    ],
+    [
+      "You look at the metal door that was previously closed. It is now open and you can see through it.",
+      true
+    ],
+    [
+      "You look at the metal door that was previously closed. It is now open and you can see through it.",
+      true
+    ],
+    [
+      "You focus on the experiment.",
+      true
+    ],
+    [
+      "You look at the metal door that was previously closed. It is now open and you can see through it.",
+      true
+    ],
+    [
+      "You look at the inventory and see that the metal mug is now in your inventory.",
+      true
+    ],
+    [
+      "You focus on the experiment.",
+      true
+    ],
+    [
+      "You focus on the metal door.",
+      true
+    ],
+    [
+      "You focus on the metal door.",
+      true
+    ],
+    [
+      "You focus on the metal door.",
+      true
+    ],
+    [
+      "You focus on the metal door.",
+      true
+    ],
+    [
+      "You focus on the experiment.",
+      true
+    ],
+    [
+      "You focus on the experiment.",
+      true
+    ],
+    [
+      "You look at the metal door. It is closed.",
+      true
+    ],
+    [
+      "You look at the metal door. It is now open.",
+      true
+    ],
+    [
+      "You are looking at a metal door.",
+      true
+    ],
+    [
+      "You look at the metal door. It is now open.",
+      true
+    ],
+    [
+      "You focus on the metal door.",
+      true
+    ],
+    [
+      "You look at the object and realize it is a metal door.",
+      true
+    ],
+    [
+      "You look at the object and realize it's a metal door.",
+      true
+    ],
+    [
+      "You look at the metal door. It is now open.",
+      true
+    ],
+    [
+      "The metal door is now open.",
+      true
+    ],
+    [
+      "The window is now open. The window is now open. The window is now open. The window is now open. The window is now open. The window is now open. The window is now open. The window is now open. The window is now open. The window is now open.",
+      true
+    ],
+    [
+      "The window is now open. The window is now open. The window is now open. The window is now open. The window is now open. The window is now open. The window is now open. The window is now open. The window is now open. The window is now open.",
+      true
+    ]
+  ]
+}

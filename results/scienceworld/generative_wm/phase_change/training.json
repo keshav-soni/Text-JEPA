@@ -1,0 +1,74 @@
+{
+  "recipe": {
+    "base": "/home/ubuntu/text-wm/Text-JEPA/.cache/runtime/hf-home/hub/models--Qwen--Qwen3-4B/snapshots/1cfa9a7208912126459214e8b04321603b3df60c",
+    "dataset": "57fc359ff6bcc3de8ec6d775ef272b3423c194db0f52f9bfcf6774969e730150",
+    "environment": "ScienceWorld",
+    "micro": 2,
+    "transitions_per_epoch": 39864,
+    "epochs": 5,
+    "batch": 128,
+    "seed": 42,
+    "lr": 1e-05,
+    "warmup": 10,
+    "weight_decay": 0.0,
+    "clip": 100.0,
+    "optimizer": "fused AdamW, fp32 parameters and moments, bf16 autocast",
+    "tokens_per_epoch": 1855324,
+    "targets_per_epoch": 837293,
+    "source": [
+      "cec7d3615d1f70553fa9802e8e59d8450627a859f64be4b23b03d1bc1afe5183",
+      "64fe66811654b8545af9bc3b318539afd712874e55099d6f09ca5b16b35b8b24"
+    ]
+  },
+  "train_trajectories": 1056,
+  "dev_diagnostic_trajectories": 11,
+  "initial": {
+    "max_length": 3685,
+    "micro": 2,
+    "parameters": 4022468096,
+    "dev_ce": 1.262792337710513,
+    "peak_allocated_gib": 31.582672119140625
+  },
+  "epochs": [
+    {
+      "epoch": 1,
+      "updates": 9,
+      "train_ce": 0.832977949042369,
+      "dev_ce": 0.2919863827457439,
+      "peak_gib": 74.03844785690308,
+      "seconds": 467.1843465799466
+    },
+    {
+      "epoch": 2,
+      "updates": 18,
+      "train_ce": 0.16398013616167556,
+      "dev_ce": 0.06993601227817922,
+      "peak_gib": 74.03844785690308,
+      "seconds": 468.6121290230658
+    },
+    {
+      "epoch": 3,
+      "updates": 27,
+      "train_ce": 0.03910052175160864,
+      "dev_ce": 0.0399519429697139,
+      "peak_gib": 74.03844785690308,
+      "seconds": 463.9622525901068
+    },
+    {
+      "epoch": 4,
+      "updates": 36,
+      "train_ce": 0.016668306870103428,
+      "dev_ce": 0.03453389091758966,
+      "peak_gib": 74.03844785690308,
+      "seconds": 462.8010340151377
+    },
+    {
+      "epoch": 5,
+      "updates": 45,
+      "train_ce": 0.0088279996522009,
+      "dev_ce": 0.03327464136384785,
+      "peak_gib": 74.03844785690308,
+      "seconds": 466.94321094895713
+    }
+  ]
+}

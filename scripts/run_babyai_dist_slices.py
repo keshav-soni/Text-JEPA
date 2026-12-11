@@ -25,6 +25,7 @@ sys.path.insert(0, str(ROOT / "scripts"))
 
 from data.tokenizer_utils import build_history_string
 from models.text_jepa import TextJEPA
+from prepare_portable_training_babyai import frozen_backbone
 from run_babyai_probes import (
     DIST_BINS,
     encode_actions,
@@ -128,7 +129,7 @@ def main() -> None:
     parser.add_argument(
         "--training-run",
         type=Path,
-        default=ROOT / "runs/babyai_world_model_v3",
+        default=ROOT / "runs/babyai_fixed_mean",
     )
     parser.add_argument(
         "--labels",
@@ -148,7 +149,7 @@ def main() -> None:
     parser.add_argument(
         "--run-dir",
         type=Path,
-        default=ROOT / "runs/babyai_dist_slices_v3",
+        default=ROOT / "runs/babyai_fixed_mean_dist_slices",
     )
     parser.add_argument("--device", default="cuda:0")
     args = parser.parse_args()
@@ -165,7 +166,8 @@ def main() -> None:
     manifest = json.loads((args.training_run / "run.json").read_text())
     config = json.loads((args.training_run / "config.yaml").read_text())
     device = torch.device(args.device if torch.cuda.is_available() else "cpu")
-    tokenizer = AutoTokenizer.from_pretrained(manifest["backbone"], local_files_only=True)
+    backbone = frozen_backbone(manifest)
+    tokenizer = AutoTokenizer.from_pretrained(backbone, local_files_only=True)
     max_tokens = int(config.get("max_history_tokens", 510))
     context = max_tokens + tokenizer.num_special_tokens_to_add(pair=False)
 
@@ -191,7 +193,7 @@ def main() -> None:
     }
 
     args.run_dir.mkdir(parents=True, exist_ok=False)
-    model = TextJEPA(model_name=manifest["backbone"], **manifest["model"]).to(device).eval()
+    model = TextJEPA(model_name=backbone, **manifest["model"]).to(device).eval()
     checkpoints = sorted((args.training_run / "checkpoints").glob("step_*.pt"))
 
     frame_index = {(row["trajectory_id"], row["timestep"]): i for i, row in enumerate(frames)}
@@ -206,6 +208,7 @@ def main() -> None:
     transition_split = np.array([frames[i]["split"] for i, _, _ in transitions])
 
     all_rows = []
+    z = None
     for ckpt_path in checkpoints:
         checkpoint = torch.load(ckpt_path, map_location="cpu", weights_only=False)
         step = int(checkpoint["completed_updates"])
@@ -216,7 +219,8 @@ def main() -> None:
         ):
             module.load_state_dict(checkpoint["modules"][key])
 
-        z = encode_histories(model, tokenizer, texts, device, context)
+        if z is None:
+            z = encode_histories(model, tokenizer, texts, device, context)
         mean = z[train_mask].astype(np.float64).mean(axis=0)
         std = np.maximum(z[train_mask].astype(np.float64).std(axis=0), 1e-8)
         normalized = (z - mean) / std

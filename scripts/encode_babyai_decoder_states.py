@@ -1,6 +1,6 @@
 """Encode BabyAI decoder frames with the frozen Text-JEPA observation encoder.
 
-Uses the trained BabyAI world-model checkpoint (obs_head → 64-d latent), matching
+Uses the frozen 768-dimensional ModernBERT token mean, matching
 probe / predictor space so current and predicted states share one decoder.
 """
 from __future__ import annotations
@@ -23,6 +23,7 @@ sys.path.insert(0, str(ROOT / "scripts"))
 
 from data.tokenizer_utils import build_history_string
 from models.text_jepa import TextJEPA
+from prepare_portable_training_babyai import frozen_backbone
 from state_probe_common import digest, save
 
 
@@ -61,7 +62,7 @@ def encode(args) -> None:
         config = json.loads(config)
     max_tokens = int(config.get("max_history_tokens", 510))
     checkpoint = torch.load(args.checkpoint, map_location="cpu", weights_only=False)
-    backbone = run_meta["backbone"]
+    backbone = frozen_backbone(run_meta)
     model = TextJEPA(model_name=backbone, **run_meta["model"]).cuda().eval()
     model.encoders.obs_head.load_state_dict(checkpoint["modules"]["observation"])
     # action/predictor unused for current-state encoding
@@ -209,12 +210,12 @@ if __name__ == "__main__":
     p.add_argument(
         "--world-model",
         type=Path,
-        default=ROOT / "runs/babyai_world_model_v3",
+        default=ROOT / "runs/babyai_fixed_mean",
     )
     p.add_argument(
         "--checkpoint",
         type=Path,
-        default=ROOT / "runs/babyai_world_model_v3/checkpoints/step_006000.pt",
+        default=ROOT / "runs/babyai_fixed_mean/checkpoints/step_006000.pt",
     )
     p.add_argument(
         "--train",

@@ -1,0 +1,12 @@
+{
+  "dataset_manifest_sha256": "fd6bd494e203669c7a1a17808bb80f36ef59bf11918896af88e4e9e5d6b00c82",
+  "backbone_revision": "8949b909ec900327062f0ebf497f51aef5e6f0c8",
+  "encoder_weights_sha256": "340ac08b74eef0d7bdec2d7981a6a3d4249bf0e6aab60634b72ad02c2b8023a9",
+  "tokenizer_sha256": "9fd55248d51d33976b324fc11592e28071da7d41e0e9401dfb7082e30574b7b1",
+  "views": {
+    "current": 59871
+  },
+  "sha256": {
+    "current.npy": "bd6f0a89dd868390bdcd4e466f45eb182d07b6346deb0c609f9ea4a891eed90b"
+  }
+}

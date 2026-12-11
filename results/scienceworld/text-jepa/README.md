@@ -1,20 +1,11 @@
 # ScienceWorld / Text-JEPA results
 
-| Study | What it measures |
-| --- | --- |
-| [Family probes](family_probes/README.md) | Conduct / Thermal / Find linear probes on forecast states (test). |
-| [Family decoder](family_decoder/README.md) | Same three families via a mixed Qwen projection (test current + K=3 rollouts). |
+[Phase-change world model and probes](phase_change/README.md) reports agent room and holding an item besides the starting orange on fresh expert episodes, with held-out rollouts from 0 to 10 steps.
 
-Primary numbers use the official **test** split. Macro-average = equal weight over the three families.
+[Phase-change LLM decoder](phase_change/decoder/README.md) reports observation reconstruction, room, carried items, thermometer readings, and inverse actions on the same test episodes.
 
-Weights are **not** in this downloadable tree. On the training machine they live at:
+[Generative world model comparison](../generative_wm/phase_change/README.md) evaluates next-observation SFT alongside this decoder on the identical test windows.
 
-`/root/text-jepa-runtime/scienceworld/runs/`
+The earlier Conduct, Thermal, and Find probe and decoder reports are available in Git history at `a6fd15f` under `results/scienceworld/text-jepa/`.
 
-| Run | Path |
-| --- | --- |
-| JEPA 6000 | `.../jepa_pooled6000/` |
-| Decoder bundle | `.../decoder_families/` (+ `decoder_families_testrollout/`) |
-| Mixed decoder 1k | `.../mixed_decoder_families/` |
-
-[Summary JSON](summary.json) · [ALFWorld Text-JEPA results](../../alfworld/text-jepa/README.md) · [Results index](../../README.md)
+[ALFWorld Text-JEPA results](../../alfworld/text-jepa/README.md) · [Results index](../../README.md)

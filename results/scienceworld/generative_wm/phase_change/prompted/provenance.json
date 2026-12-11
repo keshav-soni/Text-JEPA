@@ -1,0 +1,49 @@
+{
+  "variants": {
+    "zero_shot": {
+      "forecast_config_sha256": "32cbd8312e792952c7c4792689c63cb708df0d9d4bde006aa8d45a89d8f03796",
+      "backend": {
+        "name": "vllm",
+        "version": "0.10.2"
+      },
+      "forecast_files_sha256": "d08ede7596a993235bd94abd4027789609b21fdefdf1bb191dfa303c523b9e49",
+      "demo_ids": [],
+      "demo_games": [],
+      "readout_config_sha256": "5a55d3533b8c46c0ce34950234a791de884783a3aa73e277f367f2218951d349",
+      "readout_files_sha256": "19c584d6bfa55129c6dd8301b45dd5f04e54beb75fbccfa3372007683ff01e48"
+    },
+    "three_shot": {
+      "forecast_config_sha256": "96d167d3945c22879e231244611eb194814fc0b3a886093c8318b7c9ecb5104e",
+      "backend": {
+        "name": "vllm",
+        "version": "0.10.2"
+      },
+      "forecast_files_sha256": "cf1245a890b783c11d89da0fb051940a2ca147d592633bfabf7c32dc775cf027",
+      "demo_ids": [
+        "measure-melting-point-unknown-substance/35/replay-2",
+        "measure-melting-point-known-substance/117/replay-0",
+        "boil/8/replay-1"
+      ],
+      "demo_games": [
+        "measure-melting-point-unknown-substance/35",
+        "measure-melting-point-known-substance/117",
+        "boil/8"
+      ],
+      "readout_config_sha256": "6419c7d19294bda1107b71a57f6037db591a70c228c3c3c847b3dc3bc192526b",
+      "readout_files_sha256": "a948c900564b7c52f3be3b67b2f7dfa49f8c4aece52cd867dc22603cb5c95a74"
+    }
+  },
+  "base_weights": {
+    "model-00001-of-00003.safetensors": "328a91d3122359d5547f9d79521205bc0a46e1f79a792dfe650e99fc2d651223",
+    "model-00002-of-00003.safetensors": "6cd087b316306a68c562436b5492edbcf6e16c6dba3a1308279caa5a58e21ca5",
+    "model-00003-of-00003.safetensors": "e4bf436957184f4eeb86a80e9db394503f1f56446b2e6b7edeac5b81470f4ca1"
+  },
+  "projection_sha256": "5c12a510e7dfda2ece161aaa79b7bf3d9108a7e8b2b4a758c8f67b4691e76e97",
+  "dataset_manifest_sha256": "57fc359ff6bcc3de8ec6d775ef272b3423c194db0f52f9bfcf6774969e730150",
+  "sft_reference_sha256": "cd3eafbaf4eff36b329e9fe0b47759d65cae2850a3fd8043a80dd30f6b9e0d20",
+  "predictions_sha256": "b6ffeb8e73a3ebbd1c404b437ef710294e44c33a30446837e3b7b24f1f7eeb65",
+  "task_windows": 196927,
+  "forecast_windows": 41230,
+  "comparison_source_sha256": "91592a49999665f3ea75d758581d58f0166c10fb358f1d69cb4908f7703a2d48",
+  "scorer_sha256": "8443e8a4396be3d489af9e1826ce306bd0868168978dfd56382033fcdf7e5ec1"
+}

@@ -1,0 +1,517 @@
+{
+  "inputs_sha256": "0a67b5c7a2d3f7459415a4bdb6b7e4f89dc71e3489f586a469b32f180ef1fb0e",
+  "values": [
+    [
+      "The fridge has been opened.",
+      true
+    ],
+    [
+      "The fridge has been opened.",
+      true
+    ],
+    [
+      "The fridge has been opened.",
+      true
+    ],
+    [
+      "The fridge has been opened.",
+      true
+    ],
+    [
+      "The fridge has been opened.",
+      true
+    ],
+    [
+      "The observation is: \"The fridge is now open. You can see: aluminium pan, glass jar (containing cinnamon), and a copper cup. The smell is of cinnamon. The smell is not of copper. The smell is not of aluminium. The smell is not of anything else.\"",
+      true
+    ],
+    [
+      "The fridge has been opened.",
+      true
+    ],
+    [
+      "The oven is now closed.",
+      true
+    ],
+    [
+      "The observation is: \"The fridge is open. There is a glass cup, a jar, and a mug on the fridge shelf. The jar is filled with coffee. The oven is off. The pantry is closed. The freezer is closed. The window is closed. The window is on the west side. The window has a green curtain. The door is closed.\"",
+      true
+    ],
+    [
+      "The fridge is open. There is a copper pot, a glass jar, a plastic cup, and a silver bowl in the fridge.",
+      true
+    ],
+    [
+      "The fridge is open. There is a copper pot, a glass jar, a iron pot, a plastic cup, a wooden bowl, and a glass beaker inside the fridge.",
+      true
+    ],
+    [
+      "The fridge is now open.",
+      true
+    ],
+    [
+      "The fridge is open. There is a copper pot, a glass jar, a plastic container, and a silver bowl inside the fridge.",
+      true
+    ],
+    [
+      "The fridge is now open. There is a cardboard box, a copper pot, a glass jar, a iron pot, and a bowl inside. The box is on the fridge.",
+      true
+    ],
+    [
+      "The fridge is now open. There is a cardboard box, a copper pot, a glass jar, a iron pot, a paper bag, a plastic container, a wooden box, and a zinc container inside. The items in the fridge are: Copper pot, Glass jar.",
+      true
+    ],
+    [
+      "You place the copper spoon in the basket.",
+      true
+    ],
+    [
+      "The metal drawer contains:\n- The metal drawer is open.\n- The metal drawer contains:\n   - A cup.\n   - A bowl.\n   - A pan.\n   - A pot.\n   - A jar.\n   - A glass.\n   - A bowl.\n   - A cup.\n   - A pan.\n   - A pot.\n   - A jar.\n   - A glass.\n   - A bowl.\n   - A cup.\n   - A pan.\n   - A pot.\n   - A jar.\n   - A glass.\n   - A bowl.\n   - A cup.\n   - A pan.\n   - A pot.\n   - A jar.\n   - A glass.\n   - A bowl.\n   - A cup.\n   - A pan.\n   - A pot.\n   - A jar.\n   - A glass.\n   - A bowl.\n   - A cup.\n   - A pan.\n   - A pot.\n   - A jar.\n   - A glass.\n   - A bowl.\n   - A cup.\n   - A pan.\n   - A pot.\n   - A jar.\n   - A glass.\n   - A bowl.\n   - A cup.\n   - A pan.\n   - A pot.\n   - A jar.\n   - A glass.\n   - A bowl.\n   - A cup.\n   - A pan.\n   - A pot.\n   - A jar.\n   - A glass.\n   - A bowl.\n   - A cup.\n   - A pan.\n   - A pot.\n   - A jar.\n   - A glass.\n   - A bowl.\n   - A cup.\n   - A pan.\n   - A pot.\n   - A jar.\n   - A glass.\n   - A bowl.\n   - A cup.\n   - A pan.\n   - A pot.\n   - A jar.\n   - A glass.\n   - A bowl.\n  ",
+      false
+    ],
+    [
+      "The metal drawer contains a green cup, a red cup, and a blue cup. The wooden drawer contains a glass cup, a red cup, and a blue cup. The contents of the transparent drawer are unknown. The contents of the opaque drawer are unknown. The contents of the cardboard box are unknown. The contents of the plastic container are unknown. The contents of the glass container are unknown. The contents of the wooden container are unknown. The contents of the metal container are unknown. The contents of the ceramic container are unknown. The contents of the plastic container are unknown. The contents of the glass container are unknown. The contents of the wooden container are unknown. The contents of the metal container are unknown. The contents of the ceramic container are unknown. The contents of the plastic container are unknown. The contents of the glass container are unknown. The contents of the wooden container are unknown. The contents of the metal container are unknown. The contents of the ceramic container are unknown. The contents of the plastic container are unknown. The contents of the glass container are unknown. The contents of the wooden container are unknown. The contents of the metal container are unknown. The contents of the ceramic container are unknown. The contents of the plastic container are unknown. The contents of the glass container are unknown. The contents of the wooden container are unknown. The contents of the metal container are unknown. The contents of the ceramic container are unknown. The contents of the plastic container are unknown. The contents of the glass container are unknown. The contents of the wooden container are unknown. The contents of the metal container are unknown. The contents of the ceramic container are unknown. The contents of the plastic container are unknown. The contents of the glass container are unknown. The contents of the wooden container are unknown. The contents of the metal container are unknown. The contents of the ceramic container are unknown. The contents of the plastic container are unknown. The contents",
+      false
+    ],
+    [
+      "The metal drawer contains a green metal drawer. The drawer is closed.",
+      true
+    ],
+    [
+      "The environment observation is: \"The fridge is open. The substances inside are: alcohol, copper, and iron.\"",
+      true
+    ],
+    [
+      "The environment observation is: \"The fridge is open. The oven is off. There is a bottle of ammonia, a cup, a frying pan, a jar of pickles, a bowl, a glass jar of honey, a jar of jam, a jar of pears, a jar of pickles, a jar of jam, a jar of honey, a jar of pears, a jar of jam, a jar of honey, a jar of pears, a jar of jam, a jar of honey, a jar of pears, a jar of jam, a jar of honey, a jar of pears, a jar of jam, a jar of honey, a jar of pears, a jar of jam, a jar of honey, a jar of pears, a jar of jam, a jar of honey, a jar of pears, a jar of jam, a jar of honey, a jar of pears, a jar of jam, a jar of honey, a jar of pears, a jar of jam, a jar of honey, a jar of pears, a jar of jam, a jar of honey, a jar of pears, a jar of jam, a jar of honey, a jar of pears, a jar of jam, a jar of honey, a jar of pears, a jar of jam, a jar of honey, a jar of pears, a jar of jam, a jar of honey, a jar of pears, a jar of jam, a jar of honey, a jar of pears, a jar of jam, a jar of honey, a jar of pears, a jar of jam, a jar of honey, a jar of pears, a jar of jam, a jar of honey, a jar of pears, a jar of jam, a jar of honey, a jar of pears, a jar of jam,",
+      false
+    ],
+    [
+      "The environment observation is: \"The fridge is open. The ingredients in the fridge are: Salt, vinegar, soy sauce, cinnamon, cocoa powder, and coffee beans. The ingredients in the oven are: none. The ingredients in the freezer are: none. The ingredients in the sink are: none. The ingredients in the cupboard are: none. The ingredients in the hallway are: none. The ingredients in the pantry are: none. The ingredients in the bedroom are: none. The ingredients in the living room are: none. The ingredients in the garden are: none. The ingredients in the basement are: none. The ingredients in the kitchen are: none. The ingredients in the living room are: none. The ingredients in the hallway are: none. The ingredients in the bathroom are: none. The ingredients in the bedroom are: none. The ingredients in the living room are: none. The ingredients in the hallway are: none. The ingredients in the bathroom are: none. The ingredients in the bedroom are: none. The ingredients in the living room are: none. The ingredients in the hallway are: none. The ingredients in the bathroom are: none. The ingredients in the bedroom are: none. The ingredients in the living room are: none. The ingredients in the hallway are: none. The ingredients in the bathroom are: none. The ingredients in the bedroom are: none. The ingredients in the living room are: none. The ingredients in the hallway are: none. The ingredients in the bathroom are: none. The ingredients in the bedroom are: none. The ingredients in the living room are: none. The ingredients in the hallway are: none. The ingredients in the bathroom are: none. The ingredients in the bedroom are: none. The ingredients in the living room are: none. The ingredients in the hallway are: none. The ingredients in the bathroom are: none. The ingredients in",
+      false
+    ],
+    [
+      "The environment observation is: \"You hear the sound of the door opening.\"",
+      true
+    ],
+    [
+      "You place the metal spoon in the metal drawer.",
+      true
+    ],
+    [
+      "The metal drawer contains a green liquid.",
+      true
+    ],
+    [
+      "You are now able to see the contents of the metal container (the \"metal container\" is now \"the metal container\").",
+      true
+    ],
+    [
+      "The metal pot is now in the inventory.",
+      true
+    ],
+    [
+      "The metal drawer contains the following items: the metal drawer is open, and the items inside are: the metal drawer is open, and the items inside are: the metal drawer is open, and the items inside are: the metal drawer is open, and the items inside are: the metal drawer is open, and the items inside are: the metal drawer is open, and the items inside are: the metal drawer is open, and the items inside are: the metal drawer is open, and the items inside are: the metal drawer is open, and the items inside are: the metal drawer is open, and the items inside are: the metal drawer is open, and the items inside are: the metal drawer is open, and the items inside are: the metal drawer is open, and the items inside are: the metal drawer is open, and the items inside are: the metal drawer is open, and the items inside are: the metal drawer is open, and the items inside are: the metal drawer is open, and the items inside are: the metal drawer is open, and the items inside are: the metal drawer is open, and the items inside are: the metal drawer is open, and the items inside are: the metal drawer is open, and the items inside are: the metal drawer is open, and the items inside are: the metal drawer is open, and the items inside are: the metal drawer is open, and the items inside are: the metal drawer is open, and the items inside are: the metal drawer is open, and the items inside are: the metal drawer is open, and the items inside are: the metal drawer is open, and the items inside are: the metal drawer is open, and the items inside are: the metal drawer is open, and the items inside are: the metal drawer is open, and the items inside are: the metal drawer is open, and",
+      false
+    ],
+    [
+      "The metal drawer contains the following items: the metal drawer is open, and the items inside are: the metal drawer is open, and the items inside are: the metal drawer is open, and the items inside are: the metal drawer is open, and the items inside are: the metal drawer is open, and the items inside are: the metal drawer is open, and the items inside are: the metal drawer is open, and the items inside are: the metal drawer is open, and the items inside are: the metal drawer is open, and the items inside are: the metal drawer is open, and the items inside are: the metal drawer is open, and the items inside are: the metal drawer is open, and the items inside are: the metal drawer is open, and the items inside are: the metal drawer is open, and the items inside are: the metal drawer is open, and the items inside are: the metal drawer is open, and the items inside are: the metal drawer is open, and the items inside are: the metal drawer is open, and the items inside are: the metal drawer is open, and the items inside are: the metal drawer is open, and the items inside are: the metal drawer is open, and the items inside are: the metal drawer is open, and the items inside are: the metal drawer is open, and the items inside are: the metal drawer is open, and the items inside are: the metal drawer is open, and the items inside are: the metal drawer is open, and the items inside are: the metal drawer is open, and the items inside are: the metal drawer is open, and the items inside are: the metal drawer is open, and the items inside are: the metal drawer is open, and the items inside are: the metal drawer is open, and the items inside are: the metal drawer is open, and",
+      false
+    ],
+    [
+      "The environment observation is: \"The fridge is open. The items in the fridge are: None. The items in the oven are: None. The items in the cupboard are: None. The items in the bowl are: None. The items in the drawer are: None. The items in the sink are: None. The items in the window are: None. The items in the hallway are: None. The items in the living room are: None. The items in the kitchen are: None. The items in the bedroom are: None. The items in the bathroom are: None. The items in the garden are: None. The items in the basement are: None. The items in the attic are: None. The items in the pantry are: None. The items in the pantry are: None. The items in the pantry are: None. The items in the pantry are: None. The items in the pantry are: None. The items in the pantry are: None. The items in the pantry are: None. The items in the pantry are: None. The items in the pantry are: None. The items in the pantry are: None. The items in the pantry are: None. The items in the pantry are: None. The items in the pantry are: None. The items in the pantry are: None. The items in the pantry are: None. The items in the pantry are: None. The items in the pantry are: None. The items in the pantry are: None. The items in the pantry are: None. The items in the pantry are: None. The items in the pantry are: None. The items in the pantry are: None. The items in the pantry are: None. The items in the pantry are: None. The items in the pantry are: None. The items in the pantry are: None. The items in the pantry are",
+      false
+    ],
+    [
+      "The environment observation is: \"The fridge is open. The items inside are: alcohol, banana, cheese, coffee, eggs, flour, milk, oranges, salt, sugar, and water. The window is open. The air is fresh. A few items are on the counter: a bowl, a cup, and a jar of honey. A door leads to the kitchen. A door leads to the hallway.\"",
+      true
+    ],
+    [
+      "You hear the sound of the oven's knob turning.",
+      true
+    ],
+    [
+      "The metal drawer contains: iron.",
+      true
+    ],
+    [
+      "The metal container for liquid oxygen (O2) is now open.",
+      true
+    ],
+    [
+      "The metal container (iron) is now in the inventory.",
+      true
+    ],
+    [
+      "The environment observation is: \"You are now in the kitchen. The kitchen has a window. You see: a brown shelf, a green shelf, a fridge, a sink, a wooden table, and a chair. The brown shelf has: a jar of uranium. The green shelf has: a beaker of cloudy brown liquid (unknown substance), a beaker of clear liquid (unknown substance), and a bottle of cloudy liquid (unknown substance). The wooden table has: a chair, a chair, and a chair. The sink has: a bowl of cloudy liquid (unknown substance). The fridge has: nothing in it. You hear: the sound of a fan. You smell: the smell of a jar of uranium.\"",
+      true
+    ],
+    [
+      "The environment observation is: \"You notice a green translucent material, a green translucent material, a green translucent material, a green translucent material, a green translucent material, a green translucent material, a green translucent material, a green translucent material, a green translucent material, a green translucent material, a green translucent material, a green translucent material, a green translucent material, a green translucent material, a green translucent material, a green translucent material, a green translucent material, a green translucent material, a green translucent material, a green translucent material, a green translucent material, a green translucent material, a green translucent material, a green translucent material, a green translucent material, a green translucent material, a green translucent material, a green translucent material, a green translucent material, a green translucent material, a green translucent material, a green translucent material, a green translucent material, a green translucent material, a green translucent material, a green translucent material, a green translucent material, a green translucent material, a green translucent material, a green translucent material, a green translucent material, a green translucent material, a green translucent material, a green translucent material, a green translucent material, a green translucent material, a green translucent material, a green translucent material, a green translucent material, a green translucent material, a green translucent material, a green translucent material, a green translucent material, a green translucent material, a green translucent material, a green translucent material, a green translucent material, a green translucent material, a green translucent material, a green translucent material, a green translucent material, a green translucent material, a green translucent material, a green translucent material, a green translucent material, a green translucent material, a green translucent material, a green translucent material, a green translucent material, a green translucent material, a green translucent material, a green translucent material, a green translucent material, a green translucent material, a green translucent material, a green translucent material",
+      false
+    ],
+    [
+      "The environment observation is: \"You notice a window. You notice a door. You notice a fridge. You notice a sink. You notice a wooden table. You notice a chair. You notice a window. You notice a door. You notice a fridge. You notice a sink. You notice a wooden table. You notice a chair. You notice a window. You notice a door. You notice a fridge. You notice a sink. You notice a wooden table. You notice a chair. You notice a window. You notice a door. You notice a fridge. You notice a sink. You notice a wooden table. You notice a chair. You notice a window. You notice a door. You notice a fridge. You notice a sink. You notice a wooden table. You notice a chair. You notice a window. You notice a door. You notice a fridge. You notice a sink. You notice a wooden table. You notice a chair. You notice a window. You notice a door. You notice a fridge. You notice a sink. You notice a wooden table. You notice a chair. You notice a window. You notice a door. You notice a fridge. You notice a sink. You notice a wooden table. You notice a chair. You notice a window. You notice a door. You notice a fridge. You notice a sink. You notice a wooden table. You notice a chair. You notice a window. You notice a door. You notice a fridge. You notice a sink. You notice a wooden table. You notice a chair. You notice a window. You notice a door. You notice a fridge. You notice a sink. You notice a wooden table. You notice a chair. You notice a window. You notice a door. You notice a fridge. You notice a sink. You notice a wooden table. You notice a chair. You notice a window. You notice a door",
+      false
+    ],
+    [
+      "The environment observation is: \"The fridge is open. You can see a bottle and a salt.\"",
+      true
+    ],
+    [
+      "You see the metal spoon and the wooden spoon in the pan.",
+      true
+    ],
+    [
+      "The metal pot is now in the inventory.",
+      true
+    ],
+    [
+      "The metal drawer contains the following items: the metal drawer is closed. The wooden drawer contains the following items: the wooden drawer is closed. The glass drawer contains the following items: the glass drawer is closed. The plastic drawer contains the following items: the plastic drawer is closed. The ceramic drawer contains the following items: the ceramic drawer is closed. The other drawer contains the following items: the other drawer is closed. The cabinet contains the following items: the cabinet is closed. The window is closed. The view outside the window is obscured. The door leads to the kitchen. The air is still. The only liquid in the environment is water. The water is in the basement. The basement is dark. There is a heavy smell in the air. The ground is covered in a thick layer of snow. The temperature is very cold. The sky is dark. The only sound is the wind howling through the trees. The wind is very strong. The snow is falling heavily. The temperature is very cold. The sky is dark. The only sound is the wind howling through the trees. The wind is very strong. The snow is falling heavily.",
+      true
+    ],
+    [
+      "The metal drawer contains: silver, copper, lead, zinc, iron, nickel, and tin. The wooden drawer contains: the objects in the wooden drawer. The bench contains: the objects in the bench. The other objects in the room are: the objects in the room. The air is clear. The objects in the room are: the objects in the room. The objects in the wooden drawer are: the objects in the wooden drawer. The objects in the bench are: the objects in the bench. The objects in the metal drawer are: the objects in the metal drawer. The objects in the room are: the objects in the room. The objects in the wooden drawer are: the objects in the wooden drawer. The objects in the bench are: the objects in the bench. The objects in the metal drawer are: the objects in the metal drawer. The objects in the room are: the objects in the room. The objects in the wooden drawer are: the objects in the wooden drawer. The objects in the bench are: the objects in the bench. The objects in the metal drawer are: the objects in the metal drawer. The objects in the room are: the objects in the room. The objects in the wooden drawer are: the objects in the wooden drawer. The objects in the bench are: the objects in the bench. The objects in the metal drawer are: the objects in the metal drawer. The objects in the room are: the objects in the room. The objects in the wooden drawer are: the objects in the wooden drawer. The objects in the bench are: the objects in the bench. The objects in the metal drawer are: the objects in the metal drawer. The objects in the room are: the objects in the room. The objects in the wooden drawer are: the objects in the wooden drawer. The objects in the bench are: the objects in the bench. The objects in the metal",
+      false
+    ],
+    [
+      "The environment observation is: \"The fridge is open. The items in the fridge are: None. The oven is closed. The items in the oven are: None. The window is open. The air is still. The items in the room are: Sodium chloride (salt), Water.\"",
+      true
+    ],
+    [
+      "The environment observation is: \"You hear the sound of the oven door closing and the smell of the coffee.\"",
+      true
+    ],
+    [
+      "The environment observation is: \"You hear the sound of the door closing.\"",
+      true
+    ],
+    [
+      "The environment observation is: \"You hear the sound of the wind blowing through the trees.\"",
+      true
+    ],
+    [
+      "You hear the sound of the oven's door closing.",
+      true
+    ],
+    [
+      "The metal drawer contains: copper ore, iron ore, zinc ore, and silver ore. The wooden cabinet contains: a jar of liquid mercury. The glass container contains: a jar of liquid mercury. The other items in the room are: a chair, a door, a window, and a wall.",
+      true
+    ],
+    [
+      "The metal drawer contains: silver, copper, lead, zinc, iron, nickel, and the rest of the metals. The wooden drawer contains: the wooden spoon, the bowl, the jar, and the mug. The other items in the room are: the chair, the window, the door, the furnace, the fireplace, and the bench. The contents of the basket are: 2 of the unknown liquids (the ones in the beakers), and the unknown solid. The contents of the crate are: 1 of the unknown solids. The contents of the storage area are: 1 of the unknown liquids, and 1 of the unknown solids. The contents of the oven are: nothing. The contents of the refrigerator are: nothing. The contents of the sink are: nothing. The contents of the unknown liquid container are: nothing. The contents of the unknown solid container are: nothing. The contents of the window are: nothing. The contents of the door are: nothing. The contents of the chair are: nothing. The contents of the bench are: nothing. The contents of the window are: nothing. The contents of the furnace are: nothing. The contents of the fireplace are: nothing. The contents of the basket are: 2 of the unknown liquids (the ones in the beakers), and the unknown solid. The contents of the crate are: 1 of the unknown solids. The contents of the storage area are: 1 of the unknown liquids, and 1 of the unknown solids. The contents of the oven are: nothing. The contents of the refrigerator are: nothing. The contents of the sink are: nothing. The contents of the unknown liquid container are: nothing. The contents of the unknown solid container are: nothing. The contents of the window are: nothing. The contents of the door are: nothing. The contents of the chair are: nothing. The contents of",
+      false
+    ],
+    [
+      "The observation is: \"I see the ingredients for the new item, and I can now make it.\"",
+      true
+    ],
+    [
+      "The environment observation is: \"You hear the sound of the liquid nitrogen boiling.\"",
+      true
+    ],
+    [
+      "The environment observation is: \"You hear the sound of the liquid nitrogen boiling.\"",
+      true
+    ],
+    [
+      "The environment observation is: \"You are now facing the unknown.\"",
+      true
+    ],
+    [
+      "The environment observation is: \"You hear the sound of the bell. You see the following:\n- The oven is open. Inside, there is a cup.\n- The fridge is closed.\n- The freezer is closed.\n- The sink is open. There is a cup inside the sink.\n- The cupboard is open. Inside, there are: bread, cheese, flour, sugar, and tea leaves.\n- The drawers are open. Inside, there are: a knife, a spoon, and a fork.\n- The door of the pantry is closed.\n- The door of the pantry is closed.\n- The door of the pantry is closed.\n- The door of the pantry is closed.\n- The door of the pantry is closed.\n- The door of the pantry is closed.\n- The door of the pantry is closed.\n- The door of the pantry is closed.\n- The door of the pantry is closed.\n- The door of the pantry is closed.\n- The door of the pantry is closed.\n- The door of the pantry is closed.\n- The door of the pantry is closed.\n- The door of the pantry is closed.\n- The door of the pantry is closed.\n- The door of the pantry is closed.\n- The door of the pantry is closed.\n- The door of the pantry is closed.\n- The door of the pantry is closed.\n- The door of the pantry is closed.\n- The door of the pantry is closed.\n- The door of the pantry is closed.\n- The door of the pantry is closed.\n- The door of the pantry is closed.\n- The door of the pantry is closed.\n- The door of the pantry is closed.\n- The door of the pantry is closed.\n- The door of the pantry is closed.\n- The door of the pantry is closed.\n- The door of the pantry is closed.\n- The door of the pantry is closed.\n- The door of the",
+      false
+    ],
+    [
+      "You place the copper spoon in the basket.",
+      true
+    ],
+    [
+      "The metal oven door is open.",
+      true
+    ],
+    [
+      "The metal spoon in the drawer is now a metal spoon.",
+      true
+    ],
+    [
+      "The metal spoon in the drawer is now a metal spoon.",
+      true
+    ],
+    [
+      "The environment observation is: \"The fridge is open. The items in the fridge are: nothing. The oven is closed. The items in the oven are: nothing. The window is open. The air is still. The items in the room are: uranium, sodium, copper. The items in the cabinet are: nothing. The items in the drawers are: nothing. The items in the sink are: nothing. The items in the bowl are: nothing. The items in the beaker are: nothing. The items in the other containers are: nothing. The items in the other containers are: nothing. The items in the other containers are: nothing. The items in the other containers are: nothing. The items in the other containers are: nothing. The items in the other containers are: nothing. The items in the other containers are: nothing. The items in the other containers are: nothing. The items in the other containers are: nothing. The items in the other containers are: nothing. The items in the other containers are: nothing. The items in the other containers are: nothing. The items in the other containers are: nothing. The items in the other containers are: nothing. The items in the other containers are: nothing. The items in the other containers are: nothing. The items in the other containers are: nothing. The items in the other containers are: nothing. The items in the other containers are: nothing. The items in the other containers are: nothing. The items in the other containers are: nothing. The items in the other containers are: nothing. The items in the other containers are: nothing. The items in the other containers are: nothing. The items in the other containers are: nothing. The items in the other containers are: nothing. The items in the other containers are: nothing. The items in the other containers are: nothing. The items in the",
+      false
+    ],
+    [
+      "The environment observation is: \"The fridge is open. The items in the fridge are: sodium. The other items in the room are: a bowl, a chair, a coffee mug, a copper pot, a drawer, a glass beaker, a glass jar, a wooden crate, and a window. The substances in the room are: sodium, water, and ethanol. The door to the cellar is closed. The door to the kitchen is open. The door to the pantry is closed. The door to the workshop is closed. The door to the yard is closed. The door to the basement is closed. The door to the garden is closed. The door to the living room is closed. The door to the bedroom is closed. The door to the bathroom is closed. The door to the hallway is closed. The door to the kitchen is open. The door to the pantry is closed. The door to the workshop is closed. The door to the yard is closed. The door to the basement is closed. The door to the garden is closed. The door to the living room is closed. The door to the bedroom is closed. The door to the bathroom is closed. The door to the hallway is closed. The door to the kitchen is open. The door to the pantry is closed. The door to the workshop is closed. The door to the yard is closed. The door to the basement is closed. The door to the garden is closed. The door to the living room is closed. The door to the bedroom is closed. The door to the bathroom is closed. The door to the hallway is closed.\"",
+      true
+    ],
+    [
+      "The environment observation is: \"The fridge is open. The items in the fridge are: salt, iron.\"",
+      true
+    ],
+    [
+      "The environment observation is: \"You hear the sound of the liquid in the beaker boiling. You smell the odour of the unknown substance. You see a green liquid in the crucible. You see a few more unknown substances in the cupboard. You see a few more unknown substances in the drawer.\"",
+      true
+    ],
+    [
+      "You are standing in front of a green wooden door with the label \"Main Door\". The door is closed. You can hear the sound of the wind blowing through the trees. The air is fresh and clean. You can see a few objects in the distance: a red cup, a blue bowl, and a green wooden table. The smell of roasted coffee is strong.",
+      true
+    ],
+    [
+      "The metal oven door is open.",
+      true
+    ],
+    [
+      "The metal door in the basement is now open.",
+      true
+    ],
+    [
+      "The observation is: \"The fridge is open. The items in the fridge are: sodium. The other items in the room are: the bowl, the chair, the coffee mug, the drawer, the kettle, the oven, the sink, the table, the window, and the you. The items in the pantry are: the bread, the butter, the cheese, the eggs, the flour, the milk, the oil, the salt, the sugar, and the vinegar. The items in the pantry are: the bread, the butter, the cheese, the eggs, the flour, the milk, the oil, the salt, the sugar, and the vinegar. The items in the pantry are: the bread, the butter, the cheese, the eggs, the flour, the milk, the oil, the salt, the sugar, and the vinegar. The items in the pantry are: the bread, the butter, the cheese, the eggs, the flour, the milk, the oil, the salt, the sugar, and the vinegar. The items in the pantry are: the bread, the butter, the cheese, the eggs, the flour, the milk, the oil, the salt, the sugar, and the vinegar. The items in the pantry are: the bread, the butter, the cheese, the eggs, the flour, the milk, the oil, the salt, the sugar, and the vinegar. The items in the pantry are: the bread, the butter, the cheese, the eggs, the flour, the milk, the oil, the salt, the sugar, and the vinegar. The items in the pantry are: the bread, the butter, the cheese, the eggs, the flour, the milk, the oil, the salt, the sugar, and the vinegar. The items in the pantry are: the bread, the butter, the cheese, the eggs, the flour, the milk",
+      false
+    ],
+    [
+      "The environment observation is: \"You see a green translucent liquid, a yellow liquid, a red liquid, a blue liquid, a green solid, a yellow solid, a red solid, a blue solid, a green gas, a yellow gas, a red gas, a blue gas, a green gas, a yellow gas, a red gas, a blue gas, a green gas, a yellow gas, a red gas, a blue gas, a green gas, a yellow gas, a red gas, a blue gas, a green gas, a yellow gas, a red gas, a blue gas, a green gas, a yellow gas, a red gas, a blue gas, a green gas, a yellow gas, a red gas, a blue gas, a green gas, a yellow gas, a red gas, a blue gas, a green gas, a yellow gas, a red gas, a blue gas, a green gas, a yellow gas, a red gas, a blue gas, a green gas, a yellow gas, a red gas, a blue gas, a green gas, a yellow gas, a red gas, a blue gas, a green gas, a yellow gas, a red gas, a blue gas, a green gas, a yellow gas, a red gas, a blue gas, a green gas, a yellow gas, a red gas, a blue gas, a green gas, a yellow gas, a red gas, a blue gas, a green gas, a yellow gas, a red gas, a blue gas, a green gas, a yellow gas, a red gas, a blue gas, a green gas, a yellow gas, a red gas, a blue gas, a green gas, a yellow gas, a red gas, a blue gas, a green gas, a yellow gas, a red gas, a blue gas, a green gas, a yellow gas, a red",
+      false
+    ],
+    [
+      "The environment observation is: \"You hear the sound of the liquid nitrogen boiling.\"",
+      true
+    ],
+    [
+      "The environment observation is: \"You see a green bowl, a green cup, a green jug, a green pan, a green plate, a green bowl, a green cup, a green jug, a green pan, a green plate, a green bowl, a green cup, a green jug, a green pan, a green plate, a green bowl, a green cup, a green jug, a green pan, a green plate, a green bowl, a green cup, a green jug, a green pan, a green plate, a green bowl, a green cup, a green jug, a green pan, a green plate, a green bowl, a green cup, a green jug, a green pan, a green plate, a green bowl, a green cup, a green jug, a green pan, a green plate, a green bowl, a green cup, a green jug, a green pan, a green plate, a green bowl, a green cup, a green jug, a green pan, a green plate, a green bowl, a green cup, a green jug, a green pan, a green plate, a green bowl, a green cup, a green jug, a green pan, a green plate, a green bowl, a green cup, a green jug, a green pan, a green plate, a green bowl, a green cup, a green jug, a green pan, a green plate, a green bowl, a green cup, a green jug, a green pan, a green plate, a green bowl, a green cup, a green jug, a green pan, a green plate, a green bowl, a green cup, a green jug, a green pan, a green plate, a green bowl, a green cup, a green jug, a green pan, a green plate, a green bowl, a green cup, a green jug, a green pan, a green plate",
+      false
+    ],
+    [
+      "The environment observation is: \"You are in a room with a door to the north. The room has a window to the east. The room has a window to the west. The room has a window to the south. The room has a window to the north. You see a chair in the room. You see a bottle of ethanol. You see a bottle of water. You see a bottle of milk. You see a bottle of wine. You see a bottle of oil. You see a bottle of vinegar. You see a bottle of honey. You see a bottle of jam. You see a bottle of syrup. You see a bottle of tea. You see a bottle of coffee. You see a bottle of beer. You see a bottle of wine. You see a bottle of oil. You see a bottle of vinegar. You see a bottle of honey. You see a bottle of jam. You see a bottle of syrup. You see a bottle of tea. You see a bottle of coffee. You see a bottle of beer. You see a bottle of wine. You see a bottle of oil. You see a bottle of vinegar. You see a bottle of honey. You see a bottle of jam. You see a bottle of syrup. You see a bottle of tea. You see a bottle of coffee. You see a bottle of beer. You see a bottle of wine. You see a bottle of oil. You see a bottle of vinegar. You see a bottle of honey. You see a bottle of jam. You see a bottle of syrup. You see a bottle of tea. You see a bottle of coffee. You see a bottle of beer. You see a bottle of wine. You see a bottle of oil. You see a bottle of vinegar. You see a bottle of honey. You see a bottle of jam. You see a bottle of syrup. You see a bottle of tea. You see a",
+      false
+    ],
+    [
+      "You place the copper ore in the inventory.",
+      true
+    ],
+    [
+      "You are facing the green glass chamber door.",
+      true
+    ],
+    [
+      "The metal bowl is now being observed.",
+      true
+    ],
+    [
+      "The environment observation is: \"You see a green bowl, a green cup, a green jug, a green pan, a green pot, a green bowl, a green cup, a green jug, a green pan, a green pot, a green bowl, a green cup, a green jug, a green pan, a green pot, a green bowl, a green cup, a green jug, a green pan, a green pot, a green bowl, a green cup, a green jug, a green pan, a green pot, a green bowl, a green cup, a green jug, a green pan, a green pot, a green bowl, a green cup, a green jug, a green pan, a green pot, a green bowl, a green cup, a green jug, a green pan, a green pot, a green bowl, a green cup, a green jug, a green pan, a green pot, a green bowl, a green cup, a green jug, a green pan, a green pot, a green bowl, a green cup, a green jug, a green pan, a green pot, a green bowl, a green cup, a green jug, a green pan, a green pot, a green bowl, a green cup, a green jug, a green pan, a green pot, a green bowl, a green cup, a green jug, a green pan, a green pot, a green bowl, a green cup, a green jug, a green pan, a green pot, a green bowl, a green cup, a green jug, a green pan, a green pot, a green bowl, a green cup, a green jug, a green pan, a green pot, a green bowl, a green cup, a green jug, a green pan, a green pot, a green bowl, a green cup, a green jug, a green pan, a green pot",
+      false
+    ],
+    [
+      "The environment observation is: \"You hear the sound of the liquid nitrogen boiling.\"",
+      true
+    ],
+    [
+      "The environment observation is: \"You are now facing the unknown.\"",
+      true
+    ],
+    [
+      "The environment observation is: \"You are now facing the unknown.\"",
+      true
+    ],
+    [
+      "The environment observation is: \"You are in a room with a door to the north. The room has a window. The window is closed. The window is made of glass. You see a chair, a cabinet, and a bottle of ethanol. The cabinet is closed. The bottle of ethanol is closed. You see a door to the south. The door is closed. You see a door to the east. The door is closed. You see a door to the west. The door is closed. You see a door to the north. The door is closed. You see a door to the south. The door is closed. You see a door to the east. The door is closed. You see a door to the west. The door is closed. You see a door to the north. The door is closed. You see a door to the south. The door is closed. You see a door to the east. The door is closed. You see a door to the west. The door is closed. You see a door to the north. The door is closed. You see a door to the south. The door is closed. You see a door to the east. The door is closed. You see a door to the west. The door is closed. You see a door to the north. The door is closed. You see a door to the south. The door is closed. You see a door to the east. The door is closed. You see a door to the west. The door is closed. You see a door to the north. The door is closed. You see a door to the south. The door is closed. You see a door to the east. The door is closed. You see a door to the west. The door is closed. You see a door to the north. The door is closed. You see a door to the south. The door is closed.",
+      false
+    ],
+    [
+      "You are standing in front of a green wooden door with the label \"Main Door\". The door is closed.",
+      true
+    ],
+    [
+      "The metal bowl is now in the oven.",
+      true
+    ],
+    [
+      "You are facing the following:\n- The green glass pan is on the workbench.\n- The green glass pan is on the workbench.\n- The green glass pan is on the workbench.",
+      true
+    ],
+    [
+      "The metal oven door is open.",
+      true
+    ],
+    [
+      "The environment observation is: \"You are now in the room. You see a green glass container (L) and a clear glass container (C).\"",
+      true
+    ],
+    [
+      "The environment observation is: \"You are now in the room. You see a green opaque box, a green transparent box, a green transparent bottle, a green transparent jug, a green transparent bowl, and a green transparent container with a label. You see a green transparent container with a label. You see a green transparent container with a label. You see a green transparent container with a label. You see a green transparent container with a label. You see a green transparent container with a label. You see a green transparent container with a label. You see a green transparent container with a label. You see a green transparent container with a label. You see a green transparent container with a label. You see a green transparent container with a label. You see a green transparent container with a label. You see a green transparent container with a label. You see a green transparent container with a label. You see a green transparent container with a label. You see a green transparent container with a label. You see a green transparent container with a label. You see a green transparent container with a label. You see a green transparent container with a label. You see a green transparent container with a label. You see a green transparent container with a label. You see a green transparent container with a label. You see a green transparent container with a label. You see a green transparent container with a label. You see a green transparent container with a label. You see a green transparent container with a label. You see a green transparent container with a label. You see a green transparent container with a label. You see a green transparent container with a label. You see a green transparent container with a label. You see a green transparent container with a label. You see a green transparent container with a label. You see a green transparent container with a label. You see a green transparent container with a label. You see a green transparent container with a",
+      false
+    ],
+    [
+      "The environment observation is: \"You see a green opaque box with a label 'B' on it, a green opaque box with a label 'C' on it, a green opaque box with a label 'D' on it, a green opaque box with a label 'E' on it, a green opaque box with a label 'F' on it, a green opaque box with a label 'G' on it, a green opaque box with a label 'H' on it, a green opaque box with a label 'I' on it, a green opaque box with a label 'J' on it, a green opaque box with a label 'K' on it, a green opaque box with a label 'L' on it, a green opaque box with a label 'M' on it, a green opaque box with a label 'N' on it, a green opaque box with a label 'O' on it, a green opaque box with a label 'P' on it, a green opaque box with a label 'Q' on it, a green opaque box with a label 'R' on it, a green opaque box with a label 'S' on it, a green opaque box with a label 'T' on it, a green opaque box with a label 'U' on it, a green opaque box with a label 'V' on it, a green opaque box with a label 'W' on it, a green opaque box with a label 'X' on it, a green opaque box with a label 'Y' on it, a green opaque box with a label 'Z' on it, and a green opaque box with a label 'A' on it.\"",
+      true
+    ],
+    [
+      "The environment observation is: \"You are in a room with a door to the north. The door is locked. You see a window to the east. You see a window to the south. You see a window to the west. You see a locked door to the north. You see a locked door to the south. You see a locked door to the east. You see a locked door to the west. You see a locked door to the north. You see a locked door to the south. You see a locked door to the east. You see a locked door to the west. You see a locked door to the north. You see a locked door to the south. You see a locked door to the east. You see a locked door to the west. You see a locked door to the north. You see a locked door to the south. You see a locked door to the east. You see a locked door to the west. You see a locked door to the north. You see a locked door to the south. You see a locked door to the east. You see a locked door to the west. You see a locked door to the north. You see a locked door to the south. You see a locked door to the east. You see a locked door to the west. You see a locked door to the north. You see a locked door to the south. You see a locked door to the east. You see a locked door to the west. You see a locked door to the north. You see a locked door to the south. You see a locked door to the east. You see a locked door to the west. You see a locked door to the north. You see a locked door to the south. You see a locked door to the east. You see a locked door to the west. You see a locked door to the north. You see a locked door to the",
+      false
+    ],
+    [
+      "You place the metal object in the inventory.",
+      true
+    ],
+    [
+      "You are facing the following:\n- The green glass panel is in place.\n- The green glass panel is in place.\n- The green glass panel is in place.\n- The green glass panel is in place.\n- The green glass panel is in place.\n- The green glass panel is in place.\n- The green glass panel is in place.\n- The green glass panel is in place.\n- The green glass panel is in place.\n- The green glass panel is in place.",
+      true
+    ],
+    [
+      "You are facing the following:\n- The green glass pan is on the workbench.\n- The green glass pan is on the workbench.\n- The green glass pan is on the workbench.",
+      true
+    ],
+    [
+      "The metal bowl is on the workbench.",
+      true
+    ],
+    [
+      "The environment observation is: \"You are now in the room. You see a green opaque box, a green transparent box, a green transparent bottle, a green transparent jug, a green transparent bowl, a green transparent cup, a green transparent bucket, and a green transparent container. You see a green opaque box, a green transparent box, a green transparent bottle, a green transparent jug, a green transparent bowl, a green transparent cup, a green transparent bucket, and a green transparent container. You see a green opaque box, a green transparent box, a green transparent bottle, a green transparent jug, a green transparent bowl, a green transparent cup, a green transparent bucket, and a green transparent container. You see a green opaque box, a green transparent box, a green transparent bottle, a green transparent jug, a green transparent bowl, a green transparent cup, a green transparent bucket, and a green transparent container. You see a green opaque box, a green transparent box, a green transparent bottle, a green transparent jug, a green transparent bowl, a green transparent cup, a green transparent bucket, and a green transparent container. You see a green opaque box, a green transparent box, a green transparent bottle, a green transparent jug, a green transparent bowl, a green transparent cup, a green transparent bucket, and a green transparent container. You see a green opaque box, a green transparent box, a green transparent bottle, a green transparent jug, a green transparent bowl, a green transparent cup, a green transparent bucket, and a green transparent container. You see a green opaque box, a green transparent box, a green transparent bottle, a green transparent jug, a green transparent bowl, a green transparent cup, a green transparent bucket, and a green transparent container. You see a green opaque box, a green transparent box, a green transparent bottle, a green transparent jug, a green transparent bowl, a green transparent",
+      false
+    ],
+    [
+      "The environment observation is: \"You are now in the room. You see a green glass container (L) and a clear glass container (C).\"",
+      true
+    ],
+    [
+      "The environment observation is: \"You are now in the room. You see a green opaque box, a chair, a door to the west, and a door to the east.\"",
+      true
+    ],
+    [
+      "The environment observation is: \"You are in a room with a door to the north. The door is locked. You see a window to the east. You see a window to the south. You see a window to the west. You see a locked door to the north. You see a locked door to the south. You see a locked door to the east. You see a locked door to the west. You see a locked door to the north. You see a locked door to the south. You see a locked door to the east. You see a locked door to the west. You see a locked door to the north. You see a locked door to the south. You see a locked door to the east. You see a locked door to the west. You see a locked door to the north. You see a locked door to the south. You see a locked door to the east. You see a locked door to the west. You see a locked door to the north. You see a locked door to the south. You see a locked door to the east. You see a locked door to the west. You see a locked door to the north. You see a locked door to the south. You see a locked door to the east. You see a locked door to the west. You see a locked door to the north. You see a locked door to the south. You see a locked door to the east. You see a locked door to the west. You see a locked door to the north. You see a locked door to the south. You see a locked door to the east. You see a locked door to the west. You see a locked door to the north. You see a locked door to the south. You see a locked door to the east. You see a locked door to the west. You see a locked door to the north. You see a locked door to the",
+      false
+    ],
+    [
+      "This room is called the workshop. In it, you see: \n\tthe agent\n\ta substance called air\n\ta table. On the table is: a bowl with a red liquid (bowl_red), a bowl with a blue liquid (bowl_blue), a bowl with a green liquid (bowl_green), a bowl with a yellow liquid (bowl_yellow), a bowl with a white liquid (bowl_white), a bowl with a black liquid (bowl_black), a bowl with a brown liquid (bowl_brown), a bowl with a orange liquid (bowl_orange), a bowl with a purple liquid (bowl_purple), a bowl with a pink liquid (bowl_pink), a bowl with a grey liquid (bowl_grey), a bowl with a transparent liquid (bowl_transparent), a bowl with a clear liquid (bowl_clear), a bowl with a transparent liquid (bowl_transparent), a bowl with a clear liquid (bowl_clear), a bowl with a transparent liquid (bowl_transparent), a bowl with a clear liquid (bowl_clear), a bowl with a transparent liquid (bowl_transparent), a bowl with a clear liquid (bowl_clear), a bowl with a transparent liquid (bowl_transparent), a bowl with a clear liquid (bowl_clear), a bowl with a transparent liquid (bowl_transparent), a bowl with a clear liquid (bowl_clear), a bowl with a transparent liquid (bowl_transparent), a bowl with a clear liquid (bowl_clear), a bowl with a transparent liquid (bowl_transparent), a bowl with a clear liquid (bowl_clear), a bowl with a transparent liquid (bowl_transparent), a bowl with a clear liquid (bowl_clear), a bowl with a transparent liquid (bowl_transparent), a bowl with a clear liquid (bowl_clear), a",
+      false
+    ],
+    [
+      "This room is called the kitchen. In it, you see: \n\tthe agent\n\ta substance called air\n\ta chair. On the chair is: nothing.\n\ta counter. On the counter is: a bowl (containing a red apple, a banana, an orange, a potato), a drawer.\n\ta cupboard. The cupboard door is closed. \n\ta freezer. The freezer door is closed. \n\ta fridge. The fridge door is closed. \n\ta glass jar (containing a substance called sodium chloride)\n\ta lighter\n\ta oven, which is turned off. The oven is filled with hot air.\n\ta painting\n\ta sink, which is turned off. In the sink is: nothing.\n\ta substance called soap\n\ta stove, which is turned off. On the stove is: nothing.\n\ta table. On the table is: a glass cup (containing nothing).\n\ta thermometer, which reads a temperature of 20 degrees celsius.\nYou also see: \n\ta door to the bathroom (far away)\n\ta door to the hallway (far away)\n\tnothing else.",
+      true
+    ],
+    [
+      "This room is called the kitchen. In it, you see: \n\tthe agent\n\ta substance called air\n\ta chair. On the chair is: nothing.\n\ta counter. On the counter is: a bowl (containing a red apple, a banana, an orange, a potato), a drawer.\n\ta cupboard. The cupboard door is closed. \n\ta freezer. The freezer door is closed. \n\ta fridge. The fridge door is closed. \n\ta glass jar (containing a substance called sodium chloride)\n\ta lighter\n\ta oven, which is turned off. The oven door is closed. \n\ta painting\n\ta sink, which is turned off. In the sink is: nothing.\n\ta substance called soap\n\ta stopwatch, pointing to 0\n\ta stove, which is turned off. On the stove is: nothing.\n\ta table. On the table is: a glass cup (containing nothing).\n\ta thermometer, reading a temperature of 20 degrees celsius\nYou also see:\n\tA door to the bathroom (that is closed)\n\tA door to the hallway (that is open)\n\tA door to the outside (that is closed)",
+      true
+    ],
+    [
+      "This room is called the kitchen. In it, you see: \n\tthe agent\n\ta substance called air\n\ta chair. On the chair is: nothing.\n\ta counter. On the counter is: a bowl (containing a red apple, a banana, an orange, a potato), a drawer.\n\ta cupboard. The cupboard door is closed. \n\ta freezer. The freezer door is closed. \n\ta fridge. The fridge door is closed. \n\ta glass jar (containing a substance called sodium chloride)\n\ta green box (containing nothing)\n\ta lighter\n\ta oven, which is turned off. The oven door is closed. \n\ta painting\n\ta sink, which is turned off. In the sink is: nothing.\n\ta substance called soap\n\ta stopwatch, which is deactivated. \n\ta stove, which is turned off. On the stove is: nothing.\n\ta table. On the table is: a glass cup (containing nothing).\n\ta thermometer, currently reading a temperature of 10 degrees celsius\nYou also see:\n\tA door to the bathroom (that is closed)\n\tA door to the hallway (that is open)\n\tA door to the outside (that is closed)",
+      true
+    ],
+    [
+      "This room is called the kitchen. In it, you see: \n\tthe agent\n\ta substance called air\n\ta chair. On the chair is: nothing.\n\ta counter. On the counter is: a bowl (containing a red apple, a banana, an orange, a potato), a drawer.\n\ta cupboard. The cupboard door is closed. \n\ta freezer. The freezer door is closed. \n\ta fridge. The fridge door is closed. \n\ta glass jar (containing a substance called sodium chloride)\n\ta lighter\n\ta oven, which is turned off. The oven door is closed. \n\ta painting\n\ta sink, which is turned off. In the sink is: nothing.\n\ta substance called soap\n\ta stopwatch, pointing to 0\n\ta stove, which is turned off. On the stove is: nothing.\n\ta table. On the table is: a glass cup (containing nothing)\n\ta thermometer, reading a temperature of 20 degrees celsius\nYou also see:\n\tA door to the bathroom (that is closed)\n\tA door to the hallway (that is open)\n\tA door to the outside (that is closed)",
+      true
+    ],
+    [
+      "This room is called the kitchen. In it, you see: \n\tthe agent\n\ta substance called air\n\ta chair. On the chair is: nothing.\n\ta counter. On the counter is: a bowl (containing a red apple, a banana, an orange, a potato), a drawer.\n\ta cupboard. The cupboard door is closed. \n\ta freezer. The freezer door is closed. \n\ta fridge. The fridge door is closed. \n\ta glass jar (containing a substance called sodium chloride)\n\ta lighter\n\ta oven, which is turned off. The oven is cold. \n\ta painting\n\ta sink, which is turned off. The sink is clean. \n\ta substance called soap\n\ta stainless steel cabinet, which is closed. \n\ta stopwatch, pointing to 0.\n\tan oven thermometer, showing 0 degrees.\n\ta wall clock, showing 13:00.\n\ta yellow box (containing nothing)\n\ta yellow box, which is transparent. (containing nothing)\nYou also see:\n\tA door to the bathroom (that is closed)\n\tA door to the hallway (that is open)\n\tA door to the outside (that is closed)",
+      true
+    ],
+    [
+      "This room is called the kitchen. In it, you see: \n\tthe agent\n\ta substance called air\n\ta chair. On the chair is: nothing.\n\ta counter. On the counter is: a bowl (containing a red apple, a banana, an orange, a potato), a drawer.\n\ta cupboard. The cupboard door is closed. \n\ta freezer. The freezer door is closed. \n\ta fridge. The fridge door is closed. \n\ta glass jar (containing a substance called sodium chloride)\n\ta lighter\n\ta oven, which is turned off. The oven door is closed. \n\ta painting\n\ta sink, which is turned off. In the sink is: nothing.\n\ta substance called soap\n\ta stopwatch, pointing to 0.00\n\ta stove, which is turned off. On the stove is: nothing.\n\ta table. On the table is: a glass cup (containing nothing).\n\ta thermometer, reading a temperature of 25 degrees celsius\nYou also see\n\ta door to the bathroom (that is closed)\n\ta door to the hallway (that is open)\n\ta door to the outside (that is closed)",
+      true
+    ],
+    [
+      "This room is called the kitchen. In it, you see: \n\tthe agent\n\ta substance called air\n\ta chair. On the chair is: nothing.\n\ta counter. On the counter is: a bowl (containing a red apple, a banana, an orange, a potato), a drawer.\n\ta cupboard. The cupboard door is closed. \n\ta freezer. The freezer door is closed. \n\ta fridge. The fridge door is closed. \n\ta glass jar (containing a substance called sodium chloride)\n\ta lighter\n\ta oven, which is turned off. The oven door is closed. \n\ta painting\n\ta sink, which is turned off. In the sink is: nothing.\n\ta substance called rubber chicken\n\ta shelf. On the shelf is: nothing.\n\ta stove, which is turned off. On the stove is: nothing.\n\ta table. On the table is: a glass cup (containing nothing).\nYou also see a door to the bathroom, and a door to the hallway.",
+      true
+    ],
+    [
+      "This room is called the kitchen. In it, you see: \n\tthe agent\n\ta substance called air\n\ta chair. On the chair is: nothing.\n\ta counter. On the counter is: a bowl (containing a red apple, a banana, an orange, a potato), a drawer.\n\ta cupboard. The cupboard door is closed. \n\ta freezer. The freezer door is closed. \n\ta fridge. The fridge door is closed. \n\ta glass jar (containing a substance called sodium chloride)\n\ta green box (containing nothing)\n\ta lighter\n\ta oven, which is turned off. The oven door is closed. \n\ta painting\n\ta sink, which is turned off. In the sink is: nothing.\n\ta substance called soap\n\ta shelf. On the shelf is: nothing.\n\ta stove, which is turned off. \n\ta table. On the table is: a glass cup (containing nothing).\nYou also see a door to the bathroom, and a door to the hallway.",
+      true
+    ],
+    [
+      "This room is called the kitchen. In it, you see: \n\tthe agent\n\ta substance called air\n\ta blue box (containing nothing)\n\ta chair. On the chair is: nothing.\n\ta counter. On the counter is: a bowl (containing a red apple, a banana, an orange, a potato), a drawer.\n\ta cupboard. The cupboard door is closed. \n\ta freezer. The freezer door is closed. \n\ta fridge. The fridge door is closed. \n\ta glass jar (containing a substance called sodium chloride)\n\ta green box (containing nothing)\n\ta lighter\n\ta oven, which is turned off. The oven door is closed. \n\ta painting\n\ta sink, which is turned off. In the sink is: nothing.\n\ta substance called soap\n\ta stopwatch, which is deactivated. \n\ta stove, which is turned off. On the stove is: nothing.\n\ta table. On the table is: a glass cup (containing nothing).\nYou also see\n- a door to the bathroom (that is closed)\n- a door to the hallway (that is open)\n- a door to the outside (that is closed)",
+      true
+    ],
+    [
+      "This room is called the kitchen. In it, you see: \n\tthe agent\n\ta substance called air\n\ta blue box (containing nothing)\n\ta chair. On the chair is: nothing.\n\ta counter. On the counter is: a bowl (containing a red apple, a banana, an orange, a potato), a drawer.\n\ta cupboard. The cupboard door is closed. \n\ta freezer. The freezer door is closed. \n\ta fridge. The fridge door is closed. \n\ta glass jar (containing a substance called sodium chloride)\n\ta green box (containing nothing)\n\ta lighter\n\ta oven, which is turned off. The oven door is closed. \n\ta painting\n\ta sink, which is turned off. In the sink is: nothing.\n\ta substance called soap\n\ta stopwatch, which is deactivated. \n\ta stove, which is turned off. On the stove is: nothing.\n\ta table. On the table is: a glass cup (containing nothing).\nYou also see\n\ta door to the bathroom (that is closed)\n\ta door to the hallway (that is open)\n\ta door to the outside (that is closed)",
+      true
+    ],
+    [
+      "This room is called the kitchen. In it, you see: \n\tthe agent\n\ta substance called air\n\ta blue box containing nothing\n\ta chair. On the chair is: nothing.\n\ta counter, which has on it: a cup (copper)\n\ta drawer, which is closed\n\ta fridge, which is closed\n\ta glass jar (translucent) which is closed\n\ta sink, which is closed\n\ta substance called oil\n\ta wooden box, which is closed\nYou also see a door to the living room, and a door to the bathroom.",
+      true
+    ],
+    [
+      "This room is called the kitchen. In it, you see: \n\tthe agent\n\ta substance called air\n\ta blue box containing nothing\n\ta chair. On the chair is: nothing.\n\ta counter, which has on it: a cup (copper)\n\ta drawer, which is closed\n\ta fridge, which is closed\n\ta glass jar (translucent) (containing nothing)\n\ta green box, which is closed\n\ta sink, which is closed\n\ta substance called salt\n\ta substance called zinc\nYou also see a door to the living room, and a door to the basement.",
+      true
+    ],
+    [
+      "This room is called the kitchen. In it, you see: \n\tthe agent\n\ta substance called air\n\ta blue box containing nothing\n\ta chair. On the chair is: nothing.\n\ta counter, which has on it: a bowl (containing a red apple, a banana, an orange, a potato, and a strawberry)\n\ta drawer, which is closed\n\ta fridge\n\ta glass jar (containing a substance called sodium chloride)\n\ta green box, which is closed\n\ta lighter\n\ta oven, which is closed\n\ta sink, which is solid. On the sink is: a mirror. In the sink, you see: substance B\n\ta cupboard, which is closed\n\ta substance called solid oxygen (O2)\n\ta yellow box, which is closed\nYou also see a door to the living room, and a door to the outside world.",
+      true
+    ],
+    [
+      "This room is called the kitchen. In it, you see: \n\tthe agent\n\ta substance called air\n\ta blue box containing nothing\n\ta chair. On the chair is: nothing.\n\ta counter, which has nothing on it\n\ta drawer, which has nothing in it\n\ta fridge, which has nothing in it\n\ta glass jar a (glass jar a, which contains nothing)\n\ta glass jar b (glass jar b, which contains nothing)\n\ta green cube (filled with nothing)\n\ta lighter\n\ta metal bowl containing nothing\n\ta orange cup (filled with nothing)\n\ta oven, which has nothing in it\n\ta paintbrush, which is filled with nothing\n\ta sink, which has a substance called liquid d\n\ta substance called solid f\n\ta yellow cup (filled with nothing)\nYou see a door to the living room, and a door to the bathroom.",
+      true
+    ],
+    [
+      "This room is called the greenhouse. In it, you see: \n\tthe agent\n\ta substance called air\n\ta bee hive. The bee hive door is closed. \n\ta jug (containing nothing)\n\ta sink, which is turned off. In the sink is: nothing.\nYou also see:\n\tA door to the hallway (that is closed)\n\tA door to the outside (that is closed)",
+      true
+    ],
+    [
+      "This room is called the kitchen. In it, you see: \n\tthe agent\n\ta substance called air\n\ta chair. On the chair is: nothing.\n\ta counter. On the counter is: a bowl (containing a red apple, a banana, an orange, a potato), a drawer.\n\ta cupboard. The cupboard door is closed. \n\ta freezer. The freezer door is closed. \n\ta fridge. The fridge door is closed. \n\ta glass jar (containing a substance called sodium chloride)\n\ta lighter\n\ta oven, which is turned off. The oven door is closed. \n\ta painting\n\ta plastic container (containing a substance called lead)\n\ta purple box (containing nothing)\n\ta sink, which is turned off. In the sink is: nothing.\n\ta substance called soap\n\ta stopwatch, which is deactivated. \n\ta stove, which is turned off. On the stove is: nothing.\n\ta table. On the table is: a glass cup (containing nothing).\n\ta thermometer, currently reading a temperature of a cold substance.\nYou also see:\n\tA door to the bathroom (that is closed)\n\tA door to the hallway (that is open)\n\tA door to the outside (that is closed)",
+      true
+    ],
+    [
+      "This room is called the kitchen. In it, you see: \n\tthe agent\n\ta substance called air\n\ta chair. On the chair is: nothing.\n\ta counter. On the counter is: a bowl (containing a red apple, a banana, an orange, a potato), a drawer.\n\ta cupboard. The cupboard door is closed. \n\ta freezer. The freezer door is closed. \n\ta fridge. The fridge door is closed. \n\ta glass jar (containing a substance called sodium chloride)\n\ta lighter\n\ta orange box (containing nothing)\n\ta oven, which is turned off. The oven door is closed. \n\ta painting\n\ta plastic bottle (containing a substance called mercury)\n\ta red apple (containing nothing)\n\ta sink, which is turned off. In the sink is: nothing.\n\ta substance called soap\n\ta stopwatch, which is deactivated. \n\ta stove, which is turned off. On the stove is: nothing.\n\ta table. On the table is: a glass cup (containing nothing).\n\ta thermometer, currently reading a temperature of 10 degrees celsius\n\tyou see nothing outside the kitchen door. \n\nYou also see:\n\ta bathroom door, which is closed to the east\n\ta bedroom door, which is closed to the north\n\ta corridor door, which is closed to the south\n\ta kitchen door, which is open to the west. Through the door, you see the dining room.",
+      true
+    ],
+    [
+      "This room is called the kitchen. In it, you see: \n\tthe agent\n\ta substance called air\n\ta chair. On the chair is: nothing.\n\ta counter. On the counter is: a bowl (containing a red apple, a banana, an orange, a potato), a drawer.\n\ta cupboard. The cupboard door is closed. \n\ta freezer. The freezer door is closed. \n\ta fridge. The fridge door is closed. \n\ta glass jar (containing a substance called sodium chloride)\n\ta lighter\n\ta orange box (containing nothing)\n\ta oven, which is turned off. The oven door is closed. \n\ta painting\n\ta sink, which is turned off. In the sink is: nothing.\n\ta substance called soap\n\ta stopwatch, which is deactivated. \n\ta stove, which is turned off. On the stove is: nothing.\n\ta table. On the table is: a glass cup (containing nothing).\n\ta thermometer, currently reading a temperature of 10 degrees celsius\n\tYou also see a door to the dining room, and a door to the outside (outside is filled with unknown substances). \n\nYou hear a knock on the door to the dining room.",
+      true
+    ],
+    [
+      "This room is called the kitchen. In it, you see: \n\tthe agent\n\ta substance called air\n\ta chair. On the chair is: nothing.\n\ta counter. On the counter is: a bowl (containing a red apple, a banana, an orange, a potato), a drawer.\n\ta cupboard. The cupboard door is closed. \n\ta freezer. The freezer door is closed. \n\ta fridge. The fridge door is closed. \n\ta glass jar (containing a substance called sodium chloride)\n\ta lighter\n\ta orange box (containing nothing)\n\ta oven, which is turned off. The oven door is closed. \n\ta painting\n\ta red apple (containing nothing)\n\ta sink. The sink is empty. You see nothing in the sink's drain.\n\ta stopwatch, which is stopped\n\ta substance called unassigned substance\n\ta wall\n\ta yellow box (containing a substance called substance B)\n\ta yellow box (containing nothing)\n\ta yellow light bulb\n\ta yellow object (containing nothing)\n\tYou also hear: nothing.\nFar away, you see: a bedroom, a wall.",
+      true
+    ],
+    [
+      "This room is called the kitchen. In it, you see: \n\tthe agent\n\ta substance called air\n\ta chair. On the chair is: nothing.\n\ta counter. On the counter is: a bowl (containing a red apple, a banana, an orange, a potato), a drawer.\n\ta cupboard. The cupboard door is closed. \n\ta freezer. The freezer door is closed. \n\ta fridge. The fridge door is closed. \n\ta glass jar (containing a substance called sodium chloride)\n\ta lighter\n\ta orange box (containing nothing)\n\ta oven, which is turned off. The oven door is closed. \n\ta painting\n\ta red apple (containing nothing)\n\ta sink. The sink is empty. You see a red apple on the counter. \n\ta stopwatch, pointing to 0.00\n\ta substance called unassigned substance\n\ta wall\n\ta yellow box (containing nothing)\n\ta yellow light bulb\n\ta yellow object (containing nothing)\n\tYou also hear a noise, which is a rumble.\nOutside the kitchen, you see: a door (leading to the living room), a window (leading to the yard). The yard has a tree with a branch, and you see a tin can there. You see a door (leading to the outside world)",
+      true
+    ],
+    [
+      "This room is called the kitchen. In it, you see: \n\tthe agent\n\ta substance called air\n\ta chair. On the chair is: nothing.\n\ta counter. On the counter is: a bowl (containing a red apple, a banana, an orange, a potato), a drawer.\n\ta cupboard. The cupboard door is closed. \n\ta freezer. The freezer door is closed. \n\ta fridge. The fridge door is closed. \n\ta glass jar (containing a substance called sodium chloride)\n\ta lighter\n\ta oven, which is turned off. The oven door is closed. \n\ta painting\n\ta plastic container (containing a substance called putty)\n\ta red apple (containing a substance called red apple)\n\ta sink, which is turned off. In the sink is: nothing.\n\ta substance called soap\n\ta stopwatch, which is deactivated. \n\ta stove, which is turned off. On the stove is: nothing.\n\ta table. On the table is: a glass cup (containing nothing).\n\ta thermometer, currently reading a temperature of 10 degrees celsius\nYou also see:\n\tA door to the bathroom (that is closed)\n\tA door to the hallway (that is open)\n\tA door to the outside (that is closed)",
+      true
+    ],
+    [
+      "This room is called the kitchen. In it, you see: \n\tthe agent\n\ta substance called air\n\ta blue box (containing nothing)\n\ta chair. On the chair is: nothing.\n\ta counter. On the counter is: a bowl (containing a red apple, a banana, an orange, a potato), a drawer.\n\ta cupboard. The cupboard door is closed. \n\ta freezer. The freezer door is closed. \n\ta fridge. The fridge door is closed. \n\ta glass jar (containing a substance called sodium chloride)\n\ta green box (containing nothing)\n\ta lighter\n\ta oven, which is turned off. The oven door is closed. \n\ta painting\n\ta pink box (containing nothing)\n\ta sink, which is turned off. In the sink is: nothing.\n\ta substance called soap\n\ta stopwatch, which is deactivated. \n\ta stove, which is turned off. On the stove is: nothing.\n\ta table. On the table is: a glass cup (containing nothing).\nYou also see:\n\tA door to the bathroom (that is closed)\n\tA door to the hallway (that is closed)\n\tA door to the outside (that is open)",
+      true
+    ],
+    [
+      "This room is called the kitchen. In it, you see: \n\tthe agent\n\ta substance called air\n\ta blue box (containing nothing)\n\ta chair. On the chair is: nothing.\n\ta counter. On the counter is: a bowl (containing a red apple, a banana, an orange, a potato), a drawer.\n\ta cupboard. The cupboard door is closed. \n\ta freezer. The freezer door is closed. \n\ta fridge. The fridge door is closed. \n\ta glass jar (containing a substance called sodium chloride)\n\ta green box (containing nothing)\n\ta lighter\n\ta metal bowl (containing a substance called H2O)\n\ta oven, which is turned off. The oven door is closed. \n\ta painting\n\ta pink box (containing nothing)\n\ta sink, which is turned off. In the sink is: a glass jar (containing a substance called O2).\n\ta stopwatch, which is deactivated. \n\ta stove, which is turned off. On the stove is: nothing.\n\ta table. On the table is: a glass (containing nothing), a knife, a red box (containing nothing).\nYou also see:\n\tA door to the bathroom (that is closed)\n\tA door to the hallway (that is closed)\n\tA door to the outside (that is closed)",
+      true
+    ],
+    [
+      "This room is called the kitchen. In it, you see: \n\tthe agent\n\ta substance called air\n\ta blue box (containing nothing)\n\ta chair. On the chair is: nothing.\n\ta counter. On the counter is: a bowl (containing a red apple, a banana, an orange, a potato), a drawer.\n\ta cupboard. The cupboard door is closed. \n\ta freezer. The freezer door is closed. \n\ta fridge. The fridge door is closed. \n\ta glass jar (containing a substance called sodium chloride)\n\ta green box (containing nothing)\n\ta lighter\n\ta oven, which is turned off. The oven door is closed. \n\ta painting\n\ta pink box (containing nothing)\n\ta sink, which is turned off. In the sink is: nothing.\n\ta substance called soap\n\ta stopwatch, which is deactivated. \n\ta stove, which is turned off. On the stove is: nothing.\n\ta table. On the table is: a glass cup (containing nothing).\nYou also see:\n\tA door to the bathroom (that is closed)\n\tA door to the hallway (that is closed)\n\tA door to the outside (that is open)",
+      true
+    ],
+    [
+      "This room is called the kitchen. In it, you see: \n\tthe agent\n\ta substance called air\n\ta chair. On the chair is: nothing.\n\ta counter. On the counter is: a bowl (containing a red apple, a banana, an orange, a potato), a drawer.\n\ta cupboard. The cupboard door is closed. \n\ta freezer. The freezer door is closed. \n\ta fridge. The fridge door is closed. \n\ta glass jar (containing a substance called sodium chloride)\n\ta green box (containing nothing)\n\ta lighter\n\ta oven, which is turned off. The oven door is closed. \n\ta painting\n\ta red box (containing nothing)\n\ta sink, which is turned off. In the sink is: nothing.\n\ta substance called soap\n\ta stopwatch, which is deactivated. \n\ta stove, which is turned off. On the stove is: nothing.\n\ta table. On the table is: a glass cup (containing nothing).\nYou also see:\n\tA door to the bathroom (that is closed)\n\tA door to the hallway (that is open)\n\tA door to the outside (that is closed)\n\t\nThe surrounding area is: \n\t- This room is underground. \n\t- The room has a light source. \n\t- The room is cold.",
+      true
+    ],
+    [
+      "This room is called the kitchen. In it, you see: \n\tthe agent\n\ta substance called air\n\ta chair. On the chair is: nothing.\n\ta counter. On the counter is: a bowl (containing a red apple, a banana, an orange, a potato), a drawer.\n\ta cupboard. The cupboard door is closed. \n\ta freezer. The freezer door is closed. \n\ta fridge. The door is closed. \n\ta glass jar (containing a substance called sodium chloride)\n\ta lighter\n\ta oven, which is turned off. The oven door is closed. \n\ta painting\n\ta purple box (containing nothing)\n\ta red stove, which is turned off. \n\ta sink, which is turned on. In the sink, you see: a cup (containing water). \n\ta substance called soap\n\ta yellow box (containing nothing)\n\ta yellow box (containing nothing)\n\ta yellow box (containing nothing)\n\ta yellow box (containing nothing)\nYou also see:\n\tA door to the bathroom (that is closed)\n\tA door to the hallway (that is closed)\n\tA door to the outside (that is closed)",
+      true
+    ],
+    [
+      "This room is called the kitchen. In it, you see: \n\tthe agent\n\ta substance called air\n\ta chair. On the chair is: nothing.\n\ta counter. On the counter is: a bowl (containing a red apple, a banana, an orange, a potato), a drawer.\n\ta cupboard. The cupboard door is closed. \n\ta freezer. The freezer door is closed. \n\ta fridge. The fridge door is closed. \n\ta glass jar (containing a substance called sodium chloride)\n\ta lighter\n\ta oven, which is turned off. The oven door is closed. \n\ta painting\n\ta sink, which is turned off. In the sink is: a cup (containing a red liquid).\n\ta stopwatch, which is turned off. \n\ta substance called soap\n\ta stopwatch, which is turned off. \n\ta stool\n\ta table. On the table is: a glass cup (containing nothing), a lighter.\n\ta yellow box (containing nothing)\nYou also see:\n\tA door to the bathroom (that is closed)\n\tA door to the hallway (that is open)\n\tA door to the outside (that is closed)\n\t\nThis room is called the hallway. In it, you see: \n\ta door to the kitchen (that is open)\n\ta door to the living room (that is closed)\n\ta door to the outside (that is closed)\n\t\nThis room is called the living room. In it, you see: \n\ta door to the hallway (that is open)\n\ta door to the bedroom (that is closed)\n\ta door to the outside (that is open)\n\ta substance called butter, which is solid.",
+      true
+    ],
+    [
+      "This room is called the kitchen. In it, you see: \n\tthe agent\n\ta substance called air\n\ta chair. On the chair is: nothing.\n\ta counter. On the counter is: a bowl (containing a red apple, a banana, an orange, a potato), a drawer.\n\ta cupboard. The cupboard door is closed. \n\ta freezer. The freezer door is closed. \n\ta fridge. The door is closed. \n\ta glass jar (containing a substance called sodium chloride)\n\ta lighter\n\ta oven, which is turned off. The oven door is closed. \n\ta painting\n\ta sink, which is turned off. The sink has a liquid called water.\n\ta stopwatch, which is turned off. \n\ta substance called soap\n\ta stopwatch, which is turned off. \n\ta stove, which is turned off. \n\ta table. On the table is: a glass cup (containing nothing). \n\tYou see a door to the bathroom, and a door to the hallway, and a door to the outside. \n\nThat is, you can see: \n\tagent\n\tair\n\tchair\n\tcounter\n\tbowl\n\tdrawer\n\tcupboard\n\tfreezer\n\toven\n\tpainting\n\tsink\n\tsoap\n\tstapler\n\tstove\n\ttable\n\tglass cup\n\nYou can hear: \n\tnothing\n\nYou can smell: \n\tnothing\n\nYou can touch: \n\tnothing\n\nYou can taste: \n\tnothing",
+      true
+    ],
+    [
+      "This room is called the kitchen. In it, you see: \n\tthe agent\n\ta substance called air\n\ta chair. On the chair is: nothing.\n\ta counter. On the counter is: a bowl (containing a red apple, a banana, an orange, a potato), a drawer.\n\ta cupboard. The cupboard door is closed. \n\ta freezer. The freezer door is closed. \n\ta fridge. The fridge door is closed. \n\ta glass jar (containing a substance called sodium chloride)\n\ta lighter\n\ta orange box (containing nothing)\n\ta orange box (containing a substance called cinnamon)\n\ta oven, which is turned off. The oven door is closed. \n\ta painting\n\ta sink, which is turned off. In the sink is: a cup (containing water)\n\ta substance called soap\n\ta stopwatch, which is deactivated. \n\ta stove, which is turned off. On the stove is: nothing.\n\ta table. On the table is: a glass cup (containing nothing)\n\ta yellow box (containing nothing)\nYou also see:\n\tA door to the bathroom (that is closed)\n\tA door to the hallway (that is open)\n\tA door to the outside (that is closed)",
+      true
+    ],
+    [
+      "This room is called the bathroom. In it, you see: \n\tthe agent\n\ta substance called air\n\ta bathtub, which is turned off. In the bathtub is: nothing.\n\ta glass cup (containing nothing)\n\ta sink. In the sink is: A substance denoted by the letter M, which is a liquid substance.\n\ta toilet. In the toilet is: A substance denoted by the letter M, which is a liquid substance.\nYou also see:\n\tA door to the kitchen (that is closed)",
+      true
+    ],
+    [
+      "This room is called the kitchen. In it, you see: \n\tthe agent\n\ta substance called air\n\ta chair. On the chair is: nothing.\n\ta counter. On the counter is: a bowl (containing a red apple, a banana, an orange, a potato), a drawer.\n\ta cupboard. The cupboard door is closed. \n\ta freezer. The freezer door is closed. \n\ta fridge. The fridge door is closed. \n\ta glass jar (containing a substance called sodium chloride)\n\ta lighter\n\ta oven, which is turned off. The oven door is closed. \n\ta painting\n\ta sink, which is turned off. In the sink is: nothing.\n\ta substance called soap\n\ta stopwatch, which is deactivated. \n\ta stove, which is turned off. On the stove is: nothing.\n\ta table. On the table is: a glass cup (containing nothing).\n\ta thermometer, currently reading a temperature of 10 degrees celsius\nYou also see:\n\tA door to the bathroom (that is closed)\n\tA door to the hallway (that is open)\n\tA door to the outside (that is closed)",
+      true
+    ],
+    [
+      "This room is called the kitchen. In it, you see: \n\tthe agent\n\ta substance called air\n\ta chair. On the chair is: nothing.\n\ta counter. On the counter is: a bowl (containing a red apple, a banana, an orange, a potato), a drawer.\n\ta cupboard. The cupboard door is closed. \n\ta freezer. The freezer door is closed. \n\ta fridge. The fridge door is closed. \n\ta glass jar (containing a substance called sodium chloride)\n\ta lighter\n\ta oven, which is turned off. The oven door is closed. \n\ta painting\n\ta sink, which is turned off. In the sink is: nothing.\n\ta substance called soap\n\ta stopwatch, which is deactivated. \n\ta stove, which is turned off. On the stove is: nothing.\n\ta table. On the table is: a glass cup (containing nothing).\n\ta thermometer, currently reading a temperature of 10 degrees celsius\nYou also see:\n\tA door to the bathroom (that is closed)\n\tA door to the hallway (that is open)\n\tA door to the outside (that is closed)",
+      true
+    ]
+  ]
+}

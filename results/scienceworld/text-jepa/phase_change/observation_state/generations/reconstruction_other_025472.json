@@ -1,0 +1,517 @@
+{
+  "inputs_sha256": "b1ba79e7f977b6bf024973888a8aecc2e98b288ffca3d79386702e2f0a63f9d2",
+  "values": [
+    [
+      "You move to the kitchen.",
+      true
+    ],
+    [
+      "You move the thermometer to the inventory.",
+      true
+    ],
+    [
+      "You move the thermometer to the inventory.",
+      true
+    ],
+    [
+      "You move the thermometer to the inventory.",
+      true
+    ],
+    [
+      "You move the thermometer to the inventory.",
+      true
+    ],
+    [
+      "You move the thermometer to the inventory.",
+      true
+    ],
+    [
+      "You move the thermometer to the inventory.",
+      true
+    ],
+    [
+      "You move the thermometer to the inventory.",
+      true
+    ],
+    [
+      "You focus on the thermometer.",
+      true
+    ],
+    [
+      "You focus on the thermometer.",
+      true
+    ],
+    [
+      "You focus on the thermometer.",
+      true
+    ],
+    [
+      "You focus on the thermometer.",
+      true
+    ],
+    [
+      "You focus on the thermometer.",
+      true
+    ],
+    [
+      "You focus on the thermometer.",
+      true
+    ],
+    [
+      "You focus on the thermometer.",
+      true
+    ],
+    [
+      "You focus on the thermometer.",
+      true
+    ],
+    [
+      "You focus on the solid unknown substance B.",
+      true
+    ],
+    [
+      "This room is called the kitchen. It contains the following items: \n- a substance called agas (clear liquid)\n- a substance called balsam (clear liquid)\n- a substance called d (clear liquid)\n- a substance called e (clear liquid)\n- a substance called f (clear liquid)\n- a substance called g (clear liquid)\n- a substance called h (clear liquid)\n- a substance called i (clear liquid)\n- a substance called j (clear liquid)\n- a substance called k (clear liquid)\n- a substance called l (clear liquid)\n- a substance called m (clear liquid)\n- a substance called n (clear liquid)\n- a substance called o (clear liquid)\n- a substance called p (clear liquid)\n- a substance called q (clear liquid)\n- a substance called r (clear liquid)\n- a substance called s (clear liquid)\n- a substance called t (clear liquid)\n- a substance called u (clear liquid)\n- a substance called v (clear liquid)\n- a substance called w (clear liquid)\n- a substance called x (clear liquid)\n- a substance called y (clear liquid)\n- a substance called z (clear liquid)\nThe room also contains the following objects:\n- a substance called agas (clear liquid)\n- a substance called balsam (clear liquid)\n- a substance called d (clear liquid)\n- a substance called e (clear liquid)\n- a substance called f (clear liquid)\n- a substance called g (clear liquid)\n- a substance called h (clear liquid)\n- a substance called i (clear liquid)\n- a substance called j (clear liquid)\n- a substance called k (clear liquid)\n- a substance called l (clear liquid)\n- a substance called m (clear liquid)\n- a substance called n (clear liquid)\n- a substance called o (clear liquid)\n- a substance called p (clear liquid",
+      false
+    ],
+    [
+      "This room is the kitchen. The substances currently in this room are: Aglass jar (labeled B), water (liquid), and a solid unknown substance unknown substance Y. The substances that are not in this room are: alcohol, copper rod, and the substance unknown substance X. The room has a solid unknown substance X. The room has a substance unknown substance Y. The room has a substance unknown substance Y. The room has a substance unknown substance Y. The room has a substance unknown substance Y. The room has a substance unknown substance Y. The room has a substance unknown substance Y. The room has a substance unknown substance Y. The room has a substance unknown substance Y. The room has a substance unknown substance Y. The room has a substance unknown substance Y. The room has a substance unknown substance Y. The room has a substance unknown substance Y. The room has a substance unknown substance Y. The room has a substance unknown substance Y. The room has a substance unknown substance Y. The room has a substance unknown substance Y. The room has a substance unknown substance Y. The room has a substance unknown substance Y. The room has a substance unknown substance Y. The room has a substance unknown substance Y. The room has a substance unknown substance Y. The room has a substance unknown substance Y. The room has a substance unknown substance Y. The room has a substance unknown substance Y. The room has a substance unknown substance Y. The room has a substance unknown substance Y. The room has a substance unknown substance Y. The room has a substance unknown substance Y. The room has a substance unknown substance Y. The room has a substance unknown substance Y. The room has a substance unknown substance Y. The room has a substance unknown substance Y. The room has a substance unknown substance Y. The room has a substance unknown substance Y. The room has a substance unknown substance Y. The room has a substance unknown",
+      false
+    ],
+    [
+      "This room is the kitchen. The substances currently in this room are: Aglass jar (labeled B), water (liquid), and a solid unknown substance. The substances that are not in this room are: the aluminium (aluminium is in the other room), the brass key (brass key is in the other room), the copper (copper is in the other room), the iodine (iodine is in the other room), the unknown substance (from the other room), and the unknown substance (from the other room). The room has a door to the north, a door to the south, and a door to the west. The room has a sink. The sink has a liquid unknown substance. The sink is currently empty. The sink is on the north side of the room. There is a cabinet on the south side of the room. The cabinet is currently open. The cabinet contains: a glass jar (labeled A), a glass jar (labeled B), and a solid unknown substance. There is a sink on the north side of the room. The sink is currently empty. There is a stove on the east side of the room. The stove is currently off. There is a drawer on the west side of the room. The drawer is currently open. The drawer contains: a brass key. The room has a door to the north, a door to the south, and a door to the west. The room has a sink. The sink has a liquid unknown substance. The sink is currently empty. The sink is on the north side of the room. There is a cabinet on the south side of the room. The cabinet is currently open. The cabinet contains: a glass jar (labeled A), a glass jar (labeled B), and a solid unknown substance. There is a sink on the north side of the room. The sink is currently empty. There is a stove on",
+      false
+    ],
+    [
+      "This room is the kitchen. The substances currently in this room are: Aglass jar (labeled B), water (liquid), and a solid unknown substance. The substances that are not in this room are: the other glass jar (labeled A), the other solid unknown substance, and the other substance. The temperature is 25\u00b0C. The room's boundaries are 0.5 metres away. The room's boundaries are 0.5 metres away. The room's boundaries are 0.5 metres away. The room's boundaries are 0.5 metres away. The room's boundaries are 0.5 metres away. The room's boundaries are 0.5 metres away. The room's boundaries are 0.5 metres away. The room's boundaries are 0.5 metres away. The room's boundaries are 0.5 metres away. The room's boundaries are 0.5 metres away. The room's boundaries are 0.5 metres away. The room's boundaries are 0.5 metres away. The room's boundaries are 0.5 metres away. The room's boundaries are 0.5 metres away. The room's boundaries are 0.5 metres away. The room's boundaries are 0.5 metres away. The room's boundaries are 0.5 metres away. The room's boundaries are 0.5 metres away. The room's boundaries are 0.5 metres away. The room's boundaries are 0.5 metres away. The room's boundaries are 0.5 metres away. The room's boundaries are 0.5 metres away. The room's boundaries are 0.5 metres away. The room's boundaries are 0.5 metres away. The room's boundaries are 0.5 metres away. The room's boundaries are 0.5 metres away. The room's boundaries are",
+      false
+    ],
+    [
+      "This room is warm, but it is not cold or hot. The room has a substance, substance B, which is solid. The substances in the room are: Agnosium, B. The room does not have any of the following substances: C, D. The room has a substance, substance J, which is liquid. The room does not have any of the following substances: E, F, G, H, I. The room has a substance, substance K, which is gas. The room does not have any of the following substances: L, M. The room has a substance, substance N, which is liquid. The room does not have any of the following substances: O, P, Q, R, S, T, U, V, W, X, Y, Z. The room has a substance, substance Z, which is solid. The room does not have any of the following substances: none. The room has a substance, substance Z, which is solid. The room does not have any of the following substances: none. The room has a substance, substance Z, which is solid. The room does not have any of the following substances: none. The room has a substance, substance Z, which is solid. The room does not have any of the following substances: none. The room has a substance, substance Z, which is solid. The room does not have any of the following substances: none. The room has a substance, substance Z, which is solid. The room does not have any of the following substances: none. The room has a substance, substance Z, which is solid. The room does not have any of the following substances: none. The room has a substance, substance Z, which is solid. The room does not have any of the following substances: none. The room has a substance, substance Z, which is solid. The room",
+      false
+    ],
+    [
+      "This room is warm, but it is not cold or hot. The room has a substance, substance B, which is solid. The substances in the room are: Agnosium, B. The room does not have any of the following substances: C, D. The room has a substance, substance J, which is liquid. The room does not have any of the following substances: E, F, G, H, I. The room has a substance, substance K, which is gas. The room does not have any of the following substances: L, M. The room has a substance, substance N, which is liquid. The room does not have any of the following substances: O, P, Q, R, S, T, U, V, W, X, Y, Z. The room has a substance, substance Z, which is solid. The room does not have any of the following substances: none. The room has a substance, substance Z, which is solid. The room does not have any of the following substances: none. The room has a substance, substance Z, which is solid. The room does not have any of the following substances: none. The room has a substance, substance Z, which is solid. The room does not have any of the following substances: none. The room has a substance, substance Z, which is solid. The room does not have any of the following substances: none. The room has a substance, substance Z, which is solid. The room does not have any of the following substances: none. The room has a substance, substance Z, which is solid. The room does not have any of the following substances: none. The room has a substance, substance Z, which is solid. The room does not have any of the following substances: none. The room has a substance, substance Z, which is solid. The room",
+      false
+    ],
+    [
+      "This room is the kitchen. The substances currently found in this room are: \n\n- Agnes (a solid, transparent, irregularly shaped object that is not a liquid or gas)\n- a sink containing: \n   - water, liquid\n- a stove\n- a refrigerator\n- a window\n- a thermometer\n- a chair\n- a table\n- a door (which is closed)\n- a wall (which is closed)\n- a drawer (which is closed)\n- a cabinet (which is closed)\n- a bowl (which is closed)\n- a jar (which is closed)\n- a cup (which is closed)\n- a spoon (which is closed)\n- a knife (which is closed)\n- a fork (which is closed)\n- a plate (which is closed)\n- a bowl (which is closed)\n- a jar (which is closed)\n- a cup (which is closed)\n- a spoon (which is closed)\n- a knife (which is closed)\n- a fork (which is closed)\n- a plate (which is closed)\n- a bowl (which is closed)\n- a jar (which is closed)\n- a cup (which is closed)\n- a spoon (which is closed)\n- a knife (which is closed)\n- a fork (which is closed)\n- a plate (which is closed)\n- a bowl (which is closed)\n- a jar (which is closed)\n- a cup (which is closed)\n- a spoon (which is closed)\n- a knife (which is closed)\n- a fork (which is closed)\n- a plate (which is closed)\n- a bowl (which is closed)\n- a jar (which is closed)\n- a cup (which is closed)\n- a spoon (which is closed)\n- a knife (which is closed)\n- a fork (which is closed)\n- a plate (which is closed)\n- a",
+      false
+    ],
+    [
+      "The cupboard is now open.",
+      true
+    ],
+    [
+      "The cupboard is now open.",
+      true
+    ],
+    [
+      "The cupboard is now open.",
+      true
+    ],
+    [
+      "The cupboard is now open.",
+      true
+    ],
+    [
+      "The cupboard is now open.",
+      true
+    ],
+    [
+      "The cupboard is now open.",
+      true
+    ],
+    [
+      "The cupboard is now open.",
+      true
+    ],
+    [
+      "The cupboard contains nothing.",
+      true
+    ],
+    [
+      "You move the solid unknown substance B to the metal pot.",
+      true
+    ],
+    [
+      "You move the solid unknown substance B to the metal pot.",
+      true
+    ],
+    [
+      "You move the solid unknown substance B to the metal pot.",
+      true
+    ],
+    [
+      "You move the solid unknown substance B to the metal pot.",
+      true
+    ],
+    [
+      "You focus on the solid unknown substance B.",
+      true
+    ],
+    [
+      "You move the solid unknown substance B to the metal pot.",
+      true
+    ],
+    [
+      "You move the solid unknown substance B to the metal pot.",
+      true
+    ],
+    [
+      "You move the solid unknown substance B to the left pan of the balance.",
+      true
+    ],
+    [
+      "You move the metal pot to the inventory.",
+      true
+    ],
+    [
+      "You move the metal pot to the inventory.",
+      true
+    ],
+    [
+      "You move the metal pot to the inventory.",
+      true
+    ],
+    [
+      "You move the metal pot to the inventory.",
+      true
+    ],
+    [
+      "You move the metal pot to the inventory.",
+      true
+    ],
+    [
+      "You move the metal pot to the inventory.",
+      true
+    ],
+    [
+      "You move the metal pot to the inventory.",
+      true
+    ],
+    [
+      "You move the metal pot to the inventory.",
+      true
+    ],
+    [
+      "You move the metal pot to the stove.",
+      true
+    ],
+    [
+      "You move the metal pot to the stove.",
+      true
+    ],
+    [
+      "You move the metal pot to the stove.",
+      true
+    ],
+    [
+      "You move the metal pot to the stove.",
+      true
+    ],
+    [
+      "You move the metal pot to the stove.",
+      true
+    ],
+    [
+      "You move the metal pot to the stove.",
+      true
+    ],
+    [
+      "You move the metal pot to the stove.",
+      true
+    ],
+    [
+      "You move the metal pot to the stove.",
+      true
+    ],
+    [
+      "The stove is now activated.",
+      true
+    ],
+    [
+      "The stove is now activated.",
+      true
+    ],
+    [
+      "The stove is now activated.",
+      true
+    ],
+    [
+      "The stove is now activated.",
+      true
+    ],
+    [
+      "The stove is now activated.",
+      true
+    ],
+    [
+      "The stove is now activated.",
+      true
+    ],
+    [
+      "The stove is now activated.",
+      true
+    ],
+    [
+      "The stove is now activated.",
+      true
+    ],
+    [
+      "solid unknown substance B",
+      true
+    ],
+    [
+      "solid unknown substance F",
+      true
+    ],
+    [
+      "solid unknown substance B",
+      true
+    ],
+    [
+      "solid unknown substance F",
+      true
+    ],
+    [
+      "solid unknown substance B",
+      true
+    ],
+    [
+      "solid unknown substance B",
+      true
+    ],
+    [
+      "solid unknown substance B",
+      true
+    ],
+    [
+      "solid unknown substance B",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 16 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 16 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 16 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 16 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 16 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 16 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 16 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 16 degrees celsius",
+      true
+    ],
+    [
+      "solid unknown substance B",
+      true
+    ],
+    [
+      "solid unknown substance B",
+      true
+    ],
+    [
+      "solid unknown substance B",
+      true
+    ],
+    [
+      "solid unknown substance F",
+      true
+    ],
+    [
+      "solid unknown substance F",
+      true
+    ],
+    [
+      "solid unknown substance F",
+      true
+    ],
+    [
+      "solid unknown substance B",
+      true
+    ],
+    [
+      "solid unknown substance B",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 27 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 27 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 27 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 27 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 27 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 27 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 27 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 27 degrees celsius",
+      true
+    ],
+    [
+      "solid unknown substance B",
+      true
+    ],
+    [
+      "solid unknown substance F",
+      true
+    ],
+    [
+      "solid unknown substance B",
+      true
+    ],
+    [
+      "solid unknown substance F",
+      true
+    ],
+    [
+      "solid unknown substance B",
+      true
+    ],
+    [
+      "solid unknown substance F",
+      true
+    ],
+    [
+      "solid unknown substance F",
+      true
+    ],
+    [
+      "solid unknown substance F",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 40 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 40 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 40 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 40 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 40 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 40 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 40 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 40 degrees celsius",
+      true
+    ],
+    [
+      "solid unknown substance B",
+      true
+    ],
+    [
+      "solid unknown substance F",
+      true
+    ],
+    [
+      "solid unknown substance B",
+      true
+    ],
+    [
+      "solid unknown substance F",
+      true
+    ],
+    [
+      "solid unknown substance B",
+      true
+    ],
+    [
+      "solid unknown substance F",
+      true
+    ],
+    [
+      "solid unknown substance F",
+      true
+    ],
+    [
+      "solid unknown substance F",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 54 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 40 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 40 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 40 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 40 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 40 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 40 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 40 degrees celsius",
+      true
+    ]
+  ]
+}

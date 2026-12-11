@@ -1,0 +1,517 @@
+{
+  "inputs_sha256": "472f1f28a68dc9263a15bc8189b6c14009d52d0bf1a4273df1a2e58ee9b081ac",
+  "values": [
+    [
+      "You focus on the item you are currently working on.",
+      true
+    ],
+    [
+      "You are now standing in front of a green wooden door.",
+      true
+    ],
+    [
+      "You are now inside the room. The room is empty except for a metal door on the east side.",
+      true
+    ],
+    [
+      "You are now aware of what is happening in the room. The contents of the room are:\n- 1 basket\n- 1 box\n- 1 chair\n- 1 cot\n- 1 cabinet\n- 1 table\n- 1 window\n- 1 door\n- 1 oven\n- 1 fridge\n- 1 sink\n- 1 stove\n- 1 pantry\n- 1 shelf\n- 1 chair\n- 1 table\n- 1 window\n- 1 door\n- 1 oven\n- 1 fridge\n- 1 sink\n- 1 stove\n- 1 pantry\n- 1 shelf\n- 1 chair\n- 1 table\n- 1 window\n- 1 door\n- 1 oven\n- 1 fridge\n- 1 sink\n- 1 stove\n- 1 pantry\n- 1 shelf\n- 1 chair\n- 1 table\n- 1 window\n- 1 door\n- 1 oven\n- 1 fridge\n- 1 sink\n- 1 stove\n- 1 pantry\n- 1 shelf\n- 1 chair\n- 1 table\n- 1 window\n- 1 door\n- 1 oven\n- 1 fridge\n- 1 sink\n- 1 stove\n- 1 pantry\n- 1 shelf\n- 1 chair\n- 1 table\n- 1 window\n- 1 door\n- 1 oven\n- 1 fridge\n- 1 sink\n- 1 stove\n- 1 pantry\n- 1 shelf\n- 1 chair\n- 1 table\n- 1 window\n- 1 door\n- 1 oven\n- 1 fridge\n- 1 sink\n- 1 stove\n- 1 pantry\n- ",
+      false
+    ],
+    [
+      "The glass jar (container) of the unknown substance (the substance inside the jar is not known).",
+      true
+    ],
+    [
+      "You place the iron in the furnace.",
+      true
+    ],
+    [
+      "You place the iron ore on the shelf.",
+      true
+    ],
+    [
+      "You place the iron door in the correct position.",
+      true
+    ],
+    [
+      "You place the iron ore on the shelf.",
+      true
+    ],
+    [
+      "You focus on the experiment. You observe that the alcohol is now in the test tube.",
+      true
+    ],
+    [
+      "You are now facing the glass door.",
+      true
+    ],
+    [
+      "You are now standing in front of a green wooden door with the number 1 on it.",
+      true
+    ],
+    [
+      "You are now facing the unknown. You can see the door to the east.",
+      true
+    ],
+    [
+      "You place the metal object in the inventory.",
+      true
+    ],
+    [
+      "You place the object in front of the metal door.",
+      true
+    ],
+    [
+      "You place the object in front of the oven.",
+      true
+    ],
+    [
+      "You place the object in front of the oven.",
+      true
+    ],
+    [
+      "You place the object in front of the oven.",
+      true
+    ],
+    [
+      "You place the object in front of the oven.",
+      true
+    ],
+    [
+      "You are now inside the room. The room is empty except for a wooden table with a green cup and a blue cup. The green cup is filled with liquid. The blue cup is empty. You can see a door leading to the outside.",
+      true
+    ],
+    [
+      "You are now inside the room. The room is empty except for a wooden table with a blue cup and a green cup. The blue cup is filled with liquid. The green cup is empty. You can see a door leading to the outside.",
+      true
+    ],
+    [
+      "You place the metal object in the inventory.",
+      true
+    ],
+    [
+      "You place the metal object in the inventory.",
+      true
+    ],
+    [
+      "You place the copper ore in the inventory.",
+      true
+    ],
+    [
+      "You place the iron ore on the shelf.",
+      true
+    ],
+    [
+      "You place the metal mug on the shelf.",
+      true
+    ],
+    [
+      "You place the object on the shelf.",
+      true
+    ],
+    [
+      "You place the object on the shelf.",
+      true
+    ],
+    [
+      "You are now inside the room. The room has a door to the east. The door is closed. You see a wooden table with a blue bowl on it. There is a green cup on the table. You see a chair with a blue curtain. You see a window with a green curtain. You see a door to the north. The door is closed. You see a door to the west. The door is closed. You see a door to the south. The door is closed. You see a door to the east. The door is closed. You see a door to the north. The door is closed. You see a door to the west. The door is closed. You see a door to the south. The door is closed. You see a door to the east. The door is closed. You see a door to the north. The door is closed. You see a door to the west. The door is closed. You see a door to the south. The door is closed. You see a door to the east. The door is closed. You see a door to the north. The door is closed. You see a door to the west. The door is closed. You see a door to the south. The door is closed. You see a door to the east. The door is closed. You see a door to the north. The door is closed. You see a door to the west. The door is closed. You see a door to the south. The door is closed. You see a door to the east. The door is closed. You see a door to the north. The door is closed. You see a door to the west. The door is closed. You see a door to the south. The door is closed. You see a door to the east. The door is closed. You see a door to the north. The door is closed. You see",
+      false
+    ],
+    [
+      "You place the metal mug in the inventory.",
+      true
+    ],
+    [
+      "You place the metal spoon in the basket.",
+      true
+    ],
+    [
+      "You place the metal object in the inventory.",
+      true
+    ],
+    [
+      "You place the object on the counter.",
+      true
+    ],
+    [
+      "You place the iron ore on the shelf.",
+      true
+    ],
+    [
+      "You place the object on the shelf.",
+      true
+    ],
+    [
+      "You place the object on the scale.",
+      true
+    ],
+    [
+      "You focus on the chemical formula of the substance. The substance is now definitely known to be a liquid at standard temperature and pressure. The liquid's chemical formula is H2O.",
+      true
+    ],
+    [
+      "You place the metal mug in the inventory.",
+      true
+    ],
+    [
+      "You focus on the metal door. It is now open.",
+      true
+    ],
+    [
+      "You focus on the inventory. You have a metal container. You put the metal container in the inventory. You have a metal container in your inventory. You look at the metal container. You see that it is a metal container. You put the metal container in the inventory. You have a metal container in your inventory. You look at the metal container. You see that it is a metal container. You put the metal container in the inventory. You have a metal container in your inventory. You look at the metal container. You see that it is a metal container. You put the metal container in the inventory. You have a metal container in your inventory. You look at the metal container. You see that it is a metal container. You put the metal container in the inventory. You have a metal container in your inventory. You look at the metal container. You see that it is a metal container. You put the metal container in the inventory. You have a metal container in your inventory. You look at the metal container. You see that it is a metal container. You put the metal container in the inventory. You have a metal container in your inventory. You look at the metal container. You see that it is a metal container. You put the metal container in the inventory. You have a metal container in your inventory. You look at the metal container. You see that it is a metal container. You put the metal container in the inventory. You have a metal container in your inventory. You look at the metal container. You see that it is a metal container. You put the metal container in the inventory. You have a metal container in your inventory. You look at the metal container. You see that it is a metal container. You put the metal container in the inventory. You have a metal container in your inventory. You look at the metal container. You see that it is a metal container. You",
+      false
+    ],
+    [
+      "You focus on the experiment.",
+      true
+    ],
+    [
+      "You focus on the metal door.",
+      true
+    ],
+    [
+      "You focus on the yellow metal.",
+      true
+    ],
+    [
+      "You focus on the experiment.",
+      true
+    ],
+    [
+      "You focus on the yellow metal.",
+      true
+    ],
+    [
+      "You place the object in front of the metal door.",
+      true
+    ],
+    [
+      "You place the object in front of the metal door.",
+      true
+    ],
+    [
+      "You focus on the metal door.",
+      true
+    ],
+    [
+      "You focus on the iron door.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "You move towards the east.",
+      true
+    ],
+    [
+      "You move to the kitchen.",
+      true
+    ],
+    [
+      "You move to the kitchen.",
+      true
+    ],
+    [
+      "You place the object in front of the metal door.",
+      true
+    ],
+    [
+      "You place the object in front of the metal door.",
+      true
+    ],
+    [
+      "The metal door is now open.",
+      true
+    ],
+    [
+      "The metal door opens.",
+      true
+    ],
+    [
+      "The door opens.",
+      true
+    ],
+    [
+      "The door opens.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The door opens.",
+      true
+    ],
+    [
+      "You place the object in front of the metal door.",
+      true
+    ],
+    [
+      "You place the metal spoon in the white container.",
+      true
+    ],
+    [
+      "You place the metal object in the metal pan.",
+      true
+    ],
+    [
+      "The only thing affecting the environment is the substance 'water'.",
+      true
+    ],
+    [
+      "You place the object on the shelf.",
+      true
+    ],
+    [
+      "You focus on the substance.",
+      true
+    ],
+    [
+      "You focus on the substance.",
+      true
+    ],
+    [
+      "You focus on the liquid.",
+      true
+    ],
+    [
+      "You hear the sound of the metal door slamming shut. You feel the cold air from the oven. You see the oven light flicker. You hear the sound of the oven door closing. You feel the heat from the oven. You see the oven light flicker again. You hear the sound of the oven door opening again. You feel the cold air from the oven. You see the oven light flicker. You hear the sound of the oven door closing. You feel the heat from the oven. You see the oven light flicker again. You hear the sound of the oven door opening again. You feel the cold air from the oven. You see the oven light flicker. You hear the sound of the oven door closing. You feel the heat from the oven. You see the oven light flicker again. You hear the sound of the oven door opening again. You feel the cold air from the oven. You see the oven light flicker. You hear the sound of the oven door closing. You feel the heat from the oven. You see the oven light flicker again. You hear the sound of the oven door opening again. You feel the cold air from the oven. You see the oven light flicker. You hear the sound of the oven door closing. You feel the heat from the oven. You see the oven light flicker again. You hear the sound of the oven door opening again. You feel the cold air from the oven. You see the oven light flicker. You hear the sound of the oven door closing. You feel the heat from the oven. You see the oven light flicker again. You hear the sound of the oven door opening again. You feel the cold air from the oven. You see the oven light flicker. You hear the sound of the oven door closing. You feel the heat from the oven. You see the oven light flicker again. You hear",
+      false
+    ],
+    [
+      "The laboratory is a small room with a single door on the east side. There is a heavy iron door that is locked. The floor is covered with a thick layer of dust. The walls are made of rough stone. A large iron cauldron is sitting on the fire. There are several shelves filled with various chemicals and tools. A wooden table is in the center of the room, covered with a variety of glass beakers and test tubes. A small window is on the west wall, allowing a faint amount of light to enter. The air is filled with the smell of burning metal.",
+      true
+    ],
+    [
+      "The substance is a liquid.",
+      true
+    ],
+    [
+      "The substance is a liquid.",
+      true
+    ],
+    [
+      "The substance is a liquid.",
+      true
+    ],
+    [
+      "The substance is a liquid.",
+      true
+    ],
+    [
+      "The substance is a liquid.",
+      true
+    ],
+    [
+      "The substance is a liquid.",
+      true
+    ],
+    [
+      "You place the object in the inventory.",
+      true
+    ],
+    [
+      "You place the metal object in the basket.",
+      true
+    ],
+    [
+      "The only thing that can be observed is the metal spoon.",
+      true
+    ],
+    [
+      "The only thing that can be observed is the metal mirror.",
+      true
+    ],
+    [
+      "The only thing that can be observed is the substance called 'metal' which is a liquid.",
+      true
+    ],
+    [
+      "A substance called 'liquid mercury' is in the inventory.",
+      true
+    ],
+    [
+      "A substance called 'liquid mercury' is in the inventory.",
+      true
+    ],
+    [
+      "A substance called 'liquid mercury' is in the inventory.",
+      true
+    ],
+    [
+      "You hear the sound of a metal object being dropped. You notice that the oven is now open. You see a metal object falling to the ground. You hear the sound of a metal object hitting the ground. You see a metal object on the ground. You hear the sound of a metal object being dropped. You notice that the oven is now open. You see a metal object falling to the ground. You hear the sound of a metal object hitting the ground. You see a metal object on the ground. You hear the sound of a metal object being dropped. You notice that the oven is now open. You see a metal object falling to the ground. You hear the sound of a metal object hitting the ground. You see a metal object on the ground. You hear the sound of a metal object being dropped. You notice that the oven is now open. You see a metal object falling to the ground. You hear the sound of a metal object hitting the ground. You see a metal object on the ground. You hear the sound of a metal object being dropped. You notice that the oven is now open. You see a metal object falling to the ground. You hear the sound of a metal object hitting the ground. You see a metal object on the ground. You hear the sound of a metal object being dropped. You notice that the oven is now open. You see a metal object falling to the ground. You hear the sound of a metal object hitting the ground. You see a metal object on the ground. You hear the sound of a metal object being dropped. You notice that the oven is now open. You see a metal object falling to the ground. You hear the sound of a metal object hitting the ground. You see a metal object on the ground. You hear the sound of a metal object being dropped. You notice that the oven is now open. You see a metal object falling to the ground.",
+      false
+    ],
+    [
+      "The oven is now set to 200\u00b0C.",
+      true
+    ],
+    [
+      "The actual observation is: \"mainz\"",
+      true
+    ],
+    [
+      "The laboratory is a room with a wooden table. There is a metal stand with a beaker, a crucible, and a Bunsen burner. A set of metal pots and pans is on the table. A wooden cabinet is open, containing a set of metal pans, a ceramic mug, and a glass beaker. A metal scale is on the table. A metal stand with a beaker is in the corner. A metal stand with a crucible is on the table. A metal stand with a Bunsen burner is on the table. A metal stand with a beaker is on the table. A metal stand with a crucible is on the table. A metal stand with a Bunsen burner is on the table. A metal stand with a beaker is on the table. A metal stand with a crucible is on the table. A metal stand with a Bunsen burner is on the table. A metal stand with a beaker is on the table. A metal stand with a crucible is on the table. A metal stand with a Bunsen burner is on the table. A metal stand with a beaker is on the table. A metal stand with a crucible is on the table. A metal stand with a Bunsen burner is on the table. A metal stand with a beaker is on the table. A metal stand with a crucible is on the table. A metal stand with a Bunsen burner is on the table. A metal stand with a beaker is on the table. A metal stand with a crucible is on the table. A metal stand with a Bunsen burner is on the table. A metal stand with a beaker is on the table. A metal stand with a crucible is on the table. A metal stand with a Bunsen burner is on the table. A metal stand with a beaker is on",
+      false
+    ],
+    [
+      "the thermometer indicates a temperature of 100\u00b0C",
+      true
+    ],
+    [
+      "the thermometer indicates a temperature of 100\u00b0C",
+      true
+    ],
+    [
+      "the thermometer indicates a temperature of 113 degrees celsius",
+      true
+    ],
+    [
+      "The laboratory is a room with a wooden table. There is a metal stand with a beaker. A thermometer is on the table. A crucible is on the table. A ceramic dish is on the table. A glass beaker is on the table. A metal stand is on the table. A metal container is on the table. A metal container with a liquid is on the table. A metal container with a liquid is on the table. A metal container with a liquid is on the table. A metal container with a liquid is on the table. A metal container with a liquid is on the table. A metal container with a liquid is on the table. A metal container with a liquid is on the table. A metal container with a liquid is on the table. A metal container with a liquid is on the table. A metal container with a liquid is on the table. A metal container with a liquid is on the table. A metal container with a liquid is on the table. A metal container with a liquid is on the table. A metal container with a liquid is on the table. A metal container with a liquid is on the table. A metal container with a liquid is on the table. A metal container with a liquid is on the table. A metal container with a liquid is on the table. A metal container with a liquid is on the table. A metal container with a liquid is on the table. A metal container with a liquid is on the table. A metal container with a liquid is on the table. A metal container with a liquid is on the table. A metal container with a liquid is on the table. A metal container with a liquid is on the table. A metal container with a liquid is on the table. A metal container with a liquid is on the table. A metal container with a liquid is on the table. A metal container with a liquid is on the table.",
+      false
+    ],
+    [
+      "You place the object in the metal container.",
+      true
+    ],
+    [
+      "You place the object in the inventory.",
+      true
+    ],
+    [
+      "You place the object in the inventory. The inventory now contains the metal mug.",
+      true
+    ],
+    [
+      "You place the metal spoon in the drawer.",
+      true
+    ],
+    [
+      "You are looking at a metal jar.",
+      true
+    ],
+    [
+      "You see a metal cabinet with a glass jar.",
+      true
+    ],
+    [
+      "The only thing in the box is a metal spoon.",
+      true
+    ],
+    [
+      "The substance is a liquid.",
+      true
+    ],
+    [
+      "You hear the sound of the oven door slamming shut.",
+      true
+    ],
+    [
+      "The oven is now set to 300\u00b0C.",
+      true
+    ],
+    [
+      "The laboratory's door is closed.",
+      true
+    ],
+    [
+      "The laboratory has a thermometer.",
+      true
+    ],
+    [
+      "The laboratory's oven is set to 100.0\u00b0C.",
+      true
+    ],
+    [
+      "The laboratory has a new object: a zinc crucible. The oven is on the counter. The ingredients are: salt, sugar, cinnamon, and vanilla. The objects in the lab are: the oven, the zinc crucible, the salt, the sugar, the cinnamon, and the vanilla. The objects in the lab are: the oven, the zinc crucible, the salt, the sugar, the cinnamon, and the vanilla. The objects in the lab are: the oven, the zinc crucible, the salt, the sugar, the cinnamon, and the vanilla. The objects in the lab are: the oven, the zinc crucible, the salt, the sugar, the cinnamon, and the vanilla. The objects in the lab are: the oven, the zinc crucible, the salt, the sugar, the cinnamon, and the vanilla. The objects in the lab are: the oven, the zinc crucible, the salt, the sugar, the cinnamon, and the vanilla. The objects in the lab are: the oven, the zinc crucible, the salt, the sugar, the cinnamon, and the vanilla. The objects in the lab are: the oven, the zinc crucible, the salt, the sugar, the cinnamon, and the vanilla. The objects in the lab are: the oven, the zinc crucible, the salt, the sugar, the cinnamon, and the vanilla. The objects in the lab are: the oven, the zinc crucible, the salt, the sugar, the cinnamon, and the vanilla. The objects in the lab are: the oven, the zinc crucible, the salt, the sugar, the cinnamon, and the vanilla. The objects in the lab are: the oven, the zinc crucible, the salt, the sugar, the cinnamon, and the vanilla. The objects in the lab are: the oven, the zinc crucible, the salt, the",
+      false
+    ],
+    [
+      "The laboratory has a thermometer.",
+      true
+    ],
+    [
+      "The laboratory has a thermometer.",
+      true
+    ],
+    [
+      "You hear the sound of the oven door slamming shut.",
+      true
+    ],
+    [
+      "You look at the oven and realize it is still closed. You note that the oven is still closed.",
+      true
+    ],
+    [
+      "You move the oven to the kitchen.",
+      true
+    ],
+    [
+      "You look at the metal door. It is now open.",
+      true
+    ],
+    [
+      "You look at the oven and realize it is still closed. You note that the oven is now in a state that allows you to place the metal object inside.",
+      true
+    ],
+    [
+      "You hear the sound of the metal mug being placed on the counter.",
+      true
+    ],
+    [
+      "You look at the metal stand.",
+      true
+    ],
+    [
+      "You look at the experiment and see that the metal mug is now in the oven.",
+      true
+    ],
+    [
+      "You hear the sound of the metal door slamming shut.",
+      true
+    ],
+    [
+      "You focus on the iron door. It is currently closed. You try to open it, but it is locked. You need a key to open it.",
+      true
+    ],
+    [
+      "You move to the front of the line.",
+      true
+    ],
+    [
+      "You move the metal door to the front of the room.",
+      true
+    ],
+    [
+      "You move to the kitchen.",
+      true
+    ],
+    [
+      "You move to the kitchen.",
+      true
+    ],
+    [
+      "You move to the kitchen.",
+      true
+    ],
+    [
+      "You move towards the metal door.",
+      true
+    ],
+    [
+      "You place the object in front of the metal door.",
+      true
+    ],
+    [
+      "The metal door is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ]
+  ]
+}

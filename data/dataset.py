@@ -59,46 +59,23 @@ class TrajectoryDataset(Dataset):
                 # Trajectory too short for K-step rollout
                 continue
 
-            for t in range(num_transitions - self.horizon_k + 1):
-                # 1. Base history H_t: includes all turns up to observation t (without action t)
-                base_steps = steps[:t]
-                current_obs = steps[t]["obs"]
-                h_0_steps = base_steps + [{"obs": current_obs, "action": None}]
-                h_0_text = build_history_string(
+            # Adjacent windows share histories. Format each observed prefix once.
+            histories = [
+                build_history_string(
                     task_desc=task_desc,
-                    history_steps=h_0_steps,
+                    history_steps=steps[:t] + [{"obs": steps[t]["obs"], "action": None}],
                     max_tokens=self.max_tokens,
                     tokenizer=self.tokenizer,
                 )
-
-                # 2. Extract sequence of K actions: [a_t, a_{t+1}, ..., a_{t+K-1}]
-                actions: List[str] = []
-                # 3. Extract sequence of K target observation histories: [H_{t+1}, ..., H_{t+K}]
-                target_histories: List[str] = []
-
-                for k in range(self.horizon_k):
-                    step_idx = t + k
-                    act_k = steps[step_idx]["action"]
-                    actions.append(act_k)
-
-                    # Target history H_{t+k+1} includes execution of action act_k and resulting observation
-                    history_up_to_k = steps[:step_idx + 1]  # contains {obs_k, action_k}
-                    next_obs = steps[step_idx + 1]["obs"]
-                    target_steps = history_up_to_k + [{"obs": next_obs, "action": None}]
-
-                    target_h_text = build_history_string(
-                        task_desc=task_desc,
-                        history_steps=target_steps,
-                        max_tokens=self.max_tokens,
-                        tokenizer=self.tokenizer,
-                    )
-                    target_histories.append(target_h_text)
-
+                for t in range(num_transitions + 1)
+            ]
+            for t in range(num_transitions - self.horizon_k + 1):
+                end = t + self.horizon_k
                 self.samples.append({
                     "task_id": ep.get("task_id", f"ep_{ep_idx}"),
-                    "h_0_text": h_0_text,
-                    "actions": actions,
-                    "target_histories": target_histories,
+                    "h_0_text": histories[t],
+                    "actions": [step["action"] for step in steps[t:end]],
+                    "target_histories": histories[t + 1:end + 1],
                 })
 
     def __len__(self) -> int:

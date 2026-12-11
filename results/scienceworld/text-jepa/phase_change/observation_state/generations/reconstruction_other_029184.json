@@ -1,0 +1,517 @@
+{
+  "inputs_sha256": "199ecde371b222ec9f1a124683ad13f59cd66b6067c36c2b3258199233b60f78",
+  "values": [
+    [
+      "The observation is: \"thermometer\"",
+      true
+    ],
+    [
+      "The observation is: \"thermometer\"",
+      true
+    ],
+    [
+      "The observation is: \"thermometer\"",
+      true
+    ],
+    [
+      "The observation is: \"thermometer\"",
+      true
+    ],
+    [
+      "The observation is: \"thermometer\"",
+      true
+    ],
+    [
+      "The observation is: \"thermometer\"",
+      true
+    ],
+    [
+      "The observation is: \"thermometer\"",
+      true
+    ],
+    [
+      "The observation is: \"thermometer\"",
+      true
+    ],
+    [
+      "You focus on the orange box.",
+      true
+    ],
+    [
+      "You focus on the orange box.",
+      true
+    ],
+    [
+      "You focus on the orange box.",
+      true
+    ],
+    [
+      "You focus on the orange box.",
+      true
+    ],
+    [
+      "You focus on the orange box.",
+      true
+    ],
+    [
+      "You focus on the orange box.",
+      true
+    ],
+    [
+      "You focus on the orange box.",
+      true
+    ],
+    [
+      "You focus on the yellow box.",
+      true
+    ],
+    [
+      "You focus on the red box.",
+      true
+    ],
+    [
+      "You focus on the red box.",
+      true
+    ],
+    [
+      "The observation is: \"thermometer\"",
+      true
+    ],
+    [
+      "The observation is: \"thermometer\"",
+      true
+    ],
+    [
+      "The observation is: \"thermometer\"",
+      true
+    ],
+    [
+      "The observation is: \"thermometer\"",
+      true
+    ],
+    [
+      "The observation is: \"thermometer\"",
+      true
+    ],
+    [
+      "The observation is: \"thermometer\"",
+      true
+    ],
+    [
+      "You focus on the orange box.",
+      true
+    ],
+    [
+      "You focus on the orange box.",
+      true
+    ],
+    [
+      "You focus on the orange box.",
+      true
+    ],
+    [
+      "You focus on the orange box.",
+      true
+    ],
+    [
+      "You focus on the orange box.",
+      true
+    ],
+    [
+      "You focus on the yellow box.",
+      true
+    ],
+    [
+      "You focus on the orange box.",
+      true
+    ],
+    [
+      "You focus on the yellow box.",
+      true
+    ],
+    [
+      "You focus on the red box.",
+      true
+    ],
+    [
+      "You focus on the red box.",
+      true
+    ],
+    [
+      "The observation is: \"thermometer\"",
+      true
+    ],
+    [
+      "You focus on the red box.",
+      true
+    ],
+    [
+      "The observation is: \"thermometer\"",
+      true
+    ],
+    [
+      "The observation is: \"thermometer\"",
+      true
+    ],
+    [
+      "The observation is: \"thermometer\"",
+      true
+    ],
+    [
+      "The observation is: \"thermometer\"",
+      true
+    ],
+    [
+      "You focus on the orange box.",
+      true
+    ],
+    [
+      "You focus on the orange box.",
+      true
+    ],
+    [
+      "You focus on the orange box.",
+      true
+    ],
+    [
+      "You focus on the orange box.",
+      true
+    ],
+    [
+      "You focus on the orange box.",
+      true
+    ],
+    [
+      "You focus on the yellow box.",
+      true
+    ],
+    [
+      "You focus on the yellow box.",
+      true
+    ],
+    [
+      "You focus on the yellow box.",
+      true
+    ],
+    [
+      "You focus on the red box.",
+      true
+    ],
+    [
+      "You focus on the red box.",
+      true
+    ],
+    [
+      "You focus on the red box.",
+      true
+    ],
+    [
+      "You focus on the red box.",
+      true
+    ],
+    [
+      "The observation is: \"thermometer\"",
+      true
+    ],
+    [
+      "You focus on the red box.",
+      true
+    ],
+    [
+      "The observation is: \"thermometer\"",
+      true
+    ],
+    [
+      "The observation is: \"thermometer\"",
+      true
+    ],
+    [
+      "You focus on the orange box.",
+      true
+    ],
+    [
+      "You focus on the orange box.",
+      true
+    ],
+    [
+      "You focus on the orange box.",
+      true
+    ],
+    [
+      "You focus on the yellow box.",
+      true
+    ],
+    [
+      "You focus on the yellow box.",
+      true
+    ],
+    [
+      "You focus on the yellow box.",
+      true
+    ],
+    [
+      "You focus on the orange box.",
+      true
+    ],
+    [
+      "You focus on the yellow box.",
+      true
+    ],
+    [
+      "You focus on the red box.",
+      true
+    ],
+    [
+      "You focus on the red box.",
+      true
+    ],
+    [
+      "You focus on the red box.",
+      true
+    ],
+    [
+      "You focus on the red box.",
+      true
+    ],
+    [
+      "The observation is: \"thermometer\"",
+      true
+    ],
+    [
+      "You focus on the red box.",
+      true
+    ],
+    [
+      "The observation is: \"thermometer\"",
+      true
+    ],
+    [
+      "You focus on the red box.",
+      true
+    ],
+    [
+      "You focus on the red box.",
+      true
+    ],
+    [
+      "You focus on the red box.",
+      true
+    ],
+    [
+      "You focus on the red box.",
+      true
+    ],
+    [
+      "You focus on the red box.",
+      true
+    ],
+    [
+      "You focus on the red box.",
+      true
+    ],
+    [
+      "You focus on the red box.",
+      true
+    ],
+    [
+      "You focus on the red box.",
+      true
+    ],
+    [
+      "You focus on the red box.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "You move to the hallway.",
+      true
+    ],
+    [
+      "You move to the hallway.",
+      true
+    ],
+    [
+      "You move to the hallway.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "You move to the kitchen.",
+      true
+    ],
+    [
+      "You move to the kitchen.",
+      true
+    ],
+    [
+      "You move to the kitchen.",
+      true
+    ],
+    [
+      "You move to the kitchen.",
+      true
+    ],
+    [
+      "You move to the kitchen.",
+      true
+    ],
+    [
+      "You move the thermometer to the inventory.",
+      true
+    ],
+    [
+      "You move the thermometer to the inventory.",
+      true
+    ],
+    [
+      "You move the thermometer to the inventory.",
+      true
+    ],
+    [
+      "You move the thermometer to the inventory.",
+      true
+    ],
+    [
+      "You move the thermometer to the inventory.",
+      true
+    ],
+    [
+      "You move the thermometer to the inventory.",
+      true
+    ],
+    [
+      "You move the thermometer to the inventory.",
+      true
+    ],
+    [
+      "You focus on the thermometer.",
+      true
+    ],
+    [
+      "You focus on the thermometer.",
+      true
+    ],
+    [
+      "You focus on the thermometer.",
+      true
+    ],
+    [
+      "You focus on the thermometer.",
+      true
+    ],
+    [
+      "You focus on the thermometer.",
+      true
+    ],
+    [
+      "You focus on the thermometer.",
+      true
+    ],
+    [
+      "You focus on the thermometer.",
+      true
+    ],
+    [
+      "You focus on the thermometer.",
+      true
+    ],
+    [
+      "You focus on the mercury.",
+      true
+    ],
+    [
+      "You focus on the lead.",
+      true
+    ],
+    [
+      "You focus on the lead.",
+      true
+    ],
+    [
+      "This room is called the kitchen. In it, you see: \n- a substance called Agnes' father's photograph\n- a substance called a\n- a substance called a\n- a substance called a\n- a substance called a\n- a substance called a\n- a substance called a\n- a substance called a\n- a substance called a\n- a substance called a\n- a substance called a\n- a substance called a\n- a substance called a\n- a substance called a\n- a substance called a\n- a substance called a\n- a substance called a\n- a substance called a\n- a substance called a\n- a substance called a\n- a substance called a\n- a substance called a\n- a substance called a\n- a substance called a\n- a substance called a\n- a substance called a\n- a substance called a\n- a substance called a\n- a substance called a\n- a substance called a\n- a substance called a\n- a substance called a\n- a substance called a\n- a substance called a\n- a substance called a\n- a substance called a\n- a substance called a\n- a substance called a\n- a substance called a\n- a substance called a\n- a substance called a\n- a substance called a\n- a substance called a\n- a substance called a\n- a substance called a\n- a substance called a\n- a substance called a\n- a substance called a\n- a substance called a\n- a substance called a\n- a substance called a\n- a substance called a\n- a substance called a\n- a substance called a\n- a substance called a\n- a substance called a\n- a substance called a\n- a substance called a\n- a substance called a\n- a substance called a\n- a substance called a\n- a",
+      false
+    ],
+    [
+      "This room is called the kitchen. In it, you see: \n- a substance called Agnes (it is transparent, and has a density of 10.0 g/cm3)\n- a substance called Lead(II)nitrate (it is transparent, and has a density of 4.2 g/cm3)\n- a substance called Uranium(IV)oxide (it is transparent, and has a density of 11.4 g/cm3)\n- a substance called Water(liquid) (it is transparent, and has a density of 1.0 g/cm3)\n- a substance called You (you are transparent)\n- a substance called the drawer (it is closed)\n- a substance called the fridge (it is closed)\n- a substance called the oven (it is closed)\n- a substance called the wall (it is solid)\n- a substance called the window (it is open)\n- a substance called the sink (it is open)\n- a substance called the table (it is solid)\n- a substance called the thermometer (it is solid)\nYou hear nothing.\nIn this room, you can see a substance called the drawer. The drawer is closed. You can open it. You can also see a substance called the fridge. The fridge is closed. You can open it. You can also see a substance called the oven. The oven is closed. You can open it. You can also see a substance called the window. The window is open. You can see everything beyond the window. You can see a substance called the sink. The sink is open. You can see everything beyond the sink. You can see a substance called the table. You can see a substance called the thermometer.",
+      true
+    ],
+    [
+      "This room is called the kitchen. In it, you see: \n- a substance called Agnes (it is transparent, and has a density of 10.0 g/cm3)\n- a substance called Bismuth(III) nitrate (it is transparent, and has a density of 5.6 g/cm3)\n- a substance called Dirt (it is transparent, and has a density of 0.01 g/cm3)\n- a substance called Earth (it is transparent, and has a density of 0.01 g/cm3)\n- a substance called Fluorine gas (it is transparent, and has a density of 1.0 g/cm3)\n- a substance called Ginger (it is transparent, and has a density of 1.0 g/cm3)\n- a substance called Lead(II) oxide (it is transparent, and has a density of 10.0 g/cm3)\n- a substance called Salt (it is transparent, and has a density of 2.0 g/cm3)\n- a substance called Sugar (it is transparent, and has a density of 1.0 g/cm3)\n- a substance called Uranium(IV) oxide (it is transparent, and has a density of 10.0 g/cm3)\n- a substance called Water (it is transparent, and has a density of 1.0 g/cm3)\n- a substance called Yttrium(II) oxide (it is transparent, and has a density of 10.0 g/cm3)\n- a door (it is closed)\n- a drawer (it is open)\n- a fridge (it is closed)\n- a glass container (it is transparent, and has a density of 1.0 g/cm3). Inside are: \n   - a substance called Lead(II) oxide (it is transparent",
+      false
+    ],
+    [
+      "This room is called the kitchen. In it, you see: \n- a substance called Agnes (it is transparent, and has a density of 10.0 g/cm3)\n- a substance called Bismuth(III) sulphide (it is transparent, and has a density of 10.0 g/cm3)\n- a substance called Dirt (it is transparent, and has a density of 1.0 g/cm3)\n- a substance called Ethyl alcohol (it is transparent, and has a density of 0.8 g/cm3)\n- a substance called Fluorine gas (it is transparent, and has a density of 1.0 g/cm3)\n- a substance called Ginger (it is transparent, and has a density of 1.0 g/cm3)\n- a substance called Lead (it is transparent, and has a density of 11.3 g/cm3)\n- a substance called Salt (it is transparent, and has a density of 2.1 g/cm3)\n- a substance called Silver (it is transparent, and has a density of 10.0 g/cm3)\n- a substance called Water (it is transparent, and has a density of 1.0 g/cm3)\n- a substance called Yolk (it is transparent, and has a density of 1.0 g/cm3)\n- a substance called you (it is transparent, and has a density of 1.0 g/cm3)\nYou also see:\n- a door labelled freezer (it is closed)\n- a door labelled kitchen door (it is closed)\n- a door labelled oven (it is closed)\n- a door labelled refrigerator (it is closed)\n- a glass container called bowl (it is transparent)\n- a glass container called cabinet (it is transparent)\n- a glass container called drawer (it is transparent)\n-",
+      false
+    ],
+    [
+      "This room is called the kitchen. In it, you see: \n- a substance called Agnes (it is solid)\n- a substance called Bismuth (it is liquid)\n- a substance called Earth (it is solid)\n- a substance called Fluorine\n- a substance called Lead (it is solid)\n- a substance called Nickel (it is solid)\n- a substance called Oxygen(gas)\n- a substance called Salt (it is solid)\n- a substance called Silver (it is solid)\n- a substance called Uranium (it is solid)\n- a substance called Water(liquid)\n- the agent\n- a thermometer\nYou also see:\n- a door called freezer door (it is closed)\n- a door called kitchen door (it is closed)\n- a window called kitchen window (it is closed)\nIn this room, you can hear: nothing.",
+      true
+    ],
+    [
+      "The cupboard is now open.",
+      true
+    ],
+    [
+      "The cupboard is now open.",
+      true
+    ],
+    [
+      "The cupboard is now open.",
+      true
+    ],
+    [
+      "The cupboard is now open.",
+      true
+    ],
+    [
+      "The cupboard is now open.",
+      true
+    ],
+    [
+      "The cupboard is now open.",
+      true
+    ],
+    [
+      "The cupboard is now open.",
+      true
+    ],
+    [
+      "The cupboard is now open.",
+      true
+    ],
+    [
+      "You move the metal pot to the inventory.",
+      true
+    ],
+    [
+      "You move the metal pot to the inventory.",
+      true
+    ],
+    [
+      "You move the metal pot to the inventory.",
+      true
+    ]
+  ]
+}

@@ -1,0 +1,125 @@
+{
+  "fixed_mean": {
+    "config": {
+      "model": {
+        "latent_dim": 768,
+        "action_dim": 64,
+        "hidden_dim": 512,
+        "use_layer_norm": true,
+        "observation_pooling": "masked_mean"
+      },
+      "batch_size": 64,
+      "learning_rate": 0.001,
+      "sigreg_weight": 0.0,
+      "updates": 6000,
+      "warmup_updates": 600,
+      "scheduler": "linear_warmup_cosine",
+      "weight_decay": 0.01,
+      "max_grad_norm": 1.0,
+      "seed": 42,
+      "horizon_k": 3,
+      "max_history_tokens": 510,
+      "sigreg_scope": "none",
+      "sigreg_batch_scaling": false,
+      "full_training_corpus": false,
+      "probe_updates": [
+        0,
+        2000,
+        4000,
+        6000
+      ],
+      "sampler_group_size": 128
+    },
+    "architecture": {
+      "model": {
+        "latent_dim": 768,
+        "action_dim": 64,
+        "hidden_dim": 512,
+        "use_layer_norm": true,
+        "observation_pooling": "masked_mean"
+      },
+      "trainable_parameters": {
+        "observation": 0,
+        "action": 855872,
+        "predictor": 1083136
+      },
+      "frozen_backbone_parameters": 149014272,
+      "backbone_frozen": true,
+      "total_trainable_parameters": 1939008
+    },
+    "training_summary": {
+      "complete": true,
+      "planned_trials": 1,
+      "successful_trials": 1,
+      "hardware": {
+        "host": "ip-172-31-27-88",
+        "torch": "2.8.0+cu128",
+        "dtype": "float32",
+        "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+        "gpu_total_gib": 94.972412109375,
+        "cuda": "12.8",
+        "tf32_matmul": false
+      },
+      "training_only": true,
+      "held_out": true,
+      "sigreg_batch_scaling": false,
+      "updates": 6000,
+      "dataset_windows": 18787,
+      "processed_windows": 384000,
+      "final": {
+        "trial_id": "lr0.001_b64_sig0",
+        "learning_rate": 0.001,
+        "batch_size": 64,
+        "sigreg_weight": 0.0,
+        "sigreg_batch_scaling": false,
+        "windows": 384000,
+        "steps": 6000,
+        "status": "ok",
+        "probe": {
+          "prediction_loss": 0.00802296306937933,
+          "sigreg_loss": 0.0,
+          "identity_prediction_loss": 0.12016852262119453,
+          "prediction_over_identity": 0.06676426483722363,
+          "model_mse_per_step": [
+            0.0020208475179970264,
+            0.0026054976042360067,
+            0.003396617869536082
+          ],
+          "scramble_mse_per_step": [
+            0.006780683373411496,
+            0.009949723569055399,
+            0.008543734438717365
+          ],
+          "identity_mse_per_step": [
+            0.022360993549227715,
+            0.042207375168800354,
+            0.05560015390316645
+          ],
+          "latent_avg_std": 0.1804630607366562,
+          "latent_min_std": 0.04904504865407944,
+          "latent_mean_norm": 27.807519912719727,
+          "effective_rank": 29.506467819213867
+        },
+        "median_step_seconds": 0.005063343094661832,
+        "median_collation_seconds": 0.0037416128907352686,
+        "peak_allocated_gib": 1.2016119956970215,
+        "peak_reserved_gib": 1.46875,
+        "trial_seconds": 53.23175119096413,
+        "final_training_prediction_loss": 0.007465484086424112,
+        "final_training_sigreg_loss": 0.0
+      }
+    },
+    "checkpoint_sha256": "7dac8dbc48ccbc95491a0e0a014143d774b4565a1eda06e160072378a2b1c396",
+    "split_sha256": "096bac8898ca4a3fd19f536b30bc9021438a6b2259d412ebebb26090feecfd3a",
+    "backbone": "8949b909ec900327062f0ebf497f51aef5e6f0c8",
+    "dataset_sha256": "ce9c32955ec26cd573ffc83e53c77a1af117ef0fffe337968e60340578f2f683",
+    "test_sha256": "10739d3f24af8c9bef1937b0148ffe4080aeae7a22e5a6d82962737f708e9438",
+    "source_sha256": {
+      "train.py": "63c49885c88fe61d71cd1a6bf5baf2e2d348ed81743a1b8c848d6131ee55835f",
+      "scripts/run_babyai_dist_slices.py": "3f655248924caa0fe29a2b9e0400b32a9f0787f2470d7f3c2e0a747447ea18fb",
+      "scripts/run_babyai_probes.py": "fbc0e48b92f230156fc1a0de4700448350194dcc77f8ae5717b5a702f2007ead",
+      "scripts/train_updates.py": "642bd8e4b2831a0afced13ff9772513c5ebd8d4c8857167e2508321c1ccfe72f",
+      "models/encoders.py": "732ef1caa8a8bae13d400f275092ab784ebf06128c290e27232b813e0e8942a7"
+    }
+  }
+}

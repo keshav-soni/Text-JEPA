@@ -19,18 +19,25 @@ from train_state_probes import fit_linear
 
 
 def inventory_items(state):
-    return [line.strip() for line in state['inventory'].splitlines()[1:]]
+    return [item for line in state['inventory'].splitlines()[1:]
+            if (item := line.strip()) and item.lower() != 'nothing']
 
 
 def load_split(split, manifest, split_ids, tokenizer, budget, horizon):
-    path = ROOT / 'data/scienceworld' / f'{split}.jsonl'
+    data_root = Path(manifest.get('dataset', ROOT / 'data/scienceworld/train.jsonl')).parent
+    path = data_root / f'{split}.jsonl'
     label_path = path.with_name(f'{split}_labels.jsonl')
     if digest(path) != manifest['split_dataset_sha256'][split]:
         raise ValueError(f'{split} trajectories differ from the training run')
     episodes = records(path)
-    labels = {row['trajectory_id']: row['states'] for row in records(label_path)}
-    ids = [ep['task_id'] for ep in episodes]
-    if sorted(ids) != split_ids[f'{split}_game_ids'] or set(ids) != labels.keys():
+    if 'split_labels_sha256' in manifest and digest(label_path) != manifest['split_labels_sha256'][split]:
+        raise ValueError(f'{split} labels differ from the training manifest')
+    label_rows = records(label_path)
+    labels = {row['trajectory_id']: row['states'] for row in label_rows}
+    games = {ep['task_id'] for ep in episodes}
+    tids = {ep['trajectory_id'] for ep in episodes}
+    if (sorted(games) != split_ids[f'{split}_game_ids'] or tids != labels.keys()
+            or len(tids) != len(episodes) or len(labels) != len(label_rows)):
         raise ValueError(f'{split} IDs do not match the run split and labels')
 
     histories, rooms, holding, windows, actions = [], [], [], [], []
@@ -49,7 +56,7 @@ def load_split(split, manifest, split_ids, tokenizer, budget, horizon):
             histories.append(build_history_string(ep['task_desc'], history, budget, tokenizer))
             rooms.append(state['room'])
             items = inventory_items(state)
-            holding.append(bool(items) and items != ['an orange'])
+            holding.append(any(item != 'an orange' for item in items))
         if split != 'train':
             for t in range(len(steps) - horizon):
                 windows.append((offset + t, offset + t + horizon))
@@ -127,11 +134,44 @@ def score(probes, labels, starts, ends, features):
                 accuracy = float((y == pred).mean()) if len(y) else None
                 row = dict(target=target, method=method, subset=subset, windows=len(y), accuracy=accuracy)
                 if binary and len(y):
-                    row.update(positive_windows=int(y.sum()), **{
-                        key: value for key, value in binary_metrics(y, pred).items()
-                        if key in ('balanced_accuracy', 'macro_f1')
-                    })
+                    metrics = binary_metrics(y, pred)
+                    row.update(positive_windows=int(y.sum()), positive_f1=metrics['micro_f1'],
+                               balanced_accuracy=metrics['balanced_accuracy'], macro_f1=metrics['macro_f1'])
+                elif len(y):
+                    classes = np.union1d(probe['vocabulary'], y)
+                    metrics = binary_metrics(y[:, None] == classes, pred[:, None] == classes)
+                    row['macro_f1'] = metrics['macro_f1']
                 rows.append(row)
+    return rows
+
+
+@torch.inference_mode()
+def score_rollout_curve(model, tokenizer, observed, labels, edges, actions, probes,
+                        max_horizon, batch_size, device):
+    """Read each eligible origin at h=0, then advance with recorded commands only."""
+    starts = np.arange(len(observed))
+    ends = starts.copy()
+    successor = np.full(len(starts), -1)
+    commands = list(dict.fromkeys(window[0] for window in actions))
+    command_id = {cmd: i for i, cmd in enumerate(commands)}
+    ids = np.full(len(starts), -1)
+    for (src, dst), (action,) in zip(edges, actions, strict=True):
+        successor[src] = dst
+        ids[src] = command_id[action]
+    encoded = torch.from_numpy(encode(commands, tokenizer, model.encoders.encode_action,
+                                      32, batch_size, device)).to(device)
+    predicted = torch.from_numpy(observed).to(device)
+    rows = []
+    for h in range(max_horizon + 1):
+        methods = {'forecast': predicted.cpu().numpy(), 'observed_endpoint': observed[ends],
+                   'unchanged_start': observed[starts]}
+        rows.extend(dict(horizon=h, **row) for row in score(probes, labels, starts, ends, methods))
+        keep = np.flatnonzero(successor[ends] >= 0)
+        if h == max_horizon or not len(keep):
+            break
+        source = ends[keep]
+        predicted = model.predictor(predicted[keep], encoded[ids[source]])
+        starts, ends = starts[keep], successor[source]
     return rows
 
 
@@ -143,9 +183,10 @@ def main():
     parser.add_argument('--split', choices=('dev', 'test'), default='dev')
     parser.add_argument('--device', default='cuda' if torch.cuda.is_available() else 'cpu')
     parser.add_argument('--batch-size', type=int, default=8)
+    parser.add_argument('--max-horizon', type=int, help='Score every horizon starting at zero')
     args = parser.parse_args()
-    if args.batch_size < 1:
-        parser.error('--batch-size must be positive')
+    if args.batch_size < 1 or (args.max_horizon is not None and args.max_horizon < 0):
+        parser.error('Expected a positive batch size and a nonnegative horizon')
     torch.set_num_threads(4)
     device = torch.device(args.device)
 
@@ -176,21 +217,29 @@ def main():
     features, labels = {}, {}
     for split in ('train', args.split):
         histories, labels[split], windows, actions = load_split(
-            split, manifest, split_ids, tokenizer, budget, horizon
+            split, manifest, split_ids, tokenizer, budget, 1 if args.max_horizon is not None else horizon
         )
         print(f'Encoding {len(histories)} {split} states', flush=True)
-        features[split] = encode(histories, tokenizer, model.encoders.encode_observation,
-                                 context, args.batch_size, device)
+        unique = dict.fromkeys(histories)
+        indices = {text: i for i, text in enumerate(unique)}
+        vectors = encode(list(unique), tokenizer, model.encoders.encode_observation,
+                         context, args.batch_size, device)
+        features[split] = vectors[[indices[text] for text in histories]]
     probes = fit_probes(features['train'], labels['train'], args.out)
-    starts, ends = np.array(windows).T
     observed = features[args.split]
-    predictions = forecast(model, observed[starts], actions, tokenizer, args.batch_size, device)
-    rows = score(probes, labels[args.split], starts, ends,
-                 {'unchanged_start': observed[starts], 'observed_endpoint': observed[ends],
-                  'forecast': predictions})
+    if args.max_horizon is not None:
+        rows = score_rollout_curve(model, tokenizer, observed, labels[args.split], windows, actions,
+                                   probes, args.max_horizon, args.batch_size, device)
+    else:
+        starts, ends = np.array(windows).T
+        predictions = forecast(model, observed[starts], actions, tokenizer, args.batch_size, device)
+        rows = score(probes, labels[args.split], starts, ends,
+                     {'unchanged_start': observed[starts], 'observed_endpoint': observed[ends],
+                      'forecast': predictions})
     save(args.out / 'metrics.json', dict(checkpoint_sha256=digest(args.checkpoint),
          updates=checkpoint['completed_updates'], smoke=manifest['smoke'], split=args.split,
-         horizon=horizon, training_states=len(features['train']), evaluation_states=len(observed),
+         horizon=horizon, max_evaluation_horizon=args.max_horizon,
+         training_states=len(features['train']), evaluation_states=len(observed),
          training_split_sha256=manifest['split_sha256'], metrics=rows))
     print(f'Saved probe metrics to {args.out / "metrics.json"}')
 

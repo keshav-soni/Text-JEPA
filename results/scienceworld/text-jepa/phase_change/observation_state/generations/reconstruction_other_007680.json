@@ -1,0 +1,517 @@
+{
+  "inputs_sha256": "6e040c19d6a1b5879e8a852637d88ada11875cf9c5fd0257ef9d9d4ca493b665",
+  "values": [
+    [
+      "You hold a thermometer.",
+      true
+    ],
+    [
+      "You hold a thermometer.",
+      true
+    ],
+    [
+      "you are holding the meat thermometer",
+      true
+    ],
+    [
+      "you have just poured the contents of the beaker into the kettle.",
+      true
+    ],
+    [
+      "you are holding a thermometer",
+      true
+    ],
+    [
+      "you are holding a thermometer",
+      true
+    ],
+    [
+      "You are holding a thermometer.",
+      true
+    ],
+    [
+      "You are holding a chemical flask.",
+      true
+    ],
+    [
+      "You are holding a chemical flask.",
+      true
+    ],
+    [
+      "You are holding a chemical flask.",
+      true
+    ],
+    [
+      "You are holding a chemical flask.",
+      true
+    ],
+    [
+      "you are holding a chemical flask",
+      true
+    ],
+    [
+      "You are holding a flask.",
+      true
+    ],
+    [
+      "liquid metal (sodium)",
+      true
+    ],
+    [
+      "You receive a thermometer.",
+      true
+    ],
+    [
+      "You heat the metal pot.",
+      true
+    ],
+    [
+      "You hold a thermometer.",
+      true
+    ],
+    [
+      "You hold a thermometer.",
+      true
+    ],
+    [
+      "You are holding a thermometer.",
+      true
+    ],
+    [
+      "you have just poured the contents of the beaker into the kettle.",
+      true
+    ],
+    [
+      "you are holding a thermometer",
+      true
+    ],
+    [
+      "you are holding a thermometer",
+      true
+    ],
+    [
+      "You are holding a thermometer.",
+      true
+    ],
+    [
+      "You are holding a chemical flask.",
+      true
+    ],
+    [
+      "You are holding a chemical flask.",
+      true
+    ],
+    [
+      "You are holding a chemical flask.",
+      true
+    ],
+    [
+      "You are holding a chemical flask.",
+      true
+    ],
+    [
+      "You are holding a chemical flask.",
+      true
+    ],
+    [
+      "liquid lead (Pb)",
+      true
+    ],
+    [
+      "liquid metal (sodium)",
+      true
+    ],
+    [
+      "You are holding a thermometer.",
+      true
+    ],
+    [
+      "You heat the metal pot.",
+      true
+    ],
+    [
+      "You receive a thermometer.",
+      true
+    ],
+    [
+      "You hold a thermometer.",
+      true
+    ],
+    [
+      "You are holding a thermometer.",
+      true
+    ],
+    [
+      "You are holding a thermometer.",
+      true
+    ],
+    [
+      "you are holding a thermometer",
+      true
+    ],
+    [
+      "you are holding a thermometer",
+      true
+    ],
+    [
+      "You are holding a thermometer.",
+      true
+    ],
+    [
+      "You are holding a chemical flask.",
+      true
+    ],
+    [
+      "You are holding a chemical flask.",
+      true
+    ],
+    [
+      "You are holding a chemical flask.",
+      true
+    ],
+    [
+      "You are holding a chemical flask.",
+      true
+    ],
+    [
+      "You are holding a substance called 'liquid metal'.",
+      true
+    ],
+    [
+      "You are holding a flask.",
+      true
+    ],
+    [
+      "liquid metal (sodium)",
+      true
+    ],
+    [
+      "You are holding a thermometer.",
+      true
+    ],
+    [
+      "You heat the metal pot.",
+      true
+    ],
+    [
+      "You receive a thermometer.",
+      true
+    ],
+    [
+      "You receive a thermometer.",
+      true
+    ],
+    [
+      "You are holding a thermometer.",
+      true
+    ],
+    [
+      "you are holding a thermometer",
+      true
+    ],
+    [
+      "you are holding a thermometer",
+      true
+    ],
+    [
+      "you are holding a thermometer",
+      true
+    ],
+    [
+      "You are holding a thermometer.",
+      true
+    ],
+    [
+      "You are holding a chemical flask.",
+      true
+    ],
+    [
+      "You are holding a chemical flask.",
+      true
+    ],
+    [
+      "You are holding a chemical flask.",
+      true
+    ],
+    [
+      "You are holding a chemical flask.",
+      true
+    ],
+    [
+      "You are holding a chemical flask.",
+      true
+    ],
+    [
+      "liquid lead (Pb)",
+      true
+    ],
+    [
+      "liquid metal (sodium)",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "You move to the outside.",
+      true
+    ],
+    [
+      "You move to the outside.",
+      true
+    ],
+    [
+      "You move to the outside.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "You move to the kitchen.",
+      true
+    ],
+    [
+      "You move to the kitchen.",
+      true
+    ],
+    [
+      "You move to the kitchen.",
+      true
+    ],
+    [
+      "You move to the kitchen.",
+      true
+    ],
+    [
+      "You move to the kitchen.",
+      true
+    ],
+    [
+      "You move the thermometer to the inventory.",
+      true
+    ],
+    [
+      "You move the thermometer to the inventory.",
+      true
+    ],
+    [
+      "You move the thermometer to the inventory.",
+      true
+    ],
+    [
+      "You move the thermometer to the inventory.",
+      true
+    ],
+    [
+      "You move the thermometer to the inventory.",
+      true
+    ],
+    [
+      "You move the thermometer to the inventory.",
+      true
+    ],
+    [
+      "You move the thermometer to the inventory.",
+      true
+    ],
+    [
+      "You focus on the thermometer.",
+      true
+    ],
+    [
+      "You focus on the thermometer.",
+      true
+    ],
+    [
+      "You focus on the thermometer.",
+      true
+    ],
+    [
+      "You focus on the thermometer.",
+      true
+    ],
+    [
+      "You focus on the thermometer.",
+      true
+    ],
+    [
+      "You focus on the thermometer.",
+      true
+    ],
+    [
+      "You focus on the thermometer.",
+      true
+    ],
+    [
+      "You focus on the thermometer.",
+      true
+    ],
+    [
+      "The cupboard is now open.",
+      true
+    ],
+    [
+      "This experiment is now in the end state. The following observation is made:\n\nYou have moved the thermometer to the left.",
+      true
+    ],
+    [
+      "This experiment is now in the end state. The observation is:\n\nYou have moved the thermometer to the sink.",
+      true
+    ],
+    [
+      "This experiment is now in the end state. The observation is:\n\nYou have moved the thermometer to the sink.",
+      true
+    ],
+    [
+      "This experiment is now in the end state. The observation is:\n\nYou have moved the thermometer to the sink.",
+      true
+    ],
+    [
+      "This is the observation for the state \"this is the observation for the state 'this is the observation for the state 'this is the observation for the state 'this is the observation for the state 'this is the observation for the state 'this is the observation for the state 'this is the observation for the state 'this is the observation for the state 'this is the observation for the state 'this is the observation for the state 'this is the observation for the state 'this is the observation for the state 'this is the observation for the state 'this is the observation for the state 'this is the observation for the state 'this is the observation for the state 'this is the observation for the state 'this is the observation for the state 'this is the observation for the state 'this is the observation for the state 'this is the observation for the state 'this is the observation for the state 'this is the observation for the state 'this is the observation for the state 'this is the observation for the state 'this is the observation for the state 'this is the observation for the state 'this is the observation for the state 'this is the observation for the state 'this is the observation for the state 'this is the observation for the state 'this is the observation for the state 'this is the observation for the state 'this is the observation for the state 'this is the observation for the state 'this is the observation for the state 'this is the observation for the state 'this is the observation for the state 'this is the observation for the state 'this is the observation for the state 'this is the observation for the state 'this is the observation for the state 'this is the observation for the state 'this is the observation for the state 'this is the observation for the state 'this is the observation for the state 'this is the observation for the state 'this is the",
+      false
+    ],
+    [
+      "This experiment is about the process of making a cup of coffee. The state \"this is the end\" indicates that the experiment has been completed successfully. The final observation is that the coffee has been made, and the process is complete. The experiment is over, and the coffee is ready to be enjoyed. The final observation is that the coffee is made and the experiment is complete.",
+      true
+    ],
+    [
+      "This experiment involves a chemical process where a substance called \"lead\" is being studied. The process involves heating a substance called \"lead(II) nitrate\" in a crucible. The lead(II) nitrate is heated in the presence of air, and the lead(II) nitrate decomposes into lead(II) oxide, nitrogen dioxide, and oxygen. The lead(II) oxide is then collected and further processed. The process is carried out in a controlled environment to ensure that the reactions proceed as expected. The lead(II) nitrate is heated in a crucible, and the resulting products are collected and analyzed. The process is repeated to ensure consistency and accuracy in the results. The lead(II) nitrate is heated in a crucible, and the resulting products are collected and analyzed. The process is repeated to ensure consistency and accuracy in the results.",
+      true
+    ],
+    [
+      "The oven is now focused on.",
+      true
+    ],
+    [
+      "The oven is now focused on.",
+      true
+    ],
+    [
+      "The freezer is now open.",
+      true
+    ],
+    [
+      "The freezer is now open.",
+      true
+    ],
+    [
+      "The freezer is now open.",
+      true
+    ],
+    [
+      "The freezer is now open.",
+      true
+    ],
+    [
+      "The freezer is now open.",
+      true
+    ],
+    [
+      "The freezer is now open.",
+      true
+    ],
+    [
+      "The cupboard is now open.",
+      true
+    ],
+    [
+      "The kettle is now focused on.",
+      true
+    ],
+    [
+      "The cupboard is now open.",
+      true
+    ],
+    [
+      "The oven is now focused on.",
+      true
+    ],
+    [
+      "The freezer is now open.",
+      true
+    ],
+    [
+      "The freezer is now open.",
+      true
+    ],
+    [
+      "The freezer is now open.",
+      true
+    ],
+    [
+      "The freezer is now open.",
+      true
+    ],
+    [
+      "The freezer is already activated.",
+      true
+    ],
+    [
+      "The pot is now focused on.",
+      true
+    ],
+    [
+      "The freezer is now open.",
+      true
+    ],
+    [
+      "The jar is now focused on.",
+      true
+    ],
+    [
+      "The freezer is now open.",
+      true
+    ],
+    [
+      "The freezer is now open.",
+      true
+    ],
+    [
+      "The freezer is now open.",
+      true
+    ],
+    [
+      "The freezer is now open.",
+      true
+    ],
+    [
+      "The kettle is focused on.",
+      true
+    ],
+    [
+      "The compound is focused on.",
+      true
+    ],
+    [
+      "liquid focus",
+      true
+    ],
+    [
+      "focus on the unknown substance 'shallow'",
+      true
+    ],
+    [
+      "focus on the unknown substance 'shallow'",
+      true
+    ]
+  ]
+}

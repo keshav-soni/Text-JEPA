@@ -1,0 +1,517 @@
+{
+  "inputs_sha256": "6a04c198bd89152cba22eafd70a8f46538148584a3a37992c6dfcc98be78d5c0",
+  "values": [
+    [
+      "The metal door opens.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "You move the object to the front of the door.",
+      true
+    ],
+    [
+      "You move the object to the front of the door.",
+      true
+    ],
+    [
+      "You move towards the west.",
+      true
+    ],
+    [
+      "The metal door is now open.",
+      true
+    ],
+    [
+      "The metal door is now open.",
+      true
+    ],
+    [
+      "The metal door is now open.",
+      true
+    ],
+    [
+      "The metal door is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The blast furnace is now open.",
+      true
+    ],
+    [
+      "The blast furnace is now open.",
+      true
+    ],
+    [
+      "You look at the metal door. It is now open.",
+      true
+    ],
+    [
+      "You look at the object and realize it is a metal jar.",
+      true
+    ],
+    [
+      "You focus on the substance.",
+      true
+    ],
+    [
+      "A substance called 'moisture' is being observed.",
+      true
+    ],
+    [
+      "You focus on the substance.",
+      true
+    ],
+    [
+      "You focus on the object.",
+      true
+    ],
+    [
+      "You focus on the object.",
+      true
+    ],
+    [
+      "You focus on the object.",
+      true
+    ],
+    [
+      "The metal door is now open.",
+      true
+    ],
+    [
+      "The metal pot is placed on the workbench.",
+      true
+    ],
+    [
+      "The substance is measured to be 100% pure.",
+      true
+    ],
+    [
+      "The substance is a liquid.",
+      true
+    ],
+    [
+      "The substance is a liquid.",
+      true
+    ],
+    [
+      "The substance is a liquid.",
+      true
+    ],
+    [
+      "The substance is a liquid.",
+      true
+    ],
+    [
+      "The substance is a liquid.",
+      true
+    ],
+    [
+      "The metal door opens.",
+      true
+    ],
+    [
+      "You look at the metal door. It is now open.",
+      true
+    ],
+    [
+      "The metal cup is a liquid.",
+      true
+    ],
+    [
+      "A mixture of liquid and solid substances.",
+      true
+    ],
+    [
+      "A substance called water is produced.",
+      true
+    ],
+    [
+      "A substance called water is being observed.",
+      true
+    ],
+    [
+      "A substance called water.",
+      true
+    ],
+    [
+      "A substance called water.",
+      true
+    ],
+    [
+      "The oven is now set to 250\u00b0C.",
+      true
+    ],
+    [
+      "The laboratory's door is closed.",
+      true
+    ],
+    [
+      "The metal pot is placed on the counter.",
+      true
+    ],
+    [
+      "the thermometer indicates that the temperature is 123\u00b0C",
+      true
+    ],
+    [
+      "the thermometer indicates that the temperature is 123\u00b0C",
+      true
+    ],
+    [
+      "The thermometer indicates that the temperature is 100\u00b0C.",
+      true
+    ],
+    [
+      "the thermometer indicates that the temperature is 123\u00b0C",
+      true
+    ],
+    [
+      "the thermometer indicates that the temperature is 123\u00b0C",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "You move to the hallway.",
+      true
+    ],
+    [
+      "You move to the hallway.",
+      true
+    ],
+    [
+      "You move to the hallway.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "You move to the kitchen.",
+      true
+    ],
+    [
+      "You move to the kitchen.",
+      true
+    ],
+    [
+      "You move to the kitchen.",
+      true
+    ],
+    [
+      "You move to the kitchen.",
+      true
+    ],
+    [
+      "You move to the kitchen.",
+      true
+    ],
+    [
+      "You move the thermometer to the inventory.",
+      true
+    ],
+    [
+      "You move the thermometer to the inventory.",
+      true
+    ],
+    [
+      "You move the thermometer to the inventory.",
+      true
+    ],
+    [
+      "You move the thermometer to the inventory.",
+      true
+    ],
+    [
+      "You move the thermometer to the inventory.",
+      true
+    ],
+    [
+      "You move the thermometer to the inventory.",
+      true
+    ],
+    [
+      "You move the thermometer to the inventory.",
+      true
+    ],
+    [
+      "You focus on the thermometer.",
+      true
+    ],
+    [
+      "You focus on the thermometer.",
+      true
+    ],
+    [
+      "You focus on the thermometer.",
+      true
+    ],
+    [
+      "You focus on the thermometer.",
+      true
+    ],
+    [
+      "You focus on the thermometer.",
+      true
+    ],
+    [
+      "You focus on the thermometer.",
+      true
+    ],
+    [
+      "You focus on the thermometer.",
+      true
+    ],
+    [
+      "You focus on the thermometer.",
+      true
+    ],
+    [
+      "You move the spoon to the left.",
+      true
+    ],
+    [
+      "This box is transparent. It contains nothing.",
+      true
+    ],
+    [
+      "This box is transparent. It contains nothing. The surrounding environment contains:\n- a thermometer in the kitchen\n- a clock in the living room\n- a bowl in the kitchen\n- a chair in the living room\n- a window in the living room\n- a sink in the kitchen\n- a freezer in the kitchen\n- a cupboard in the kitchen\n- a oven in the kitchen\n- a microwave in the kitchen\n- a drawer in the kitchen\n- a cardboard box in the kitchen\n- a radiation detector in the living room\n- a thermometer in the living room\n- a unknown substance (bismuth) in the living room\n- a unknown substance (lead) in the living room\n- a unknown substance (silver) in the living room\n- a unknown substance (plutonium) in the living room\n- a unknown substance (radon) in the living room\n- a unknown substance (thorium) in the living room\n- a unknown substance (uranium) in the living room\n- a unknown substance (zinc) in the living room\n- a unknown substance (aluminium) in the living room\n- a unknown substance (copper) in the living room\n- a unknown substance (iron) in the living room\n- a unknown substance (nickel) in the living room\n- a unknown substance (sodium) in the living room\n- a unknown substance (magnesium) in the living room\n- a unknown substance (calcium) in the living room\n- a unknown substance (strontium) in the living room\n- a unknown substance (barium) in the living room\n- a unknown substance (lead) in the living room\n- a unknown substance (radon) in the living room\n- a unknown substance (thorium) in the living room\n- a unknown substance (uran",
+      false
+    ],
+    [
+      "This box is transparent. It contains nothing. The surrounding environment contains a thermometer, a sink, and a fridge. The thermometer is on the north of the sink. The sink is on the north of the fridge. The sink is on the north of the kitchen counter. The fridge is on the north of the kitchen counter. The kitchen counter is on the north of the observation room. The observation room is on the north of the unknown room. The unknown room is on the north of the unknown room. The unknown room is on the east of the observation room. The unknown room is on the west of the observation room. The unknown room is on the south of the observation room. The unknown room is on the north of the unknown room. The unknown room is on the east of the unknown room. The unknown room is on the west of the unknown room. The unknown room is on the south of the unknown room. The unknown room is on the north of the unknown room. The unknown room is on the east of the unknown room. The unknown room is on the west of the unknown room. The unknown room is on the south of the unknown room. The unknown room is on the north of the unknown room. The unknown room is on the east of the unknown room. The unknown room is on the west of the unknown room. The unknown room is on the south of the unknown room. The unknown room is on the north of the unknown room. The unknown room is on the east of the unknown room. The unknown room is on the west of the unknown room. The unknown room is on the south of the unknown room. The unknown room is on the north of the unknown room. The unknown room is on the east of the unknown room. The unknown room is on the west of the unknown room. The unknown room is on the south of the unknown room. The unknown room is on the north of the unknown",
+      false
+    ],
+    [
+      "This box is transparent. It contains nothing. The surrounding area contains nothing. The observer is located at (0, 0). The observer's face is facing north. The observer's right hand is free. The observer's left hand is free. There is a box at (0, 1). There is a box at (0, 2). There is a box at (0, 3). There is a box at (0, 4). There is a box at (0, 5). There is a box at (0, 6). There is a box at (0, 7). There is a box at (0, 8). There is a box at (0, 9). There is a box at (0, 10). There is a box at (0, 11). There is a box at (0, 12). There is a box at (0, 13). There is a box at (0, 14). There is a box at (0, 15). There is a box at (0, 16). There is a box at (0, 17). There is a box at (0, 18). There is a box at (0, 19). There is a box at (0, 20). There is a box at (0, 21). There is a box at (0, 22). There is a box at (0, 23). There is a box at (0, 24). There is a box at (0, 25). There is a box at (0, 26). There is a box at (0, 27). There is a box at (0, 28). There is a box at (0, 2",
+      false
+    ],
+    [
+      "You hear the sound of a thermometer being turned on.",
+      true
+    ],
+    [
+      "You move the lead cup to the oven.",
+      true
+    ],
+    [
+      "You move the lead cup to the oven.",
+      true
+    ],
+    [
+      "The freezer is now open.",
+      true
+    ],
+    [
+      "The freezer is now open.",
+      true
+    ],
+    [
+      "The freezer is now open.",
+      true
+    ],
+    [
+      "The freezer is now open.",
+      true
+    ],
+    [
+      "The freezer is now open.",
+      true
+    ],
+    [
+      "The freezer is now open.",
+      true
+    ],
+    [
+      "The oven is now open.",
+      true
+    ],
+    [
+      "The freezer is now open.",
+      true
+    ],
+    [
+      "The cupboard is now open.",
+      true
+    ],
+    [
+      "The cupboard is now open.",
+      true
+    ],
+    [
+      "The drawer is now open.",
+      true
+    ],
+    [
+      "The freezer is now open.",
+      true
+    ],
+    [
+      "The freezer is now open.",
+      true
+    ],
+    [
+      "The fridge is now open.",
+      true
+    ],
+    [
+      "The fridge is already open.",
+      true
+    ],
+    [
+      "The oven is already present.",
+      true
+    ],
+    [
+      "The freezer is already activated.",
+      true
+    ],
+    [
+      "The pot is observed.",
+      true
+    ],
+    [
+      "The freezer is now open.",
+      true
+    ],
+    [
+      "The freezer is now open.",
+      true
+    ],
+    [
+      "The freezer is now open.",
+      true
+    ],
+    [
+      "The freezer is now open.",
+      true
+    ],
+    [
+      "The freezer is now open.",
+      true
+    ],
+    [
+      "The freezer is now open.",
+      true
+    ],
+    [
+      "The observed object is \"age\", and it is being focused on.",
+      true
+    ],
+    [
+      "observed: focus on the 'focus' element.",
+      true
+    ],
+    [
+      "liquid copper",
+      true
+    ],
+    [
+      "liquid focus",
+      true
+    ],
+    [
+      "liquid focus",
+      true
+    ],
+    [
+      "The observed environment is: \"focus\".",
+      true
+    ],
+    [
+      "The observed environment is: \"focus\".",
+      true
+    ],
+    [
+      "The observed environment is focused on the 'focus' element, which is a key part of the environment. The state indicates that the environment is being observed with a specific focus on this element. The observation text is: \"focus\".",
+      true
+    ],
+    [
+      "The cupboard is already open.",
+      true
+    ],
+    [
+      "The cupboard is already open.",
+      true
+    ],
+    [
+      "The observed environment is: \"focus\".",
+      true
+    ],
+    [
+      "The observed substance is focused on.",
+      true
+    ],
+    [
+      "The substance is observed to be focused on.",
+      true
+    ],
+    [
+      "The observed substance is focused on (undiscovered).",
+      true
+    ],
+    [
+      "The observed item is \"focus\".",
+      true
+    ],
+    [
+      "The observed environment is: \"focus\".",
+      true
+    ],
+    [
+      "You move the ice cream to the freezer.",
+      true
+    ],
+    [
+      "You move the ice cream to the freezer.",
+      true
+    ],
+    [
+      "You decide to move the metal spoon to the freezer.",
+      true
+    ],
+    [
+      "you decide to focus on the substance 'moder' and observe its behavior.",
+      true
+    ],
+    [
+      "you decide to focus on the substance 'moder' and observe its behavior.",
+      true
+    ],
+    [
+      "You decide to focus on the ice cream.",
+      true
+    ]
+  ]
+}

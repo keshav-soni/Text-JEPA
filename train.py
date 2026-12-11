@@ -83,8 +83,11 @@ def train_epoch(
     for batch in tqdm(dataloader, desc="Training", leave=False):
         optimizer.zero_grad()
 
-        if 'cached_states' in batch:
-            z_0, *targ_latents_list = [model.encoders.obs_head(x, mask) for x, mask in batch['cached_states']]
+        if 'cached_actions' in batch:
+            if 'pooled_states' in batch:
+                z_0, *targ_latents_list = batch['pooled_states']
+            else:
+                z_0, *targ_latents_list = [model.encoders.obs_head(x, mask) for x, mask in batch['cached_states']]
             action_latents = torch.stack([model.encoders.action_head(x, mask)
                                           for x, mask in batch['cached_actions']], dim=1)
             predicted_latents = model.rollout(z_0, action_latents)

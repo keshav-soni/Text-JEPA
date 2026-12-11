@@ -1,0 +1,189 @@
+{
+  "inputs_sha256": "9e9398bc76e6a3c079bf1b85c6e9430db7189941c68aecac909d1c154cf79e33",
+  "values": [
+    [
+      "the thermometer measures a temperature of 2 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 0 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of -3 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 0 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 0 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 0 degrees celsius",
+      true
+    ],
+    [
+      "thermometer",
+      true
+    ],
+    [
+      "a substance called mercury",
+      true
+    ],
+    [
+      "a substance called mercury",
+      true
+    ],
+    [
+      "a substance called water",
+      true
+    ],
+    [
+      "a substance called water",
+      true
+    ],
+    [
+      "a substance called water",
+      true
+    ],
+    [
+      "a substance called water",
+      true
+    ],
+    [
+      "a substance called water",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 4 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 6 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of -4 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of -4 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of -3 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of -4 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of -3 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 0 degrees celsius",
+      true
+    ],
+    [
+      "a substance called 'thermometer' is measured",
+      true
+    ],
+    [
+      "a substance called mercury",
+      true
+    ],
+    [
+      "a substance called mercury",
+      true
+    ],
+    [
+      "a substance called mercury",
+      true
+    ],
+    [
+      "a substance called mercury",
+      true
+    ],
+    [
+      "a substance called mercury",
+      true
+    ],
+    [
+      "a substance called mercury",
+      true
+    ],
+    [
+      "a substance called mercury",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of -4 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of -6 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of -4 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of -5 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of -4 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of -4 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of -4 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of -4 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a substance that is a moderator, indicating that the temperature is a modifier.",
+      true
+    ],
+    [
+      "a substance called mercury",
+      true
+    ],
+    [
+      "a substance called a thermometer",
+      true
+    ],
+    [
+      "a substance called a thermometer",
+      true
+    ],
+    [
+      "a substance called amber",
+      true
+    ],
+    [
+      "a substance called amber spectrometer",
+      true
+    ],
+    [
+      "a substance called mercury",
+      true
+    ],
+    [
+      "a substance called mercury",
+      true
+    ]
+  ]
+}

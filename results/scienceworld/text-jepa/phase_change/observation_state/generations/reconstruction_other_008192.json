@@ -1,0 +1,517 @@
+{
+  "inputs_sha256": "6acf444d5a61f7bf4305176039fc5f8baaa34d80004cb48b3d090af452626eb2",
+  "values": [
+    [
+      "the thermometer measures a temperature of 2 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 2 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 3 degrees celsius",
+      true
+    ],
+    [
+      "a substance called 'thermometer'",
+      true
+    ],
+    [
+      "a substance called water",
+      true
+    ],
+    [
+      "a substance called water",
+      true
+    ],
+    [
+      "a substance called mercury",
+      true
+    ],
+    [
+      "a substance called water",
+      true
+    ],
+    [
+      "a substance called mercury",
+      true
+    ],
+    [
+      "a substance called water",
+      true
+    ],
+    [
+      "a substance called water",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 4 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 4 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 2 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 0 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 0 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 1 degree celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 1 degree celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 2 degrees celsius",
+      true
+    ],
+    [
+      "a liquid thermometer",
+      true
+    ],
+    [
+      "a substance called water",
+      true
+    ],
+    [
+      "a substance called water",
+      true
+    ],
+    [
+      "a substance called water",
+      true
+    ],
+    [
+      "a substance called water",
+      true
+    ],
+    [
+      "a substance called water",
+      true
+    ],
+    [
+      "a substance called water",
+      true
+    ],
+    [
+      "a substance called water",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 4 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 4 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 0 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 0 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 0 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 0 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 0 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 0 degrees celsius",
+      true
+    ],
+    [
+      "a substance called 'thermometer' is observed.",
+      true
+    ],
+    [
+      "a substance called mercury",
+      true
+    ],
+    [
+      "a substance called water",
+      true
+    ],
+    [
+      "a substance called water",
+      true
+    ],
+    [
+      "a substance called water",
+      true
+    ],
+    [
+      "a substance called water",
+      true
+    ],
+    [
+      "a substance called water",
+      true
+    ],
+    [
+      "a substance called water",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 4 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 5 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 0 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 0 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 0 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 0 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 0 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 0 degrees celsius",
+      true
+    ],
+    [
+      "a substance called 'thermometer'",
+      true
+    ],
+    [
+      "a substance called mercury",
+      true
+    ],
+    [
+      "a substance called mercury",
+      true
+    ],
+    [
+      "a substance called mercury",
+      true
+    ],
+    [
+      "a substance called water",
+      true
+    ],
+    [
+      "a substance called water",
+      true
+    ],
+    [
+      "a substance called water",
+      true
+    ],
+    [
+      "a substance called water",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of -4 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of -5 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of -4 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of -4 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of -4 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of -4 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of -4 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of -4 degrees celsius",
+      true
+    ],
+    [
+      "The observation is: \"the substance is a trigger\"",
+      true
+    ],
+    [
+      "a substance called mercury",
+      true
+    ],
+    [
+      "a substance called a substance called a substance called a substance called a substance called a substance called a substance called a substance called a substance called a substance called a substance called a substance called a substance called a substance called a substance called a substance called a substance called a substance called a substance called a substance called a substance called a substance called a substance called a substance called a substance called a substance called a substance called a substance called a substance called a substance called a substance called a substance called a substance called a substance called a substance called a substance called a substance called a substance called a substance called a substance called a substance called a substance called a substance called a substance called a substance called a substance called a substance called a substance called a substance called a substance called a substance called a substance called a substance called a substance called a substance called a substance called a substance called a substance called a substance called a substance called a substance called a substance called a substance called a substance called a substance called a substance called a substance called a substance called a substance called a substance called a substance called a substance called a substance called a substance called a substance called a substance called a substance called a substance called a substance called a substance called a substance called a substance called a substance called a substance called a substance called a substance called a substance called a substance called a substance called a substance called a substance called a substance called a substance called a substance called a substance called a substance called a substance called a substance called a substance called a substance called a substance called a substance called a substance called a substance called a substance called a substance called a substance called a substance called a substance called a substance called a substance called a substance called a substance called a substance called a substance called a substance called a substance called a substance called a substance called a substance called a substance called a substance called a substance called a substance called a substance called a substance called a substance called a substance called a substance called",
+      false
+    ],
+    [
+      "a substance called mercury",
+      true
+    ],
+    [
+      "a substance called mercury",
+      true
+    ],
+    [
+      "a substance called mercury",
+      true
+    ],
+    [
+      "a substance called mercury",
+      true
+    ],
+    [
+      "a substance called mercury",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "You move to the kitchen.",
+      true
+    ],
+    [
+      "You move to the kitchen.",
+      true
+    ],
+    [
+      "You move to the kitchen.",
+      true
+    ],
+    [
+      "You move the thermometer to the inventory.",
+      true
+    ],
+    [
+      "You move the thermometer to the inventory.",
+      true
+    ],
+    [
+      "You focus on the thermometer.",
+      true
+    ],
+    [
+      "You focus on the thermometer.",
+      true
+    ],
+    [
+      "You focus on the thermometer.",
+      true
+    ],
+    [
+      "You focus on the thermometer.",
+      true
+    ],
+    [
+      "You focus on the thermometer.",
+      true
+    ],
+    [
+      "You focus on the thermometer.",
+      true
+    ],
+    [
+      "You focus on the thermometer.",
+      true
+    ],
+    [
+      "You focus on the thermometer.",
+      true
+    ],
+    [
+      "You focus on the thermometer.",
+      true
+    ],
+    [
+      "The cupboard is now open.",
+      true
+    ],
+    [
+      "This room is called the kitchen. There are 10 objects in this room:\n\nThe following objects are present:\n- Agnes (a substance)\n- glass beaker (a container)\n- mercury (a substance)\n- oil (a substance)\n- plastic spoon\n- red substance (a substance)\n- sink (a container)\n- thermometer (a tool)\n- unknown substance (a substance)\n- yellow substance (a substance)\n\nThe following substances are present:\n- Agnes (a substance)\n- mercury (a substance)\n- oil (a substance)\n- red substance (a substance)\n- unknown substance (a substance)\n- yellow substance (a substance)\n\nThe surrounding area:\n- The north of the kitchen is a hallway.\n- The south of the kitchen is a freezer.\n- The west of the kitchen is a stairway.\n- The east of the kitchen is a door to the living room.\n\nThe agent is in the kitchen. The agent's hands are free. The agent is not holding anything. The agent is not wearing anything. The agent is not in a container. The agent is not in a room that is closed. The agent is not in a room that is locked. The agent is not in a room that is sealed. The agent is not in a room that is blocked. The agent is not in a room that is blocked by a door. The agent is not in a room that is blocked by a window. The agent is not in a room that is blocked by a wall. The agent is not in a room that is blocked by a door. The agent is not in a room that is blocked by a window. The agent is not in a room that is blocked by a wall. The agent is not in a room that is blocked by a door. The agent is not in a room that is blocked by a window. The agent is not in a room that is blocked by a wall",
+      false
+    ],
+    [
+      "This room is called the kitchen. There are 13 objects in this room:\n\nThe following objects are present:\n- Agnes (a person)\n- a thermometer (a device)\n- 10 units of sugar\n- 10 units of lead (the lead is in a container)\n- 10 units of sodium (the sodium is in a container)\n- 10 units of mercury (the mercury is in a container)\n- 10 units of copper (the copper is in a container)\n- 10 units of zinc (the zinc is in a container)\n- 10 units of iron (the iron is in a container)\n- 10 units of nickel (the nickel is in a container)\n- 10 units of aluminium (the aluminium is in a container)\n\nThe following substances are present:\n- lead: 10 units\n- sodium: 10 units\n- mercury: 10 units\n- copper: 10 units\n- zinc: 10 units\n- iron: 10 units\n- nickel: 10 units\n- aluminium: 10 units\n\nThe substances can be poured into containers. There are 10 containers in this room:\n- a container (empty)\n- a container (empty)\n- a container (empty)\n- a container (empty)\n- a container (empty)\n- a container (empty)\n- a container (empty)\n- a container (empty)\n- a container (empty)\n- a container (empty)\n\nThe substances can be placed into the following containers:\n- container: can hold up to 10 units of any substance\n- container: can hold up to 10 units of any substance\n- container: can hold up to 10 units of any substance\n- container: can hold up to 10 units of any substance\n- container: can",
+      false
+    ],
+    [
+      "This room is called the kitchen. There are 13 objects in this room:\n\nThe following objects are found in the room:\n1. Agar (a clear liquid, 100.0 mL)\n2. Baking soda (a white powder, 100.0 g)\n3. Camera (a camera)\n4. Chocolate (a brown solid, 100.0 g)\n5. Copper cup (a copper cup)\n6. Dirt (a brown solid, 100.0 g)\n7. Empty container (a transparent container, 100.0 mL)\n8. Frying pan (a black solid, 100.0 mL)\n9. Ginger (a brown solid, 100.0 g)\n10. Ice (a white solid, 100.0 g)\n11. Lead (a heavy metal, 100.0 mL)\n12. Maple syrup (a brown liquid, 100.0 mL)\n13. Oven (a red solid, 100.0 mL)\n\nThe following substances are found in the surrounding area:\n1. Agar (a clear liquid, 100.0 mL)\n2. Baking soda (a white powder, 100.0 g)\n3. Camera (a camera)\n4. Chocolate (a brown solid, 100.0 g)\n5. Copper cup (a copper cup)\n6. Dirt (a brown solid, 100.0 g)\n7. Empty container (a transparent container, 100.0 mL)\n8. Frying pan (a black solid, 100.0 mL)\n9. Ginger (a brown solid, 100.0 g)\n10. Ice (a white solid, 100.",
+      false
+    ],
+    [
+      "This room is called the kitchen. There are 13 objects in this room:\n\nThe following objects are present:\n1. Agnes (a person)\n2. B (a substance)\n3. C (a substance)\n4. D (a substance)\n5. E (a substance)\n6. F (a substance)\n7. G (a substance)\n8. H (a substance)\n9. I (a substance)\n10. J (a substance)\n11. Lead (a substance)\n12. mercury (a substance)\n13. oxygen (a substance)\n\nThe following are the surrounding areas:\n- north: the kitchen\n- south: the basement\n- east: the living room\n- west: the hallway\n\nThe substances in this room are:\n- B: 1 cup\n- C: 1 cup\n- D: 1 cup\n- E: 1 cup\n- F: 1 cup\n- G: 1 cup\n- H: 1 cup\n- I: 1 cup\n- J: 1 cup\n- Lead: 1 cup\n- mercury: 1 cup\n- oxygen: 1 cup\n\nAgnes is located at the north of the kitchen. Agnes is facing north. Agnes is holding nothing.\n\nThe substances in the surrounding areas:\n- basement: nothing\n- living room: nothing\n- hallway: nothing\n\nThe substances that can be found in the environment:\n- Agnes (a person)\n- B (a substance)\n- C (a substance)\n- D (a substance)\n- E (a substance)\n- F (a substance)\n- G (a substance)\n- H (a substance)\n- I (a substance)\n- J (a substance)\n- Lead (a substance)\n- mercury (a substance)\n- oxygen (a substance)\n\nThe substances that can be found in the environment but",
+      false
+    ],
+    [
+      "This room has the following items:\n- 10 objects: 0.00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      false
+    ],
+    [
+      "This room has the following items:\n- 10 objects: 0.00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      false
+    ],
+    [
+      "This room has the following items:\n- 10 units of lead\n- 10 units of mercury\n- 10 units of sodium\n- 10 units of silver\n- 10 units of uranium\n- 10 units of radium\n- 10 units of thorium\n- 10 units of osmium\n- 10 units of copper\n- 10 units of sodium chloride\n- 10 units of sodium carbonate\n- 10 units of sodium hydroxide\n- 10 units of sodium oxide\n- 10 units of sodium sulphide\n- 10 units of sodium sulphate\n- 10 units of sodium bicarbonate\n- 10 units of sodium nitrate\n- 10 units of sodium chloride\n- 10 units of sodium hydroxide\n- 10 units of sodium oxide\n- 10 units of sodium sulphide\n- 10 units of sodium sulphate\n- 10 units of sodium bicarbonate\n- 10 units of sodium nitrate\n- 10 units of sodium chloride\n- 10 units of sodium hydroxide\n- 10 units of sodium oxide\n- 10 units of sodium sulphide\n- 10 units of sodium sulphate\n- 10 units of sodium bicarbonate\n- 10 units of sodium nitrate\n- 10 units of sodium chloride\n- 10 units of sodium hydroxide\n- 10 units of sodium oxide\n- 10 units of sodium sulphide\n- 10 units of sodium sulphate\n- 10 units of sodium bicarbonate\n- 10 units of sodium nitrate\n- 10 units of sodium chloride\n- 10 units of sodium hydroxide\n",
+      false
+    ],
+    [
+      "The oven is now focused on.",
+      true
+    ],
+    [
+      "The oven is now focused on.",
+      true
+    ],
+    [
+      "The freezer is now open.",
+      true
+    ],
+    [
+      "The freezer is now open.",
+      true
+    ],
+    [
+      "The freezer is now open.",
+      true
+    ],
+    [
+      "The freezer is now open.",
+      true
+    ],
+    [
+      "The freezer is now open.",
+      true
+    ],
+    [
+      "The freezer is now open.",
+      true
+    ],
+    [
+      "The cupboard is now focused on.",
+      true
+    ],
+    [
+      "The cupboard is now open.",
+      true
+    ],
+    [
+      "The cupboard is now open.",
+      true
+    ],
+    [
+      "The fridge is now open.",
+      true
+    ],
+    [
+      "The freezer is now open.",
+      true
+    ],
+    [
+      "The freezer is now open.",
+      true
+    ],
+    [
+      "The freezer is now open.",
+      true
+    ],
+    [
+      "The pressure in the chamber is now 100 kPa.",
+      true
+    ],
+    [
+      "The observed environment is: \"agitated\".",
+      true
+    ],
+    [
+      "The cupboard is now open.",
+      true
+    ],
+    [
+      "The freezer is now open.",
+      true
+    ],
+    [
+      "The freezer is now open.",
+      true
+    ],
+    [
+      "The freezer is now open.",
+      true
+    ],
+    [
+      "The freezer is now open.",
+      true
+    ],
+    [
+      "The freezer is now open.",
+      true
+    ],
+    [
+      "The freezer is now open.",
+      true
+    ],
+    [
+      "The cupboard is already open.",
+      true
+    ],
+    [
+      "The substance is focused on.",
+      true
+    ],
+    [
+      "focused on the unknown substance.",
+      true
+    ],
+    [
+      "The substance is focused on.",
+      true
+    ],
+    [
+      "The substance is focused on.",
+      true
+    ]
+  ]
+}

@@ -1,0 +1,517 @@
+{
+  "inputs_sha256": "cefa0299172035f4fb27a005520581b9afc77c7962ac46a4ca0b391c06de2ae9",
+  "values": [
+    [
+      "You move the metal pot to the inventory.",
+      true
+    ],
+    [
+      "The oven is now open.",
+      true
+    ],
+    [
+      "The oven is now open.",
+      true
+    ],
+    [
+      "The oven is now open.",
+      true
+    ],
+    [
+      "The freezer is now open.",
+      true
+    ],
+    [
+      "The freezer is now open.",
+      true
+    ],
+    [
+      "The freezer is now open.",
+      true
+    ],
+    [
+      "The freezer is now open.",
+      true
+    ],
+    [
+      "The oven is now open.",
+      true
+    ],
+    [
+      "The fridge is now open.",
+      true
+    ],
+    [
+      "The oven is now open.",
+      true
+    ],
+    [
+      "The fridge is now open.",
+      true
+    ],
+    [
+      "The fridge is now open.",
+      true
+    ],
+    [
+      "The oven is now open.",
+      true
+    ],
+    [
+      "The freezer is now open.",
+      true
+    ],
+    [
+      "The freezer is now open.",
+      true
+    ],
+    [
+      "The freezer is now open.",
+      true
+    ],
+    [
+      "The fridge is now open.",
+      true
+    ],
+    [
+      "The fridge is now open.",
+      true
+    ],
+    [
+      "The fridge is now open.",
+      true
+    ],
+    [
+      "The fridge is now open.",
+      true
+    ],
+    [
+      "The fridge is now open.",
+      true
+    ],
+    [
+      "The fridge is now open.",
+      true
+    ],
+    [
+      "The fridge is now open.",
+      true
+    ],
+    [
+      "The fridge is now open.",
+      true
+    ],
+    [
+      "The fridge is now open.",
+      true
+    ],
+    [
+      "The fridge is now open.",
+      true
+    ],
+    [
+      "The fridge is now open.",
+      true
+    ],
+    [
+      "The fridge is now open.",
+      true
+    ],
+    [
+      "The fridge is now open.",
+      true
+    ],
+    [
+      "The fridge is now open.",
+      true
+    ],
+    [
+      "The fridge is now open.",
+      true
+    ],
+    [
+      "The fridge is now open.",
+      true
+    ],
+    [
+      "The fridge is now open.",
+      true
+    ],
+    [
+      "The fridge is now open.",
+      true
+    ],
+    [
+      "The fridge is now open.",
+      true
+    ],
+    [
+      "The fridge is now open.",
+      true
+    ],
+    [
+      "The fridge is now open.",
+      true
+    ],
+    [
+      "The fridge is now open.",
+      true
+    ],
+    [
+      "The fridge is now open.",
+      true
+    ],
+    [
+      "The fridge is now open.",
+      true
+    ],
+    [
+      "The fridge is now open.",
+      true
+    ],
+    [
+      "The fridge is now open.",
+      true
+    ],
+    [
+      "The fridge is now open.",
+      true
+    ],
+    [
+      "The fridge is now open.",
+      true
+    ],
+    [
+      "The fridge is now open.",
+      true
+    ],
+    [
+      "The fridge is now open.",
+      true
+    ],
+    [
+      "The fridge is now open.",
+      true
+    ],
+    [
+      "The fridge is now open.",
+      true
+    ],
+    [
+      "You move the object to the metal door.",
+      true
+    ],
+    [
+      "You focus on the chocolate.",
+      true
+    ],
+    [
+      "The fridge is now open.",
+      true
+    ],
+    [
+      "The fridge is now open.",
+      true
+    ],
+    [
+      "The fridge is now open.",
+      true
+    ],
+    [
+      "The fridge is now open.",
+      true
+    ],
+    [
+      "The fridge is now open.",
+      true
+    ],
+    [
+      "The fridge is now open.",
+      true
+    ],
+    [
+      "You pour the contents of the metal pot into the fridge.",
+      true
+    ],
+    [
+      "The fridge is open.",
+      true
+    ],
+    [
+      "The fridge is now open.",
+      true
+    ],
+    [
+      "The fridge is now open.",
+      true
+    ],
+    [
+      "The fridge is now open.",
+      true
+    ],
+    [
+      "The fridge is now open.",
+      true
+    ],
+    [
+      "The fridge is now open.",
+      true
+    ],
+    [
+      "The fridge is now open.",
+      true
+    ],
+    [
+      "You move the chocolate to the metal pot.",
+      true
+    ],
+    [
+      "You pour the contents of the ceramic cup into the metal pot.",
+      true
+    ],
+    [
+      "You are told that the state is \"modern\" and that the end state is \"modern\". However, the term \"modern\" is not a standard term in the context of environmental observation or state representation. If you are referring to a specific system or context where \"modern\" is a defined state, please provide more details. Otherwise, I cannot reconstruct the environment observation based on the given information.",
+      true
+    ],
+    [
+      "The fridge is now open.",
+      true
+    ],
+    [
+      "You are going to the kitchen.",
+      true
+    ],
+    [
+      "The fridge is now open.",
+      true
+    ],
+    [
+      "The fridge is now open.",
+      true
+    ],
+    [
+      "Kitchen: The fridge is open.",
+      true
+    ],
+    [
+      "The fridge is now open.",
+      true
+    ],
+    [
+      "The fridge is now open.",
+      true
+    ],
+    [
+      "The fridge is now open.",
+      true
+    ],
+    [
+      "The fridge is now open.",
+      true
+    ],
+    [
+      "The fridge is now open.",
+      true
+    ],
+    [
+      "The fridge is now open.",
+      true
+    ],
+    [
+      "The fridge is now open.",
+      true
+    ],
+    [
+      "The fridge is now open.",
+      true
+    ],
+    [
+      "You pour the contents of the metal beaker into the sink.",
+      true
+    ],
+    [
+      "You pour the contents of the metal pot into the metal bowl.",
+      true
+    ],
+    [
+      "The fridge is now open.",
+      true
+    ],
+    [
+      "The fridge is now open.",
+      true
+    ],
+    [
+      "The fridge is now open.",
+      true
+    ],
+    [
+      "The fridge is now open.",
+      true
+    ],
+    [
+      "The fridge is now open.",
+      true
+    ],
+    [
+      "The fridge is now open.",
+      true
+    ],
+    [
+      "You can move the metal pot to the workbench.",
+      true
+    ],
+    [
+      "You can move the metal pot to the workbench.",
+      true
+    ],
+    [
+      "The fridge is now open.",
+      true
+    ],
+    [
+      "The fridge is open.",
+      true
+    ],
+    [
+      "The fridge is open.",
+      true
+    ],
+    [
+      "The fridge is open.",
+      true
+    ],
+    [
+      "The fridge is open.",
+      true
+    ],
+    [
+      "The fridge is open. There is a bowl, a cup, a jar, a pan, and a pot inside the fridge. The jar is filled with cinnamon.",
+      true
+    ],
+    [
+      "You can move the metal pot to the inventory.",
+      true
+    ],
+    [
+      "You can move the copper pot to the workbench.",
+      true
+    ],
+    [
+      "You are now free to move to the modernist kitchen.",
+      true
+    ],
+    [
+      "The fridge is now open.",
+      true
+    ],
+    [
+      "The fridge is now open.",
+      true
+    ],
+    [
+      "The fridge is open.",
+      true
+    ],
+    [
+      "The fridge is open.",
+      true
+    ],
+    [
+      "The fridge is open.",
+      true
+    ],
+    [
+      "You pour the liquid into the metal pot.",
+      true
+    ],
+    [
+      "You pour the liquid into the metal pot.",
+      true
+    ],
+    [
+      "The metal pot is now free.",
+      true
+    ],
+    [
+      "The fridge is now open.",
+      true
+    ],
+    [
+      "The fridge is now open.",
+      true
+    ],
+    [
+      "The drawer is now open. The contents of the drawer are: paper towel, paper towel, paper towel, paper towel, paper towel, paper towel.",
+      true
+    ],
+    [
+      "The drawer of the oven is open. The fridge is empty. The freezer is empty. The cupboard is empty. The microwave is empty. The bowl is empty. The chair is empty. The coffee pot is empty. The cooktop is empty. The sink is empty. The stove is empty. The trash can is empty. The oven is empty. The pantry is empty. The petri dish is empty. The refrigerator is empty. The sink is empty. The window is open. The air is fresh. The contents of the drawer are: paper towel, salt, sugar, and vanilla essence. The contents of the fridge are: milk, and the contents of the freezer are: nothing. The contents of the cupboard are: nothing. The contents of the microwave are: nothing. The contents of the bowl are: nothing. The contents of the chair are: nothing. The contents of the coffee pot are: nothing. The contents of the cooktop are: nothing. The contents of the sink are: nothing. The contents of the stove are: nothing. The contents of the trash can are: nothing. The contents of the oven are: nothing. The contents of the pantry are: nothing. The contents of the petri dish are: nothing. The contents of the refrigerator are: nothing. The contents of the sink are: nothing. The air is fresh. The window is open. The drawer of the oven is open. The oven is empty. The items in the environment are: paper towel, salt, sugar, vanilla essence, milk. The items in the environment are: paper towel, salt, sugar, vanilla essence, milk.",
+      true
+    ],
+    [
+      "The drawer of the oven is open. The oven is empty. The fridge is open. The fridge contains the contents: bananas, dried fruit, and the milk. The aluminium pan is on the work surface. The ceramic bowl is on the work surface. The contents of the basket are: the cinnamon sticks. The coffee percolator is closed. The coffee percolator is on the work surface. The experiment station is empty. The window is open. The smell of the coffee is detected. The smell of the cinnamon is detected. The smell of the vanilla extract is detected. The glass container is on the work surface. The glass container is closed. The glass container is empty. The jar of spices is on the work surface. The jar of spices is closed. The jar of spices is empty. The kettle is on the work surface. The kettle is closed. The kettle is empty. The object of the experiment is on the work surface. The object of the experiment is closed. The object of the experiment is empty. The oven is closed. The pantry is open. The pantry contains: the bread, the butter, the cheese, the eggs, the flour, the milk, the oil, the salt, the sugar, and the vanilla extract. The recipe is on the work surface. The recipe is open. The refractory is open. The refractory is empty. The sink is open. The sink is empty. The window is open. The drawers of the cabinet are open. The cabinet contains: the aluminium pan, the ceramic bowl, the glass container, the jar of spices, the kettle, the object of the experiment, and the refractory. The drawers of the drawer of the oven are open. The drawer of the oven is empty. The drawers of the fridge are open. The drawers of the pantry are open. The drawers of the cabinet are open. The drawers of the work surface are open",
+      false
+    ],
+    [
+      "You pour the liquid into the metal pot.",
+      true
+    ],
+    [
+      "The metal pot is now open.",
+      true
+    ],
+    [
+      "The metal pot is now open.",
+      true
+    ],
+    [
+      "The fridge is now open.",
+      true
+    ],
+    [
+      "The fridge is now open.",
+      true
+    ],
+    [
+      "The fridge is now open.",
+      true
+    ],
+    [
+      "The drawer is now open.",
+      true
+    ],
+    [
+      "The drawer is now open.",
+      true
+    ],
+    [
+      "You pour the liquid into the metal pot.",
+      true
+    ],
+    [
+      "You pour the liquid into the metal pot.",
+      true
+    ],
+    [
+      "The metal pot is now open.",
+      true
+    ],
+    [
+      "The door is open.",
+      true
+    ],
+    [
+      "The fridge is now open.",
+      true
+    ],
+    [
+      "The fridge is now open.",
+      true
+    ],
+    [
+      "The fridge is now open.",
+      true
+    ]
+  ]
+}

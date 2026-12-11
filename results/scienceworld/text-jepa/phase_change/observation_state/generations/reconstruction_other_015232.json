@@ -1,0 +1,517 @@
+{
+  "inputs_sha256": "f0b29429caaa4a75784f32bc4dba49af4fd6302c4f68c3b6be3577511b4286b4",
+  "values": [
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "You move the object to the metal door.",
+      true
+    ],
+    [
+      "You move the object to the blast furnace.",
+      true
+    ],
+    [
+      "The blast furnace is now open.",
+      true
+    ],
+    [
+      "You move to the foundry.",
+      true
+    ],
+    [
+      "You move to the main door.",
+      true
+    ],
+    [
+      "You move to the foundry.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "You move to the foundry.",
+      true
+    ],
+    [
+      "The metal door is now open.",
+      true
+    ],
+    [
+      "The blast furnace is now operational.",
+      true
+    ],
+    [
+      "The blast furnace is now operational.",
+      true
+    ],
+    [
+      "The blast furnace is now open.",
+      true
+    ],
+    [
+      "The blast furnace is now open.",
+      true
+    ],
+    [
+      "The blast furnace is now open.",
+      true
+    ],
+    [
+      "The blast furnace is now open.",
+      true
+    ],
+    [
+      "The blast furnace is now open.",
+      true
+    ],
+    [
+      "The blast furnace is now operational.",
+      true
+    ],
+    [
+      "The blast furnace is now operational.",
+      true
+    ],
+    [
+      "The blast furnace is now open.",
+      true
+    ],
+    [
+      "The blast furnace is now operational.",
+      true
+    ],
+    [
+      "The blast furnace is now operational.",
+      true
+    ],
+    [
+      "The blast furnace is now open.",
+      true
+    ],
+    [
+      "The blast furnace is now open.",
+      true
+    ],
+    [
+      "The blast furnace is now open.",
+      true
+    ],
+    [
+      "The blast furnace is now operational.",
+      true
+    ],
+    [
+      "The blast furnace is now operational.",
+      true
+    ],
+    [
+      "The blast furnace is now operational.",
+      true
+    ],
+    [
+      "The blast furnace is now operational.",
+      true
+    ],
+    [
+      "The blast furnace is now operational.",
+      true
+    ],
+    [
+      "The blast furnace is now operational.",
+      true
+    ],
+    [
+      "The blast furnace is now operational.",
+      true
+    ],
+    [
+      "The blast furnace is now operational.",
+      true
+    ],
+    [
+      "You pour the contents of the copper pot into the metal bucket.",
+      true
+    ],
+    [
+      "The only thing that can be done is to look at the object called 'maindoor'.",
+      true
+    ],
+    [
+      "The only thing that can be done is to look at the object called 'main' and see what it is.",
+      true
+    ],
+    [
+      "The only thing that can be done is to place the object on the ground.",
+      true
+    ],
+    [
+      "a substance called alcohol",
+      true
+    ],
+    [
+      "A substance called 'ant' is being observed.",
+      true
+    ],
+    [
+      "A substance called water is produced.",
+      true
+    ],
+    [
+      "A substance called water is produced.",
+      true
+    ],
+    [
+      "The oven is now set to 120\u00b0C.",
+      true
+    ],
+    [
+      "the thermometer indicates that the temperature is 55 degrees celsius",
+      true
+    ],
+    [
+      "The thermometer indicates a temperature of 85 degrees.",
+      true
+    ],
+    [
+      "the thermometer indicates a temperature of 85\u00b0C",
+      true
+    ],
+    [
+      "the thermometer indicates that the temperature is 123\u00b0C",
+      true
+    ],
+    [
+      "the thermometer indicates that the temperature is 63 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer indicates that the temperature is 63 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer indicates that the temperature is 63 degrees celsius",
+      true
+    ],
+    [
+      "The blast furnace is now being used to melt the zinc.",
+      true
+    ],
+    [
+      "The metal pot is now ready to be moved.",
+      true
+    ],
+    [
+      "a mixture of liquid metal (metal)",
+      true
+    ],
+    [
+      "A liquid called 'medium' is produced.",
+      true
+    ],
+    [
+      "liquid ammonia",
+      true
+    ],
+    [
+      "a mixture of liquid metal and liquid water",
+      true
+    ],
+    [
+      "a mixture of liquid metal (probably iron)",
+      true
+    ],
+    [
+      "a mixture of liquid metal and a solid metal object",
+      true
+    ],
+    [
+      "The thermometer indicates that the temperature is 32 degrees.",
+      true
+    ],
+    [
+      "the thermometer indicates that the temperature is 62 degrees celsius",
+      true
+    ],
+    [
+      "The thermometer indicates that the temperature is 100\u00b0C.",
+      true
+    ],
+    [
+      "the thermometer indicates that the temperature is 85 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer indicates that the temperature is 75\u00b0C",
+      true
+    ],
+    [
+      "the thermometer indicates that the temperature is 75 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer indicates that the temperature is 63\u00b0C",
+      true
+    ],
+    [
+      "the thermometer indicates that the temperature is 63 degrees celsius",
+      true
+    ],
+    [
+      "You pour the liquid into the metal pot.",
+      true
+    ],
+    [
+      "You pour the liquid into the metal pot.",
+      true
+    ],
+    [
+      "You pour the liquid into the metal pot.",
+      true
+    ],
+    [
+      "You place the metal pot on the counter.",
+      true
+    ],
+    [
+      "a mixture of liquid metal (probably sodium or potassium)",
+      true
+    ],
+    [
+      "liquid lead",
+      true
+    ],
+    [
+      "liquid lead",
+      true
+    ],
+    [
+      "a mixture of liquid metal (probably sodium or potassium)",
+      true
+    ],
+    [
+      "The thermometer indicates that the temperature is 32 degrees.",
+      true
+    ],
+    [
+      "the thermometer indicates that the temperature is 113 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer indicates that the temperature is 115 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer indicates that the temperature is 113 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer indicates that the temperature is 110 degrees Celsius",
+      true
+    ],
+    [
+      "the thermometer measures 85 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures 75\u00b0C",
+      true
+    ],
+    [
+      "the thermometer indicates a temperature of 105 degrees celsius",
+      true
+    ],
+    [
+      "You move to the kitchen.",
+      true
+    ],
+    [
+      "liquid lead",
+      true
+    ],
+    [
+      "a liquid metal",
+      true
+    ],
+    [
+      "liquid lead",
+      true
+    ],
+    [
+      "liquid lead",
+      true
+    ],
+    [
+      "liquid lead",
+      true
+    ],
+    [
+      "liquid lead dioxide",
+      true
+    ],
+    [
+      "liquid lead dioxide",
+      true
+    ],
+    [
+      "the thermometer measures 120 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures 113 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 113 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 113 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 113 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer indicates a temperature of 110 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer indicates a temperature of 110 degrees Celsius",
+      true
+    ],
+    [
+      "liquid zinc",
+      true
+    ],
+    [
+      "you have just learned that the metal pot is made of iron.",
+      true
+    ],
+    [
+      "liquid lead",
+      true
+    ],
+    [
+      "a liquid metal",
+      true
+    ],
+    [
+      "liquid lead dioxide",
+      true
+    ],
+    [
+      "liquid lead",
+      true
+    ],
+    [
+      "liquid lead dioxide",
+      true
+    ],
+    [
+      "liquid lead dioxide",
+      true
+    ],
+    [
+      "liquid lead (Pb)",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "You move to the kitchen.",
+      true
+    ],
+    [
+      "You move to the kitchen.",
+      true
+    ],
+    [
+      "You move to the kitchen.",
+      true
+    ],
+    [
+      "You move the thermometer to the inventory.",
+      true
+    ],
+    [
+      "You move the thermometer to the inventory.",
+      true
+    ],
+    [
+      "You move the thermometer to the inventory.",
+      true
+    ],
+    [
+      "You move the thermometer to the inventory.",
+      true
+    ],
+    [
+      "You move the thermometer to the inventory.",
+      true
+    ],
+    [
+      "You focus on the thermometer.",
+      true
+    ],
+    [
+      "You focus on the thermometer.",
+      true
+    ],
+    [
+      "You focus on the thermometer.",
+      true
+    ],
+    [
+      "You focus on the thermometer.",
+      true
+    ],
+    [
+      "You focus on the thermometer.",
+      true
+    ],
+    [
+      "You focus on the thermometer.",
+      true
+    ],
+    [
+      "You focus on the mercury.",
+      true
+    ],
+    [
+      "The glass jar is now open.",
+      true
+    ],
+    [
+      "You focus on the lead.",
+      true
+    ],
+    [
+      "You focus on the lead.",
+      true
+    ],
+    [
+      "You focus on the lead.",
+      true
+    ],
+    [
+      "You focus on the lead.",
+      true
+    ]
+  ]
+}

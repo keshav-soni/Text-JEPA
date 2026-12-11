@@ -1,0 +1,517 @@
+{
+  "inputs_sha256": "cafc65a12156e2f7ef5af1ae53685a0420513de1fd94bfa21535b4023fdd1ce3",
+  "values": [
+    [
+      "You look at the metal drawer and see that it is now open. You see a few other objects inside, but the only one you care about is the glass jar. You put the metal drawer aside and go to the glass jar. You put the metal drawer on top of the glass jar. You then take the metal drawer off the glass jar and put it back on the shelf. You then take the glass jar and put it on the shelf. You then take the glass jar and put it on the shelf. You then take the glass jar and put it on the shelf. You then take the glass jar and put it on the shelf. You then take the glass jar and put it on the shelf. You then take the glass jar and put it on the shelf. You then take the glass jar and put it on the shelf. You then take the glass jar and put it on the shelf. You then take the glass jar and put it on the shelf. You then take the glass jar and put it on the shelf. You then take the glass jar and put it on the shelf. You then take the glass jar and put it on the shelf. You then take the glass jar and put it on the shelf. You then take the glass jar and put it on the shelf. You then take the glass jar and put it on the shelf. You then take the glass jar and put it on the shelf. You then take the glass jar and put it on the shelf. You then take the glass jar and put it on the shelf. You then take the glass jar and put it on the shelf. You then take the glass jar and put it on the shelf. You then take the glass jar and put it on the shelf. You then take the glass jar and put it on the shelf. You then take the glass jar and put it on the shelf. You then take the glass jar and put it on the",
+      false
+    ],
+    [
+      "You are looking at the metal object.",
+      true
+    ],
+    [
+      "You are now able to see what is behind the door.",
+      true
+    ],
+    [
+      "You are now able to see what is behind the door.",
+      true
+    ],
+    [
+      "The metal container (iron) is now in the inventory.",
+      true
+    ],
+    [
+      "The metal drawer containing the unknown liquid (unknown liquid 1) is now open. The wooden box is now open. The wooden box contains a bottle of copper sulphate. The wooden box contains a bottle of sodium hydroxide. The wooden box contains a bottle of sodium chloride. The wooden box contains a bottle of sodium carbonate. The wooden box contains a bottle of distilled water. The wooden box contains a bottle of vinegar. The wooden box contains a bottle of lemon juice. The wooden box contains a bottle of olive oil. The wooden box contains a bottle of corn oil. The wooden box contains a bottle of castor oil. The wooden box contains a bottle of honey. The wooden box contains a bottle of maple syrup. The wooden box contains a bottle of milk. The wooden box contains a bottle of beer. The wooden box contains a bottle of wine. The wooden box contains a bottle of coffee. The wooden box contains a bottle of tea. The wooden box contains a bottle of chocolate. The wooden box contains a bottle of jam. The wooden box contains a bottle of marmalade. The wooden box contains a bottle of pickles. The wooden box contains a bottle of olives. The wooden box contains a bottle of anchovies. The wooden box contains a bottle of soy sauce. The wooden box contains a bottle of ketchup. The wooden box contains a bottle of mustard. The wooden box contains a bottle of mayonnaise. The wooden box contains a bottle of olive oil. The wooden box contains a bottle of corn oil. The wooden box contains a bottle of castor oil. The wooden box contains a bottle of honey. The wooden box contains a bottle of maple syrup. The wooden box contains a bottle of milk. The wooden box contains a bottle of beer. The wooden box contains a bottle of wine. The wooden box contains a bottle of coffee. The wooden box contains a bottle of tea. The",
+      false
+    ],
+    [
+      "The metal door opens.",
+      true
+    ],
+    [
+      "You place the metal mug on the shelf.",
+      true
+    ],
+    [
+      "You are looking at the metal mug.",
+      true
+    ],
+    [
+      "You are looking at the metal object called the metal object.",
+      true
+    ],
+    [
+      "You are now able to see what is behind the door.",
+      true
+    ],
+    [
+      "The metal container (iron) is now in place. The air is still. The smell of the unknown liquid is now detectable. The temperature is rising.",
+      true
+    ],
+    [
+      "The metal door in the basement is now open.",
+      true
+    ],
+    [
+      "The metal door in the basement is now open.",
+      true
+    ],
+    [
+      "The metal oven door is open.",
+      true
+    ],
+    [
+      "You place the metal mug on the workbench.",
+      true
+    ],
+    [
+      "You place the metal mug on the shelf.",
+      true
+    ],
+    [
+      "You are looking at the metal mug.",
+      true
+    ],
+    [
+      "You are looking at the metal pan.",
+      true
+    ],
+    [
+      "You place the metal object in the oven.",
+      true
+    ],
+    [
+      "The metal container (iron) is now in place.",
+      true
+    ],
+    [
+      "The metal door opens.",
+      true
+    ],
+    [
+      "The metal door opens.",
+      true
+    ],
+    [
+      "You place the metal mug in the inventory.",
+      true
+    ],
+    [
+      "You place the metal mug on the shelf.",
+      true
+    ],
+    [
+      "You are facing the metal door.",
+      true
+    ],
+    [
+      "You are facing the metal door.",
+      true
+    ],
+    [
+      "The metal container (iron) is now in place. The oven is now closed. The air is still. The smell of the cinnamon is now detectable. The smell of the vanilla is now detectable. The smell of the vanilla is now detectable. The smell of the cinnamon is now detectable. The air is still. The metal container (iron) is now in place. The oven is now closed.",
+      true
+    ],
+    [
+      "The metal oven door is open.",
+      true
+    ],
+    [
+      "The metal oven door is open.",
+      true
+    ],
+    [
+      "The metal oven door is open.",
+      true
+    ],
+    [
+      "You place the metal mug on the workbench.",
+      true
+    ],
+    [
+      "You place the metal object in the inventory.",
+      true
+    ],
+    [
+      "You look at the metal cabinet and see that the alcohol is now in the metal cabinet.",
+      true
+    ],
+    [
+      "You are facing the window of the greenhouse.",
+      true
+    ],
+    [
+      "You are facing the green glass chamber door.",
+      true
+    ],
+    [
+      "The metal container (iron) is now in place.",
+      true
+    ],
+    [
+      "The metal oven door is open.",
+      true
+    ],
+    [
+      "The metal oven door is open.",
+      true
+    ],
+    [
+      "You place the metal object in the inventory.",
+      true
+    ],
+    [
+      "You look at the metal object and realize it is a glass jar.",
+      true
+    ],
+    [
+      "You are facing the metal door.",
+      true
+    ],
+    [
+      "You are facing the metal door.",
+      true
+    ],
+    [
+      "You are facing the metal door.",
+      true
+    ],
+    [
+      "The metal oven door is open.",
+      true
+    ],
+    [
+      "The metal oven door is open.",
+      true
+    ],
+    [
+      "The glass jar (container) is now in place.",
+      true
+    ],
+    [
+      "You hear the sound of the metal object being moved.",
+      true
+    ],
+    [
+      "You place the metal object in the inventory.",
+      true
+    ],
+    [
+      "You are looking at the metal object called the metal object.",
+      true
+    ],
+    [
+      "You are facing the metal door.",
+      true
+    ],
+    [
+      "You are facing the metal door.",
+      true
+    ],
+    [
+      "You are facing the window of the laboratory. You can see the objects in the room. There is a wooden table in the room. You can see a bottle of copper sulfate. There is a beaker of liquid unknown. You can see a few other objects. You can see a few other objects. You can see a few other objects. You can see a few other objects. You can see a few other objects. You can see a few other objects. You can see a few other objects. You can see a few other objects. You can see a few other objects. You can see a few other objects. You can see a few other objects. You can see a few other objects. You can see a few other objects. You can see a few other objects. You can see a few other objects. You can see a few other objects. You can see a few other objects. You can see a few other objects. You can see a few other objects. You can see a few other objects. You can see a few other objects. You can see a few other objects. You can see a few other objects. You can see a few other objects. You can see a few other objects. You can see a few other objects. You can see a few other objects. You can see a few other objects. You can see a few other objects. You can see a few other objects. You can see a few other objects. You can see a few other objects. You can see a few other objects. You can see a few other objects. You can see a few other objects. You can see a few other objects. You can see a few other objects. You can see a few other objects. You can see a few other objects. You can see a few other objects. You can see a few other objects. You can see a few other objects. You can see a few other",
+      false
+    ],
+    [
+      "The metal oven door is open.",
+      true
+    ],
+    [
+      "The shower is now open.",
+      true
+    ],
+    [
+      "You look at the metal door. It is transparent. You can see through it.",
+      true
+    ],
+    [
+      "You focus on the metal door.",
+      true
+    ],
+    [
+      "You place the metal object in the inventory.",
+      true
+    ],
+    [
+      "You are facing the metal door.",
+      true
+    ],
+    [
+      "You are looking at the metal object called the metal object.",
+      true
+    ],
+    [
+      "You are facing the window of the greenhouse.",
+      true
+    ],
+    [
+      "You are facing the window of the greenhouse.",
+      true
+    ],
+    [
+      "You are facing the window of the greenhouse.",
+      true
+    ],
+    [
+      "You look at the metal door. It is transparent. You can see through it.",
+      true
+    ],
+    [
+      "You focus on the metal door.",
+      true
+    ],
+    [
+      "You focus on the metal door.",
+      true
+    ],
+    [
+      "You are looking at the metal door.",
+      true
+    ],
+    [
+      "You are looking at the metal door.",
+      true
+    ],
+    [
+      "You are looking at the metal door.",
+      true
+    ],
+    [
+      "You are facing the green glass chamber door.",
+      true
+    ],
+    [
+      "You are facing the window of the greenhouse.",
+      true
+    ],
+    [
+      "You look at the metal door. It is now open.",
+      true
+    ],
+    [
+      "You look at the metal door. It is now open.",
+      true
+    ],
+    [
+      "You focus on the metal door.",
+      true
+    ],
+    [
+      "You focus on the alcohol.",
+      true
+    ],
+    [
+      "You are facing the metal door.",
+      true
+    ],
+    [
+      "You are facing the mirror.",
+      true
+    ],
+    [
+      "You are standing in front of a metal door.",
+      true
+    ],
+    [
+      "You are facing the window of the greenhouse.",
+      true
+    ],
+    [
+      "You look at the metal door. It is transparent. You see that it is a door made of glass.",
+      true
+    ],
+    [
+      "You look at the metal door. It is now open.",
+      true
+    ],
+    [
+      "You look at the metal door. It is now open.",
+      true
+    ],
+    [
+      "You look at the metal door. It is now open.",
+      true
+    ],
+    [
+      "You focus on the metal door.",
+      true
+    ],
+    [
+      "You are facing the metal door.",
+      true
+    ],
+    [
+      "You are facing the door.",
+      true
+    ],
+    [
+      "You are standing in front of a metal door.",
+      true
+    ],
+    [
+      "You focus on the metal door.",
+      true
+    ],
+    [
+      "You look at the metal door. It is now open.",
+      true
+    ],
+    [
+      "You look at the metal door. It is now open.",
+      true
+    ],
+    [
+      "You look at the metal door. It is now open.",
+      true
+    ],
+    [
+      "You look at the metal door. It is now open.",
+      true
+    ],
+    [
+      "You look at the metal door. It is now open.",
+      true
+    ],
+    [
+      "You are facing the door.",
+      true
+    ],
+    [
+      "You are facing the door.",
+      true
+    ],
+    [
+      "You look at the metal door. It is transparent. You can see through it.",
+      true
+    ],
+    [
+      "You focus on the metal door.",
+      true
+    ],
+    [
+      "You look at the metal door. It is now open.",
+      true
+    ],
+    [
+      "You look at the metal door. It is now open.",
+      true
+    ],
+    [
+      "You focus on the chemical substance.",
+      true
+    ],
+    [
+      "You focus on the metal door.",
+      true
+    ],
+    [
+      "You focus on the experiment.",
+      true
+    ],
+    [
+      "You are standing in front of a metal door.",
+      true
+    ],
+    [
+      "You look at the metal door. It is transparent. You can see through it.",
+      true
+    ],
+    [
+      "You look at the metal door. It is now open.",
+      true
+    ],
+    [
+      "You focus on the metal door.",
+      true
+    ],
+    [
+      "You look at the metal door. It is a heavy metal door. You can hear the sound of the door being slammed shut. You feel the cold metal against your hand. You notice that the door is solid and unyielding. You feel a sense of urgency as you realize that you need to move on. You take a deep breath and prepare to continue your journey.",
+      true
+    ],
+    [
+      "You look at the metal stand. It is now free of contents.",
+      true
+    ],
+    [
+      "You look at the metal door. It is a heavy metal door. You can hear the sound of the door being slammed shut. You feel the cold metal against your hand. You notice that the door is completely solid and unyielding. You try to push it, but it does not move. You realize that the door is solid and cannot be moved. You decide to try a different approach. You look around the room for other objects that might help you. You find a small hammer. You pick it up and try to use it to knock on the door. The hammer hits the door and makes a loud sound. You hear the sound of the door being hit. You feel the vibrations from the hammer hitting the door. You try again, but the door does not move. You decide to try a different approach. You look around the room for other objects that might help you. You find a small chisel. You pick it up and try to use it to chip at the door. The chisel hits the door and makes a loud sound. You hear the sound of the door being hit. You feel the vibrations from the chisel hitting the door. You try again, but the door does not move. You decide to try a different approach. You look around the room for other objects that might help you. You find a small crowbar. You pick it up and try to use it to pry at the door. The crowbar hits the door and makes a loud sound. You hear the sound of the door being hit. You feel the vibrations from the crowbar hitting the door. You try again, but the door does not move. You decide to try a different approach. You look around the room for other objects that might help you. You find a small wrench. You pick it up and try to use it to turn the door. The wrench hits the door and makes a loud sound. You hear",
+      false
+    ],
+    [
+      "You focus on the reactant.",
+      true
+    ],
+    [
+      "You focus on the object.",
+      true
+    ],
+    [
+      "You look at the metal door. It is now open.",
+      true
+    ],
+    [
+      "You focus on the metal door.",
+      true
+    ],
+    [
+      "You focus on the metal door.",
+      true
+    ],
+    [
+      "You focus on the metal door.",
+      true
+    ],
+    [
+      "You focus on the metal door.",
+      true
+    ],
+    [
+      "You move towards the west.",
+      true
+    ],
+    [
+      "You focus on the metal door.",
+      true
+    ],
+    [
+      "You focus on the metal door.",
+      true
+    ],
+    [
+      "The metal door is now open.",
+      true
+    ],
+    [
+      "The metal door is now open.",
+      true
+    ],
+    [
+      "The metal door is now open.",
+      true
+    ],
+    [
+      "The metal door opens.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "You move the object to the front of the door.",
+      true
+    ],
+    [
+      "You move the object to the front of the door.",
+      true
+    ],
+    [
+      "You move towards the oven.",
+      true
+    ],
+    [
+      "The metal door is now open.",
+      true
+    ]
+  ]
+}

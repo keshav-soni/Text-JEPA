@@ -9,8 +9,11 @@ The [decoder transfer tasks](decoder_tasks/README.md) provide state questions, a
 
 ## ScienceWorld trajectories
 
-The [ScienceWorld dataset](scienceworld/) contains the replayed trajectories,
-state labels, and report for this run. ScienceWorld can generate different gold
+The [six-task phase-change dataset](scienceworld_phase/collection.json) contains fresh expert replays, room and inventory labels, and an audit of official variation splits. Its 37,752 training windows match the scale of the ALFWorld frozen-mean run. [Collection and training instructions](../results/scienceworld/text-jepa/phase_change/README.md)
+
+The [phase-change decoder examples](decoder_tasks/scienceworld_phase/README.md) cover observation reconstruction, room, carried items, explicit temperatures, and inverse actions.
+
+The older [27-task family dataset](scienceworld/) contains the trajectories and state labels for the family probes. The example below describes the original three-task pilot. ScienceWorld can generate different gold
 paths on repeated runs of the same variation. Use the checked-in files to
 repeat an experiment on the same episodes.
 
@@ -24,10 +27,10 @@ python scripts/prepare_scienceworld.py --out runs/scienceworld_dataset \
     --limit-per-split 20 8 9
 ```
 
-This run uses seed 42 to sample up to 20 train, 8 dev, and 9 test variations
+The pilot used seed 42 to sample up to 20 train, 8 dev, and 9 test variations
 per task from the official splits, without simulator simplifications. Use a new
 output directory for each run. The simulator generates the gold path, then
-resets and replays it. Only completed episodes with score 100 are exported.
+resets and replays it. The original pilot retained completed episodes with score 100. The current version of this collector also accepts incomplete and partial-score paths with at least three transitions by default.
 
 Each split's JSONL file stores the observation before each action, with a final
 observation and a null action. The matching `*_labels.jsonl` file stores room

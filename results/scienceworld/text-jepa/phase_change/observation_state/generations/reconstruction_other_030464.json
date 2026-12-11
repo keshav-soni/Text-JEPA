@@ -1,0 +1,517 @@
+{
+  "inputs_sha256": "c855e23c2772123bcd8e4267105e0b9c650127bdb3a8e24b67b1d4108697bd31",
+  "values": [
+    [
+      "You move the thermometer to the inventory.",
+      true
+    ],
+    [
+      "You move the thermometer to the inventory.",
+      true
+    ],
+    [
+      "You move the thermometer to the inventory.",
+      true
+    ],
+    [
+      "You move the thermometer to the inventory.",
+      true
+    ],
+    [
+      "You move the thermometer to the inventory.",
+      true
+    ],
+    [
+      "You move the thermometer to the inventory.",
+      true
+    ],
+    [
+      "You move the thermometer to the inventory.",
+      true
+    ],
+    [
+      "You focus on the thermometer.",
+      true
+    ],
+    [
+      "You focus on the thermometer.",
+      true
+    ],
+    [
+      "You focus on the thermometer.",
+      true
+    ],
+    [
+      "You focus on the thermometer.",
+      true
+    ],
+    [
+      "You focus on the thermometer.",
+      true
+    ],
+    [
+      "You focus on the thermometer.",
+      true
+    ],
+    [
+      "You focus on the thermometer.",
+      true
+    ],
+    [
+      "You focus on the thermometer.",
+      true
+    ],
+    [
+      "You focus on the lead.",
+      true
+    ],
+    [
+      "You focus on the lead.",
+      true
+    ],
+    [
+      "This room is visible to you: \nYou can see a substance called Aglass, a chair, a digital clock, a drawer, a fireplace, a fridge, a galvanometer, a group of 5 glasses, a hammer, a handrail, a knife, a liquid n, a mirror, a oven, a painting, a plastic cup, a radiator, a refrigerator, a sink, a stove, a table, a television, a wall clock, a window, and your surroundings. \nYou can see a substance called lead, a substance called sodium, and a substance called uranium. \nThe substances in the fridge are: a substance called Aglass. \nThe substances in the oven are: a substance called Aglass. \nThe substances in the sink are: a substance called Aglass. \nThe substances in the drawer are: a substance called Aglass. \nThe substances in the group of 5 glasses are: a substance called Aglass. \nThe substances in the fridge are: a substance called Aglass. \nThe substances in the oven are: a substance called Aglass. \nThe substances in the sink are: a substance called Aglass. \nThe substances in the drawer are: a substance called Aglass. \nThe substances in the group of 5 glasses are: a substance called Aglass. \nYou can see a substance called Aglass. \nYou can see a substance called Aglass. \nYou can see a substance called Aglass. \nYou can see a substance called Aglass. \nYou can see a substance called Aglass. \nYou can see a substance called Aglass. \nYou can see a substance called Aglass. \nYou can see a substance called Aglass. \nYou can see a substance called Aglass. \nYou can see a substance called Aglass. \nYou can see a substance called Aglass. \nYou can see a substance called Ag",
+      false
+    ],
+    [
+      "This room is called the kitchen. In it, you see: \n- a substance called agas (it is transparent, and has a density of 0.18 kg/L)\n- a substance called dirt (it is transparent, and has a density of 0.5 kg/L)\n- a substance called fluid (it is transparent, and has a density of 0.9 kg/L)\n- a substance called lead (it is transparent, and has a density of 11.4 kg/L)\n- a substance called substance B (it is transparent, and has a density of 0.8 kg/L)\n- a substance called substance D (it is transparent, and has a density of 0.9 kg/L)\n- a substance called substance E (it is transparent, and has a density of 0.9 kg/L)\n- a substance called substance F (it is transparent, and has a density of 0.9 kg/L)\n- a substance called substance G (it is transparent, and has a density of 0.9 kg/L)\n- a substance called substance H (it is transparent, and has a density of 0.9 kg/L)\n- a substance called substance I (it is transparent, and has a density of 0.9 kg/L)\n- a substance called substance J (it is transparent, and has a density of 0.9 kg/L)\n- a substance called substance K (it is transparent, and has a density of 0.9 kg/L)\n- a substance called substance L (it is transparent, and has a density of 0.9 kg/L)\n- a substance called substance M (it is transparent, and has a density of 0.9 kg/L)\n- a substance called substance N (it is transparent, and has a density of 0.9 kg/L)\n- a substance called substance O",
+      false
+    ],
+    [
+      "This room is called the kitchen. In it, you see: \n- a substance called Agnes (it is transparent, and has a density of 10.0 g/cm3)\n- a substance called Agnes's father (it is transparent, and has a density of 10.0 g/cm3)\n- a substance called Agnes's mother (it is transparent, and has a density of 10.0 g/cm3)\n- a substance called Agnes's sister (it is transparent, and has a density of 10.0 g/cm3)\n- a substance called Agnes's brother (it is transparent, and has a density of 10.0 g/cm3)\n- a substance called Agnes's friend (it is transparent, and has a density of 10.0 g/cm3)\n- a substance called Agnes's friend's father (it is transparent, and has a density of 10.0 g/cm3)\n- a substance called Agnes's friend's mother (it is transparent, and has a density of 10.0 g/cm3)\n- a substance called Agnes's friend's sister (it is transparent, and has a density of 10.0 g/cm3)\n- a substance called Agnes's friend's brother (it is transparent, and has a density of 10.0 g/cm3)\n- a substance called Agnes's friend's friend (it is transparent, and has a density of 10.0 g/cm3)\n- a substance called Agnes's friend's friend's father (it is transparent, and has a density of 10.0 g/cm3)\n- a substance called Agnes's friend's friend's mother (it is transparent, and has a density of 10.0 g/cm3)\n- a substance called Agnes",
+      false
+    ],
+    [
+      "You focus on the lead.",
+      true
+    ],
+    [
+      "You focus on the lead.",
+      true
+    ],
+    [
+      "You focus on the lead.",
+      true
+    ],
+    [
+      "The cupboard is now open.",
+      true
+    ],
+    [
+      "The cupboard is now open.",
+      true
+    ],
+    [
+      "The cupboard is now open.",
+      true
+    ],
+    [
+      "The cupboard is now open.",
+      true
+    ],
+    [
+      "The cupboard is now open.",
+      true
+    ],
+    [
+      "The cupboard is now open.",
+      true
+    ],
+    [
+      "The cupboard is now open.",
+      true
+    ],
+    [
+      "The cupboard is now open.",
+      true
+    ],
+    [
+      "You move the lead to the metal pot.",
+      true
+    ],
+    [
+      "You move the lead to the metal pot.",
+      true
+    ],
+    [
+      "You move the lead to the metal pot.",
+      true
+    ],
+    [
+      "You move the lead.",
+      true
+    ],
+    [
+      "You move the lead.",
+      true
+    ],
+    [
+      "You move the lead.",
+      true
+    ],
+    [
+      "You move the lead cup.",
+      true
+    ],
+    [
+      "You move the lead jar.",
+      true
+    ],
+    [
+      "You move the metal pot to the inventory.",
+      true
+    ],
+    [
+      "You move the metal pot to the inventory.",
+      true
+    ],
+    [
+      "You move the metal pot to the inventory.",
+      true
+    ],
+    [
+      "You move the metal pot to the inventory.",
+      true
+    ],
+    [
+      "You move the metal pot to the inventory.",
+      true
+    ],
+    [
+      "You move the metal pot to the inventory.",
+      true
+    ],
+    [
+      "You move the metal pot to the inventory.",
+      true
+    ],
+    [
+      "You move the metal pot to the inventory.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "You move to the outside.",
+      true
+    ],
+    [
+      "You move to the outside.",
+      true
+    ],
+    [
+      "You move to the outside.",
+      true
+    ],
+    [
+      "You move to the outside.",
+      true
+    ],
+    [
+      "You move to the outside.",
+      true
+    ],
+    [
+      "You move to the outside.",
+      true
+    ],
+    [
+      "You move to the outside.",
+      true
+    ],
+    [
+      "You move to the outside.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "You move to the foundry.",
+      true
+    ],
+    [
+      "You move to the foundry.",
+      true
+    ],
+    [
+      "You move to the foundry.",
+      true
+    ],
+    [
+      "You move to the foundry.",
+      true
+    ],
+    [
+      "You move to the foundry.",
+      true
+    ],
+    [
+      "You move to the foundry.",
+      true
+    ],
+    [
+      "You move to the foundry.",
+      true
+    ],
+    [
+      "You move to the foundry.",
+      true
+    ],
+    [
+      "The blast furnace is now open.",
+      true
+    ],
+    [
+      "The blast furnace is now open.",
+      true
+    ],
+    [
+      "The blast furnace is now open.",
+      true
+    ],
+    [
+      "The blast furnace is now open.",
+      true
+    ],
+    [
+      "The blast furnace is now open.",
+      true
+    ],
+    [
+      "The blast furnace is now open.",
+      true
+    ],
+    [
+      "The blast furnace is now open.",
+      true
+    ],
+    [
+      "The blast furnace is now open.",
+      true
+    ],
+    [
+      "You move the metal pot to the blast furnace.",
+      true
+    ],
+    [
+      "You move the metal pot to the blast furnace.",
+      true
+    ],
+    [
+      "You move the metal pot to the blast furnace.",
+      true
+    ],
+    [
+      "You move the metal pot to the blast furnace.",
+      true
+    ],
+    [
+      "You move the metal pot to the blast furnace.",
+      true
+    ],
+    [
+      "You move the metal pot to the blast furnace.",
+      true
+    ],
+    [
+      "You move the metal pot to the blast furnace.",
+      true
+    ],
+    [
+      "You move the metal pot to the blast furnace.",
+      true
+    ],
+    [
+      "The blast furnace is now activated.",
+      true
+    ],
+    [
+      "The blast furnace is now activated.",
+      true
+    ],
+    [
+      "The blast furnace is now activated.",
+      true
+    ],
+    [
+      "The blast furnace is now activated.",
+      true
+    ],
+    [
+      "The blast furnace is now activated.",
+      true
+    ],
+    [
+      "The blast furnace is now activated.",
+      true
+    ],
+    [
+      "The blast furnace is now activated.",
+      true
+    ],
+    [
+      "The blast furnace is now activated.",
+      true
+    ],
+    [
+      "a substance called lead",
+      true
+    ],
+    [
+      "a substance called lead",
+      true
+    ],
+    [
+      "a substance called lead",
+      true
+    ],
+    [
+      "a substance called lead",
+      true
+    ],
+    [
+      "a substance called lead",
+      true
+    ],
+    [
+      "a substance called lead",
+      true
+    ],
+    [
+      "a substance called lead",
+      true
+    ],
+    [
+      "a substance called lead",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 83 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 83 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 83 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 83 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 83 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 83 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 83 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 83 degrees celsius",
+      true
+    ],
+    [
+      "a substance called lead",
+      true
+    ],
+    [
+      "a substance called lead",
+      true
+    ],
+    [
+      "a substance called lead",
+      true
+    ],
+    [
+      "a substance called lead",
+      true
+    ],
+    [
+      "a substance called lead",
+      true
+    ],
+    [
+      "a substance called lead",
+      true
+    ],
+    [
+      "a substance called lead",
+      true
+    ],
+    [
+      "a substance called lead",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 253 degrees celsius",
+      true
+    ]
+  ]
+}

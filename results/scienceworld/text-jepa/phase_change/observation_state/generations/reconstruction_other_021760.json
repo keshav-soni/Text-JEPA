@@ -1,0 +1,517 @@
+{
+  "inputs_sha256": "df497828d84a48241955fac0fc6b6071b33b4e06da09df8c122bee09067ca625",
+  "values": [
+    [
+      "You move to the kitchen.",
+      true
+    ],
+    [
+      "You move to the outside.",
+      true
+    ],
+    [
+      "You move to the kitchen.",
+      true
+    ],
+    [
+      "You move to the kitchen.",
+      true
+    ],
+    [
+      "You move to the kitchen.",
+      true
+    ],
+    [
+      "You move to the kitchen.",
+      true
+    ],
+    [
+      "You move to the kitchen.",
+      true
+    ],
+    [
+      "You move to the kitchen.",
+      true
+    ],
+    [
+      "The door is already open.",
+      true
+    ],
+    [
+      "You move to the kitchen.",
+      true
+    ],
+    [
+      "The door is already open.",
+      true
+    ],
+    [
+      "You focus on the orange box.",
+      true
+    ],
+    [
+      "You focus on the orange box.",
+      true
+    ],
+    [
+      "You focus on the orange box.",
+      true
+    ],
+    [
+      "You focus on the orange box.",
+      true
+    ],
+    [
+      "You focus on the yellow box.",
+      true
+    ],
+    [
+      "You focus on the orange box.",
+      true
+    ],
+    [
+      "You move to the kitchen.",
+      true
+    ],
+    [
+      "You focus on the yellow box.",
+      true
+    ],
+    [
+      "You focus on the orange box.",
+      true
+    ],
+    [
+      "You focus on the yellow box.",
+      true
+    ],
+    [
+      "You focus on the yellow box.",
+      true
+    ],
+    [
+      "You focus on the yellow box.",
+      true
+    ],
+    [
+      "You focus on the yellow box.",
+      true
+    ],
+    [
+      "You focus on the yellow box.",
+      true
+    ],
+    [
+      "You focus on the yellow box.",
+      true
+    ],
+    [
+      "You focus on the yellow box.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "You move to the kitchen.",
+      true
+    ],
+    [
+      "You move to the kitchen.",
+      true
+    ],
+    [
+      "You move to the kitchen.",
+      true
+    ],
+    [
+      "You move the thermometer to the inventory.",
+      true
+    ],
+    [
+      "You move the thermometer to the inventory.",
+      true
+    ],
+    [
+      "You move the thermometer to the inventory.",
+      true
+    ],
+    [
+      "You move the thermometer to the inventory.",
+      true
+    ],
+    [
+      "You move the thermometer to the inventory.",
+      true
+    ],
+    [
+      "You focus on the thermometer.",
+      true
+    ],
+    [
+      "You focus on the thermometer.",
+      true
+    ],
+    [
+      "You focus on the thermometer.",
+      true
+    ],
+    [
+      "You focus on the thermometer.",
+      true
+    ],
+    [
+      "You focus on the thermometer.",
+      true
+    ],
+    [
+      "You focus on the thermometer.",
+      true
+    ],
+    [
+      "The cupboard is now open.",
+      true
+    ],
+    [
+      "This room has the following items:\n- 10 units of lead\n- 10 units of mercury\n- 10 units of silver\n- 10 units of sodium\n- 10 units of copper\n- 10 units of radium\n- 10 units of thorium\n- 10 units of uranium\n- 10 units of radon\n- 10 units of radium (from the floor)\n- 10 units of thorium (from the floor)\n- 10 units of uranium (from the floor)\n- 10 units of radon (from the floor)\n- 10 units of sodium (from the floor)\n- 10 units of copper (from the floor)\n- 10 units of silver (from the floor)\n- 10 units of lead (from the floor)\n- 10 units of mercury (from the floor)\n- 10 units of radium (from the floor)\n- 10 units of thorium (from the floor)\n- 10 units of uranium (from the floor)\n- 10 units of radon (from the floor)\n- 10 units of sodium (from the floor)\n- 10 units of copper (from the floor)\n- 10 units of silver (from the floor)\n- 10 units of lead (from the floor)\n- 10 units of mercury (from the floor)\n- 10 units of radium (from the floor)\n- 10 units of thorium (from the floor)\n- 10 units of uranium (from the floor)\n- 10 units of radon (from the floor)\n- 10 units of sodium (from the floor)\n- 10 units of copper (from the floor)\n- 10 units of silver (",
+      false
+    ],
+    [
+      "This room has the following items:\n- 10 units of lead\n- 10 units of mercury\n- 10 units of silver\n- 10 units of sodium\n- 10 units of copper\n- 10 units of tin\n- 10 units of zinc\n- 10 units of nickel\n- 10 units of cobalt\n- 10 units of iron\n- 10 units of chromium\n- 10 units of aluminium\n- 10 units of radon\n- 10 units of oxygen\n- 10 units of nitrogen\n- 10 units of hydrogen\n- 10 units of carbon\n- 10 units of calcium\n- 10 units of potassium\n- 10 units of sodium\n- 10 units of copper\n- 10 units of tin\n- 10 units of zinc\n- 10 units of nickel\n- 10 units of cobalt\n- 10 units of iron\n- 10 units of chromium\n- 10 units of aluminium\n- 10 units of radon\n- 10 units of oxygen\n- 10 units of nitrogen\n- 10 units of hydrogen\n- 10 units of carbon\n- 10 units of calcium\n- 10 units of potassium\n- 10 units of sodium\n- 10 units of copper\n- 10 units of tin\n- 10 units of zinc\n- 10 units of nickel\n- 10 units of cobalt\n- 10 units of iron\n- 10 units of chromium\n- 10 units of aluminium\n- 10 units of radon\n- 10 units of oxygen\n- 10 units of",
+      false
+    ],
+    [
+      "This room has the following items:\n- 10 objects: 0-9, 0-9, 0-9, 0-9, 0-9, 0-9, 0-9, 0-9, 0-9, 0-9\n- 10 objects: 0-9, 0-9, 0-9, 0-9, 0-9, 0-9, 0-9, 0-9, 0-9, 0-9\n- 10 objects: 0-9, 0-9, 0-9, 0-9, 0-9, 0-9, 0-9, 0-9, 0-9, 0-9\n- 10 objects: 0-9, 0-9, 0-9, 0-9, 0-9, 0-9, 0-9, 0-9, 0-9, 0-9\n- 10 objects: 0-9, 0-9, 0-9, 0-9, 0-9, 0-9, 0-9, 0-9, 0-9, 0-9\n- 10 objects: 0-9, 0-9, 0-9, 0-9, 0-9, 0-9, 0-9, 0-9, 0-9, 0-9\n- 10 objects: 0-9, 0-9, 0-9, 0-9, 0-9, 0-9, 0-9, 0-",
+      false
+    ],
+    [
+      "This room has the following items:\n- 10 units of lead\n- 10 units of mercury\n- 10 units of silver\n- 10 units of sodium\n- 10 units of uranium\n- 10 units of zinc\n- a box (contains: nothing)\n- a coffee mug (contains: nothing)\n- a container (contains: 10 units of silver)\n- a drawer (contains: nothing)\n- a freezer (contains: nothing)\n- a glass jar (contains: nothing)\n- a knife\n- a liquid mercury (contains: 10 units of liquid mercury)\n- a oven (contains: nothing)\n- a pan (contains: nothing)\n- a red cup (contains: nothing)\n- a sink (contains: nothing)\n- a window (opens to the outside)\n- a yellow cup (contains: nothing)\n- a zinc\n- a fridge (contains: nothing)\n- a oven (contains: nothing)\n- a oven (contains: nothing)\n- a oven (contains: nothing)\n- a oven (contains: nothing)\n- a oven (contains: nothing)\n- a oven (contains: nothing)\n- a oven (contains: nothing)\n- a oven (contains: nothing)\n- a oven (contains: nothing)\n- a oven (contains: nothing)\n- a oven (contains: nothing)\n- a oven (contains: nothing)\n- a oven (contains: nothing)\n- a oven (contains: nothing)\n- a oven (contains: nothing)\n- a oven (contains: nothing)\n- a oven (contains: nothing)\n- a oven (contains: nothing)\n- a oven (contains: nothing)\n- a oven (contains: nothing)\n- a oven (contains: nothing)\n- a oven (contains: nothing)\n- a oven (contains: nothing)\n- a oven (contains: nothing)\n- a oven",
+      false
+    ],
+    [
+      "This room has the following items:\n- 10 objects: 0-9, 0-9, 0-9, 0-9, 0-9, 0-9, 0-9, 0-9, 0-9, 0-9\n- 10 objects: 0-9, 0-9, 0-9, 0-9, 0-9, 0-9, 0-9, 0-9, 0-9, 0-9\n- 10 objects: 0-9, 0-9, 0-9, 0-9, 0-9, 0-9, 0-9, 0-9, 0-9, 0-9\n- 10 objects: 0-9, 0-9, 0-9, 0-9, 0-9, 0-9, 0-9, 0-9, 0-9, 0-9\n- 10 objects: 0-9, 0-9, 0-9, 0-9, 0-9, 0-9, 0-9, 0-9, 0-9, 0-9\n- 10 objects: 0-9, 0-9, 0-9, 0-9, 0-9, 0-9, 0-9, 0-9, 0-9, 0-9\n- 10 objects: 0-9, 0-9, 0-9, 0-9, 0-9, 0-9, 0-9, 0-",
+      false
+    ],
+    [
+      "This room has the following items:\n- 10 units of lead\n- 10 units of mercury\n- 10 units of silver\n- 10 units of sodium\n- 10 units of copper\n- 10 units of tin\n- 10 units of zinc\n- 10 units of nickel\n- 10 units of aluminium\n- 10 units of cobalt\n- 10 units of radium\n- 10 units of uranium\n- 10 units of thorium\n- 10 units of cesium\n- 10 units of iodine\n- 10 units of chromium\n- 10 units of potassium\n- 10 units of calcium\n- 10 units of magnesium\n- 10 units of iron\n- 10 units of barium\n- 10 units of radon\n- 10 units of radium\n- 10 units of radon\n- 10 units of radium\n- 10 units of radon\n- 10 units of radium\n- 10 units of radon\n- 10 units of radium\n- 10 units of radon\n- 10 units of radium\n- 10 units of radon\n- 10 units of radium\n- 10 units of radon\n- 10 units of radium\n- 10 units of radon\n- 10 units of radium\n- 10 units of radon\n- 10 units of radium\n- 10 units of radon\n- 10 units of radium\n- 10 units of radon\n- 10 units of radium\n- 10 units of radon",
+      false
+    ],
+    [
+      "This room has the following items:\n- 10 units of lead\n- 10 units of mercury\n- 10 units of silver\n- 10 units of sodium\n- 10 units of copper\n- 10 units of radium\n- 10 units of thorium\n- 10 units of uranium\n- 10 units of zinc\n- 10 units of cobalt\n- 10 units of nickel\n- 10 units of aluminium\n- 10 units of calcium\n- 10 units of potassium\n- 10 units of chromium\n- 10 units of iron\n- 10 units of titanium\n- 10 units of magnesium\n- 10 units of barium\n- 10 units of cadmium\n- 10 units of thallium\n- 10 units of cesium\n- 10 units of radon\n- 10 units of radium\n- 10 units of lead\n- 10 units of silver\n- 10 units of sodium\n- 10 units of copper\n- 10 units of uranium\n- 10 units of zinc\n- 10 units of cobalt\n- 10 units of nickel\n- 10 units of aluminium\n- 10 units of calcium\n- 10 units of potassium\n- 10 units of chromium\n- 10 units of iron\n- 10 units of titanium\n- 10 units of magnesium\n- 10 units of barium\n- 10 units of cadmium\n- 10 units of thallium\n- 10 units of cesium\n- 10 units of radon\n- 10 units of radium\n- ",
+      false
+    ],
+    [
+      "The kettle is now focused on.",
+      true
+    ],
+    [
+      "The pot is now open.",
+      true
+    ],
+    [
+      "The stove is now open.",
+      true
+    ],
+    [
+      "The freezer is now open.",
+      true
+    ],
+    [
+      "The freezer is now open.",
+      true
+    ],
+    [
+      "The stove is now open.",
+      true
+    ],
+    [
+      "The stove is now activated.",
+      true
+    ],
+    [
+      "The stove is now activated.",
+      true
+    ],
+    [
+      "The cupboard is now open.",
+      true
+    ],
+    [
+      "The kettle is now focused on.",
+      true
+    ],
+    [
+      "The kettle is now focused on.",
+      true
+    ],
+    [
+      "The cupboard is now open.",
+      true
+    ],
+    [
+      "The freezer is now open.",
+      true
+    ],
+    [
+      "The fridge is now open.",
+      true
+    ],
+    [
+      "The stove is now activated.",
+      true
+    ],
+    [
+      "The oven is now activated and ready for use.",
+      true
+    ],
+    [
+      "The pot is observed.",
+      true
+    ],
+    [
+      "The pot is now observed.",
+      true
+    ],
+    [
+      "The pot is now observed.",
+      true
+    ],
+    [
+      "The pot is now liquid.",
+      true
+    ],
+    [
+      "The pot is now moved to the inventory.",
+      true
+    ],
+    [
+      "The freezer is now open.",
+      true
+    ],
+    [
+      "The freezer is now open.",
+      true
+    ],
+    [
+      "The freezer is now open.",
+      true
+    ],
+    [
+      "The kettle is now focused on.",
+      true
+    ],
+    [
+      "unknown substance 'focus'",
+      true
+    ],
+    [
+      "a substance called 'focus' is observed.",
+      true
+    ],
+    [
+      "A substance called 'unknown' is being observed.",
+      true
+    ],
+    [
+      "A substance called 'unknown' is being observed.",
+      true
+    ],
+    [
+      "The substance is focused on.",
+      true
+    ],
+    [
+      "The substance is focused on.",
+      true
+    ],
+    [
+      "The substance is focused on.",
+      true
+    ],
+    [
+      "The kettle is now focused on.",
+      true
+    ],
+    [
+      "The cupboard is already open.",
+      true
+    ],
+    [
+      "The substance is focused on.",
+      true
+    ],
+    [
+      "The substance is observed to be focused on (undissolved).",
+      true
+    ],
+    [
+      "The substance is observed to be focused on.",
+      true
+    ],
+    [
+      "The substance 'focus' is observed.",
+      true
+    ],
+    [
+      "The ice is melted.",
+      true
+    ],
+    [
+      "The ice is melted.",
+      true
+    ],
+    [
+      "The freezer is now open.",
+      true
+    ],
+    [
+      "The freezer is already sorted.",
+      true
+    ],
+    [
+      "You decide to move the thermometer to the drawer.",
+      true
+    ],
+    [
+      "You decide to focus on the temperature and lower it to 10 degrees.",
+      true
+    ],
+    [
+      "You decide to observe the substance 'thermometer' first.",
+      true
+    ],
+    [
+      "You decide to melt the ice.",
+      true
+    ],
+    [
+      "You decide to melt the ice.",
+      true
+    ],
+    [
+      "You move the ice cream to the freezer.",
+      true
+    ],
+    [
+      "a substance called ice",
+      true
+    ],
+    [
+      "a substance called ice",
+      true
+    ],
+    [
+      "a substance called ice",
+      true
+    ],
+    [
+      "a substance called ice",
+      true
+    ],
+    [
+      "a substance called ice",
+      true
+    ],
+    [
+      "a substance called ice",
+      true
+    ],
+    [
+      "a substance called ice",
+      true
+    ],
+    [
+      "a substance called ice",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 9 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 9 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 9 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 9 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 9 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 9 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 9 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 9 degrees celsius",
+      true
+    ],
+    [
+      "a substance called ice",
+      true
+    ],
+    [
+      "a substance called mercury",
+      true
+    ],
+    [
+      "a substance called mercury",
+      true
+    ],
+    [
+      "a substance called mercury",
+      true
+    ],
+    [
+      "a substance called mercury",
+      true
+    ],
+    [
+      "a substance called mercury",
+      true
+    ],
+    [
+      "a substance called mercury",
+      true
+    ],
+    [
+      "a substance called mercury",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 8 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 8 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 8 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 8 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 8 degrees celsius",
+      true
+    ]
+  ]
+}

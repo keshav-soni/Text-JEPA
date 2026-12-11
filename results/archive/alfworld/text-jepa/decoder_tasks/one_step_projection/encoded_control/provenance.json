@@ -1,0 +1,29 @@
+{
+  "projection_sha256": "026bcf5d9639b99b99472e92ae5bdc456c27f60ecfe5cf5f578e40d2d8c209ba",
+  "source_sha256": "0f0504b94240c30573d129a526fc7fe53b006a604c10a6768aec74d0f46a8697",
+  "batch_size": 96,
+  "masked_inverse_views_sha256": "c581b6a67ffe5f748599a216009309b2ce9a73fe5ffc2a48ce4aef43f1e3c558",
+  "dynamics_checkpoint_sha256": "4b5d0f43c9023a28bcd5e0e52d99460804db1e72ffd2b191b20f53b955393ca2",
+  "split": "test",
+  "games": 140,
+  "horizons": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "task_windows": 29394,
+  "unique_generations": 32863,
+  "dataset_sha256": "fd6bd494e203669c7a1a17808bb80f36ef59bf11918896af88e4e9e5d6b00c82",
+  "predictions_sha256": "b96f02e8483dd9049b4132452f7179b0634baaa3818dbc323a779ed6478a0603",
+  "qwen_snapshot": "1cfa9a7208912126459214e8b04321603b3df60c",
+  "qa_token_cap": 192,
+  "reconstruction_token_cap": 387
+}

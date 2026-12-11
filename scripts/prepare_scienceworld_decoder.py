@@ -5,6 +5,7 @@ from collections import Counter, defaultdict
 import gzip
 import json
 from pathlib import Path
+import re
 from tempfile import TemporaryDirectory
 
 from probe_scienceworld import ROOT, encode, forecast, inventory_items
@@ -23,9 +24,27 @@ PROMPTS = {
     'agent_location': 'What room is the agent in? Output only the room name.',
     'holding': 'Is the agent carrying anything besides its starting orange? Answer only yes or no.',
     'inverse': 'Which single ScienceWorld command took the agent from the first state to the second? Output only the command.',
+    'inventory_set': 'Which items is the agent carrying besides its starting orange? List the item names in alphabetical order, separated by commas, or answer none.',
+    'temperature': 'What temperature did the thermometer just measure? Output only the number in degrees Celsius.',
 }
 FAMILIES = {'reconstruction': 'reconstruction', 'agent_location': 'state', 'holding': 'state',
-            'inverse': 'inverse'}
+            'inverse': 'inverse', 'inventory_set': 'state', 'temperature': 'state'}
+
+
+def phase_answers(frame, state):
+    items = set()
+    for item in inventory_items(state):
+        name = re.sub(r'^(?:a|an|the) ', '', item.split(' (containing')[0].split(',')[0].lower())
+        name = name.removeprefix('substance called ')
+        if name != 'orange':
+            items.add(name)
+    answers = {'reconstruction': frame['obs'], 'agent_location': state['room'],
+               'inventory_set': ', '.join(sorted(items)) or 'none'}
+    reading = re.fullmatch(r'the thermometer measures a temperature of (-?\d+(?:\.\d+)?) degrees celsius[.]?',
+                           frame['obs'], re.IGNORECASE)
+    if reading:
+        answers['temperature'] = reading[1]
+    return answers
 
 
 def reference(view, row):
@@ -38,16 +57,20 @@ def task_row(frame, task, answer, inputs):
                 task=task, prompt=PROMPTS[task], answers=[answer], inputs=inputs)
 
 
-def examples(data, run, split_ids):
+def examples(data, run, split_ids, phase=False):
     frames, tasks = [], defaultdict(list)
     for split in ('train', 'dev', 'test'):
         path = data / f'{split}.jsonl'
         if digest(path) != run['split_dataset_sha256'][split]:
             raise ValueError(f'ScienceWorld {split} data differs from the training run')
         episodes = records(path)
-        labels = records(data / f'{split}_labels.jsonl')
+        label_path = data / f'{split}_labels.jsonl'
+        if 'split_labels_sha256' in run and digest(label_path) != run['split_labels_sha256'][split]:
+            raise ValueError(f'ScienceWorld {split} labels differ from the training run')
+        labels = records(label_path)
         if (len(episodes) != len(labels)
-                or sorted(e['task_id'] for e in episodes) != split_ids[f'{split}_game_ids']):
+                or len({e['trajectory_id'] for e in episodes}) != len(episodes)
+                or sorted({e['task_id'] for e in episodes}) != split_ids[f'{split}_game_ids']):
             raise ValueError(f'ScienceWorld {split} IDs differ from the training run')
         for episode, label in zip(episodes, labels):
             tid = episode['trajectory_id']
@@ -67,15 +90,18 @@ def examples(data, run, split_ids):
                 items = inventory_items(state)
                 answers = {'reconstruction': frame['obs'], 'agent_location': state['room'],
                            'holding': 'yes' if items and items != ['an orange'] else 'no'}
+                if phase:
+                    answers = phase_answers(frame, state)
                 for task, answer in answers.items():
                     tasks[FAMILIES[task], split].append(task_row(frame, task, answer, inputs))
                 if t:
                     previous = frames[idx - 1]['action']
                     if not previous:
                         raise ValueError(f'Missing command before {tid}/{t}')
-                    tasks['inverse', split].append(task_row(
-                        frame, 'inverse', previous, [reference('current', idx - 1), *inputs]
-                    ))
+                    row = task_row(frame, 'inverse', previous, [reference('current', idx - 1), *inputs])
+                    if phase:
+                        row['prompt'] = 'Which single ScienceWorld command immediately preceded the final state shown? Output only the command.'
+                    tasks['inverse', split].append(row)
     return frames, tasks
 
 
@@ -100,7 +126,8 @@ def rollout_panel(frames, tasks, split, horizon):
             held, predicted = [observed_start], [advanced]
             if family == 'inverse':
                 held.insert(0, observed_start)
-                predicted.insert(0, reference('forecast', i * horizon + horizon - 2))
+                predecessor = observed_start if horizon == 1 else reference('forecast', i * horizon + horizon - 2)
+                predicted.insert(0, predecessor)
             rows.append({**row, 'rollout_inputs': dict(observed_endpoint=row['inputs'],
                          unchanged_start=held, forecast=predicted)})
     return starts, commands, rows
@@ -131,8 +158,8 @@ def prepare(args):
             or len(set.union(*ids)) != sum(map(len, ids))
             or config['model'] != run['model'] or run['model']['observation_pooling'] != 'masked_mean'):
         raise ValueError('Expected a prepared ScienceWorld frozen-mean run with disjoint splits')
-    source = ROOT / 'data/scienceworld'
-    frames, tasks = examples(source, run, split_ids)
+    source = Path(run['dataset']).parent
+    frames, tasks = examples(source, run, split_ids, args.phase_qa)
     out = args.out.resolve()
     if out.exists():
         raise FileExistsError(out)
@@ -166,8 +193,11 @@ def prepare(args):
         for split in ('train', 'dev', 'test'):
             part = [f for f in frames if f['split'] == split]
             print(f'Encoding {len(part)} {split} states', flush=True)
-            blocks.append(encode(list(histories(part, tokenizer, budget)), tokenizer,
-                                 model.encoders.encode_observation, context, args.batch_size, device))
+            texts = list(histories(part, tokenizer, budget))
+            unique = {text: i for i, text in enumerate(dict.fromkeys(texts))}
+            vectors = encode(list(unique), tokenizer, model.encoders.encode_observation,
+                             context, args.batch_size, device)
+            blocks.append(vectors[[unique[t] for t in texts]])
         current = np.concatenate(blocks)
         np.save(views / 'current.npy', current)
         counts = {'current': len(current)}
@@ -191,6 +221,8 @@ def prepare(args):
             manifest['rollout'] = dict(split=args.rollout_split, horizon=horizon, smoke=run['smoke'],
                                        updates=checkpoint['completed_updates'],
                                        checkpoint_sha256=digest(args.checkpoint))
+        if args.phase_qa:
+            manifest['state_qa'] = ['agent_location', 'inventory_set', 'temperature']
         save(dest / 'manifest.json', manifest)
         save(views / 'manifest.json', dict(dataset_manifest_sha256=digest(dest / 'manifest.json'),
              backbone=str(backbone), backbone_revision=run['backbone_revision'], context=context,
@@ -205,6 +237,7 @@ def main():
     parser.add_argument('--run-dir', type=Path, required=True)
     parser.add_argument('--out', type=Path, required=True)
     parser.add_argument('--checkpoint', type=Path)
+    parser.add_argument('--phase-qa', action='store_true', help='Use phase-change room, inventory set and measurement QA')
     parser.add_argument('--rollout-split', choices=('dev', 'test'), default='dev')
     parser.add_argument('--device', default='cuda' if torch.cuda.is_available() else 'cpu')
     parser.add_argument('--batch-size', type=int, default=8)

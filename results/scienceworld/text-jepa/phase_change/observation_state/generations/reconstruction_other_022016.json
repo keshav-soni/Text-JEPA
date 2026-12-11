@@ -1,0 +1,517 @@
+{
+  "inputs_sha256": "15332c5e4e3f77092f417ef108a1641e1a139ac1e2e03711ba3333eb70d7db09",
+  "values": [
+    [
+      "the thermometer measures a temperature of 0 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 0 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 0 degrees celsius",
+      true
+    ],
+    [
+      "a substance called mercury",
+      true
+    ],
+    [
+      "a substance called mercury",
+      true
+    ],
+    [
+      "a substance called mercury",
+      true
+    ],
+    [
+      "a substance called mercury",
+      true
+    ],
+    [
+      "a substance called water",
+      true
+    ],
+    [
+      "a substance called water",
+      true
+    ],
+    [
+      "a substance called water",
+      true
+    ],
+    [
+      "a substance called water",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of -4 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of -5 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of -4 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of -4 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of -4 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of -4 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of -4 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of -4 degrees celsius",
+      true
+    ],
+    [
+      "The observation is: \"the substance is a thermometer.\"",
+      true
+    ],
+    [
+      "a substance called mercury",
+      true
+    ],
+    [
+      "a substance called amber",
+      true
+    ],
+    [
+      "a substance called mercury",
+      true
+    ],
+    [
+      "a substance called mercury",
+      true
+    ],
+    [
+      "a substance called mercury",
+      true
+    ],
+    [
+      "a substance called mercury",
+      true
+    ],
+    [
+      "a substance called mercury",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "You move to the hallway.",
+      true
+    ],
+    [
+      "You move to the hallway.",
+      true
+    ],
+    [
+      "You move to the hallway.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "You move to the kitchen.",
+      true
+    ],
+    [
+      "You move to the kitchen.",
+      true
+    ],
+    [
+      "You move to the kitchen.",
+      true
+    ],
+    [
+      "You move to the kitchen.",
+      true
+    ],
+    [
+      "You move to the kitchen.",
+      true
+    ],
+    [
+      "You focus on the thermometer.",
+      true
+    ],
+    [
+      "You move the thermometer to the inventory.",
+      true
+    ],
+    [
+      "You move the thermometer to the inventory.",
+      true
+    ],
+    [
+      "You move the thermometer to the inventory.",
+      true
+    ],
+    [
+      "You move the thermometer to the inventory.",
+      true
+    ],
+    [
+      "You move the thermometer to the inventory.",
+      true
+    ],
+    [
+      "You move the thermometer to the inventory.",
+      true
+    ],
+    [
+      "You focus on the thermometer.",
+      true
+    ],
+    [
+      "You focus on the thermometer.",
+      true
+    ],
+    [
+      "You focus on the thermometer.",
+      true
+    ],
+    [
+      "You focus on the thermometer.",
+      true
+    ],
+    [
+      "You focus on the thermometer.",
+      true
+    ],
+    [
+      "You focus on the thermometer.",
+      true
+    ],
+    [
+      "You focus on the thermometer.",
+      true
+    ],
+    [
+      "You focus on the thermometer.",
+      true
+    ],
+    [
+      "The cupboard is now open.",
+      true
+    ],
+    [
+      "This room is called the kitchen. Items in the room: \n- You see a thermometer (which is set to 25.0\u00b0C). \n- You see a box (with a label) containing a substance called lead, a substance called mercury, and a substance called sodium. \n- You see a bowl (with a label) containing a substance called sodium. \n- You see a cabinet (closed). \n- You see a drawer (closed). \n- You see a sink (closed). \n- You see a television (off). \n- You see a window (closed). \n- You see a substance called aluminium. \n- You see a substance called agate. \n- You see a substance called apple. \n- You see a substance called banana. \n- You see a substance called butter. \n- You see a substance called cake. \n- You see a substance called chocolate. \n- You see a substance called coffee. \n- You see a substance called corn. \n- You see a substance called dough. \n- You see a substance called egg. \n- You see a substance called flour. \n- You see a substance called glass. \n- You see a substance called grape. \n- You see a substance called ham. \n- You see a substance called honey. \n- You see a substance called ice. \n- You see a substance called jam. \n- You see a substance called knife. \n- You see a substance called lemon. \n- You see a substance called meat. \n- You see a substance called milk. \n- You see a substance called orange. \n- You see a substance called paper. \n- You see a substance called peanut. \n- You see a substance called pear. \n- You see a substance called potato. \n- You see a substance called rice. \n- You see a substance called salt. \n- You see a",
+      false
+    ],
+    [
+      "This room has the following items:\n- 10 units of lead\n- 10 units of silver\n- 10 units of sodium\n- 10 units of radium\n- 10 units of radon\n- 10 units of thorium\n- 10 units of uranium\n- 10 units of zinc\n- 10 units of copper\n- 10 units of nickel\n- 10 units of aluminium\n- 10 units of iron\n- 10 units of cobalt\n- 10 units of chromium\n- 10 units of manganese\n- 10 units of potassium\n- 10 units of calcium\n- 10 units of magnesium\n- 10 units of sodium\n- 10 units of silver\n- 10 units of lead\n- 10 units of radium\n- 10 units of radon\n- 10 units of thorium\n- 10 units of uranium\n- 10 units of zinc\n- 10 units of copper\n- 10 units of nickel\n- 10 units of aluminium\n- 10 units of iron\n- 10 units of cobalt\n- 10 units of chromium\n- 10 units of manganese\n- 10 units of potassium\n- 10 units of calcium\n- 10 units of magnesium\n- 10 units of sodium\n- 10 units of silver\n- 10 units of lead\n- 10 units of radium\n- 10 units of radon\n- 10 units of thorium\n- 10 units of uranium\n- 10 units of zinc\n- 10 units of copper\n- 10 units of nickel\n-",
+      false
+    ],
+    [
+      "This room is divided into two areas: the observer and the environment. The observer is in a room with a thermometer, a clock, a bowl, a cup, a knife, a spoon, a chair, a window, and a fridge. The environment contains a lead, a silver, a copper, a aluminium, a mercury, a nickel, a zinc, a glass, a coffee cup, and a oven. The oven is closed. The oven's door is locked. The thermometer is on the observer's table. The clock is on the observer's table. The bowl is on the observer's table. The cup is on the observer's table. The knife is on the observer's table. The spoon is on the observer's table. The chair is in the observer's room. The window is open. The fridge is open. The observer is not thirsty. The observer is not hungry. The observer is not tired. The observer is not cold. The observer is not hot. The observer is not in danger. The observer is not in a hurry. The observer is not in a rush. The observer is not in a hurry. The observer is not in a rush. The observer is not in a hurry. The observer is not in a rush. The observer is not in a hurry. The observer is not in a rush. The observer is not in a hurry. The observer is not in a rush. The observer is not in a hurry. The observer is not in a rush. The observer is not in a hurry. The observer is not in a rush. The observer is not in a hurry. The observer is not in a rush. The observer is not in a hurry. The observer is not in a rush. The observer is not in a hurry. The observer is not in a rush. The observer is not in a hurry. The observer is not in a rush. The observer is not in",
+      false
+    ],
+    [
+      "This room has the following items:\n- 10 units of lead\n- 10 units of silver\n- 10 units of sodium\n- 10 units of mercury\n- 10 units of radium\n- 10 units of thorium\n- 10 units of uranium\n- 10 units of radon\n- 10 units of radium (from the fridge)\n- 10 units of silver (from the fridge)\n- 10 units of sodium (from the fridge)\n- 10 units of mercury (from the fridge)\n- 10 units of thorium (from the fridge)\n- 10 units of uranium (from the fridge)\n- 10 units of radon (from the fridge)\n- 10 units of radium (from the fridge)\n- 10 units of silver (from the fridge)\n- 10 units of sodium (from the fridge)\n- 10 units of mercury (from the fridge)\n- 10 units of thorium (from the fridge)\n- 10 units of uranium (from the fridge)\n- 10 units of radon (from the fridge)\n- 10 units of radium (from the fridge)\n- 10 units of silver (from the fridge)\n- 10 units of sodium (from the fridge)\n- 10 units of mercury (from the fridge)\n- 10 units of thorium (from the fridge)\n- 10 units of uranium (from the fridge)\n- 10 units of radon (from the fridge)\n- 10 units of radium (from the fridge)\n- 10 units of silver (from the fridge)\n- 10 units of sodium (from the fridge)\n- 10 units of mercury (from the fridge)\n- 1",
+      false
+    ],
+    [
+      "This room has the following items:\n- 10 units of lead\n- 10 units of mercury\n- 10 units of silver\n- 10 units of sodium\n- 10 units of copper\n- 10 units of tin\n- 10 units of zinc\n- 10 units of nickel\n- 10 units of aluminium\n- 10 units of iron\n- 10 units of cobalt\n- 10 units of uranium\n- 10 units of radium\n- 10 units of thorium\n- 10 units of plutonium\n- 10 units of americium\n- 10 units of curium\n- 10 units of berkelium\n- 10 units of californium\n- 10 units of einsteinium\n- 10 units of fermium\n- 10 units of mendelevium\n- 10 units of nobelium\n- 10 units of lawrencium\n- 10 units of rutherfordium\n- 10 units of dubnium\n- 10 units of seaborgium\n- 10 units of bohrium\n- 10 units of hassium\n- 10 units of meitnerium\n- 10 units of darmstadtium\n- 10 units of roentgenium\n- 10 units of copernicium\n- 10 units of nihonium\n- 10 units of moscovium\n- 10 units of livermorium\n- 10 units of tennessine\n- 10 units of oganesson\n\nThe items in the room are:\n- 10 units of lead\n- 10 units of mercury\n- 1",
+      false
+    ],
+    [
+      "This room contains the following items:\n- 10 units of lead\n- 10 units of mercury\n- 10 units of silver\n- 10 units of sodium\n- 10 units of zinc\n- 10 units of copper\n- 10 units of nickel\n- 10 units of tin\n- 10 units of iron\n- 10 units of aluminium\n- 10 units of cobalt\n- 10 units of radium\n- 10 units of thorium\n- 10 units of uranium\n- 10 units of plutonium\n- 10 units of americium\n- 10 units of neptunium\n- 10 units of polonium\n- 10 units of radon\n- 10 units of radium\n- 10 units of thorium\n- 10 units of uranium\n- 10 units of plutonium\n- 10 units of americium\n- 10 units of neptunium\n- 10 units of polonium\n- 10 units of radon\n- 10 units of radium\n- 10 units of thorium\n- 10 units of uranium\n- 10 units of plutonium\n- 10 units of americium\n- 10 units of neptunium\n- 10 units of polonium\n- 10 units of radon\n- 10 units of radium\n- 10 units of thorium\n- 10 units of uranium\n- 10 units of plutonium\n- 10 units of americium\n- 10 units of neptunium\n- 10 units of polonium\n- 10 units of radon",
+      false
+    ],
+    [
+      "This room contains the following items:\n- 10 units of lead\n- 10 units of mercury\n- 10 units of silver\n- 10 units of sodium\n- 10 units of zinc\n- A thermometer\n- A white cup\n- A yellow cup\n- A sink\n- A fridge\n- A oven\n- A cupboard\n- A wall oven\n- A window\n\nThe surrounding area contains:\n- A laboratory\n- A hallway leading to the laboratory\n- A sink with water flowing\n- A freezer\n- A window\n\nThe laboratory has:\n- A sink\n- A fridge\n- A oven\n- A cupboard\n- A wall oven\n- A thermometer\n- A white cup\n- A yellow cup\n\nThe hallway has:\n- A laboratory\n\nThe window has:\n- A window\n\nThe freezer has:\n- A freezer\n\nThe sink has:\n- Water flowing\n\nThe substances that can be placed in the laboratory's sink are:\n- Water\n- Lead\n- Mercury\n- Silver\n- Sodium\n- Zinc\n- Alcohol\n- Sugar\n- Flour\n- Salt\n- Tin\n- Copper\n- Iron\n- Nickel\n- Platinum\n- Gold\n- Uranium\n- Tin\n- Paper\n- A thermometer\n- A white cup\n- A yellow cup\n\nThe substances that can be placed in the laboratory's cupboard are:\n- Water\n- Lead\n- Mercury\n- Silver\n- Sodium\n- Zinc\n- Alcohol\n- Sugar\n- Flour\n- Salt\n- Tin\n- Copper\n- Iron\n- Nickel\n- Platinum\n- Gold\n- Uranium\n- Tin\n- Paper\n- A thermometer\n- A white cup\n- A yellow cup\n\nThe substances that can be placed in the laboratory's oven are:\n- Water\n- Lead\n- Mercury\n- Silver\n- Sodium\n",
+      false
+    ],
+    [
+      "The oven is now focused on.",
+      true
+    ],
+    [
+      "The drawer is now open.",
+      true
+    ],
+    [
+      "The freezer is now open.",
+      true
+    ],
+    [
+      "The freezer is now open.",
+      true
+    ],
+    [
+      "The freezer is now open.",
+      true
+    ],
+    [
+      "The freezer is now open.",
+      true
+    ],
+    [
+      "The freezer is now open.",
+      true
+    ],
+    [
+      "The freezer is now open.",
+      true
+    ],
+    [
+      "The cupboard is now open.",
+      true
+    ],
+    [
+      "The cupboard is now open.",
+      true
+    ],
+    [
+      "The cupboard is now open.",
+      true
+    ],
+    [
+      "The cupboard is now open.",
+      true
+    ],
+    [
+      "The fridge is now open.",
+      true
+    ],
+    [
+      "The fridge is now open.",
+      true
+    ],
+    [
+      "The fridge is now open.",
+      true
+    ],
+    [
+      "The freezer is now activated.",
+      true
+    ],
+    [
+      "The kettle is now focused on.",
+      true
+    ],
+    [
+      "The cupboard is now open.",
+      true
+    ],
+    [
+      "The cupboard is now open.",
+      true
+    ],
+    [
+      "The cupboard is now open.",
+      true
+    ],
+    [
+      "The freezer is now open.",
+      true
+    ],
+    [
+      "The freezer is now open.",
+      true
+    ],
+    [
+      "The freezer is now open.",
+      true
+    ],
+    [
+      "The freezer is now open.",
+      true
+    ],
+    [
+      "The kettle is focused on.",
+      true
+    ],
+    [
+      "focus on the unknown substance 'focus'",
+      true
+    ],
+    [
+      "liquid focus",
+      true
+    ],
+    [
+      "liquid focus",
+      true
+    ],
+    [
+      "focus on the unknown substance 'focus'",
+      true
+    ],
+    [
+      "The substance is focused on.",
+      true
+    ],
+    [
+      "The substance is focused on.",
+      true
+    ],
+    [
+      "The substance is focused on.",
+      true
+    ],
+    [
+      "The cupboard is now open.",
+      true
+    ],
+    [
+      "The cupboard is already open.",
+      true
+    ],
+    [
+      "alcohol",
+      true
+    ],
+    [
+      "alcohol",
+      true
+    ],
+    [
+      "The sugar is focused on.",
+      true
+    ],
+    [
+      "The sugar is focused on.",
+      true
+    ],
+    [
+      "The cupboard is now focused on.",
+      true
+    ],
+    [
+      "The cupboard is already open.",
+      true
+    ],
+    [
+      "The stove is now activated.",
+      true
+    ],
+    [
+      "The freezer is already activated.",
+      true
+    ],
+    [
+      "You focus on the 'moder' part of the item.",
+      true
+    ],
+    [
+      "You decide to focus on the 'moder' part of the compound word, and observe the environment. The observation is: **moder**.",
+      true
+    ],
+    [
+      "You decide to focus on the 'moder' part of the word.",
+      true
+    ],
+    [
+      "You have only 1 unit of the substance 'thermometer' and 1 unit of the substance 'alcohol'. You have 1 unit of the object 'alcohol'. You have 1 unit of the object 'thermometer'. You have 1 unit of the object 'alcohol'. You have 1 unit of the object 'thermometer'. You have 1 unit of the object 'alcohol'. You have 1 unit of the object 'thermometer'. You have 1 unit of the object 'alcohol'. You have 1 unit of the object 'thermometer'. You have 1 unit of the object 'alcohol'. You have 1 unit of the object 'thermometer'. You have 1 unit of the object 'alcohol'. You have 1 unit of the object 'thermometer'. You have 1 unit of the object 'alcohol'. You have 1 unit of the object 'thermometer'. You have 1 unit of the object 'alcohol'. You have 1 unit of the object 'thermometer'. You have 1 unit of the object 'alcohol'. You have 1 unit of the object 'thermometer'. You have 1 unit of the object 'alcohol'. You have 1 unit of the object 'thermometer'. You have 1 unit of the object 'alcohol'. You have 1 unit of the object 'thermometer'. You have 1 unit of the object 'alcohol'. You have 1 unit of the object 'thermometer'. You have 1 unit of the object 'alcohol'. You have 1 unit of the object 'thermometer'. You have 1 unit of the object 'alcohol'. You have 1 unit of the object 'thermometer'. You have 1 unit of the object 'alcohol'.",
+      false
+    ],
+    [
+      "You decide to focus on the 'thermometer' and examine it.",
+      true
+    ],
+    [
+      "You move the metal pot to the freezer.",
+      true
+    ],
+    [
+      "a substance called assimilated",
+      true
+    ],
+    [
+      "a substance called 'undissociated' (undissociated)",
+      true
+    ],
+    [
+      "a substance called 'undiscovered element 123'",
+      true
+    ],
+    [
+      "a substance called mercury",
+      true
+    ],
+    [
+      "a substance called mercury",
+      true
+    ],
+    [
+      "a substance called mercury",
+      true
+    ],
+    [
+      "a substance called solid hydrogen (H2)",
+      true
+    ],
+    [
+      "a substance called solid unknown substance B",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 9 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 9 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 9 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 9 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 9 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 9 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 9 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 9 degrees celsius",
+      true
+    ]
+  ]
+}

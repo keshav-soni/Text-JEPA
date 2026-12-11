@@ -1,0 +1,517 @@
+{
+  "inputs_sha256": "5f3eb62e4b38f1111085b73e44f97fe6368e832c62fbe88c70afaf6300245eb8",
+  "values": [
+    [
+      "the thermometer measures a temperature of 167 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 164 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 164 degrees celsius",
+      true
+    ],
+    [
+      "solid unknown substance E",
+      true
+    ],
+    [
+      "solid unknown substance F",
+      true
+    ],
+    [
+      "the substance is a liquid at room temperature",
+      true
+    ],
+    [
+      "the substance is a liquid with a color of red and a temperature of 80 degrees celsius.",
+      true
+    ],
+    [
+      "the substance is a liquid with a density of 1.2 g/cm\u00b3 and a boiling point of 100\u00b0C",
+      true
+    ],
+    [
+      "the substance is a liquid at room temperature",
+      true
+    ],
+    [
+      "the substance is a liquid at room temperature",
+      true
+    ],
+    [
+      "the substance is a liquid at room temperature",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 187 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 187 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 177 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 187 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 177 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 177 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 177 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 177 degrees celsius",
+      true
+    ],
+    [
+      "solid unknown substance E",
+      true
+    ],
+    [
+      "solid unknown substance E",
+      true
+    ],
+    [
+      "solid unknown substance E",
+      true
+    ],
+    [
+      "solid unknown substance E",
+      true
+    ],
+    [
+      "the unknown substance is a liquid",
+      true
+    ],
+    [
+      "the unknown substance is a liquid",
+      true
+    ],
+    [
+      "the unknown substance is a liquid",
+      true
+    ],
+    [
+      "the unknown substance is a liquid",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 187 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 192 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 187 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 187 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 187 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 187 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 187 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 187 degrees celsius",
+      true
+    ],
+    [
+      "solid unknown substance E",
+      true
+    ],
+    [
+      "solid unknown substance F",
+      true
+    ],
+    [
+      "solid unknown substance E",
+      true
+    ],
+    [
+      "the unknown substance is a solid",
+      true
+    ],
+    [
+      "the unknown substance is a liquid",
+      true
+    ],
+    [
+      "the unknown substance is a liquid",
+      true
+    ],
+    [
+      "the unknown substance is a liquid",
+      true
+    ],
+    [
+      "the unknown substance is a liquid",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 197 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 197 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 197 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 197 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 187 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 187 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 187 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 187 degrees celsius",
+      true
+    ],
+    [
+      "solid unknown substance E",
+      true
+    ],
+    [
+      "solid unknown substance F",
+      true
+    ],
+    [
+      "solid unknown substance E",
+      true
+    ],
+    [
+      "solid unknown substance E",
+      true
+    ],
+    [
+      "solid unknown substance E",
+      true
+    ],
+    [
+      "the unknown substance is a liquid",
+      true
+    ],
+    [
+      "the unknown substance is a liquid",
+      true
+    ],
+    [
+      "the unknown substance is a liquid",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 200 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 206 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 202 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 197 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 197 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 197 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 197 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 197 degrees celsius",
+      true
+    ],
+    [
+      "solid unknown substance F",
+      true
+    ],
+    [
+      "solid unknown substance F",
+      true
+    ],
+    [
+      "solid unknown substance E",
+      true
+    ],
+    [
+      "solid unknown substance E",
+      true
+    ],
+    [
+      "the unknown substance is a solid",
+      true
+    ],
+    [
+      "the unknown substance is a solid",
+      true
+    ],
+    [
+      "the unknown substance is a solid",
+      true
+    ],
+    [
+      "the unknown substance is a liquid",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 210 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 210 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 206 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 206 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 206 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 202 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 202 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 202 degrees celsius",
+      true
+    ],
+    [
+      "solid unknown substance E",
+      true
+    ],
+    [
+      "solid unknown substance F",
+      true
+    ],
+    [
+      "solid unknown substance E",
+      true
+    ],
+    [
+      "solid unknown substance E",
+      true
+    ],
+    [
+      "solid unknown substance E",
+      true
+    ],
+    [
+      "solid unknown substance E",
+      true
+    ],
+    [
+      "the unknown substance is a solid",
+      true
+    ],
+    [
+      "the unknown substance is a solid",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 210 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 210 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 210 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 210 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 210 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 210 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 210 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 206 degrees celsius",
+      true
+    ],
+    [
+      "solid unknown substance F",
+      true
+    ],
+    [
+      "solid unknown substance F",
+      true
+    ],
+    [
+      "solid unknown substance E",
+      true
+    ],
+    [
+      "solid unknown substance E",
+      true
+    ],
+    [
+      "solid unknown substance E",
+      true
+    ],
+    [
+      "solid unknown substance E",
+      true
+    ],
+    [
+      "the unknown substance is a solid",
+      true
+    ],
+    [
+      "the unknown substance is a solid",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 216 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 216 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 216 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 213 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 213 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 212 degrees Fahrenheit",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 210 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 212 degrees fahrenheit",
+      true
+    ],
+    [
+      "solid unknown substance F",
+      true
+    ],
+    [
+      "solid unknown substance F",
+      true
+    ],
+    [
+      "solid unknown substance F",
+      true
+    ],
+    [
+      "solid unknown substance F",
+      true
+    ],
+    [
+      "solid unknown substance E",
+      true
+    ],
+    [
+      "solid unknown substance E",
+      true
+    ],
+    [
+      "solid unknown substance E",
+      true
+    ],
+    [
+      "the unknown substance is a solid",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 220 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 220 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 220 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 223 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 216 degrees celsius",
+      true
+    ]
+  ]
+}

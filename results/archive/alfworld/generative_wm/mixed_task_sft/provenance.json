@@ -1,0 +1,65 @@
+{
+  "dataset_sha256": "fd6bd494e203669c7a1a17808bb80f36ef59bf11918896af88e4e9e5d6b00c82",
+  "mixed_eval_sha256": "5b7a83bb445ac255f0a7185992982660d1d1655c2940d8892a83c842ff6f3715",
+  "previous_sft_forecasts_sha256": "95f9056a4500f144aff4c02d9bad5af4c0e41de367fd02bac0aebb8c56996741",
+  "baseline_reader_mode": "latest_fig2_masked_training",
+  "baseline_wm_projection": "71600df08043189c1d44df7805f611c3e0a431e11ad456a48f912128e35286a9",
+  "training_periods_ending_at_update": {
+    "40": {
+      "epoch": 1,
+      "updates": 40,
+      "train_ce": 0.27377237165297086,
+      "supervised_tokens": 1697676,
+      "counts": {
+        "reconstruction": 47761,
+        "inverse": 47761,
+        "holding": 11884,
+        "previous_valid": 11938,
+        "object_location": 12007,
+        "agent_location": 11932
+      },
+      "dev_observation_ce": 0.20516852131979124,
+      "seconds": 8794.016302604927,
+      "peak_gib": 75.89283275604248,
+      "micro_tokens": 8192
+    },
+    "53": {
+      "epoch": 2,
+      "updates": 53,
+      "train_ce": 0.11800562286818518,
+      "supervised_tokens": 566384,
+      "counts": {
+        "reconstruction": 15894,
+        "inverse": 15894,
+        "holding": 4024,
+        "previous_valid": 3943,
+        "agent_location": 4003,
+        "object_location": 3924
+      },
+      "dev_observation_ce": 0.19405281409565336,
+      "seconds": 2913.821171805961,
+      "peak_gib": 75.89283275604248,
+      "micro_tokens": 8192
+    }
+  },
+  "training_config": {
+    "base": "/home/ubuntu/text-wm/Text-JEPA/.cache/runtime/hf-home/hub/models--Qwen--Qwen3-4B/snapshots/1cfa9a7208912126459214e8b04321603b3df60c",
+    "dataset": "fd6bd494e203669c7a1a17808bb80f36ef59bf11918896af88e4e9e5d6b00c82",
+    "training_data": "6d3da011a7679a8a15d56f0f9889b3ad50c04b37dc46adc5f49ac5e8e5265542",
+    "seed": 42,
+    "updates": 53,
+    "examples_per_family": 63655,
+    "trajectory_batch": 128,
+    "peak_lr": 1e-05,
+    "warmup_updates": 10,
+    "weights": "full FP32 with bf16 autocast",
+    "optimizer": "fused AdamW",
+    "weight_decay": 0.0,
+    "clip_norm": 100.0,
+    "loss": "mean CE over supervised answer and EOS tokens",
+    "task_mix": "one observation, one state QA, and one masked inverse per transition; state subtype uniform",
+    "source": "b53abab6c032ee90ff7ad9ad5ec82cfb2916bffeeede64d92568b2cffc00a474"
+  },
+  "score_file_sha256": "26bdc0f8a44e0e01051e47abb03c01b05d6d080c8f5bff13fb150148d13d2d94",
+  "predictions_sha256": "32cf77622ea9fe9201424fc1831cb931348031e5b693ef43a46be8215c60ba1b"
+}

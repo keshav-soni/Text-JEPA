@@ -1,0 +1,17 @@
+{
+  "section": "sft",
+  "windows": 31899,
+  "split": "dev",
+  "reference_predictions_sha256": "abd3970e51552b5197603f8305ea816a3c9c74c4df96243067c1f6cafda0008c",
+  "source_hashes": {
+    "common.py": "ceb0ab14a3cf436c4f14968754cab2c059b84d58a125eef4fae3ef972a3ab4a4",
+    "sft.py": "25b46ce8221753cb5551cc4d8b8469e98c8a0a03cc4a5e72d9251e563ba8479c",
+    "score.py": "a0d8e97aeeb3e22d198c65c98ee0184ec778d5d471a8d1ccd171a4b4a91d5e55"
+  },
+  "output_hashes": {
+    "metrics.csv": "43e3470da971d7c5ba9fc25591c5d83e7080b8c01104219897f17b8c6f5a2545",
+    "predictions.jsonl.gz": "521da111687bc91c0f0aed214724ace47362fc06a20afbcc02f816685099eff9"
+  },
+  "forecast_manifest_sha256": "95f9056a4500f144aff4c02d9bad5af4c0e41de367fd02bac0aebb8c56996741",
+  "prompt": "unchanged trained inverse prompt, final explicit command removed from successor history before tokenization"
+}

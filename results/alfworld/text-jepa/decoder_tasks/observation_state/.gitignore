@@ -1,0 +1,5 @@
+# Re-materialize these machine-local frozen snapshots and derived cache with prepare_inputs.py.
+inputs/bert/
+inputs/qwen/
+inputs/views/current.npy
+inputs/dynamics.pt

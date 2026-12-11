@@ -1,10 +1,10 @@
 """Export BabyAI engine-fact probe labels from collected trajectories.
 
-Primary probes (written at collection time from the MiniGrid/BabyAI engine):
+Archived engine fields (also used for distance evaluation):
   - holding_correct_instance: carrying matches the task primary ObjDesc
   - dist_to_target_bin: manhattan distance to primary target, binned {1,2,3,>=4}
 
-Collection must already store these fields on each step (see collect_babyai.py).
+The current probe runner joins these frames with the trajectory to derive relative heading.
 """
 
 from __future__ import annotations
@@ -130,7 +130,7 @@ def main() -> None:
 
     summary = {
         "status": "ok",
-        "probes": ["holding_correct_instance", "dist_to_target_bin"],
+        "probes": ["relative_heading", "dist_to_target_bin"],
         "dist_bins": list(DIST_BINS),
         "frames": len(examples),
         "labelled_frames_sha256": digest(out),
@@ -144,7 +144,8 @@ def main() -> None:
     (args.output_dir / "labels_summary.json").write_text(json.dumps(summary, indent=2) + "\n")
     (args.output_dir / "README.md").write_text(
         "# BabyAI engine-fact probes\n\n"
-        "- `holding_correct_instance`: carrying matches primary task ObjDesc\n"
+        "- `relative_heading` is computed by the probe runner from current and initial facing.\n"
+        "- `holding_correct_instance` is retained for the historical probes and visibility slices.\n"
         "- `dist_to_target_bin`: manhattan to primary target in {1,2,3,>=4} "
         "(d==0 merges into 1)\n"
         "- No open-door episodes\n"

@@ -1,0 +1,517 @@
+{
+  "inputs_sha256": "ea10861a568e26f178639c571f8bee90ce112216c5d0b13b3d822a9f3a5a4167",
+  "values": [
+    [
+      "The metal pot is now free to move.",
+      true
+    ],
+    [
+      "The fridge is now open.",
+      true
+    ],
+    [
+      "The fridge is now open.",
+      true
+    ],
+    [
+      "The fridge is now open.",
+      true
+    ],
+    [
+      "The fridge is now open.",
+      true
+    ],
+    [
+      "The drawer of the kitchen is open. The fridge is empty. The oven is empty. The cupboards are open. The items in the kitchen are: bucket, chair, cot, drawer, fridge, oven, and the cupboards. The items in the bathroom are: bath tub, shower, and the bathroom door. The items in the living room are: living room door, and the living room window. The items in the bedroom are: bed, bedroom door, and the wardrobe. The items in the hallway are: hallway door, and the hallway window. The items in the pantry are: pantry door, and the pantry window. The items in the garden are: garden door, and the garden window. The items in the basement are: basement door, and the basement window. The items in the cellar are: cellar door, and the cellar window. The items in the garage are: garage door, and the garage window. The items in the office are: office door, and the office window. The items in the study are: study door, and the study window. The items in the living room are: living room door, and the living room window. The items in the bedroom are: bed, bedroom door, and the wardrobe. The items in the hallway are: hallway door, and the hallway window. The items in the pantry are: pantry door, and the pantry window. The items in the garden are: garden door, and the garden window. The items in the basement are: basement door, and the basement window. The items in the cellar are: cellar door, and the cellar window. The items in the garage are: garage door, and the garage window. The items in the office are: office door, and the office window. The items in the study are: study door, and the study window. The items in the living room are: living room door, and the",
+      false
+    ],
+    [
+      "The drawer of the kitchen is open. The fridge is closed. The oven is off. The cups are in the cupboards. The bowl is in the cupboard. The sink is empty. The pantry is empty. The coffee machine is off. The door of the freezer is closed. The monitor shows that the previous experiment was successful. The air pressure is normal. The temperature is normal. The humidity is normal. The shelves in the kitchen are empty. The drawers are closed. The door of the kitchen is open. The door of the bathroom is closed. The door of the living room is closed. The door of the bedroom is closed. The door of the pantry is closed. The door of the freezer is closed. The door of the fridge is open. The door of the oven is closed. The door of the coffee machine is closed. The door of the freezer is closed. The door of the kitchen is open. The door of the bathroom is closed. The door of the living room is closed. The door of the bedroom is closed. The door of the pantry is closed. The door of the freezer is closed. The door of the fridge is open. The door of the oven is closed. The door of the coffee machine is closed. The door of the freezer is closed. The door of the kitchen is open. The door of the bathroom is closed. The door of the living room is closed. The door of the bedroom is closed. The door of the pantry is closed. The door of the freezer is closed. The door of the fridge is open. The door of the oven is closed. The door of the coffee machine is closed. The door of the freezer is closed. The door of the kitchen is open. The door of the bathroom is closed. The door of the living room is closed. The door of the bedroom is closed. The door of the pantry is closed. The door of the",
+      false
+    ],
+    [
+      "The metal drawer contains a blender.",
+      true
+    ],
+    [
+      "You move the copper pot to the workbench.",
+      true
+    ],
+    [
+      "You are now able to move the copper ore to the storage area.",
+      true
+    ],
+    [
+      "The fridge is now open.",
+      true
+    ],
+    [
+      "The fridge is now open.",
+      true
+    ],
+    [
+      "The fridge is now open.",
+      true
+    ],
+    [
+      "The fridge is now open.",
+      true
+    ],
+    [
+      "The metal drawer is now open. The contents of the metal drawer are: bucket, chair, cup, desk, lamp, mirror, painting, plant, sink, table, and window. The wooden drawer is now open. The contents of the wooden drawer are: book, chair, cup, desk, lamp, mirror, painting, plant, sink, table, and window. The window is now open. The window is now closed. The window is now open. The window is now closed. The window is now open. The window is now closed. The window is now open. The window is now closed. The window is now open. The window is now closed. The window is now open. The window is now closed. The window is now open. The window is now closed. The window is now open. The window is now closed. The window is now open. The window is now closed. The window is now open. The window is now closed. The window is now open. The window is now closed. The window is now open. The window is now closed. The window is now open. The window is now closed. The window is now open. The window is now closed. The window is now open. The window is now closed. The window is now open. The window is now closed. The window is now open. The window is now closed. The window is now open. The window is now closed. The window is now open. The window is now closed. The window is now open. The window is now closed. The window is now open. The window is now closed. The window is now open. The window is now closed. The window is now open. The window is now closed. The window is now open. The window is now closed. The window is now open. The window is now closed. The window is now open. The window is now closed",
+      false
+    ],
+    [
+      "The metal drawer is open. The contents of the metal drawer are: bucket, chair, cup, desk, lamp, mirror, painting, plant, table, and the wooden drawer. The wooden drawer is closed. The window is open. The air is fresh. The smell of coffee is strong. The sound of the wind is loud. The room is bright. The walls are painted green. The floor is wooden. The coffee mug is on the table. The oven is on the table. The fridge is on the table. The sink is on the table. The stove is on the table. The chair is on the table. The plant is on the table. The painting is on the table. The mirror is on the table. The lamp is on the table. The desk is on the table. The table is on the table. The bucket is on the table. The wooden drawer is closed. The metal drawer is open. The air is fresh. The smell of coffee is strong. The sound of the wind is loud. The room is bright. The walls are painted green. The floor is wooden. The coffee mug is on the table. The oven is on the table. The fridge is on the table. The sink is on the table. The stove is on the table. The chair is on the table. The plant is on the table. The painting is on the table. The mirror is on the table. The lamp is on the table. The desk is on the table. The table is on the table. The bucket is on the table. The wooden drawer is closed. The metal drawer is open. The air is fresh. The smell of coffee is strong. The sound of the wind is loud. The room is bright. The walls are painted green. The floor is wooden. The coffee mug is on the table. The oven is on the table. The fridge is on the table. The",
+      false
+    ],
+    [
+      "You are now able to see what is behind the door.",
+      true
+    ],
+    [
+      "You are now able to move the orange metal pan to the workbench.",
+      true
+    ],
+    [
+      "The metal drawer containing the mug is now open.",
+      true
+    ],
+    [
+      "The metal drawer containing the ingredients for the new potion is now open.",
+      true
+    ],
+    [
+      "The metal drawer contains the metal objects.",
+      true
+    ],
+    [
+      "The metal drawer containing the ingredients is now open. The ingredients are now in the oven. The oven is now hot. The oven is now closed. The oven is now empty. The oven is now open. The oven is now closed. The oven is now empty. The oven is now open. The oven is now closed. The oven is now empty. The oven is now open. The oven is now closed. The oven is now empty. The oven is now open. The oven is now closed. The oven is now empty. The oven is now open. The oven is now closed. The oven is now empty. The oven is now open. The oven is now closed. The oven is now empty. The oven is now open. The oven is now closed. The oven is now empty. The oven is now open. The oven is now closed. The oven is now empty. The oven is now open. The oven is now closed. The oven is now empty. The oven is now open. The oven is now closed. The oven is now empty. The oven is now open. The oven is now closed. The oven is now empty. The oven is now open. The oven is now closed. The oven is now empty. The oven is now open. The oven is now closed. The oven is now empty. The oven is now open. The oven is now closed. The oven is now empty. The oven is now open. The oven is now closed. The oven is now empty. The oven is now open. The oven is now closed. The oven is now empty. The oven is now open. The oven is now closed. The oven is now empty. The oven is now open. The oven is now closed. The oven is now empty. The oven is now open. The oven is now closed. The oven is now empty. The oven is now open. The oven is",
+      false
+    ],
+    [
+      "The metal drawer containing the ingredients for the brown potion is now open.",
+      true
+    ],
+    [
+      "The environment observation is: \"The previous state is now the end state.\"",
+      true
+    ],
+    [
+      "You are now able to see what is behind the door.",
+      true
+    ],
+    [
+      "You are now able to see what is behind the door.",
+      true
+    ],
+    [
+      "You are now able to move the orange metal pan to the workbench.",
+      true
+    ],
+    [
+      "The metal drawer containing the mug is now open. The drawer is now empty. The mug is now in the metal drawer.",
+      true
+    ],
+    [
+      "The metal drawer containing the ingredients for the new potion is now open.",
+      true
+    ],
+    [
+      "The metal drawer containing the ingredients is now open. The ingredients are now in the oven. The oven is now hot. The oven is now ready. The oven is now on. The oven is now open. The oven is now closed. The oven is now closed. The oven is now open. The oven is now closed. The oven is now open. The oven is now closed. The oven is now open. The oven is now closed. The oven is now open. The oven is now closed. The oven is now open. The oven is now closed. The oven is now open. The oven is now closed. The oven is now open. The oven is now closed. The oven is now open. The oven is now closed. The oven is now open. The oven is now closed. The oven is now open. The oven is now closed. The oven is now open. The oven is now closed. The oven is now open. The oven is now closed. The oven is now open. The oven is now closed. The oven is now open. The oven is now closed. The oven is now open. The oven is now closed. The oven is now open. The oven is now closed. The oven is now open. The oven is now closed. The oven is now open. The oven is now closed. The oven is now open. The oven is now closed. The oven is now open. The oven is now closed. The oven is now open. The oven is now closed. The oven is now open. The oven is now closed. The oven is now open. The oven is now closed. The oven is now open. The oven is now closed. The oven is now open. The oven is now closed. The oven is now open. The oven is now closed. The oven is now open. The oven is now closed. The oven is now open. The oven is",
+      false
+    ],
+    [
+      "The metal drawer containing the unknown liquid (unknown liquid) is now open. The drawer is now open. The metal drawer is now open. The metal drawer is now open. The metal drawer is now open. The metal drawer is now open. The metal drawer is now open. The metal drawer is now open. The metal drawer is now open. The metal drawer is now open. The metal drawer is now open. The metal drawer is now open. The metal drawer is now open. The metal drawer is now open. The metal drawer is now open. The metal drawer is now open. The metal drawer is now open. The metal drawer is now open. The metal drawer is now open. The metal drawer is now open. The metal drawer is now open. The metal drawer is now open. The metal drawer is now open. The metal drawer is now open. The metal drawer is now open. The metal drawer is now open. The metal drawer is now open. The metal drawer is now open. The metal drawer is now open. The metal drawer is now open. The metal drawer is now open. The metal drawer is now open. The metal drawer is now open. The metal drawer is now open. The metal drawer is now open. The metal drawer is now open. The metal drawer is now open. The metal drawer is now open. The metal drawer is now open. The metal drawer is now open. The metal drawer is now open. The metal drawer is now open. The metal drawer is now open. The metal drawer is now open. The metal drawer is now open. The metal drawer is now open. The metal drawer is now open. The metal drawer is now open. The metal drawer is now open. The metal drawer is now open. The metal drawer is now open. The metal drawer is now open. The metal drawer is now open. The metal drawer is now open. The metal",
+      false
+    ],
+    [
+      "The metal drawer containing the unknown liquid (unknown liquid 1) is now open. The drawer is now empty. The wooden cabinet is now open. The wooden cabinet contains: the metal drawer (now open). The wooden cabinet is now open. The metal drawer is now open. The metal drawer contains: the unknown liquid 1. The metal drawer is now open. The unknown liquid 1 is now in the metal drawer. The metal drawer is now open. The unknown liquid 1 is now in the metal drawer. The metal drawer is now open. The unknown liquid 1 is now in the metal drawer. The metal drawer is now open. The unknown liquid 1 is now in the metal drawer. The metal drawer is now open. The unknown liquid 1 is now in the metal drawer. The metal drawer is now open. The unknown liquid 1 is now in the metal drawer. The metal drawer is now open. The unknown liquid 1 is now in the metal drawer. The metal drawer is now open. The unknown liquid 1 is now in the metal drawer. The metal drawer is now open. The unknown liquid 1 is now in the metal drawer. The metal drawer is now open. The unknown liquid 1 is now in the metal drawer. The metal drawer is now open. The unknown liquid 1 is now in the metal drawer. The metal drawer is now open. The unknown liquid 1 is now in the metal drawer. The metal drawer is now open. The unknown liquid 1 is now in the metal drawer. The metal drawer is now open. The unknown liquid 1 is now in the metal drawer. The metal drawer is now open. The unknown liquid 1 is now in the metal drawer. The metal drawer is now open. The unknown liquid 1 is now in the metal drawer. The metal drawer is now open. The unknown liquid 1 is now in the",
+      false
+    ],
+    [
+      "You are looking at the metal door.",
+      true
+    ],
+    [
+      "The metal door opens.",
+      true
+    ],
+    [
+      "The metal drawer containing the metal object is now open. The metal object is now in the metal drawer.",
+      true
+    ],
+    [
+      "The metal drawer containing the mug is now open.",
+      true
+    ],
+    [
+      "The metal container (iron) is now in the inventory.",
+      true
+    ],
+    [
+      "The metal drawer containing the mug is now open.",
+      true
+    ],
+    [
+      "The metal drawer containing the mug is now open.",
+      true
+    ],
+    [
+      "The metal drawer containing the mug is now open.",
+      true
+    ],
+    [
+      "The metal door to the basement is now open.",
+      true
+    ],
+    [
+      "The metal door to the cellar is now open.",
+      true
+    ],
+    [
+      "The glass container is now empty.",
+      true
+    ],
+    [
+      "The metal door to the old warehouse opens.",
+      true
+    ],
+    [
+      "The metal drawer is now open.",
+      true
+    ],
+    [
+      "The fridge is now open.",
+      true
+    ],
+    [
+      "The metal drawer containing the mug is now open.",
+      true
+    ],
+    [
+      "The metal drawer containing the mug is now open. The mug is now in the metal drawer.",
+      true
+    ],
+    [
+      "You are looking at the metal pan.",
+      true
+    ],
+    [
+      "You are looking at the metal door.",
+      true
+    ],
+    [
+      "The metal door opens.",
+      true
+    ],
+    [
+      "The fridge is now open.",
+      true
+    ],
+    [
+      "The metal door opens.",
+      true
+    ],
+    [
+      "The metal door opens.",
+      true
+    ],
+    [
+      "The fridge is now open.",
+      true
+    ],
+    [
+      "The metal drawer containing the objects is now open. The objects are now visible. The objects are now in the open drawer. The drawer is now closed. The metal drawer is now closed. The objects are now in the drawer. The drawer is now closed. The drawer is now closed. The drawer is now closed. The drawer is now closed. The drawer is now closed. The drawer is now closed. The drawer is now closed. The drawer is now closed. The drawer is now closed. The drawer is now closed. The drawer is now closed. The drawer is now closed. The drawer is now closed. The drawer is now closed. The drawer is now closed. The drawer is now closed. The drawer is now closed. The drawer is now closed. The drawer is now closed. The drawer is now closed. The drawer is now closed. The drawer is now closed. The drawer is now closed. The drawer is now closed. The drawer is now closed. The drawer is now closed. The drawer is now closed. The drawer is now closed. The drawer is now closed. The drawer is now closed. The drawer is now closed. The drawer is now closed. The drawer is now closed. The drawer is now closed. The drawer is now closed. The drawer is now closed. The drawer is now closed. The drawer is now closed. The drawer is now closed. The drawer is now closed. The drawer is now closed. The drawer is now closed. The drawer is now closed. The drawer is now closed. The drawer is now closed. The drawer is now closed. The drawer is now closed. The drawer is now closed. The drawer is now closed. The drawer is now closed. The drawer is now closed. The drawer is now closed. The drawer is now closed. The drawer is now closed. The drawer is now closed. The drawer is now closed. The drawer is now closed",
+      false
+    ],
+    [
+      "The metal door to the basement is now open.",
+      true
+    ],
+    [
+      "The metal door is now open.",
+      true
+    ],
+    [
+      "The metal door opens.",
+      true
+    ],
+    [
+      "The metal door opens.",
+      true
+    ],
+    [
+      "The fridge is now open.",
+      true
+    ],
+    [
+      "The metal door swings open.",
+      true
+    ],
+    [
+      "The metal door opens.",
+      true
+    ],
+    [
+      "The fridge is now open.",
+      true
+    ],
+    [
+      "You are looking at a metal door that is a door to the laboratory.",
+      true
+    ],
+    [
+      "You are looking at the metal door that is the main door to the basement.",
+      true
+    ],
+    [
+      "You are looking at the metal door.",
+      true
+    ],
+    [
+      "The metal door opens.",
+      true
+    ],
+    [
+      "You are looking at the metal door that is now open.",
+      true
+    ],
+    [
+      "The freezer is now open.",
+      true
+    ],
+    [
+      "The other items in the room are:\n- a furnace\n- a table\n- a window\n- a door\n- a sink\n- a fridge\n- a cupboard\n- a oven\n- a shelf\n- a chair\n- a wooden crate\n- a bowl\n- a chair\n- a wooden crate\n- a chair\n- a wooden crate\n- a chair\n- a wooden crate\n- a chair\n- a wooden crate\n- a chair\n- a wooden crate\n- a chair\n- a wooden crate\n- a chair\n- a wooden crate\n- a chair\n- a wooden crate\n- a chair\n- a wooden crate\n- a chair\n- a wooden crate\n- a chair\n- a wooden crate\n- a chair\n- a wooden crate\n- a chair\n- a wooden crate\n- a chair\n- a wooden crate\n- a chair\n- a wooden crate\n- a chair\n- a wooden crate\n- a chair\n- a wooden crate\n- a chair\n- a wooden crate\n- a chair\n- a wooden crate\n- a chair\n- a wooden crate\n- a chair\n- a wooden crate\n- a chair\n- a wooden crate\n- a chair\n- a wooden crate\n- a chair\n- a wooden crate\n- a chair\n- a wooden crate\n- a chair\n- a wooden crate\n- a chair\n- a wooden crate\n- a chair\n- a wooden crate\n- a chair\n- a wooden crate\n- a chair\n- a wooden crate\n- a chair\n- a wooden crate\n- a chair\n- a wooden crate\n- a chair\n- a wooden crate\n- a chair\n- a wooden crate\n- a chair\n- a wooden crate\n- a chair\n- a wooden crate\n- a chair\n- a",
+      false
+    ],
+    [
+      "The other room is now open. The fridge is now open. The oven is now open. The window is now open. The door is now open. The smell of the coffee is now detectable. The smell of the orange is now detectable. The smell of the cinnamon is now detectable. The smell of the vanilla is now detectable. The smell of the chocolate is now detectable. The smell of the mint is now detectable. The smell of the lemon is now detectable. The smell of the basil is now detectable. The smell of the thyme is now detectable. The smell of the rosemary is now detectable. The smell of the parsley is now detectable. The smell of the dill is now detectable. The smell of the coriander is now detectable. The smell of the cumin is now detectable. The smell of the turmeric is now detectable. The smell of the ginger is now detectable. The smell of the garlic is now detectable. The smell of the onion is now detectable. The smell of the pepper is now detectable. The smell of the salt is now detectable. The smell of the sugar is now detectable. The smell of the flour is now detectable. The smell of the baking powder is now detectable. The smell of the baking soda is now detectable. The smell of the yeast is now detectable. The smell of the eggs is now detectable. The smell of the milk is now detectable. The smell of the butter is now detectable. The smell of the cheese is now detectable. The smell of the ham is now detectable. The smell of the beef is now detectable. The smell of the chicken is now detectable. The smell of the fish is now detectable. The smell of the pork is now detectable. The smell of the lamb is now",
+      false
+    ],
+    [
+      "The other substance is now in the inventory.",
+      true
+    ],
+    [
+      "The window is now open.",
+      true
+    ],
+    [
+      "The main door opens.",
+      true
+    ],
+    [
+      "The other substance is now known to be water.",
+      true
+    ],
+    [
+      "The other substance is now known as a liquid.",
+      true
+    ],
+    [
+      "The other item is now available.",
+      true
+    ],
+    [
+      "The smell of the amethyst is now very strong.",
+      true
+    ],
+    [
+      "The other item is now on the counter.",
+      true
+    ],
+    [
+      "You look at the metal drawer and see that it is now empty.",
+      true
+    ],
+    [
+      "The metal door is now open.",
+      true
+    ],
+    [
+      "The metal door opens.",
+      true
+    ],
+    [
+      "The metal door is now open.",
+      true
+    ],
+    [
+      "The metal door is now open.",
+      true
+    ],
+    [
+      "The metal door opens.",
+      true
+    ],
+    [
+      "The metal door opens.",
+      true
+    ],
+    [
+      "The metal door opens.",
+      true
+    ],
+    [
+      "You look at the metal door. It is now open.",
+      true
+    ],
+    [
+      "The metal door is now open.",
+      true
+    ],
+    [
+      "The metal door opens.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "You look at the metal stand. It is now free of contents.",
+      true
+    ],
+    [
+      "You look at the metal door. It is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The metal door is now open.",
+      true
+    ],
+    [
+      "The metal door is now open.",
+      true
+    ],
+    [
+      "The metal door is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The other item is now in the inventory.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The metal door swings open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ]
+  ]
+}
