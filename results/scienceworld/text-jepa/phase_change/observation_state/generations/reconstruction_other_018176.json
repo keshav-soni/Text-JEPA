@@ -1,0 +1,517 @@
+{
+  "inputs_sha256": "9cce498c75d76cfd9d8dae945bb0e4af394df53ee0c1f8907a731d2dff06fcc2",
+  "values": [
+    [
+      "The observation is: \"thermometer\"",
+      true
+    ],
+    [
+      "The observation is: \"thermometer\"",
+      true
+    ],
+    [
+      "You focus on the orange box.",
+      true
+    ],
+    [
+      "You focus on the orange box.",
+      true
+    ],
+    [
+      "You focus on the orange box.",
+      true
+    ],
+    [
+      "You focus on the yellow box.",
+      true
+    ],
+    [
+      "You focus on the yellow box.",
+      true
+    ],
+    [
+      "You focus on the yellow box.",
+      true
+    ],
+    [
+      "You focus on the yellow box.",
+      true
+    ],
+    [
+      "You focus on the yellow box.",
+      true
+    ],
+    [
+      "You focus on the red box.",
+      true
+    ],
+    [
+      "You focus on the red box.",
+      true
+    ],
+    [
+      "The observation is: \"thermometer\"",
+      true
+    ],
+    [
+      "You focus on the red box.",
+      true
+    ],
+    [
+      "The observation is: \"thermometer\"",
+      true
+    ],
+    [
+      "You focus on the red object on the table.",
+      true
+    ],
+    [
+      "The observation is: \"thermometer\"",
+      true
+    ],
+    [
+      "The observation is: \"thermometer\"",
+      true
+    ],
+    [
+      "You focus on the orange box.",
+      true
+    ],
+    [
+      "You focus on the orange box.",
+      true
+    ],
+    [
+      "You focus on the red box.",
+      true
+    ],
+    [
+      "You focus on the yellow box.",
+      true
+    ],
+    [
+      "You focus on the yellow box.",
+      true
+    ],
+    [
+      "You focus on the yellow box.",
+      true
+    ],
+    [
+      "You focus on the yellow box.",
+      true
+    ],
+    [
+      "You focus on the yellow box.",
+      true
+    ],
+    [
+      "You focus on the red box.",
+      true
+    ],
+    [
+      "You focus on the red box.",
+      true
+    ],
+    [
+      "You focus on the red object on the table.",
+      true
+    ],
+    [
+      "You focus on the red box.",
+      true
+    ],
+    [
+      "The observation is: \"thermometer\"",
+      true
+    ],
+    [
+      "You focus on the red box.",
+      true
+    ],
+    [
+      "The observation is: \"thermometer\"",
+      true
+    ],
+    [
+      "You focus on the red box.",
+      true
+    ],
+    [
+      "You focus on the orange box.",
+      true
+    ],
+    [
+      "You focus on the yellow box.",
+      true
+    ],
+    [
+      "You focus on the orange box.",
+      true
+    ],
+    [
+      "You focus on the yellow box.",
+      true
+    ],
+    [
+      "You focus on the yellow box.",
+      true
+    ],
+    [
+      "You focus on the yellow box.",
+      true
+    ],
+    [
+      "You focus on the yellow box.",
+      true
+    ],
+    [
+      "You focus on the yellow box.",
+      true
+    ],
+    [
+      "You focus on the red box.",
+      true
+    ],
+    [
+      "You focus on the red box.",
+      true
+    ],
+    [
+      "You focus on the red box.",
+      true
+    ],
+    [
+      "You focus on the red box.",
+      true
+    ],
+    [
+      "The observation is: \"thermometer\"",
+      true
+    ],
+    [
+      "You focus on the red box.",
+      true
+    ],
+    [
+      "The observation is: \"thermometer\"",
+      true
+    ],
+    [
+      "You focus on the red box.",
+      true
+    ],
+    [
+      "You focus on the red box.",
+      true
+    ],
+    [
+      "You focus on the red box.",
+      true
+    ],
+    [
+      "You focus on the red box.",
+      true
+    ],
+    [
+      "You focus on the red box.",
+      true
+    ],
+    [
+      "You focus on the red box.",
+      true
+    ],
+    [
+      "You focus on the red box.",
+      true
+    ],
+    [
+      "You focus on the red box.",
+      true
+    ],
+    [
+      "You focus on the red box.",
+      true
+    ],
+    [
+      "You move the thermometer to the inventory.",
+      true
+    ],
+    [
+      "You move the thermometer to the inventory.",
+      true
+    ],
+    [
+      "You move the thermometer to the inventory.",
+      true
+    ],
+    [
+      "You focus on the thermometer.",
+      true
+    ],
+    [
+      "You focus on the thermometer.",
+      true
+    ],
+    [
+      "You focus on the thermometer.",
+      true
+    ],
+    [
+      "You focus on the thermometer.",
+      true
+    ],
+    [
+      "You focus on the solid unknown substance G.",
+      true
+    ],
+    [
+      "You focus on the solid unknown substance (1) and the solid unknown substance (2).",
+      true
+    ],
+    [
+      "This room is called the kitchen. In it, the following items are present: \n- object: Aglass container (A); it is transparent and has a liquid inside. The liquid is colourless. The container has a capacity of 1000 mL. The object is filled. \n- object: salt (S); it is a solid. It is in a container with a capacity of 100 mL. The object is filled. \n- object: sugar (G); it is a solid. It is in a container with a capacity of 100 mL. The object is filled. \nNo other objects are in this room. \nThe objects in the environment but not in this room are: \n- object: bathroom (B); it is a room. \n- object: cup (C); it is transparent. \n- object: thermometer (T); it is a device for measuring temperature. \nFrom the kitchen, the following doors lead to other rooms: \n- kitchen door (KD) which leads to the bathroom. \n- window (W) which leads to the outside. \nThe substance in the Aglass container (A) is colourless liquid. \nThe solid in the Aglass container (A) is not present. \nThe solid in the Aglass container (A) is not present.",
+      true
+    ],
+    [
+      "You focus on the solid unknown substance (1) and the solid unknown substance (2).",
+      true
+    ],
+    [
+      "You focus on the solid unknown substance (1) and the solid unknown substance (2).",
+      true
+    ],
+    [
+      "This room contains the following items:\n- a substance called Agarisk (clear)\n- a substance called Filler (transparent)\n- a clock\n- a door labelled with a label with a red colour, leading to the room called kitchen\n- a drawer (open)\n- a object called Mother\n- a object called Parent\n- a object called Wooden box (transparent)\n- a wall labelled with a label with a blue colour, leading to the room called hallway\n- a wall labelled with a label with a green colour, leading to the room called hallway\n- a wall labelled with a label with a yellow colour, leading to the room called hallway\n- a wall labelled with a label with a white colour, leading to the room called hallway\n- a window labelled with a label with a green colour, leading to the room called hallway\n- a object called Spoon\n- a object called Wooden table\n- a object called Wooden table (transparent)\n- a object called Wooden table (transparent)\n- a object called Wooden table (transparent)\n- a object called Wooden table (transparent)\n- a object called Wooden table (transparent)\n- a object called Wooden table (transparent)\n- a object called Wooden table (transparent)\n- a object called Wooden table (transparent)\n- a object called Wooden table (transparent)\n- a object called Wooden table (transparent)\n- a object called Wooden table (transparent)\n- a object called Wooden table (transparent)\n- a object called Wooden table (transparent)\n- a object called Wooden table (transparent)\n- a object called Wooden table (transparent)\n- a object called Wooden table (transparent)\n- a object called Wooden table (transparent)\n- a object called Wooden table (transparent)\n- a object called Wooden table (transparent)\n- a object called Wooden table (transparent)\n- a object called Wooden table (transparent)\n- a object called Wooden table (transparent)\n- a object called",
+      false
+    ],
+    [
+      "The cupboard is now open.",
+      true
+    ],
+    [
+      "The cupboard is now open.",
+      true
+    ],
+    [
+      "The cupboard is now open.",
+      true
+    ],
+    [
+      "The cupboard is now open.",
+      true
+    ],
+    [
+      "The cupboard is now open.",
+      true
+    ],
+    [
+      "The cupboard is now open.",
+      true
+    ],
+    [
+      "The cupboard is now open.",
+      true
+    ],
+    [
+      "You move the solid unknown substance B to the metal pot.",
+      true
+    ],
+    [
+      "You move the solid unknown substance B to the metal pot.",
+      true
+    ],
+    [
+      "You move the solid unknown substance G to the metal pot.",
+      true
+    ],
+    [
+      "You move the solid unknown substance G to the metal pot.",
+      true
+    ],
+    [
+      "You move the solid unknown substance E to the metal pot.",
+      true
+    ],
+    [
+      "You move the solid unknown substance F to the metal pot.",
+      true
+    ],
+    [
+      "You move the solid unknown substance G to the metal pot.",
+      true
+    ],
+    [
+      "You move the solid unknown substance G to the metal pot.",
+      true
+    ],
+    [
+      "You move the metal pot to the inventory.",
+      true
+    ],
+    [
+      "You move the metal pot to the inventory.",
+      true
+    ],
+    [
+      "You move the metal pot to the inventory.",
+      true
+    ],
+    [
+      "You move the metal pot to the inventory.",
+      true
+    ],
+    [
+      "You move the metal pot to the inventory.",
+      true
+    ],
+    [
+      "You move the metal pot to the inventory.",
+      true
+    ],
+    [
+      "You move the metal pot to the inventory.",
+      true
+    ],
+    [
+      "You move the metal pot to the inventory.",
+      true
+    ],
+    [
+      "You move the metal pot to the stove.",
+      true
+    ],
+    [
+      "You move the metal pot to the stove.",
+      true
+    ],
+    [
+      "You move the metal pot to the stove.",
+      true
+    ],
+    [
+      "You move the metal pot to the stove.",
+      true
+    ],
+    [
+      "You move the metal pot to the stove.",
+      true
+    ],
+    [
+      "You move the metal pot to the stove.",
+      true
+    ],
+    [
+      "You move the metal pot to the stove.",
+      true
+    ],
+    [
+      "You move the metal pot to the stove.",
+      true
+    ],
+    [
+      "The stove is now activated.",
+      true
+    ],
+    [
+      "The stove is now activated.",
+      true
+    ],
+    [
+      "The stove is now activated.",
+      true
+    ],
+    [
+      "The stove is now activated.",
+      true
+    ],
+    [
+      "The stove is now activated.",
+      true
+    ],
+    [
+      "The stove is now activated.",
+      true
+    ],
+    [
+      "The stove is now activated.",
+      true
+    ],
+    [
+      "The stove is now activated.",
+      true
+    ],
+    [
+      "solid unknown substance G",
+      true
+    ],
+    [
+      "solid unknown substance H",
+      true
+    ],
+    [
+      "solid unknown substance H",
+      true
+    ],
+    [
+      "solid unknown substance G",
+      true
+    ],
+    [
+      "solid unknown substance G",
+      true
+    ],
+    [
+      "solid unknown substance G",
+      true
+    ],
+    [
+      "solid unknown substance F",
+      true
+    ],
+    [
+      "solid unknown substance H",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 16 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 16 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 16 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 16 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 16 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 16 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 16 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 16 degrees celsius",
+      true
+    ],
+    [
+      "You move the solid unknown object to the unknown location.",
+      true
+    ],
+    [
+      "You decide to solidify the unknown substance.",
+      true
+    ]
+  ]
+}

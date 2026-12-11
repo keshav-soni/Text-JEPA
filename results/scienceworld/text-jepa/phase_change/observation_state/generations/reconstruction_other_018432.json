@@ -1,0 +1,517 @@
+{
+  "inputs_sha256": "e1dc4ee36c799de41b78a857a0cbe06fc403558a54e3527911b8310d9365cf6b",
+  "values": [
+    [
+      "the thermometer measures a temperature of 40 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 40 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 40 degrees celsius",
+      true
+    ],
+    [
+      "solid unknown substance B",
+      true
+    ],
+    [
+      "solid unknown substance B",
+      true
+    ],
+    [
+      "solid unknown substance B",
+      true
+    ],
+    [
+      "liquid unknown substance B",
+      true
+    ],
+    [
+      "liquid thermometer",
+      true
+    ],
+    [
+      "liquid unknown substance B",
+      true
+    ],
+    [
+      "liquid unknown substance B",
+      true
+    ],
+    [
+      "liquid unknown substance B",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 54 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 54 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 54 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 54 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 54 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 54 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 54 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 54 degrees celsius",
+      true
+    ],
+    [
+      "the compound is a solid with a melting point of 600 degrees.",
+      true
+    ],
+    [
+      "solid unknown substance B",
+      true
+    ],
+    [
+      "the substance is a solid with a melting point of 97.77 degrees celsius",
+      true
+    ],
+    [
+      "solid unknown substance B",
+      true
+    ],
+    [
+      "the compound is a solid with a melting point of 600 degrees.",
+      true
+    ],
+    [
+      "solid unknown substance B",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 55 degrees celsius",
+      true
+    ],
+    [
+      "the substance is a solid unknown substance B",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 67 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 67 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 67 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 67 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 67 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 67 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 67 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 67 degrees celsius",
+      true
+    ],
+    [
+      "solid unknown substance B",
+      true
+    ],
+    [
+      "solid unknown substance B",
+      true
+    ],
+    [
+      "the thermometer reads a temperature of 67 degrees celsius",
+      true
+    ],
+    [
+      "solid unknown substance B",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 67 degrees celsius",
+      true
+    ],
+    [
+      "solid unknown substance B",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 55 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer reads a temperature of 49 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 67 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 71 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 67 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 67 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 67 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 67 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 67 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 67 degrees celsius",
+      true
+    ],
+    [
+      "solid unknown substance B",
+      true
+    ],
+    [
+      "solid unknown substance B",
+      true
+    ],
+    [
+      "The observer is in a room with a variety of objects, including a thermometer. The thermometer is showing a reading of 72. The room is warm and comfortable.",
+      true
+    ],
+    [
+      "solid unknown substance B",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 80 degrees celsius",
+      true
+    ],
+    [
+      "the substance is a solid with a melting point of 80 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 80 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 79 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 81 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 81 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 81 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 81 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 81 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 81 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 81 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 81 degrees celsius",
+      true
+    ],
+    [
+      "solid unknown substance C",
+      true
+    ],
+    [
+      "solid unknown substance C",
+      true
+    ],
+    [
+      "The observer is in a room with a variety of objects, including a thermometer, a scale, and a container. The thermometer is showing a reading of 80 degrees, and the scale is indicating a weight of 100 grams. The container is labeled \"B\" and is filled with a substance that appears to be a liquid. The observer is standing in front of the container, which is on a table. The room is well-lit, and there are no other objects in sight. The observer is wearing gloves and a lab coat.",
+      true
+    ],
+    [
+      "solid unknown substance C",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 80 degrees celsius",
+      true
+    ],
+    [
+      "The observer is in a room with a modern kitchen. On the table, there is a pot with a yellow substance. The pot is on a stove. The stove is on. The room has a window. The window is closed. The temperature in the room is 20 degrees Celsius. The time is 14:30. The day is Thursday. The date is October 12th. The atmosphere is fresh. There is a smell of cooking. The ceiling is high. The walls are painted light blue. The floor is wooden. There is a chair near the stove. The chair is empty. There is a cabinet next to the chair. The cabinet is closed. There is a microwave in the room. The microwave is off. There is a refrigerator in the room. The refrigerator is closed. There is a sink in the room. The sink is on. There is a knife on the counter near the sink. The knife is sharp. There is a spoon on the counter near the sink. The spoon is clean. There is a cup on the table. The cup is full of water. There is a book on the cabinet. The book is open. The book is about chemistry. The page number is 45. The text on the page says: \"The compound has a yellow color and a bitter taste. It is a solid at room temperature.\" The observer is wearing gloves. The gloves are clean. The observer is wearing a lab coat. The lab coat is white. The observer is standing near the stove. The observer is looking at the pot. The observer is holding a thermometer. The thermometer is reading 98 degrees Celsius. The observer is thinking about the compound in the pot. The observer is trying to determine what the compound is. The observer is considering the possibility that the compound is a mineral. The observer is considering the possibility that the compound is a chemical. The observer",
+      false
+    ],
+    [
+      "the thermometer measures a temperature of 87 degrees celsius",
+      true
+    ],
+    [
+      "The observer is in a room with a variety of items, including a thermometer. The thermometer is showing a reading of 82 degrees. The room is a kitchen, and there is a pot of soup on the stove. The soup is simmering and has a faintly spicy aroma. The observer is wearing gloves and is holding a small notebook. The notebook is filled with notes about the weather and the temperature of the soup. The observer is standing near a window, which is slightly open, allowing a cool breeze to flow through the room. The room is dimly lit, with only a single lamp providing light. The observer is focused on the thermometer and the soup, trying to determine the exact temperature of the soup. The room is quiet, with no other sounds except for the gentle bubbling of the soup. The observer is determined to find the exact temperature of the soup, and is carefully recording the data in the notebook.",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 93 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 93 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 93 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 93 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 93 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 93 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 93 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 93 degrees celsius",
+      true
+    ],
+    [
+      "The observation is: \"the unknown substance is a solid.\"",
+      true
+    ],
+    [
+      "solid unknown substance C",
+      true
+    ],
+    [
+      "The observation is: \"The state is 'solid' and the object is 'thermometer'.\"",
+      true
+    ],
+    [
+      "The observation is: \"The state is 'solid' and the object is 'thermometer'.\"",
+      true
+    ],
+    [
+      "The observer is in a room with a variety of objects, including a kettle, a bowl, a jar, and a scale. The kettle is on the stove, the bowl is filled with liquid, the jar is open and contains a solid substance, and the scale is showing a reading of 120 grams. The overall environment is a kitchen with a few cooking-related items.",
+      true
+    ],
+    [
+      "The observer is in a room with a variety of objects, including a thermometer, a set of tools, and a container filled with a substance that appears to be a liquid. The thermometer is displaying a reading of 97 degrees, indicating that the substance is hot. The tools are arranged in a way that suggests they may be used for measuring or manipulating the substance. The container is made of a material that is transparent, allowing the observer to see the liquid inside. The overall environment is a laboratory-like setting, with a focus on scientific instruments and materials.",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 93 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 87 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 105 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 105 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 105 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 105 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 105 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 93 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 97 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 93 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 120 degrees celsius",
+      true
+    ],
+    [
+      "solid unknown substance D",
+      true
+    ],
+    [
+      "The observation is: \"The state is 'thermometer' and the value is '63'.\"",
+      true
+    ],
+    [
+      "The observation is: \"The state is 'solid' and the object is 'thermometer'.\"",
+      true
+    ],
+    [
+      "The observation is: \"The state is 'thermometer' and the value is '63'.\"",
+      true
+    ],
+    [
+      "The observation is: \"The state is 'thermometer' and the value is '63'.\"",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 93 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 93 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 116 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 105 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 105 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 105 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 105 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 105 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 105 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 105 degrees celsius",
+      true
+    ],
+    [
+      "the substance is a liquid with a density of 1.2 g/cm\u00b3 and a boiling point of 100\u00b0C.",
+      true
+    ],
+    [
+      "solid unknown substance D",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 120 degrees celsius",
+      true
+    ],
+    [
+      "the substance is a liquid with a density of 1.2 g/cm\u00b3 and a boiling point of 100\u00b0C.",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 120 degrees celsius",
+      true
+    ],
+    [
+      "the substance is a liquid with a density of 1.2 g/cm\u00b3 and a boiling point of 100\u00b0C.",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 120 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 120 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 125 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 123 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 125 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 116 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 123 degrees celsius",
+      true
+    ]
+  ]
+}

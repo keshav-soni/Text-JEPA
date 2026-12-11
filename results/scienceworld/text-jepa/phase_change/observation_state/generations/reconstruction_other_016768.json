@@ -1,0 +1,517 @@
+{
+  "inputs_sha256": "19a934f8a0b1fcbbc9f7402f172667c7905befed3f74c709429055f063367d8e",
+  "values": [
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The window is now open.",
+      true
+    ],
+    [
+      "The metal door is now open.",
+      true
+    ],
+    [
+      "The window is now open.",
+      true
+    ],
+    [
+      "The window is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The window is now open.",
+      true
+    ],
+    [
+      "The blast furnace is now operational.",
+      true
+    ],
+    [
+      "The blast furnace is now operational.",
+      true
+    ],
+    [
+      "The blast furnace is now operational.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The metal door is now open.",
+      true
+    ],
+    [
+      "The metal door is now open.",
+      true
+    ],
+    [
+      "The blast furnace is now operational.",
+      true
+    ],
+    [
+      "The blast furnace is now operational.",
+      true
+    ],
+    [
+      "The blast furnace is now operational.",
+      true
+    ],
+    [
+      "The blast furnace is now operational.",
+      true
+    ],
+    [
+      "The blast furnace is now operational.",
+      true
+    ],
+    [
+      "The blast furnace is now operational.",
+      true
+    ],
+    [
+      "The metal door is now open.",
+      true
+    ],
+    [
+      "The metal door is now open.",
+      true
+    ],
+    [
+      "The blast furnace is now operational.",
+      true
+    ],
+    [
+      "The blast furnace is now operational.",
+      true
+    ],
+    [
+      "The blast furnace is now operational.",
+      true
+    ],
+    [
+      "The blast furnace is now operational.",
+      true
+    ],
+    [
+      "The blast furnace is now operational.",
+      true
+    ],
+    [
+      "The blast furnace is now open.",
+      true
+    ],
+    [
+      "The blast furnace is now operational.",
+      true
+    ],
+    [
+      "The blast furnace is now operational.",
+      true
+    ],
+    [
+      "The blast furnace is now operational.",
+      true
+    ],
+    [
+      "The blast furnace is now operational.",
+      true
+    ],
+    [
+      "The blast furnace is now operational.",
+      true
+    ],
+    [
+      "The blast furnace is now operational.",
+      true
+    ],
+    [
+      "The blast furnace is now operational.",
+      true
+    ],
+    [
+      "The blast furnace is now operational.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "You move to the kitchen.",
+      true
+    ],
+    [
+      "You move to the kitchen.",
+      true
+    ],
+    [
+      "You move to the kitchen.",
+      true
+    ],
+    [
+      "You move the thermometer to the inventory.",
+      true
+    ],
+    [
+      "You move the thermometer to the inventory.",
+      true
+    ],
+    [
+      "You move the thermometer to the inventory.",
+      true
+    ],
+    [
+      "You move the thermometer to the inventory.",
+      true
+    ],
+    [
+      "You move the thermometer to the inventory.",
+      true
+    ],
+    [
+      "You focus on the thermometer.",
+      true
+    ],
+    [
+      "You focus on the thermometer.",
+      true
+    ],
+    [
+      "You focus on the thermometer.",
+      true
+    ],
+    [
+      "You focus on the thermometer.",
+      true
+    ],
+    [
+      "You focus on the thermometer.",
+      true
+    ],
+    [
+      "You focus on the thermometer.",
+      true
+    ],
+    [
+      "You focus on the solid unknown substance B.",
+      true
+    ],
+    [
+      "You focus on the unknown substance A.",
+      true
+    ],
+    [
+      "You focus on the solid unknown substance A.",
+      true
+    ],
+    [
+      "You focus on the solid unknown substance B.",
+      true
+    ],
+    [
+      "You focus on the substance unknown F.",
+      true
+    ],
+    [
+      "You focus on the substance specific heat capacity of the substance.",
+      true
+    ],
+    [
+      "You focus on the substance specific heat of the substance.",
+      true
+    ],
+    [
+      "You focus on the substance specific heat of the substance.",
+      true
+    ],
+    [
+      "The cupboard is now open.",
+      true
+    ],
+    [
+      "The cupboard is now open.",
+      true
+    ],
+    [
+      "The cupboard is now open.",
+      true
+    ],
+    [
+      "The cupboard is now open.",
+      true
+    ],
+    [
+      "The cupboard is now open.",
+      true
+    ],
+    [
+      "The cupboard is now open.",
+      true
+    ],
+    [
+      "The cupboard is now open.",
+      true
+    ],
+    [
+      "The cupboard is now open.",
+      true
+    ],
+    [
+      "You move the solid unknown substance G to the metal pot.",
+      true
+    ],
+    [
+      "You move the solid unknown substance B to the metal pot.",
+      true
+    ],
+    [
+      "You move the solid unknown substance B to the metal pot.",
+      true
+    ],
+    [
+      "You move the solid unknown substance B to the metal pot.",
+      true
+    ],
+    [
+      "You move the solid unknown substance G to the metal pot.",
+      true
+    ],
+    [
+      "You move the solid unknown substance G to the metal pot.",
+      true
+    ],
+    [
+      "You move the solid unknown substance G to the metal pot.",
+      true
+    ],
+    [
+      "You focus on the solid unknown substance G.",
+      true
+    ],
+    [
+      "You move the metal pot to the inventory.",
+      true
+    ],
+    [
+      "You move the metal pot to the inventory.",
+      true
+    ],
+    [
+      "You move the metal pot to the inventory.",
+      true
+    ],
+    [
+      "You move the metal pot to the inventory.",
+      true
+    ],
+    [
+      "You move the metal pot to the inventory.",
+      true
+    ],
+    [
+      "You move the metal pot to the inventory.",
+      true
+    ],
+    [
+      "You move the metal pot to the inventory.",
+      true
+    ],
+    [
+      "You move the metal pot to the inventory.",
+      true
+    ],
+    [
+      "You move the metal pot to the stove.",
+      true
+    ],
+    [
+      "You move the metal pot to the stove.",
+      true
+    ],
+    [
+      "You move the metal pot to the stove.",
+      true
+    ],
+    [
+      "You move the metal pot to the stove.",
+      true
+    ],
+    [
+      "You move the metal pot to the stove.",
+      true
+    ],
+    [
+      "You move the metal pot to the stove.",
+      true
+    ],
+    [
+      "You move the metal pot to the stove.",
+      true
+    ],
+    [
+      "You move the metal pot to the stove.",
+      true
+    ],
+    [
+      "The stove is now activated.",
+      true
+    ],
+    [
+      "The stove is now activated.",
+      true
+    ],
+    [
+      "The stove is now activated.",
+      true
+    ],
+    [
+      "The stove is now activated.",
+      true
+    ],
+    [
+      "The stove is now activated.",
+      true
+    ],
+    [
+      "The stove is now activated.",
+      true
+    ],
+    [
+      "The stove is now activated.",
+      true
+    ],
+    [
+      "The stove is now activated.",
+      true
+    ],
+    [
+      "solid unknown substance B",
+      true
+    ],
+    [
+      "solid unknown substance F",
+      true
+    ],
+    [
+      "solid unknown substance F",
+      true
+    ],
+    [
+      "solid unknown substance F",
+      true
+    ],
+    [
+      "solid unknown substance F",
+      true
+    ],
+    [
+      "solid unknown substance F",
+      true
+    ],
+    [
+      "solid unknown substance F",
+      true
+    ],
+    [
+      "solid unknown substance D",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 16 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 16 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 16 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 15 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 16 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 16 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 16 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 16 degrees celsius",
+      true
+    ],
+    [
+      "solid unknown substance G",
+      true
+    ],
+    [
+      "solid unknown substance F",
+      true
+    ],
+    [
+      "solid unknown substance F",
+      true
+    ],
+    [
+      "solid unknown substance F",
+      true
+    ],
+    [
+      "solid unknown substance F",
+      true
+    ],
+    [
+      "solid unknown substance F",
+      true
+    ]
+  ]
+}

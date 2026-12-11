@@ -1,19 +1,4 @@
-"""Build BabyAI LLM-decoder tasks from collected trajectories (no env replay).
-
-Mirrors data/decoder_tasks/alfworld schema so train/infer scripts can be reused
-with BabyAI-specific prompts and answer types.
-
-Tasks
------
-- reconstruction (implicit; scored from frames.obs)
-- holding: held object name or ``none``
-- holding_correct: yes/no for mission object in hand
-- dist_to_target: Manhattan distance as a single integer string
-- inverse: command between consecutive states
-
-``previous_valid`` is omitted: Local Bot demos in this corpus have ~0 invalid
-actions, so the label is uninformative without injected failures.
-"""
+"""Build six BabyAI decoder tasks on the original episode splits."""
 from __future__ import annotations
 
 import argparse
@@ -28,18 +13,10 @@ import tempfile
 
 ROOT = Path(__file__).resolve().parents[1]
 
+from babyai_decoder_labels import PROMPTS as STATE_PROMPTS, episode_questions
+
 PROMPTS = {
-    "holding": (
-        "Which object are you holding? Answer with the color and type "
-        "(for example: red ball), or none if empty-handed."
-    ),
-    "holding_correct": (
-        "Are you holding the object required by the mission? Answer yes or no."
-    ),
-    "dist_to_target": (
-        "What is the Manhattan distance to the mission target? "
-        "Answer with a single integer."
-    ),
+    **STATE_PROMPTS,
     "inverse": (
         "Which single BabyAI-Text command took you from the first state to the "
         "second? Output only the command."
@@ -74,7 +51,7 @@ def emit(episodes: list[dict], split: str, files, counters: Counter, offset: Cou
         game = ep["task_id"]
         goal = ep["task_desc"]
         steps = ep["steps"]
-        for t, step in enumerate(steps):
+        for t, (step, questions) in enumerate(zip(steps, episode_questions(ep), strict=True)):
             row = offset["current"]
             offset["current"] += 1
             current = {"view": "current", "row": row}
@@ -106,19 +83,15 @@ def emit(episodes: list[dict], split: str, files, counters: Counter, offset: Cou
                     "task_type": ep["task_type"],
                     "task": task,
                     "inputs": inputs or [current],
-                    "prompt": PROMPTS[task],
+                    "prompt": PROMPTS[task].format(**meta),
                     "answers": answers,
                     **meta,
                 }
                 writeline(files[split, family], example)
                 counters[split][task] += 1
 
-            add("holding", [holding if holding else "none"])
-            add(
-                "holding_correct",
-                ["yes" if step.get("holding_correct_instance") else "no"],
-            )
-            add("dist_to_target", [str(int(step["dist_to_target"]))])
+            for task, (answer, meta) in questions.items():
+                add(task, [answer], **meta)
             if t:
                 prev = steps[t - 1]
                 assert prev.get("action") is not None
@@ -197,16 +170,14 @@ def build(args) -> None:
                 "test": len(test),
             },
             "views": dict(offset),
-            "tasks": sorted(PROMPTS),
+            "tasks": sorted(["reconstruction", *PROMPTS]),
+            "labels_sha256": digest(Path(__file__).with_name("babyai_decoder_labels.py")),
             "train_sha256": digest(args.train),
             "val_sha256": digest(args.val),
             "test_sha256": digest(args.test),
             "split_sha256": digest(staging / "split.json"),
             "generator_sha256": digest(Path(__file__)),
-            "notes": (
-                "previous_valid omitted (Bot demos have essentially no invalid actions). "
-                "Answers come from engine fields stored on trajectories."
-            ),
+            "notes": "Current-state reconstruction uses frames.obs. Memory labels use the last 16 episode observations.",
             "sha256": {p.name: digest(p) for p in sorted(staging.glob("*.gz"))},
         }
         manifest["sha256"]["split.json"] = digest(staging / "split.json")

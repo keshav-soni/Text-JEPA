@@ -1,0 +1,153 @@
+{
+  "recipe": {
+    "environment": "babyai",
+    "qwen_path": "/home/ubuntu/text-wm/Text-JEPA/.cache/runtime/hf-home/hub/models--Qwen--Qwen3-4B/snapshots/1cfa9a7208912126459214e8b04321603b3df60c",
+    "backbone": "/home/ubuntu/Text-JEPA/.cache/runtime/hf-home/hub/models--answerdotai--ModernBERT-base/snapshots/8949b909ec900327062f0ebf497f51aef5e6f0c8",
+    "encoder_weights_sha256": "340ac08b74eef0d7bdec2d7981a6a3d4249bf0e6aab60634b72ad02c2b8023a9",
+    "split_sha256": "5c5adbeda858186144bc92d6f2dba8b3796ab8ceb61bdc2a798aa8d6682368b0",
+    "state_manifest_sha256": "cc53a37405f97f8d21a0c16e0bd91cea21083060e34e903962f3e55e36dd6f4b",
+    "dataset_manifest_sha256": "3d16a69ccc52cdf73c6ed45454affb4632301ff82ca239253bcced422d29bd8e",
+    "reconstruction_features_sha256": "cdb097e2cf270560cafe4723a46117e6823286bb08dfe65240ca62e3af7bbb32",
+    "seed": 42,
+    "steps": 3000,
+    "batch_size": 64,
+    "lr": 0.001,
+    "warmup": 100,
+    "final_lr": 1e-05,
+    "family_sampling": "21 per family plus 1 rotating; state QA uniform over BabyAI subtypes",
+    "qa_tasks": [
+      "front_tile",
+      "relative_heading",
+      "last_sighting_recency",
+      "remembered_landmark_position"
+    ],
+    "initialization": "fresh",
+    "source_sha256": "661ccbf4cbdb33a1f5571a2234032405db21546f66dc8d7494aef3efdc074449",
+    "current_only": true,
+    "representation": "text_jepa_obs_latent",
+    "latent_dim": 768,
+    "reconstruction_sampling": "shuffled complete epochs before repeats"
+  },
+  "samples": {
+    "reconstruction": 64000,
+    "front_tile": 16067,
+    "last_sighting_recency": 15784,
+    "relative_heading": 16136,
+    "remembered_landmark_position": 16013,
+    "inverse": 64000
+  },
+  "coverage": {
+    "train_frames": 27787,
+    "draws": 64000,
+    "unique_frames": 27787,
+    "repeated_draws": 36213
+  },
+  "dev_loss_by_step": {
+    "0000": {
+      "front_tile": 17.022410362958908,
+      "relative_heading": 10.039365202188492,
+      "inverse": 7.170076500624418,
+      "reconstruction": 4.137558978050947,
+      "remembered_landmark_position": 8.043143577873707,
+      "last_sighting_recency": 6.235290054231882
+    },
+    "0250": {
+      "front_tile": 0.7467135162842169,
+      "relative_heading": 0.5821254340698943,
+      "inverse": 0.2389320920992759,
+      "reconstruction": 0.8994901617988944,
+      "remembered_landmark_position": 0.9573469558381476,
+      "last_sighting_recency": 0.4713838497409597
+    },
+    "0500": {
+      "front_tile": 0.45965949079572965,
+      "relative_heading": 0.5117246240915847,
+      "inverse": 0.18771301581182342,
+      "reconstruction": 0.499755973869469,
+      "remembered_landmark_position": 0.8334066837560385,
+      "last_sighting_recency": 0.442591835395433
+    },
+    "0750": {
+      "front_tile": 0.41838733779877657,
+      "relative_heading": 0.45092145072885614,
+      "inverse": 0.06317314215903025,
+      "reconstruction": 0.4398847041884437,
+      "remembered_landmark_position": 0.8287048218526252,
+      "last_sighting_recency": 0.4179618554189801
+    },
+    "1000": {
+      "front_tile": 0.38330540667629975,
+      "relative_heading": 0.4523773036435159,
+      "inverse": 0.06323428651967333,
+      "reconstruction": 0.40041761635802686,
+      "remembered_landmark_position": 0.8288373062823666,
+      "last_sighting_recency": 0.44184458488598466
+    },
+    "1250": {
+      "front_tile": 0.33785241209892547,
+      "relative_heading": 0.4024367914053073,
+      "inverse": 0.06336313785436687,
+      "reconstruction": 0.3865814891178161,
+      "remembered_landmark_position": 0.8112956000259146,
+      "last_sighting_recency": 0.47427823091857135
+    },
+    "1500": {
+      "front_tile": 0.31760889483507526,
+      "relative_heading": 0.3928143381022551,
+      "inverse": 0.04714342892896184,
+      "reconstruction": 0.3583367837127298,
+      "remembered_landmark_position": 0.8041485479916446,
+      "last_sighting_recency": 0.40596006507985294
+    },
+    "1750": {
+      "front_tile": 0.2913748706041588,
+      "relative_heading": 0.37475118764186277,
+      "inverse": 0.03778016495346037,
+      "reconstruction": 0.3497155348304659,
+      "remembered_landmark_position": 0.7980925456213299,
+      "last_sighting_recency": 0.405867381952703
+    },
+    "2000": {
+      "front_tile": 0.2717065646277206,
+      "relative_heading": 0.36656784219839267,
+      "inverse": 0.02957373175848943,
+      "reconstruction": 0.34004533567349426,
+      "remembered_landmark_position": 0.7586795882816659,
+      "last_sighting_recency": 0.4093508494552225
+    },
+    "2250": {
+      "front_tile": 0.25377205144855,
+      "relative_heading": 0.38117975737358734,
+      "inverse": 0.027315413647386322,
+      "reconstruction": 0.3282412725093309,
+      "remembered_landmark_position": 0.7507763411213091,
+      "last_sighting_recency": 0.4055785876698792
+    },
+    "2500": {
+      "front_tile": 0.2362746703117864,
+      "relative_heading": 0.3501436260167736,
+      "inverse": 0.017020085319984446,
+      "reconstruction": 0.32038318435661495,
+      "remembered_landmark_position": 0.7591416837917677,
+      "last_sighting_recency": 0.3931942153722048
+    },
+    "2750": {
+      "front_tile": 0.25591019248986413,
+      "relative_heading": 0.3375516674490697,
+      "inverse": 0.012656336479267338,
+      "reconstruction": 0.3176428843580652,
+      "remembered_landmark_position": 0.7520786150464573,
+      "last_sighting_recency": 0.3987165903672576
+    },
+    "3000": {
+      "front_tile": 0.24614304973931667,
+      "relative_heading": 0.3351567291605093,
+      "inverse": 0.014576089073557341,
+      "reconstruction": 0.31515966821461916,
+      "remembered_landmark_position": 0.758631334474785,
+      "last_sighting_recency": 0.39942151424475014
+    }
+  },
+  "world_checkpoint_sha256": "7dac8dbc48ccbc95491a0e0a014143d774b4565a1eda06e160072378a2b1c396",
+  "projection_sha256": "14a85a5223a3eefaaf44f2a3e436a097ffda1a0f0c6e1a52294bacafb6ae7afe"
+}

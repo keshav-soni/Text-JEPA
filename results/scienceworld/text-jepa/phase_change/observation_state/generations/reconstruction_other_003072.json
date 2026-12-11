@@ -1,0 +1,517 @@
+{
+  "inputs_sha256": "9a10f03270e54b293ad4c0adfac2f6f17c9092116d2deab3627f2f00eebff4c5",
+  "values": [
+    [
+      "The metal container (iron) is now in the inventory.",
+      true
+    ],
+    [
+      "The metal container (iron) is now in the inventory.",
+      true
+    ],
+    [
+      "The environment observation is: \"You are now in the kitchen. The fridge is open. The oven is off. The sink is empty. The cupboard is open. The drawers are closed. The window is open. The air is fresh. You see: copper pot, a wooden crate, a jar of cinnamon, a jar of vanilla, a jar of salt, a jar of pepper, a jar of sugar, a jar of flour, a jar of baking powder, a jar of baking soda, a jar of salt, a jar of pepper, a jar of sugar, a jar of flour, a jar of baking powder, a jar of baking soda, a jar of salt, a jar of pepper, a jar of sugar, a jar of flour, a jar of baking powder, a jar of baking soda, a jar of salt, a jar of pepper, a jar of sugar, a jar of flour, a jar of baking powder, a jar of baking soda, a jar of salt, a jar of pepper, a jar of sugar, a jar of flour, a jar of baking powder, a jar of baking soda, a jar of salt, a jar of pepper, a jar of sugar, a jar of flour, a jar of baking powder, a jar of baking soda, a jar of salt, a jar of pepper, a jar of sugar, a jar of flour, a jar of baking powder, a jar of baking soda, a jar of salt, a jar of pepper, a jar of sugar, a jar of flour, a jar of baking powder, a jar of baking soda, a jar of salt, a jar of pepper, a jar of sugar, a jar of flour, a jar of baking powder, a jar of baking soda, a jar of salt, a jar of pepper, a jar of sugar, a jar of flour, a jar of baking powder, a jar of baking soda",
+      false
+    ],
+    [
+      "The environment observation is: \"You are now in the kitchen. The fridge is open. The oven is off. The sink is empty. The cupboard is open. The drawers are closed. The items in the cupboard are: cinnamon, flour, sugar, tea leaves, and vanilla. The items in the drawers are: nothing. The items in the kitchen on the shelf are: nothing. The items in the kitchen on the floor are: nothing. The items in the pantry are: nothing. The items in the pantry on the shelf are: nothing. The items in the pantry on the floor are: nothing. The items in the pantry in the drawer are: nothing. The items in the pantry in the cabinet are: nothing. The items in the pantry in the fridge are: nothing. The items in the pantry in the oven are: nothing. The items in the pantry in the sink are: nothing. The items in the pantry in the cupboard are: nothing. The items in the pantry in the drawers are: nothing. The items in the pantry in the kitchen are: nothing. The items in the pantry in the kitchen on the shelf are: nothing. The items in the pantry in the kitchen on the floor are: nothing. The items in the pantry in the kitchen in the drawer are: nothing. The items in the pantry in the kitchen in the cabinet are: nothing. The items in the pantry in the kitchen in the fridge are: nothing. The items in the pantry in the kitchen in the oven are: nothing. The items in the pantry in the kitchen in the sink are: nothing. The items in the pantry in the kitchen in the cupboard are: nothing. The items in the pantry in the kitchen in the drawers are: nothing. The items in the pantry in the kitchen in the kitchen are: nothing. The items in the pantry in the kitchen in the kitchen on the shelf are: nothing.",
+      false
+    ],
+    [
+      "The environment observation is: \"You notice the following: The fridge is open. The items in the fridge are: None. The oven is closed. The window is closed. The door is closed. The contents of the drawer are: None. You hear: None. You see: The objects in the room are: the wooden box, the wooden chest, the wooden crate, the wooden drawer, the fridge, the oven, the window, the door, the chair, the stool, the bed, the sink, the monitor, the coffee machine, the soap, the wooden crate, the wooden box, the wooden chest, the wooden crate, the wooden drawer, the wooden box, the wooden chest, the wooden crate, the wooden drawer, the wooden box, the wooden chest, the wooden crate, the wooden drawer, the wooden box, the wooden chest, the wooden crate, the wooden drawer, the wooden box, the wooden chest, the wooden crate, the wooden drawer, the wooden box, the wooden chest, the wooden crate, the wooden drawer, the wooden box, the wooden chest, the wooden crate, the wooden drawer, the wooden box, the wooden chest, the wooden crate, the wooden drawer, the wooden box, the wooden chest, the wooden crate, the wooden drawer, the wooden box, the wooden chest, the wooden crate, the wooden drawer, the wooden box, the wooden chest, the wooden crate, the wooden drawer, the wooden box, the wooden chest, the wooden crate, the wooden drawer, the wooden box, the wooden chest, the wooden crate, the wooden drawer, the wooden box, the wooden chest, the wooden crate, the wooden drawer, the wooden box, the wooden chest, the wooden crate, the wooden drawer, the wooden box, the wooden chest, the wooden crate, the wooden drawer, the wooden box, the wooden chest, the wooden crate, the",
+      false
+    ],
+    [
+      "You place the copper ore in the inventory.",
+      true
+    ],
+    [
+      "You place the copper ore in the inventory.",
+      true
+    ],
+    [
+      "You are now able to see what is in the second test tube rack.",
+      true
+    ],
+    [
+      "The metal drawer contains the metal objects. The wooden drawer contains the wooden objects. The glass drawer contains the glass objects. The plastic drawer contains the plastic objects. The ceramic drawer contains the ceramic objects. The wooden objects are in the wooden drawer. The glass objects are in the glass drawer. The metal objects are in the metal drawer. The ceramic objects are in the ceramic drawer. The plastic objects are in the plastic drawer. The oven is on the counter. The oven is closed. The window is open. The air is still. The smell of the cinnamon is strong. The smell of the vanilla is strong. The smell of the chocolate is strong. The smell of the coffee is strong. The smell of the mint is strong. The smell of the orange is strong. The smell of the lemon is strong. The smell of the lime is strong. The smell of the grapefruit is strong. The smell of the apple is strong. The smell of the banana is strong. The smell of the pear is strong. The smell of the peach is strong. The smell of the plum is strong. The smell of the cherry is strong. The smell of the grape is strong. The smell of the kiwi is strong. The smell of the mango is strong. The smell of the coconut is strong. The smell of the avocado is strong. The smell of the cucumber is strong. The smell of the tomato is strong. The smell of the onion is strong. The smell of the garlic is strong. The smell of the pepper is strong. The smell of the cumin is strong. The smell of the coriander is strong. The smell of the turmeric is strong. The smell of the cayenne is strong. The smell of the chili is strong. The smell of the paprika is strong. The smell of the oregano is strong. The smell of the thyme is strong. The smell of the",
+      false
+    ],
+    [
+      "You are now facing the metal door.",
+      true
+    ],
+    [
+      "You are now facing the unknown. You can see the object is a \"moisture\".",
+      true
+    ],
+    [
+      "The environment observation is: \"You are now in the kitchen. The fridge is open. The oven is closed. You see a bowl, a chair, a coffee machine, a copper pot, a drawer, a glass container, a knife, a lamp, a liquid nitrogen, a locker, a mirror, a napkin, a pan, a paper bag, a pebble, a refrigerator, a sink, a window, and a wooden crate. You see a uranium-235 atom, a zinc atom, and a copper atom. The smell of the coffee machine is strong. The smell of the uranium-235 atom is strong. You hear a loud noise from the coffee machine. You see a door leading to the living room. You see a window leading to the outside. You see a door leading to the basement. You see a door leading to the garden. You see a door leading to the bathroom. You see a door leading to the hallway. You see a door leading to the kitchen. You see a door leading to the dining room. You see a door leading to the living room. You see a door leading to the basement. You see a door leading to the garden. You see a door leading to the bathroom. You see a door leading to the hallway. You see a door leading to the kitchen. You see a door leading to the dining room. You see a door leading to the living room. You see a door leading to the basement. You see a door leading to the garden. You see a door leading to the bathroom. You see a door leading to the hallway. You see a door leading to the kitchen. You see a door leading to the dining room. You see a door leading to the living room. You see a door leading to the basement. You see a door leading to the garden. You see a door leading to the bathroom. You see a door",
+      false
+    ],
+    [
+      "The environment observation is: \"You are now in the kitchen. The fridge is open. The oven is off. The sink is empty. The cupboard is open. The drawers are closed. The window is open. The items in the cupboard are: cinnamon, flour, sugar, tea leaves, and your mother's special recipe. The items in the drawers are: nothing. The items in the kitchen on the shelf are: nothing. The items in the pantry are: nothing. The items in the pantry on the shelf are: nothing. The items in the pantry on the shelf are: nothing. The items in the pantry on the shelf are: nothing. The items in the pantry on the shelf are: nothing. The items in the pantry on the shelf are: nothing. The items in the pantry on the shelf are: nothing. The items in the pantry on the shelf are: nothing. The items in the pantry on the shelf are: nothing. The items in the pantry on the shelf are: nothing. The items in the pantry on the shelf are: nothing. The items in the pantry on the shelf are: nothing. The items in the pantry on the shelf are: nothing. The items in the pantry on the shelf are: nothing. The items in the pantry on the shelf are: nothing. The items in the pantry on the shelf are: nothing. The items in the pantry on the shelf are: nothing. The items in the pantry on the shelf are: nothing. The items in the pantry on the shelf are: nothing. The items in the pantry on the shelf are: nothing. The items in the pantry on the shelf are: nothing. The items in the pantry on the shelf are: nothing. The items in the pantry on the shelf are: nothing. The items in the pantry on the shelf are: nothing. The items in the pantry on the shelf are: nothing. The items in",
+      false
+    ],
+    [
+      "You place the copper mine in the oven.",
+      true
+    ],
+    [
+      "You are looking at the metal pot.",
+      true
+    ],
+    [
+      "The metal pot is now in the inventory.",
+      true
+    ],
+    [
+      "The metal container (iron) is now in the inventory.",
+      true
+    ],
+    [
+      "The metal container (iron) is now in the inventory.",
+      true
+    ],
+    [
+      "The metal drawer contains the following items: the metal drawer is closed.",
+      true
+    ],
+    [
+      "The metal drawer containing the unknown liquid is now open. The drawer is now empty. The glass container with the unknown liquid is now open. The glass container with the unknown liquid is now empty. The metal drawer containing the unknown liquid is now closed. The glass container with the unknown liquid is now closed. The metal drawer containing the unknown liquid is now closed. The glass container with the unknown liquid is now closed. The metal drawer containing the unknown liquid is now closed. The glass container with the unknown liquid is now closed. The metal drawer containing the unknown liquid is now closed. The glass container with the unknown liquid is now closed. The metal drawer containing the unknown liquid is now closed. The glass container with the unknown liquid is now closed. The metal drawer containing the unknown liquid is now closed. The glass container with the unknown liquid is now closed. The metal drawer containing the unknown liquid is now closed. The glass container with the unknown liquid is now closed. The metal drawer containing the unknown liquid is now closed. The glass container with the unknown liquid is now closed. The metal drawer containing the unknown liquid is now closed. The glass container with the unknown liquid is now closed. The metal drawer containing the unknown liquid is now closed. The glass container with the unknown liquid is now closed. The metal drawer containing the unknown liquid is now closed. The glass container with the unknown liquid is now closed. The metal drawer containing the unknown liquid is now closed. The glass container with the unknown liquid is now closed. The metal drawer containing the unknown liquid is now closed. The glass container with the unknown liquid is now closed. The metal drawer containing the unknown liquid is now closed. The glass container with the unknown liquid is now closed. The metal drawer containing the unknown liquid is now closed. The glass container with the unknown liquid is now closed. The metal drawer containing the unknown liquid is now closed. The glass container with the unknown liquid",
+      false
+    ],
+    [
+      "The metal drawer is open. The window is open. The contents of the metal drawer are: bottle, and a jar. The contents of the wooden drawer are: a bowl, a cup, and a jar. The contents of the glass cabinet are: a beaker, a bottle, and a jar. The contents of the plastic cabinet are: a bowl, a cup, and a jar. The contents of the wooden cabinet are: a jar. The contents of the glass shelf are: a beaker, a bottle, and a jar. The contents of the plastic shelf are: a bowl, a cup, and a jar. The contents of the wooden shelf are: a jar. The contents of the iron shelf are: a jar. The smell of the bottle is strong. The smell of the jar is weak. The smell of the beaker is strong. The smell of the bowl is weak. The smell of the cup is weak. The smell of the glass is neutral. The smell of the metal is neutral. The smell of the wood is neutral. The smell of the plastic is neutral. The smell of the iron is neutral. The smell of the air is neutral. The smell of the air is neutral. The smell of the air is neutral. The smell of the air is neutral. The smell of the air is neutral. The smell of the air is neutral. The smell of the air is neutral. The smell of the air is neutral. The smell of the air is neutral. The smell of the air is neutral. The smell of the air is neutral. The smell of the air is neutral. The smell of the air is neutral. The smell of the air is neutral. The smell of the air is neutral. The smell of the air is neutral. The smell of the air is neutral. The smell of the air is neutral. The smell of the air is neutral. The smell of the",
+      false
+    ],
+    [
+      "You place the copper ore in the inventory.",
+      true
+    ],
+    [
+      "You place the copper mine in the oven.",
+      true
+    ],
+    [
+      "You are now aware of what is happening with the orange.",
+      true
+    ],
+    [
+      "The metal container (iron) is now in the inventory.",
+      true
+    ],
+    [
+      "The metal container (iron) is now in the inventory.",
+      true
+    ],
+    [
+      "The fridge is open.",
+      true
+    ],
+    [
+      "The metal drawer containing the unknown liquid (unknown liquid 1) is now open. The wooden drawer containing the unknown liquid (unknown liquid 2) is now open. The glass container containing the liquid (liquid 1) is now open. The glass container containing the liquid (liquid 2) is now open. The glass container containing the liquid (liquid 3) is now open. The glass container containing the liquid (liquid 4) is now open. The glass container containing the liquid (liquid 5) is now open. The glass container containing the liquid (liquid 6) is now open. The glass container containing the liquid (liquid 7) is now open. The glass container containing the liquid (liquid 8) is now open. The glass container containing the liquid (liquid 9) is now open. The glass container containing the liquid (liquid 10) is now open. The glass container containing the liquid (liquid 11) is now open. The glass container containing the liquid (liquid 12) is now open. The glass container containing the liquid (liquid 13) is now open. The glass container containing the liquid (liquid 14) is now open. The glass container containing the liquid (liquid 15) is now open. The glass container containing the liquid (liquid 16) is now open. The glass container containing the liquid (liquid 17) is now open. The glass container containing the liquid (liquid 18) is now open. The glass container containing the liquid (liquid 19) is now open. The glass container containing the liquid (liquid 20) is now open. The glass container containing the liquid (liquid 21) is now open. The glass container containing the liquid (liquid 22) is now open. The glass container containing the liquid (liquid 2",
+      false
+    ],
+    [
+      "The metal bowl is now in the kitchen.",
+      true
+    ],
+    [
+      "You place the copper pot on the stove.",
+      true
+    ],
+    [
+      "You are looking at the metal pot.",
+      true
+    ],
+    [
+      "The metal pot is now in the inventory.",
+      true
+    ],
+    [
+      "The metal pot is now in the inventory.",
+      true
+    ],
+    [
+      "The metal container (iron) is now in place. The glass container is now in place. The contents of the lab are: (1) the liquid (unknown), (2) the liquid (unknown), (3) the liquid (unknown), (4) the liquid (unknown), (5) the liquid (unknown), (6) the liquid (unknown), (7) the liquid (unknown), (8) the liquid (unknown), (9) the liquid (unknown), (10) the liquid (unknown), (11) the liquid (unknown), (12) the liquid (unknown), (13) the liquid (unknown), (14) the liquid (unknown), (15) the liquid (unknown), (16) the liquid (unknown), (17) the liquid (unknown), (18) the liquid (unknown), (19) the liquid (unknown), (20) the liquid (unknown). The contents of the lab are: (1) the liquid (unknown), (2) the liquid (unknown), (3) the liquid (unknown), (4) the liquid (unknown), (5) the liquid (unknown), (6) the liquid (unknown), (7) the liquid (unknown), (8) the liquid (unknown), (9) the liquid (unknown), (10) the liquid (unknown), (11) the liquid (unknown), (12) the liquid (unknown), (13) the liquid (unknown), (14) the liquid (unknown), (15) the liquid (unknown), (16) the liquid (unknown), (17) the liquid (unknown), (18) the liquid (unknown), (19) the liquid (unknown), (20) the liquid (unknown).",
+      true
+    ],
+    [
+      "The metal drawer contains the following items:  \n- The metal drawer contains the following items:  \n   - A glass beaker (containing the liquid bromine)  \n   - A glass beaker (containing the liquid bromine)  \n   - A glass beaker (containing the liquid bromine)  \n   - A glass beaker (containing the liquid bromine)  \n   - A glass beaker (containing the liquid bromine)  \n   - A glass beaker (containing the liquid bromine)  \n   - A glass beaker (containing the liquid bromine)  \n   - A glass beaker (containing the liquid bromine)  \n   - A glass beaker (containing the liquid bromine)  \n   - A glass beaker (containing the liquid bromine)  \n   - A glass beaker (containing the liquid bromine)  \n   - A glass beaker (containing the liquid bromine)  \n   - A glass beaker (containing the liquid bromine)  \n   - A glass beaker (containing the liquid bromine)  \n   - A glass beaker (containing the liquid bromine)  \n   - A glass beaker (containing the liquid bromine)  \n   - A glass beaker (containing the liquid bromine)  \n   - A glass beaker (containing the liquid bromine)  \n   - A glass beaker (containing the liquid bromine)  \n   - A glass beaker (containing the liquid bromine)  \n   - A glass beaker (containing the liquid bromine)  \n   - A glass beaker (containing the liquid bromine)  \n   - A glass beaker (containing the liquid bromine)  \n   - A glass beaker (containing the liquid bromine)  \n   - A glass beaker (cont",
+      false
+    ],
+    [
+      "The metal drawer contains the following items: the metal drawer is closed. The glass drawer contains the following items: the glass drawer is closed. The wooden drawer contains the following items: the wooden drawer is closed. The cabinet contains the following items: the cabinet is closed. The window is closed. The door is closed. The air is calm. The smell of cinnamon is in the air. The furnace is on. The oven is closed. The fridge is open. The pantry is open. The pantry has a transparent view. The pantry contains: cinnamon, the bottle of salt, the jar of sugar. The bottle of salt is open. The jar of sugar is open. The observation is: The smell of cinnamon is in the air. The furnace is on. The oven is closed. The fridge is open. The pantry is open. The pantry has a transparent view. The pantry contains: cinnamon, the bottle of salt, the jar of sugar. The bottle of salt is open. The jar of sugar is open.",
+      true
+    ],
+    [
+      "The environment observation is: \"The fridge is open. The items in the fridge are: salt, sugar, and a bottle of wine.\"",
+      true
+    ],
+    [
+      "You place the copper pot on the shelf.",
+      true
+    ],
+    [
+      "You place the copper ore on the shelf.",
+      true
+    ],
+    [
+      "You are looking at the metal pot.",
+      true
+    ],
+    [
+      "You are now able to see what is behind the door.",
+      true
+    ],
+    [
+      "You are now able to see what is in the inventory.",
+      true
+    ],
+    [
+      "The metal container for the orange juice is now open.",
+      true
+    ],
+    [
+      "The metal pot is now in the kitchen.",
+      true
+    ],
+    [
+      "The metal container (iron) is now in place.",
+      true
+    ],
+    [
+      "You are facing the following:\n- A green, glass, square, door that is closed.",
+      true
+    ],
+    [
+      "You are looking at the metal object.",
+      true
+    ],
+    [
+      "The metal container for copper is now open.",
+      true
+    ],
+    [
+      "The metal pot is now in the inventory.",
+      true
+    ],
+    [
+      "The metal container for the copper is now in place.",
+      true
+    ],
+    [
+      "The metal drawer contains the following items: the metal drawer is closed.",
+      true
+    ],
+    [
+      "The metal bowl is now in the kitchen.",
+      true
+    ],
+    [
+      "The environment observation is: \"The fridge is open. The items in the fridge are: salt, sugar, and a bottle of lemon juice. The items on the worktable are: a beaker. The items in the oven are: nothing. The items in the freezer are: nothing. The items in the cupboard are: nothing. The items in the sink are: nothing. The items in the pantry are: nothing. The items in the hallway are: nothing. The items in the living room are: nothing. The items in the bedroom are: nothing. The items in the garden are: nothing. The items in the basement are: nothing. The items in the attic are: nothing. The items in the kitchen are: nothing. The items in the pantry are: nothing. The items in the storage room are: nothing. The items in the garage are: nothing. The items in the workshop are: nothing. The items in the workshop are: nothing. The items in the workshop are: nothing. The items in the workshop are: nothing. The items in the workshop are: nothing. The items in the workshop are: nothing. The items in the workshop are: nothing. The items in the workshop are: nothing. The items in the workshop are: nothing. The items in the workshop are: nothing. The items in the workshop are: nothing. The items in the workshop are: nothing. The items in the workshop are: nothing. The items in the workshop are: nothing. The items in the workshop are: nothing. The items in the workshop are: nothing. The items in the workshop are: nothing. The items in the workshop are: nothing. The items in the workshop are: nothing. The items in the workshop are: nothing. The items in the workshop are: nothing. The items in the workshop are: nothing. The items in the workshop are: nothing. The items",
+      false
+    ],
+    [
+      "You place the copper ore in the inventory.",
+      true
+    ],
+    [
+      "You place the metal object in the inventory.",
+      true
+    ],
+    [
+      "You are now aware of what is happening with the orange container.",
+      true
+    ],
+    [
+      "The metal oven is now open.",
+      true
+    ],
+    [
+      "The metal container for the orange juice is now in place. The metal container is now in the storage room. The metal container is now in the storage room. The metal container is now in the storage room. The metal container is now in the storage room. The metal container is now in the storage room. The metal container is now in the storage room. The metal container is now in the storage room. The metal container is now in the storage room. The metal container is now in the storage room.",
+      true
+    ],
+    [
+      "The metal container (iron) is now in place. The oven is now in place. The air is still calm. The objects in the room are: the metal container (iron), the oven, the window, the door, the chair, the table, the shelf, the wooden crate, the glass container (blue), the glass container (clear), the copper container, the bowl, the plant, the fruit, the chair, the wooden crate, the glass container (clear), the glass container (blue), the metal container (iron), the oven, the window, the door, the chair, the table, the shelf, the wooden crate, the glass container (clear), the glass container (blue), the metal container (iron), the oven, the window, the door, the chair, the table, the shelf, the wooden crate, the glass container (clear), the glass container (blue), the metal container (iron), the oven, the window, the door, the chair, the table, the shelf, the wooden crate, the glass container (clear), the glass container (blue), the metal container (iron), the oven, the window, the door, the chair, the table, the shelf, the wooden crate, the glass container (clear), the glass container (blue), the metal container (iron), the oven, the window, the door, the chair, the table, the shelf, the wooden crate, the glass container (clear), the glass container (blue), the metal container (iron), the oven, the window, the door, the chair, the table, the shelf, the wooden crate, the glass container (clear), the glass container (blue), the metal container (iron), the oven, the window, the door, the chair, the table, the shelf, the wooden crate, the glass container (clear), the glass container (blue), the metal container (",
+      false
+    ],
+    [
+      "The metal bowl is now in the kitchen.",
+      true
+    ],
+    [
+      "The metal bowl is now being observed.",
+      true
+    ],
+    [
+      "You are facing the metal door.",
+      true
+    ],
+    [
+      "You are looking at the metal object.",
+      true
+    ],
+    [
+      "The metal oven door is open.",
+      true
+    ],
+    [
+      "The metal door in the basement is now open.",
+      true
+    ],
+    [
+      "The metal oven is now open.",
+      true
+    ],
+    [
+      "The environment observation is: \"You hear the sound of the liquid nitrogen boiling.\"",
+      true
+    ],
+    [
+      "The environment observation is: \"You see a green bowl, a green cup, a green jug, a green pan, a green plate, a green bowl, a green cup, a green jug, a green pan, a green plate, a green bowl, a green cup, a green jug, a green pan, a green plate, a green bowl, a green cup, a green jug, a green pan, a green plate, a green bowl, a green cup, a green jug, a green pan, a green plate, a green bowl, a green cup, a green jug, a green pan, a green plate, a green bowl, a green cup, a green jug, a green pan, a green plate, a green bowl, a green cup, a green jug, a green pan, a green plate, a green bowl, a green cup, a green jug, a green pan, a green plate, a green bowl, a green cup, a green jug, a green pan, a green plate, a green bowl, a green cup, a green jug, a green pan, a green plate, a green bowl, a green cup, a green jug, a green pan, a green plate, a green bowl, a green cup, a green jug, a green pan, a green plate, a green bowl, a green cup, a green jug, a green pan, a green plate, a green bowl, a green cup, a green jug, a green pan, a green plate, a green bowl, a green cup, a green jug, a green pan, a green plate, a green bowl, a green cup, a green jug, a green pan, a green plate, a green bowl, a green cup, a green jug, a green pan, a green plate, a green bowl, a green cup, a green jug, a green pan, a green plate",
+      false
+    ],
+    [
+      "The environment observation is: \"The oven is on the counter. The oven is open. The glass jar with the brown liquid is on the counter. The smell of the cinnamon is strong. The smell of the vanilla is strong. The smell of the lemon is strong. The smell of the orange is strong. The smell of the mint is strong. The smell of the cinnamon is strong. The smell of the vanilla is strong. The smell of the lemon is strong. The smell of the orange is strong. The smell of the mint is strong. The smell of the cinnamon is strong. The smell of the vanilla is strong. The smell of the lemon is strong. The smell of the orange is strong. The smell of the mint is strong. The smell of the cinnamon is strong. The smell of the vanilla is strong. The smell of the lemon is strong. The smell of the orange is strong. The smell of the mint is strong. The smell of the cinnamon is strong. The smell of the vanilla is strong. The smell of the lemon is strong. The smell of the orange is strong. The smell of the mint is strong. The smell of the cinnamon is strong. The smell of the vanilla is strong. The smell of the lemon is strong. The smell of the orange is strong. The smell of the mint is strong. The smell of the cinnamon is strong. The smell of the vanilla is strong. The smell of the lemon is strong. The smell of the orange is strong. The smell of the mint is strong. The smell of the cinnamon is strong. The smell of the vanilla is strong. The smell of the lemon is strong. The smell of the orange is strong. The smell of the mint is strong. The smell of the cinnamon is strong. The smell of the vanilla is strong. The smell of the lemon is strong. The smell of the orange is strong. The smell of the mint",
+      false
+    ],
+    [
+      "You look at the inventory and see that you have the following items: the metal mug.",
+      true
+    ],
+    [
+      "You place the metal object in the inventory.",
+      true
+    ],
+    [
+      "You are looking at the metal object.",
+      true
+    ],
+    [
+      "The metal pot is now in the inventory.",
+      true
+    ],
+    [
+      "The metal door opens.",
+      true
+    ],
+    [
+      "The metal jug is now visible.",
+      true
+    ],
+    [
+      "The environment observation is: \"You are now facing the unknown.\"",
+      true
+    ],
+    [
+      "The observation is: \"The fridge is open.\"",
+      true
+    ],
+    [
+      "You place the metal object in the inventory.",
+      true
+    ],
+    [
+      "You place the metal object in the inventory.",
+      true
+    ],
+    [
+      "The metal door in the basement is now open.",
+      true
+    ],
+    [
+      "The metal oven door is open.",
+      true
+    ],
+    [
+      "The metal oven is now open.",
+      true
+    ],
+    [
+      "The metal oven door is open.",
+      true
+    ],
+    [
+      "The metal oven door is open.",
+      true
+    ],
+    [
+      "The environment observation is: \"You are now facing the unknown.\"",
+      true
+    ],
+    [
+      "You place the copper ore in the inventory.",
+      true
+    ],
+    [
+      "You place the metal object in the inventory.",
+      true
+    ],
+    [
+      "You are now aware of what is happening to the orange object.",
+      true
+    ],
+    [
+      "You are now inside the room. The room is empty except for a metal door on the other side.",
+      true
+    ],
+    [
+      "The metal oven is now visible.",
+      true
+    ],
+    [
+      "The observation is: \"You are now in the kitchen. The fridge is open. You see the objects: apple, banana, cup, glass, jar, lemon, orange, plate, salt, sugar, and the oven. The oven is on. The window is open. You see a door leading to the cellar. You see a door leading to the living room. You see a door leading to the pantry. You see a door leading to the bathroom. You see a door leading to the hallway. You see a door leading to the kitchen. You see a door leading to the garden. You see a door leading to the outside. You see a door leading to the outside. You see a door leading to the outside. You see a door leading to the outside. You see a door leading to the outside. You see a door leading to the outside. You see a door leading to the outside. You see a door leading to the outside. You see a door leading to the outside. You see a door leading to the outside. You see a door leading to the outside. You see a door leading to the outside. You see a door leading to the outside. You see a door leading to the outside. You see a door leading to the outside. You see a door leading to the outside. You see a door leading to the outside. You see a door leading to the outside. You see a door leading to the outside. You see a door leading to the outside. You see a door leading to the outside. You see a door leading to the outside. You see a door leading to the outside. You see a door leading to the outside. You see a door leading to the outside. You see a door leading to the outside. You see a door leading to the outside. You see a door leading to the outside. You see a door leading to the outside. You see a door leading to",
+      false
+    ],
+    [
+      "The observation is: \"You hear the sound of the liquid nitrogen boiling.\"",
+      true
+    ],
+    [
+      "The observation is: \"You are now in the room. You see a green liquid in the container. You see a bottle of uranium. You see a bottle of sodium. You see a bottle of copper. You see a bottle of iron. You see a bottle of zinc. You see a bottle of silver. You see a bottle of lead. You see a bottle of mercury. You see a bottle of gold. You see a bottle of platinum. You see a bottle of nickel. You see a bottle of aluminium. You see a bottle of potassium. You see a bottle of calcium. You see a bottle of magnesium. You see a bottle of sodium. You see a bottle of copper. You see a bottle of iron. You see a bottle of zinc. You see a bottle of silver. You see a bottle of lead. You see a bottle of mercury. You see a bottle of gold. You see a bottle of platinum. You see a bottle of nickel. You see a bottle of aluminium. You see a bottle of potassium. You see a bottle of calcium. You see a bottle of magnesium. You see a bottle of sodium. You see a bottle of copper. You see a bottle of iron. You see a bottle of zinc. You see a bottle of silver. You see a bottle of lead. You see a bottle of mercury. You see a bottle of gold. You see a bottle of platinum. You see a bottle of nickel. You see a bottle of aluminium. You see a bottle of potassium. You see a bottle of calcium. You see a bottle of magnesium. You see a bottle of sodium. You see a bottle of copper. You see a bottle of iron. You see a bottle of zinc. You see a bottle of silver. You see a bottle of lead. You see a bottle of mercury. You see a bottle of gold. You see a bottle of platinum. You see",
+      false
+    ],
+    [
+      "You place the copper ore in the inventory.",
+      true
+    ],
+    [
+      "You are looking at the metal object called the metal object.",
+      true
+    ],
+    [
+      "The metal oven door is open.",
+      true
+    ],
+    [
+      "The metal door opens.",
+      true
+    ],
+    [
+      "The metal jug is now visible.",
+      true
+    ],
+    [
+      "The environment observation is: \"You are now in the room. You see a green glass container (L) and a clear glass container (C).\"",
+      true
+    ],
+    [
+      "The observation is: \"You hear the sound of the liquid nitrogen boiling.\"",
+      true
+    ],
+    [
+      "The environment observation is: \"You are now facing the unknown.\"",
+      true
+    ],
+    [
+      "You place the copper ore in the inventory.",
+      true
+    ],
+    [
+      "You place the copper ore on the shelf.",
+      true
+    ],
+    [
+      "You are looking at the metal oven.",
+      true
+    ],
+    [
+      "The metal bowl is now in the kitchen.",
+      true
+    ],
+    [
+      "You are now inside the room. The room is empty except for a green cup and a red cup. The green cup is filled with liquid. The red cup is empty.",
+      true
+    ],
+    [
+      "The metal door opens.",
+      true
+    ],
+    [
+      "The environment observation is: \"You are now in the room. You see a green door and a yellow door. The green door is closed. The yellow door is closed.\"",
+      true
+    ],
+    [
+      "The observation is: \"You are now in the room. You see a green door, a yellow door, and a blue door.\"",
+      true
+    ],
+    [
+      "You place the copper ore in the inventory.",
+      true
+    ],
+    [
+      "You place the metal object in the inventory.",
+      true
+    ],
+    [
+      "You are facing the green glass chamber door.",
+      true
+    ],
+    [
+      "You are facing the green glass chamber door.",
+      true
+    ],
+    [
+      "You are now facing the following:\n- The green glass pan is on the counter.\n- The contents of the wooden basket are visible.\n- The contents of the white basket are visible.\n- The contents of the blue basket are visible.\n- The contents of the yellow basket are visible.\n- The contents of the red basket are visible.\n- The contents of the black basket are visible.\n- The contents of the brown basket are visible.\n- The contents of the green bowl are visible.\n- The contents of the white bowl are visible.\n- The contents of the blue bowl are visible.\n- The contents of the yellow bowl are visible.\n- The contents of the red bowl are visible.\n- The contents of the black bowl are visible.\n- The contents of the brown bowl are visible.\n- The contents of the green bucket are visible.\n- The contents of the white bucket are visible.\n- The contents of the blue bucket are visible.\n- The contents of the yellow bucket are visible.\n- The contents of the red bucket are visible.\n- The contents of the black bucket are visible.\n- The contents of the brown bucket are visible.\n- The contents of the green container are visible.\n- The contents of the white container are visible.\n- The contents of the blue container are visible.\n- The contents of the yellow container are visible.\n- The contents of the red container are visible.\n- The contents of the black container are visible.\n- The contents of the brown container are visible.\n- The contents of the green jar are visible.\n- The contents of the white jar are visible.\n- The contents of the blue jar are visible.\n- The contents of the yellow jar are visible.\n- The contents of the red jar are visible.\n- The contents of the black jar are visible.\n- The contents of the brown jar are visible.\n- The contents of the green tray are visible.\n- The contents of the white tray are visible",
+      false
+    ],
+    [
+      "The observation is: \"You hear the sound of the liquid nitrogen boiling.\"",
+      true
+    ],
+    [
+      "The glass jar (container) of the unknown substance (the substance inside the jar is not known) is now in the inventory.",
+      true
+    ],
+    [
+      "The observation is: \"You are now in the room. You see a green glass container (L) and a clear glass container (C).\"",
+      true
+    ],
+    [
+      "You place the metal object in the inventory.",
+      true
+    ],
+    [
+      "You place the iron ore in the inventory.",
+      true
+    ],
+    [
+      "You focus on the item you are currently working on. The item is a metal object. You can now see it.",
+      true
+    ],
+    [
+      "You are now facing the green glass panes.",
+      true
+    ],
+    [
+      "The metal door opens.",
+      true
+    ],
+    [
+      "You are now aware of what is happening with the orange.",
+      true
+    ],
+    [
+      "The metal bowl is now being observed.",
+      true
+    ],
+    [
+      "The metal door opens.",
+      true
+    ],
+    [
+      "You place the iron ore in the inventory.",
+      true
+    ],
+    [
+      "You place the iron ore on the shelf.",
+      true
+    ],
+    [
+      "You place the iron ore on the shelf.",
+      true
+    ]
+  ]
+}

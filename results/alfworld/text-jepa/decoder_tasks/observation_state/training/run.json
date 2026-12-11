@@ -1,0 +1,30 @@
+{
+  "qwen_path": "inputs/qwen",
+  "backbone": "inputs/bert",
+  "encoder_weights_sha256": "340ac08b74eef0d7bdec2d7981a6a3d4249bf0e6aab60634b72ad02c2b8023a9",
+  "split_sha256": "9708c77b5d9711db9a06df2f826a0f3bf5a5cd7779a1584fda40fd8f470b1283",
+  "state_manifest_sha256": "f49720b4644fa628704a313f61c484b500deed7e774879d0d5439b8c411642af",
+  "dataset_manifest_sha256": "fd6bd494e203669c7a1a17808bb80f36ef59bf11918896af88e4e9e5d6b00c82",
+  "reconstruction_features_sha256": "bd6f0a89dd868390bdcd4e466f45eb182d07b6346deb0c609f9ea4a891eed90b",
+  "seed": 42,
+  "steps": 3000,
+  "batch_size": 64,
+  "lr": 0.001,
+  "warmup": 100,
+  "final_lr": 1e-05,
+  "family_sampling": "32 observation and 32 state QA; uniform state subtype",
+  "initialization": "fresh",
+  "source_sha256": "a67bf4977b4bd33552c99a3e2a3e2ee39f2efb1982776c3595a42b2d1eb57a7f",
+  "current_only": true,
+  "families": [
+    "reconstruction",
+    "state"
+  ],
+  "qa_tasks": [
+    "agent_location",
+    "holding",
+    "previous_valid",
+    "object_location"
+  ],
+  "reconstruction_sampling": "shuffled complete epochs before repeats"
+}

@@ -1,0 +1,62 @@
+{
+  "complete": true,
+  "planned_trials": 1,
+  "successful_trials": 1,
+  "hardware": {
+    "host": "ip-172-31-27-88",
+    "torch": "2.8.0+cu128",
+    "dtype": "float32",
+    "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+    "gpu_total_gib": 94.972412109375,
+    "cuda": "12.8",
+    "tf32_matmul": false
+  },
+  "training_only": true,
+  "held_out": true,
+  "sigreg_batch_scaling": false,
+  "updates": 6000,
+  "dataset_windows": 37752,
+  "processed_windows": 384000,
+  "final": {
+    "trial_id": "lr0.001_b64_sig0",
+    "learning_rate": 0.001,
+    "batch_size": 64,
+    "sigreg_weight": 0.0,
+    "sigreg_batch_scaling": false,
+    "windows": 384000,
+    "steps": 6000,
+    "status": "ok",
+    "probe": {
+      "prediction_loss": 0.0003883857134496793,
+      "sigreg_loss": 0.0,
+      "identity_prediction_loss": 0.018216839525848627,
+      "prediction_over_identity": 0.02132014792678954,
+      "model_mse_per_step": [
+        0.00010402898866838466,
+        0.00012764330798139176,
+        0.00015671339739734927
+      ],
+      "scramble_mse_per_step": [
+        0.0037055006250739098,
+        0.003532041640331348,
+        0.0037634091762204966
+      ],
+      "identity_mse_per_step": [
+        0.0037311683408915997,
+        0.00559687086691459,
+        0.008888800318042437
+      ],
+      "latent_avg_std": 0.14903788268566132,
+      "latent_min_std": 0.03804037719964981,
+      "latent_mean_norm": 26.655441284179688,
+      "effective_rank": 25.11014175415039
+    },
+    "median_step_seconds": 0.0051200001034885645,
+    "median_collation_seconds": 0.007223480846732855,
+    "peak_allocated_gib": 4.96047306060791,
+    "peak_reserved_gib": 12.5,
+    "trial_seconds": 74.68940433883108,
+    "final_training_prediction_loss": 0.0004240677517373115,
+    "final_training_sigreg_loss": 0.0
+  }
+}

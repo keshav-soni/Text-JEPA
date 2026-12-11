@@ -1,0 +1,517 @@
+{
+  "inputs_sha256": "004edb9c4cdfbf7fa1459c850de7adaed54c56de0ba23cc3b9570a494816369a",
+  "values": [
+    [
+      "The thermometer indicates a temperature of 113\u00b0C.",
+      true
+    ],
+    [
+      "The thermometer indicates a temperature of 103\u00b0C.",
+      true
+    ],
+    [
+      "the thermometer reads 103.0 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer indicates a temperature of 62 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer reads 103.0 degrees celsius",
+      true
+    ],
+    [
+      "You move to the kitchen.",
+      true
+    ],
+    [
+      "The metal container is a lead container.",
+      true
+    ],
+    [
+      "The test tube is a liquid.",
+      true
+    ],
+    [
+      "The main ingredient is the main ingredient.",
+      true
+    ],
+    [
+      "The test tube is a liquid.",
+      true
+    ],
+    [
+      "The substance is a liquid.",
+      true
+    ],
+    [
+      "The substance is a liquid.",
+      true
+    ],
+    [
+      "The substance is a liquid.",
+      true
+    ],
+    [
+      "The oven is now set to 500\u00b0C.",
+      true
+    ],
+    [
+      "The thermometer indicates a temperature of 113\u00b0C.",
+      true
+    ],
+    [
+      "The thermometer indicates a temperature of 113\u00b0C.",
+      true
+    ],
+    [
+      "The thermometer indicates a temperature of 113\u00b0C.",
+      true
+    ],
+    [
+      "the thermometer indicates a temperature of 113 degrees celsius",
+      true
+    ],
+    [
+      "The thermometer indicates a temperature of 113\u00b0C.",
+      true
+    ],
+    [
+      "the thermometer indicates a temperature of 113\u00b0C",
+      true
+    ],
+    [
+      "the thermometer reads 113\u00b0C",
+      true
+    ],
+    [
+      "You just learned that the oven is in the kitchen.",
+      true
+    ],
+    [
+      "You look at the object and realize it is a metal cabinet.",
+      true
+    ],
+    [
+      "The test tube is a liquid.",
+      true
+    ],
+    [
+      "The substance is a liquid.",
+      true
+    ],
+    [
+      "A liquid of type 'main' is poured into a beaker.",
+      true
+    ],
+    [
+      "A liquid of type unknown is poured into a beaker.",
+      true
+    ],
+    [
+      "A liquid of type 'mainstream' is poured into a beaker.",
+      true
+    ],
+    [
+      "A liquid of type 'mainstream' is poured into a beaker.",
+      true
+    ],
+    [
+      "The oven is now set to 500\u00b0C.",
+      true
+    ],
+    [
+      "The thermometer indicates a temperature of 118\u00b0C.",
+      true
+    ],
+    [
+      "The laboratory is a room with a single door to the north. To the east, there is a table with a kettle and a book. To the west, there is a shelf with a jar, a bowl, and a mug. To the south, there is a window. The air is warm. The sound of a hammer can be heard. The temperature is 23\u00b0C. The sky is clear. The ground is dry. The wind is blowing from the east. The air is filled with the smell of roasted chestnuts. The sun is shining. The sky is blue. The clouds are white. The wind is light. The temperature is 23\u00b0C. The air is dry. The ground is dry. The sky is clear. The sun is shining. The wind is light. The temperature is 23\u00b0C. The air is dry. The ground is dry. The sky is clear. The sun is shining. The wind is light. The temperature is 23\u00b0C. The air is dry. The ground is dry. The sky is clear. The sun is shining. The wind is light. The temperature is 23\u00b0C. The air is dry. The ground is dry. The sky is clear. The sun is shining. The wind is light. The temperature is 23\u00b0C. The air is dry. The ground is dry. The sky is clear. The sun is shining. The wind is light. The temperature is 23\u00b0C. The air is dry. The ground is dry. The sky is clear. The sun is shining. The wind is light. The temperature is 23\u00b0C. The air is dry. The ground is dry. The sky is clear. The sun is shining. The wind is light. The temperature is 23\u00b0C. The air is dry. The ground is dry. The sky is clear. The sun is shining.",
+      false
+    ],
+    [
+      "the thermometer indicates a temperature of 118 degrees celsius",
+      true
+    ],
+    [
+      "The thermometer indicates a temperature of 113\u00b0C.",
+      true
+    ],
+    [
+      "The thermometer indicates a temperature of 113 degrees.",
+      true
+    ],
+    [
+      "the thermometer indicates a temperature of 110.0 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer indicates a temperature of 110 degrees celsius",
+      true
+    ],
+    [
+      "You just learned that the oven is actually a microwave.",
+      true
+    ],
+    [
+      "You look at the metal door.",
+      true
+    ],
+    [
+      "The test tube is a liquid.",
+      true
+    ],
+    [
+      "The smell is the smell of a liquid.",
+      true
+    ],
+    [
+      "A liquid of type 'mainz' is poured into a beaker.",
+      true
+    ],
+    [
+      "A main ingredient is being measured.",
+      true
+    ],
+    [
+      "liquid lead",
+      true
+    ],
+    [
+      "liquid magnesium",
+      true
+    ],
+    [
+      "The oven is now set to 500\u00b0C.",
+      true
+    ],
+    [
+      "The oven is set to 500\u00b0C.",
+      true
+    ],
+    [
+      "The oven is set to 500\u00b0C.",
+      true
+    ],
+    [
+      "The thermometer indicates a temperature of 113\u00b0C.",
+      true
+    ],
+    [
+      "the thermometer indicates a temperature of 113 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer indicates a temperature of 113 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer indicates a temperature of 110.0 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer indicates a temperature of 110 degrees celsius",
+      true
+    ],
+    [
+      "The metal door is now open.",
+      true
+    ],
+    [
+      "You look at the main door of the kitchen and see that it is made of bronze.",
+      true
+    ],
+    [
+      "The metal pot is on the counter.",
+      true
+    ],
+    [
+      "The smell is the smell of a liquid.",
+      true
+    ],
+    [
+      "The test tube contains a liquid.",
+      true
+    ],
+    [
+      "A liquid of type unknown is poured into a beaker.",
+      true
+    ],
+    [
+      "liquid lead",
+      true
+    ],
+    [
+      "liquid magnesium",
+      true
+    ],
+    [
+      "You hear the sound of a metal object being dropped.",
+      true
+    ],
+    [
+      "The oven is set to 500\u00b0C.",
+      true
+    ],
+    [
+      "The kitchen has a new temperature. The temperature is now 100\u00b0C.",
+      true
+    ],
+    [
+      "The thermometer indicates a temperature of 113\u00b0C.",
+      true
+    ],
+    [
+      "The thermometer indicates a temperature of 113\u00b0C.",
+      true
+    ],
+    [
+      "the thermometer indicates a temperature of 113 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer indicates a temperature of 110.0 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer indicates a temperature of 110 degrees celsius",
+      true
+    ],
+    [
+      "You just learned that the oven is in the kitchen.",
+      true
+    ],
+    [
+      "You look at the metal door.",
+      true
+    ],
+    [
+      "The laboratory is now open. The door is unlocked. The door is made of bronze. There is a heavy iron lock on the door. The lock is closed. The lock is made of iron. The key is on the table. The key is made of bronze. The key has a handle. The key is rusty. The key is dull. The key is old. The key is dirty. The key is in front of the lock. The key is to the left of the lock. The key is on the floor. The key is near the lock. The key is in the room. The key is in the same room as the lock. The key is in the same room as the door. The key is in the same room as the laboratory. The key is in the same room as the laboratory door. The key is in the same room as the laboratory door lock. The key is in the same room as the laboratory door lock. The key is in the same room as the laboratory door lock. The key is in the same room as the laboratory door lock. The key is in the same room as the laboratory door lock. The key is in the same room as the laboratory door lock. The key is in the same room as the laboratory door lock. The key is in the same room as the laboratory door lock. The key is in the same room as the laboratory door lock. The key is in the same room as the laboratory door lock. The key is in the same room as the laboratory door lock. The key is in the same room as the laboratory door lock. The key is in the same room as the laboratory door lock. The key is in the same room as the laboratory door lock. The key is in the same room as the laboratory door lock. The key is in the same room as the laboratory door lock. The key is in the same room as the laboratory door lock. The",
+      false
+    ],
+    [
+      "The smell is the smell of a zinc.",
+      true
+    ],
+    [
+      "The test tube contains a liquid.",
+      true
+    ],
+    [
+      "A liquid of type unknown is poured into a beaker.",
+      true
+    ],
+    [
+      "liquid lead",
+      true
+    ],
+    [
+      "liquid metal (probably sodium or potassium)",
+      true
+    ],
+    [
+      "You hear the sound of a siren.",
+      true
+    ],
+    [
+      "The thermometer indicates a temperature of 118\u00b0C.",
+      true
+    ],
+    [
+      "The kitchen has a new temperature. The temperature is now 100\u00b0C.",
+      true
+    ],
+    [
+      "The thermometer indicates a temperature of 113\u00b0C.",
+      true
+    ],
+    [
+      "the thermometer indicates a temperature of 113 degrees celsius",
+      true
+    ],
+    [
+      "The thermometer indicates a temperature of 113\u00b0C.",
+      true
+    ],
+    [
+      "the thermometer indicates a temperature of 110.0 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer indicates a temperature of 110 degrees celsius",
+      true
+    ],
+    [
+      "You just learned that the oven is in the kitchen.",
+      true
+    ],
+    [
+      "You look at the main door of the kitchen and see that it is made of bronze.",
+      true
+    ],
+    [
+      "You look at the metal stand with a beaker on it.",
+      true
+    ],
+    [
+      "The smell is the smell of a chemical substance.",
+      true
+    ],
+    [
+      "The test tube is a liquid.",
+      true
+    ],
+    [
+      "A liquid of type unknown is poured into a beaker.",
+      true
+    ],
+    [
+      "The test tube contains a liquid.",
+      true
+    ],
+    [
+      "liquid metal (probably sodium or potassium)",
+      true
+    ],
+    [
+      "The oven is now set to 500\u00b0C.",
+      true
+    ],
+    [
+      "The thermometer indicates a temperature of 118\u00b0C.",
+      true
+    ],
+    [
+      "The kitchen has a new temperature. The temperature is 100\u00b0C.",
+      true
+    ],
+    [
+      "The thermometer indicates a temperature of 113\u00b0C.",
+      true
+    ],
+    [
+      "the thermometer indicates a temperature of 113 degrees celsius",
+      true
+    ],
+    [
+      "The thermometer indicates a temperature of 113\u00b0C.",
+      true
+    ],
+    [
+      "the thermometer indicates a temperature of 113 degrees celsius",
+      true
+    ],
+    [
+      "The thermometer indicates a temperature of 113.0 degrees.",
+      true
+    ],
+    [
+      "You just found out that the oven is actually a microwave.",
+      true
+    ],
+    [
+      "You just learned that the smell is the main thing you can smell.",
+      true
+    ],
+    [
+      "You just found out that the contents of the blue bag are a metal mug.",
+      true
+    ],
+    [
+      "You are holding a metal beaker.",
+      true
+    ],
+    [
+      "You look at the cabinet and see a large, heavy object. You open the cabinet and find a red, glass container with a liquid inside. You pick up the container and see that it's a liquid. You look at the label on the container and read \"something else.\" You look at the label again and realize it's a chemical. You look at the label again and see that it's a liquid. You look at the label again and see that it's a chemical. You look at the label again and see that it's a liquid. You look at the label again and see that it's a chemical. You look at the label again and see that it's a liquid. You look at the label again and see that it's a chemical. You look at the label again and see that it's a liquid. You look at the label again and see that it's a chemical. You look at the label again and see that it's a liquid. You look at the label again and see that it's a chemical. You look at the label again and see that it's a liquid. You look at the label again and see that it's a chemical. You look at the label again and see that it's a liquid. You look at the label again and see that it's a chemical. You look at the label again and see that it's a liquid. You look at the label again and see that it's a chemical. You look at the label again and see that it's a liquid. You look at the label again and see that it's a chemical. You look at the label again and see that it's a liquid. You look at the label again and see that it's a chemical. You look at the label again and see that it's a liquid. You look at the label again and see that it's a chemical. You look at the label again and see that it",
+      false
+    ],
+    [
+      "The smell is the smell of a zinc.",
+      true
+    ],
+    [
+      "The test tube contains a liquid.",
+      true
+    ],
+    [
+      "liquid metal (probably sodium or potassium)",
+      true
+    ],
+    [
+      "You hear the sound of a sizzling pan.",
+      true
+    ],
+    [
+      "The oven is set to 540\u00b0C.",
+      true
+    ],
+    [
+      "The kitchen has a new temperature. The temperature is now 100\u00b0C.",
+      true
+    ],
+    [
+      "The thermometer indicates a temperature of 113\u00b0C.",
+      true
+    ],
+    [
+      "the thermometer reads 113 degrees celsius",
+      true
+    ],
+    [
+      "The thermometer indicates a temperature of 118\u00b0C.",
+      true
+    ],
+    [
+      "the thermometer indicates a temperature of 113 degrees celsius",
+      true
+    ],
+    [
+      "The thermometer indicates a temperature of 113.0 degrees.",
+      true
+    ],
+    [
+      "You just found out that the oven is actually a microwave.",
+      true
+    ],
+    [
+      "You just learned that the smell is the main thing you can smell.",
+      true
+    ],
+    [
+      "You just found out that the actual contents of the blue container are a metal object called a 'metal spoon'.",
+      true
+    ],
+    [
+      "You are holding a metal mug.",
+      true
+    ],
+    [
+      "You are holding a metal container with a red liquid in it.",
+      true
+    ],
+    [
+      "The smell is a sharp, metallic odor.",
+      true
+    ],
+    [
+      "You look at the cabinet and see a heavy, dark, glass container with a tight-fitting lid.",
+      true
+    ],
+    [
+      "liquid metal (probably sodium or potassium)",
+      true
+    ],
+    [
+      "You hear the sound of a siren.",
+      true
+    ],
+    [
+      "The oven is set to 540\u00b0C.",
+      true
+    ],
+    [
+      "The oven is set to 505\u00b0C.",
+      true
+    ]
+  ]
+}

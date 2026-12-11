@@ -1,0 +1,32 @@
+{
+  "test_trajectories": 94,
+  "train_steps": 3000,
+  "batch_size": 128,
+  "projection_sha256": "5c12a510e7dfda2ece161aaa79b7bf3d9108a7e8b2b4a758c8f67b4691e76e97",
+  "checkpoint_sha256": "d9bb59fc76e8a4d1451cce82ea99960b89952630b76eff57af0fb8f6d3226c18",
+  "dataset_manifest_sha256": "57fc359ff6bcc3de8ec6d775ef272b3423c194db0f52f9bfcf6774969e730150",
+  "views_sha256": "3ca2f79e88e6fa95f6778fedfa6e6966d0d7db46aca0eed18a5d3c5ed5fe86bc",
+  "qwen_snapshot": "1cfa9a7208912126459214e8b04321603b3df60c",
+  "decoding": "greedy",
+  "qa_token_cap": 32,
+  "reconstruction_token_cap": 387,
+  "horizons": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "source_sha256": "49699a85751fe8c22ad20051fda0dacb6e7e5b56c017d13eff424d8cfa15e3da",
+  "shared_evaluation_sha256": "ce3750d79975e790196d2c1cb358f6d7f3c958b95ee5d17dc0baeea79680b57d",
+  "task_windows": 196927,
+  "unique_generations": 249421,
+  "predictions_sha256": "e70440eff1b7bea59f462fde85693834f88c13da49d676c829150db7c096cc04",
+  "scorer_sha256": "8443e8a4396be3d489af9e1826ce306bd0868168978dfd56382033fcdf7e5ec1"
+}

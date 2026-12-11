@@ -1,0 +1,517 @@
+{
+  "inputs_sha256": "e216313848fb2fb65a0d6516e7e817fc0453386fb41fc49881a854ae55258a5c",
+  "values": [
+    [
+      "a substance called lead",
+      true
+    ],
+    [
+      "a substance called lead",
+      true
+    ],
+    [
+      "a substance called lead",
+      true
+    ],
+    [
+      "a substance called lead",
+      true
+    ],
+    [
+      "a substance called lead",
+      true
+    ],
+    [
+      "a substance called lead",
+      true
+    ],
+    [
+      "a substance called lead",
+      true
+    ],
+    [
+      "a substance called lead",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 368 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 25 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 23 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 223 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 213 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 25 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 23 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 213 degrees celsius",
+      true
+    ],
+    [
+      "a substance called lead",
+      true
+    ],
+    [
+      "a substance called lead",
+      true
+    ],
+    [
+      "a substance called lead",
+      true
+    ],
+    [
+      "a substance called lead",
+      true
+    ],
+    [
+      "a substance called lead",
+      true
+    ],
+    [
+      "a substance called lead",
+      true
+    ],
+    [
+      "a substance called 'substance'",
+      true
+    ],
+    [
+      "a substance called 'substance'",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 358 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 35 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 34 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 35 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 34 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 35 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 35 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 35 degrees celsius",
+      true
+    ],
+    [
+      "You move the object to the 'green' location.",
+      true
+    ],
+    [
+      "The door is already open.",
+      true
+    ],
+    [
+      "The door is already open.",
+      true
+    ],
+    [
+      "The door is already open.",
+      true
+    ],
+    [
+      "The red box is placed on top of the green box.",
+      true
+    ],
+    [
+      "a substance called 'thermometer' is observed.",
+      true
+    ],
+    [
+      "The door is already open.",
+      true
+    ],
+    [
+      "The door is already open.",
+      true
+    ],
+    [
+      "You move to the kitchen.",
+      true
+    ],
+    [
+      "You move to the outside.",
+      true
+    ],
+    [
+      "You move to the outside.",
+      true
+    ],
+    [
+      "You move the object to the yellow box.",
+      true
+    ],
+    [
+      "You move the object to the 'green' location.",
+      true
+    ],
+    [
+      "You move the object with the color green.",
+      true
+    ],
+    [
+      "You move the object with the name \"something\" to the location \"something else\".",
+      true
+    ],
+    [
+      "You move to the kitchen.",
+      true
+    ],
+    [
+      "You move to the kitchen.",
+      true
+    ],
+    [
+      "You move to the kitchen.",
+      true
+    ],
+    [
+      "You move to the kitchen.",
+      true
+    ],
+    [
+      "You move to the kitchen.",
+      true
+    ],
+    [
+      "You move the object to the yellow box.",
+      true
+    ],
+    [
+      "The door is already open.",
+      true
+    ],
+    [
+      "You move the object with the color red.",
+      true
+    ],
+    [
+      "The door is already open.",
+      true
+    ],
+    [
+      "You move to the kitchen.",
+      true
+    ],
+    [
+      "You move to the kitchen.",
+      true
+    ],
+    [
+      "You focus on the orange box.",
+      true
+    ],
+    [
+      "You focus on the orange box.",
+      true
+    ],
+    [
+      "You move to the kitchen.",
+      true
+    ],
+    [
+      "You focus on the yellow box.",
+      true
+    ],
+    [
+      "You move the object with the color red to the kitchen.",
+      true
+    ],
+    [
+      "You focus on the yellow box.",
+      true
+    ],
+    [
+      "You focus on the yellow box.",
+      true
+    ],
+    [
+      "You focus on the yellow box.",
+      true
+    ],
+    [
+      "You focus on the yellow box.",
+      true
+    ],
+    [
+      "You focus on the yellow box.",
+      true
+    ],
+    [
+      "You focus on the yellow box.",
+      true
+    ],
+    [
+      "You focus on the yellow box.",
+      true
+    ],
+    [
+      "You focus on the green box.",
+      true
+    ],
+    [
+      "You focus on the green box.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "You move to the outside.",
+      true
+    ],
+    [
+      "You move to the outside.",
+      true
+    ],
+    [
+      "You move to the outside.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "You move to the kitchen.",
+      true
+    ],
+    [
+      "You move to the kitchen.",
+      true
+    ],
+    [
+      "You move to the kitchen.",
+      true
+    ],
+    [
+      "You move to the kitchen.",
+      true
+    ],
+    [
+      "You move to the kitchen.",
+      true
+    ],
+    [
+      "You move the thermometer to the inventory.",
+      true
+    ],
+    [
+      "You move the thermometer to the inventory.",
+      true
+    ],
+    [
+      "You move the thermometer to the inventory.",
+      true
+    ],
+    [
+      "You move the thermometer to the inventory.",
+      true
+    ],
+    [
+      "You move the thermometer to the inventory.",
+      true
+    ],
+    [
+      "You move the thermometer to the inventory.",
+      true
+    ],
+    [
+      "You move the thermometer to the inventory.",
+      true
+    ],
+    [
+      "You focus on the thermometer.",
+      true
+    ],
+    [
+      "You focus on the thermometer.",
+      true
+    ],
+    [
+      "You focus on the thermometer.",
+      true
+    ],
+    [
+      "You focus on the thermometer.",
+      true
+    ],
+    [
+      "You focus on the thermometer.",
+      true
+    ],
+    [
+      "You focus on the thermometer.",
+      true
+    ],
+    [
+      "You focus on the thermometer.",
+      true
+    ],
+    [
+      "You focus on the thermometer.",
+      true
+    ],
+    [
+      "The cupboard is now open.",
+      true
+    ],
+    [
+      "This room is called the kitchen. In it, there are these objects: Agnes, this medium. The following items are in the surrounding area: fridge, freezer, soil. The soil is transparent. The soil is in the north. The soiling is in the north. The soil is in the north. The soil is in the north. The soil is in the north. The soil is in the north. The soil is in the north. The soil is in the north. The soil is in the north. The soil is in the north. The soil is in the north. The soil is in the north. The soil is in the north. The soil is in the north. The soil is in the north. The soil is in the north. The soil is in the north. The soil is in the north. The soil is in the north. The soil is in the north. The soil is in the north. The soil is in the north. The soil is in the north. The soil is in the north. The soil is in the north. The soil is in the north. The soil is in the north. The soil is in the north. The soil is in the north. The soil is in the north. The soil is in the north. The soil is in the north. The soil is in the north. The soil is in the north. The soil is in the north. The soil is in the north. The soil is in the north. The soil is in the north. The soil is in the north. The soil is in the north. The soil is in the north. The soil is in the north. The soil is in the north. The soil is in the north. The soil is in the north. The soil is in the north. The soil is in the north. The soil is in the north. The soil is in the north. The soil",
+      false
+    ],
+    [
+      "This room is called the kitchen. In it, there are these objects: lead, soot. The soot is transparent. The lead is transparent. The soot is a liquid. The lead is a solid. There is also a thermometer. The substances in this room are: mercury; water. Water is a liquid. The substances not in this room are: air, aluminium, copper, glass, silver, sodium. The following objects are in the environment but not in this room: bowl, cup, drawer, fridge, oven, sink, stove, thermometer. The following objects are not in the environment: banana, cake, cupcake, coffee, egg, flour, sugar. The agent is in the kitchen. The agent's body is solid. The agent is not in a container. The agent is not in a box. The agent is not in a bag. The agent is not in a container. The agent is not in a box. The agent is not in a bag. The agent is not in a container. The agent is not in a box. The agent is not in a bag. The agent is not in a container. The agent is not in a box. The agent is not in a bag. The agent is not in a container. The agent is not in a box. The agent is not in a bag. The agent is not in a container. The agent is not in a box. The agent is not in a bag. The agent is not in a container. The agent is not in a box. The agent is not in a bag. The agent is not in a container. The agent is not in a box. The agent is not in a bag. The agent is not in a container. The agent is not in a box. The agent is not in a bag. The agent is not in a container. The agent is not in a box. The agent",
+      false
+    ],
+    [
+      "This room is called the kitchen. There are 13 objects in this room. The objects are: \nSofa, counter, drawer, fridge, oven, sink, cooker, microwave, \nThe objects that can be seen through the window are: \nAgar, lead, mercury, sodium, copper, water, apple, glass, \nThe agent is in the kitchen. The agent's hands are empty. \nThe agent is facing north.",
+      true
+    ],
+    [
+      "This room is called the kitchen. In it, there are these objects: lead, mercury. The lead is solid. The mercury is liquid. There is a substances container called the thermometer. The thermometer is empty. There is a substance container called the drawer. The drawer is closed. The substances in the drawer are: lead, mercury. There is a substance container called the sink. The sink is empty. There is a substance container called the bowl. The bowl is empty. There is a substance container called the cup. The cup is empty. There is a substance container called the oven. The oven is closed. There is a substance container called the freezer. The freezer is closed. There are also these objects that are not in any container: Agnes. The substances that are not in any container are: nothing. The substances that are not in any container are: nothing. The substances that are not in any container are: nothing. The substances that are not in any container are: nothing. The substances that are not in any container are: nothing. The substances that are not in any container are: nothing. The substances that are not in any container are: nothing. The substances that are not in any container are: nothing. The substances that are not in any container are: nothing. The substances that are not in any container are: nothing. The substances that are not in any container are: nothing. The substances that are not in any container are: nothing. The substances that are not in any container are: nothing. The substances that are not in any container are: nothing. The substances that are not in any container are: nothing. The substances that are not in any container are: nothing. The substances that are not in any container are: nothing. The substances that are not in any container are: nothing. The substances that are not in any container are: nothing. The substances that are not in",
+      false
+    ],
+    [
+      "This room has the following items:\n- 10 units of lead\n- 10 units of mercury\n- 10 units of silver\n- 10 units of sodium\n- 10 units of uranium\n- 10 units of zinc\n- a glass jar (empty)\n- a iron pot (empty)\n- a sink (empty)\n- a stove\n- a thermometer\n- a wooden box (empty)\n- a window\n\nThe substances available in the environment:\n- air\n- aluminium\n- cardboard\n- copper\n- concrete\n- concrete (wall)\n- glass\n- lead\n- mercury\n- silver\n- sodium\n- uranium\n- zinc\n\nThe surrounding environment:\n- a kitchen\n- a sink (empty)\n- a stove\n- a wooden box (empty)\n- a window\n\nThe agent is:\n- at the kitchen\n- wearing a apron\n\nThe agent's inventory is empty.",
+      true
+    ],
+    [
+      "This experiment is now in the end state. The observation is: \n\nYou have now moved the lead container to the freezer.",
+      true
+    ],
+    [
+      "This experiment is about the process of making a cup of coffee. The state is the current situation of the experiment. The observation is the description of the current situation. The state is the current situation of the experiment. The observation is the description of the current situation. The state is the current situation of the experiment. The observation is the description of the current situation. The state is the current situation of the experiment. The observation is the description of the current situation. The state is the current situation of the experiment. The observation is the description of the current situation. The state is the current situation of the experiment. The observation is the description of the current situation. The state is the current situation of the experiment. The observation is the description of the current situation. The state is the current situation of the experiment. The observation is the description of the current situation. The state is the current situation of the experiment. The observation is the description of the current situation. The state is the current situation of the experiment. The observation is the description of the current situation. The state is the current situation of the experiment. The observation is the description of the current situation. The state is the current situation of the experiment. The observation is the description of the current situation. The state is the current situation of the experiment. The observation is the description of the current situation. The state is the current situation of the experiment. The observation is the description of the current situation. The state is the current situation of the experiment. The observation is the description of the current situation. The state is the current situation of the experiment. The observation is the description of the current situation. The state is the current situation of the experiment. The observation is the description of the current situation. The state is the current situation of the experiment. The observation is the description of the current situation. The state is the current situation of the experiment. The observation is the",
+      false
+    ],
+    [
+      "The oven is now focused on.",
+      true
+    ],
+    [
+      "The drawer is now open.",
+      true
+    ],
+    [
+      "The oven is now open.",
+      true
+    ],
+    [
+      "The freezer is now open.",
+      true
+    ],
+    [
+      "The freezer is now open.",
+      true
+    ],
+    [
+      "The freezer is now open.",
+      true
+    ],
+    [
+      "The freezer is now open.",
+      true
+    ],
+    [
+      "The freezer is now open.",
+      true
+    ],
+    [
+      "The cupboard is now open.",
+      true
+    ],
+    [
+      "The kettle is now focused on.",
+      true
+    ],
+    [
+      "The kettle is now focused on.",
+      true
+    ],
+    [
+      "The drawer is now open.",
+      true
+    ],
+    [
+      "The oven is now focused on.",
+      true
+    ],
+    [
+      "The oven is now focused on.",
+      true
+    ],
+    [
+      "The oven is now focused on.",
+      true
+    ],
+    [
+      "The oven is now focused on.",
+      true
+    ],
+    [
+      "The ice is melted.",
+      true
+    ],
+    [
+      "The pot is now focused on.",
+      true
+    ],
+    [
+      "The kettle is now focused on.",
+      true
+    ]
+  ]
+}

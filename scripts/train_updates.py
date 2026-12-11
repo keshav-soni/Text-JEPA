@@ -238,8 +238,10 @@ def main():
     estimated_bytes = len(unique_histories) * context * model.encoders.backbone.config.hidden_size * 4
     if use_cuda and split_hash and (context > 512 or estimated_bytes + 8 * 2**30 < torch.cuda.mem_get_info()[0]):
         from frozen_token_cache import FrozenTokenCache
-        event('caching_frozen_training_features', histories=len(unique_histories))
-        frozen_cache = FrozenTokenCache(pool, tokenizer, model.encoders, device, context)
+        event('caching_frozen_training_features', histories=len(unique_histories),
+              pool_observations=bool(fixed_mean))
+        frozen_cache = FrozenTokenCache(pool, tokenizer, model.encoders, device, context,
+                                        pool_observations=fixed_mean)
         if frozen_cache.states is None:
             frozen_cache = None
     while step < updates:

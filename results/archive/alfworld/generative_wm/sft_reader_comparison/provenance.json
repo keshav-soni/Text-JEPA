@@ -1,0 +1,31 @@
+{
+  "split": "dev",
+  "games": 351,
+  "trajectories": 555,
+  "forecast_windows": 31899,
+  "questions": 158168,
+  "unique_prompts": 92734,
+  "sft_capped_questions": 70,
+  "weights_sha256": {
+    "model-00001-of-00005.safetensors": "e9e183936ad532140fc3aee512e6066986195f871affec544d4ef2e36b036f2f",
+    "model-00002-of-00005.safetensors": "6cd8e08d51ef9fdf9f633b0f5b8e32fbd8d7ddbbb3a8c48ca004c531ec8e56e6",
+    "model-00003-of-00005.safetensors": "0ee9d5e7770ed60badad0594a4683943a90689e71c4e16f4cb34c9880f64a5f8",
+    "model-00004-of-00005.safetensors": "dc7c447f3e435be9684c962cbd10af8800d25667d73d2437e661112426d2a879",
+    "model-00005-of-00005.safetensors": "6a2bef02aa67f065cb9a5ff5c54e2b2c4ddd8e50b1ae18f3ce6430f3b7003602"
+  },
+  "exact_reference_reader_source_sha256": "32c5e13a7063da379efa83fee93330cf267db49ba3dbb4722fde8f9719dc895b",
+  "forecasts_manifest_sha256": "95f9056a4500f144aff4c02d9bad5af4c0e41de367fd02bac0aebb8c56996741",
+  "prior_metric_revision": "5521ee796ad8b93aa512e1bf2443ae8016c97d03",
+  "tokenizer": "/home/ubuntu/Text-JEPA/.cache/runtime/hf-home/hub/models--Qwen--Qwen3-4B/snapshots/1cfa9a7208912126459214e8b04321603b3df60c",
+  "generation": {
+    "engine": "vLLM 0.10.2",
+    "dtype": "bfloat16",
+    "temperature": 0,
+    "max_new_tokens": 192,
+    "enable_thinking": false
+  },
+  "files_sha256": {
+    "metrics.csv": "80ed8f7268a040379a3d24e1026490fb2ed9a229d3ebc960c5ca86e4d03ca541",
+    "predictions.jsonl.gz": "abd3970e51552b5197603f8305ea816a3c9c74c4df96243067c1f6cafda0008c"
+  }
+}

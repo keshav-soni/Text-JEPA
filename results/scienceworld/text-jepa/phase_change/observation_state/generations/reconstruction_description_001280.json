@@ -1,0 +1,517 @@
+{
+  "inputs_sha256": "b7ff5367ac10b082f273aaef1d9cad90c3cb8e75e629edb97e699deca9e03e37",
+  "values": [
+    [
+      "The metal drawer contains a green liquid.",
+      true
+    ],
+    [
+      "The metal drawer contains: iron.",
+      true
+    ],
+    [
+      "The metal drawer contains a green liquid.",
+      true
+    ],
+    [
+      "The metal drawer contains a green liquid.",
+      true
+    ],
+    [
+      "The metal drawer contains: iron.",
+      true
+    ],
+    [
+      "The environment observation is: \"The fridge is open. The items in the fridge are: None. The oven is closed. The items in the oven are: None. The window is open. The air is still. The items in the observation area are: None. The items in the cabinet are: None. The items in the bowl are: None. The items in the bowl are: None. The items in the bowl are: None. The items in the bowl are: None. The items in the bowl are: None. The items in the bowl are: None. The items in the bowl are: None. The items in the bowl are: None. The items in the bowl are: None. The items in the bowl are: None. The items in the bowl are: None. The items in the bowl are: None. The items in the bowl are: None. The items in the bowl are: None. The items in the bowl are: None. The items in the bowl are: None. The items in the bowl are: None. The items in the bowl are: None. The items in the bowl are: None. The items in the bowl are: None. The items in the bowl are: None. The items in the bowl are: None. The items in the bowl are: None. The items in the bowl are: None. The items in the bowl are: None. The items in the bowl are: None. The items in the bowl are: None. The items in the bowl are: None. The items in the bowl are: None. The items in the bowl are: None. The items in the bowl are: None. The items in the bowl are: None. The items in the bowl are: None. The items in the bowl are: None. The items in the bowl are: None. The items in the bowl are: None.",
+      false
+    ],
+    [
+      "You place the metal pot on the shelf.",
+      true
+    ],
+    [
+      "You are now able to see the items in the inventory. The metal pot is now in the inventory. The contents of the inventory are: metal pot.",
+      true
+    ],
+    [
+      "The metal door opens.",
+      true
+    ],
+    [
+      "The metal drawer contains: iron.",
+      true
+    ],
+    [
+      "The metal drawer contains a green liquid.",
+      true
+    ],
+    [
+      "The metal drawer contains a green liquid.",
+      true
+    ],
+    [
+      "The environment observation is: \"The fridge is open. The items in the fridge are: None. The oven is closed. The items in the oven are: None. The window is open. The air is still. The items in the room are: Sodium chloride (salt), Water.\"",
+      true
+    ],
+    [
+      "The environment observation is: \"You hear the sound of the door closing.\"",
+      true
+    ],
+    [
+      "You place the metal mug in the oven.",
+      true
+    ],
+    [
+      "The metal pot is now in the inventory.",
+      true
+    ],
+    [
+      "The metal drawer contains the metal object.",
+      true
+    ],
+    [
+      "The metal container (iron) is now in the inventory.",
+      true
+    ],
+    [
+      "The metal door leads to the room with the door open.",
+      true
+    ],
+    [
+      "The metal door opens.",
+      true
+    ],
+    [
+      "The environment observation is: \"You hear the sound of the door closing.\"",
+      true
+    ],
+    [
+      "The environment observation is: \"You hear the sound of the door closing.\"",
+      true
+    ],
+    [
+      "You place the metal mug in the inventory.",
+      true
+    ],
+    [
+      "The metal pot is now in the inventory.",
+      true
+    ],
+    [
+      "The metal container (iron) is now in the inventory.",
+      true
+    ],
+    [
+      "The metal container (iron) is now in place. The glass container is now in place. The contents of the glass container are now known. The contents of the metal container are now known. The metal container is now closed. The glass container is now closed. The metal container is now on the workbench. The glass container is now on the workbench. The contents of the glass container are now known. The contents of the metal container are now known. The metal container is now closed. The glass container is now closed. The metal container is now on the workbench. The glass container is now on the workbench. The contents of the glass container are now known. The contents of the metal container are now known. The metal container is now closed. The glass container is now closed. The metal container is now on the workbench. The glass container is now on the workbench. The contents of the glass container are now known. The contents of the metal container are now known. The metal container is now closed. The glass container is now closed. The metal container is now on the workbench. The glass container is now on the workbench. The contents of the glass container are now known. The contents of the metal container are now known. The metal container is now closed. The glass container is now closed. The metal container is now on the workbench. The glass container is now on the workbench. The contents of the glass container are now known. The contents of the metal container are now known. The metal container is now closed. The glass container is now closed. The metal container is now on the workbench. The glass container is now on the workbench. The contents of the glass container are now known. The contents of the metal container are now known. The metal container is now closed. The glass container is now closed. The metal container is now on the workbench.",
+      false
+    ],
+    [
+      "The metal drawer contains a green liquid.",
+      true
+    ],
+    [
+      "The metal drawer contains a green liquid.",
+      true
+    ],
+    [
+      "The environment observation is: \"You are now facing the unknown.\"",
+      true
+    ],
+    [
+      "The environment observation is: \"You hear the sound of the liquid nitrogen boiling.\"",
+      true
+    ],
+    [
+      "You are standing in front of a metal door.",
+      true
+    ],
+    [
+      "You are facing the following:\n- The metal drawer contains: 1000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      false
+    ],
+    [
+      "You are facing the metal door.",
+      true
+    ],
+    [
+      "The metal container (iron) is now in place.",
+      true
+    ],
+    [
+      "The metal door leads to the room with a door to the outside.",
+      true
+    ],
+    [
+      "The metal ions in the solution are now in the correct position. The solution is now stable.",
+      true
+    ],
+    [
+      "The environment observation is: \"You are now facing the unknown.\"",
+      true
+    ],
+    [
+      "The environment observation is: \"You hear the sound of the door closing.\"",
+      true
+    ],
+    [
+      "You look at the inventory and see that the metal door has been opened.",
+      true
+    ],
+    [
+      "You are facing the metal door.",
+      true
+    ],
+    [
+      "You are facing the metal door.",
+      true
+    ],
+    [
+      "You are facing the following:\n- The green glass panel is in the room.\n- The green glass panel is in the room.",
+      true
+    ],
+    [
+      "The metal oven door is open.",
+      true
+    ],
+    [
+      "The metal oven door is open.",
+      true
+    ],
+    [
+      "The metal oven door is open.",
+      true
+    ],
+    [
+      "The environment observation is: \"You hear the sound of the door closing.\"",
+      true
+    ],
+    [
+      "This room is called the bathroom. In it, you see: \n\tthe agent\n\ta substance called air\n\ta bathtub, which is turned off. In the bathtub is: nothing.\n\ta glass cup (containing nothing)\n\ta sink, which is turned off. In the sink is: nothing.\n\ta toilet. In the toilet is: A drain, which is open, a substance called water.\nYou also see:\n\tA door to the kitchen (that is closed)",
+      true
+    ],
+    [
+      "This room is called the kitchen. In it, you see: \n\tthe agent\n\ta substance called air\n\ta blue box (containing nothing)\n\ta chair. On the chair is: nothing.\n\ta counter. On the counter is: a bowl (containing a red apple, a banana, an orange, a potato), a drawer.\n\ta cupboard. The cupboard door is closed. \n\ta freezer. The freezer door is closed. \n\ta fridge. The fridge door is closed. \n\ta glass jar (containing a substance called sodium chloride)\n\ta green box (containing nothing)\n\ta lighter\n\ta orange box (containing nothing)\n\ta oven, which is turned off. The oven door is closed. \n\ta painting\n\ta pink box (containing nothing)\n\ta sink, which is turned off. In the sink is: nothing.\n\ta substance called soap\n\ta stopwatch, which is deactivated. \n\ta stove, which is turned off. On the stove is: nothing.\n\ta table. On the table is: a glass cup (containing nothing).\n\ta yellow box (containing nothing)\nYou also see:\n\tA door to the bathroom (that is closed)\n\tA door to the hallway (that is open)\n\tA door to the outside (that is closed)",
+      true
+    ],
+    [
+      "This room is called the kitchen. In it, you see: \n\tthe agent\n\ta substance called air\n\ta blue box (containing nothing)\n\ta chair. On the chair is: nothing.\n\ta counter. On the counter is: a bowl (containing a red apple, a banana, an orange, a potato), a drawer.\n\ta cupboard. The cupboard door is closed. \n\ta freezer. The freezer door is closed. \n\ta fridge. The fridge door is closed. \n\ta glass jar (containing a substance called sodium chloride)\n\ta green box (containing nothing)\n\ta lighter\n\ta orange box (containing nothing)\n\ta oven, which is turned off. The oven door is closed. \n\ta painting\n\ta pink box (containing nothing)\n\ta sink, which is turned off. In the sink is: nothing.\n\ta substance called soap\n\ta stopwatch, which is deactivated. \n\ta stove, which is turned off. On the stove is: nothing.\n\ta table. On the table is: a glass cup (containing nothing).\n\ta thermometer, currently reading a temperature of 10 degrees celsius\nYou also see:\n\tA door to the bathroom (that is closed)\n\tA door to the hallway (that is open)\n\tA door to the outside (that is closed)",
+      true
+    ],
+    [
+      "This room is called the kitchen. In it, you see: \n\tthe agent\n\ta substance called air\n\ta blue box (containing nothing)\n\ta chair. On the chair is: nothing.\n\ta counter. On the counter is: a bowl (containing a red apple, a banana, an orange, a potato), a drawer.\n\ta cupboard. The cupboard door is closed. \n\ta freezer. The freezer door is closed. \n\ta fridge. The fridge door is closed. \n\ta glass jar (containing a substance called sodium chloride)\n\ta green box (containing nothing)\n\ta lighter\n\ta orange box (containing nothing)\n\ta oven, which is turned off. The oven door is closed. \n\ta painting\n\ta pink box (containing nothing)\n\ta sink, which is turned off. In the sink is: nothing.\n\ta substance called soap\n\ta stopwatch, which is deactivated. \n\ta stove, which is turned off. On the stove is: nothing.\n\ta table. On the table is: a glass cup (containing nothing).\n\ta thermometer, currently reading a temperature of 10 degrees celsius\nYou also see:\n\tA door to the bathroom (that is closed)\n\tA door to the hallway (that is open)\n\tA door to the outside (that is closed)",
+      true
+    ],
+    [
+      "This room is called the kitchen. In it, you see: \n\tthe agent\n\ta substance called air\n\ta blue box (containing nothing)\n\ta chair. On the chair is: nothing.\n\ta counter. On the counter is: a bowl (containing a red apple, a banana, an orange, a potato), a drawer.\n\ta cupboard. The cupboard door is closed. \n\ta freezer. The freezer door is closed. \n\ta fridge. The fridge door is closed. \n\ta glass jar (containing a substance called sodium chloride)\n\ta green box (containing nothing)\n\ta lighter\n\ta orange box (containing nothing)\n\ta oven, which is turned off. The oven door is closed. \n\ta painting\n\ta sink, which is turned off. In the sink is: nothing.\n\ta substance called soap\n\ta stopwatch, which is deactivated. \n\ta stove, which is turned off. On the stove is: nothing.\n\ta table. On the table is: a glass cup (containing nothing).\n\ta thermometer, currently reading a temperature of 10 degrees celsius\nYou also see:\n\tA door to the bathroom (that is closed)\n\tA door to the hallway (that is open)\n\tA door to the outside (that is closed)",
+      true
+    ],
+    [
+      "This room is called the kitchen. In it, you see: \n\tthe agent\n\ta substance called air\n\ta blue box (containing nothing)\n\ta chair. On the chair is: nothing.\n\ta counter. On the counter is: a bowl (containing a red apple, a banana, an orange, a potato), a drawer.\n\ta cupboard. The cupboard door is closed. \n\ta freezer. The freezer door is closed. \n\ta fridge. The fridge door is closed. \n\ta glass jar (containing a substance called sodium chloride)\n\ta lighter\n\ta orange box (containing nothing)\n\ta oven, which is turned off. The oven door is closed. \n\ta painting\n\ta sink, which is turned off. In the sink is: nothing.\n\ta substance called soap\n\ta stopwatch, which is deactivated. \n\ta stove, which is turned off. On the stove is: nothing.\n\ta table. On the table is: a glass cup (containing nothing).\nYou also see:\n\tA door to the bathroom (that is closed)\n\tA door to the hallway (that is open)\n\tA door to the outside (that is closed)",
+      true
+    ],
+    [
+      "This room is called the kitchen. In it, you see: \n\tthe agent\n\ta substance called air\n\ta chair. On the chair is: nothing.\n\ta counter. On the counter is: a bowl (containing a red apple, a banana, an orange, a potato), a drawer.\n\ta cupboard. The cupboard door is closed. \n\ta freezer. The freezer door is closed. \n\ta fridge. The fridge door is closed. \n\ta glass jar (containing a substance called sodium chloride)\n\ta lighter\n\ta oven, which is turned off. The oven door is closed. \n\ta painting\n\ta sink, which is turned off. In the sink is: nothing.\n\ta substance called solid gallium\n\ta shelf\n\ta stopwatch, which is deactivated. \n\ta stove, which is turned off. On the stove is: nothing.\n\ta table. On the table is: a cup (containing a substance called milk). \nYou also see a door to the bathroom, and a door to the hallway.",
+      true
+    ],
+    [
+      "This room is called the kitchen. In it, you see: \n\tthe agent\n\ta substance called air\n\ta chair. On the chair is: nothing.\n\ta counter. On the counter is: a bowl (containing a red apple, a banana, an orange, a potato, and a strawberry), a drawer.\n\ta fridge. The fridge has: nothing.\n\ta green box labelled bathroom. The box is covered.\n\ta substance called soil\n\ta substance called sink. In the sink, you see: a liquid called liquid A.\n\ta substance called spoon. On the spoon is: nothing.\n\ta yellow box labelled anything. The box is uncovered.\n\ta wall. On the wall is: nothing.\n\ta substance called unknown substance B.\n\ta door to a bathroom, a door to the cellar, a door to the hallway.",
+      true
+    ],
+    [
+      "This room is called the kitchen. In it, you see: \n\tthe agent\n\ta substance called air\n\ta chair. On the chair is: nothing.\n\ta counter. On the counter is: a bowl (containing a red apple, a banana, an orange, a potato), a drawer.\n\ta cupboard. The cupboard door is closed. \n\ta freezer. The freezer door is closed. \n\ta fridge. The fridge door is closed. \n\ta glass jar (containing a substance called sodium chloride)\n\ta lighter\n\ta oven, which is turned off. The oven contains nothing.\n\ta painting\n\ta sink, which is turned off. In the sink, you see nothing.\n\ta substance called soil\n\ta stool. On the stool is: nothing.\n\ta television, which is turned off.\n\ta yellow wall. \nYou also see:\n\tA door to the bathroom (that is closed)\n\tA door to the hallway (that is closed)\n\tA door to the outside (that is closed)",
+      true
+    ],
+    [
+      "This room is called the kitchen. In it, you see: \n\tthe agent\n\ta substance called air\n\ta chair. On the chair is: nothing.\n\ta counter. On the counter is: a bowl (containing a red apple, a banana, an orange, a potato), a drawer.\n\ta cupboard. The cupboard door is closed. \n\ta freezer. The freezer door is closed. \n\ta fridge. The fridge door is closed. \n\ta glass jar (containing a substance called sodium chloride)\n\ta lighter\n\ta orange box (containing nothing)\n\ta painting\n\ta substance called oil (solid)\n\ta sink. In the sink, you see: nothing.\n\ta substance called solid matter (solid). \n\ta stove. On the stove is: nothing.\n\ta thermometer. \n\ta yellow wall. \n\ta yellow door, which is closed. That door leads to kitchen (the other side). \n\nIn this room, you can see: \n\ta door (closed) leading to the bathroom.",
+      true
+    ],
+    [
+      "This room is called the kitchen. In it, you see: \n\tthe agent\n\ta substance called air\n\ta chair. On the chair is: nothing.\n\ta counter. On the counter is: a bowl (containing a red apple, a banana, an orange, a potato, a strawberry), a drawer.\n\ta cupboard. The cupboard door is closed. \n\ta freezer. The freezer door is closed. \n\ta fridge. The fridge door is closed. \n\ta glass jar (containing a substance called sodium chloride)\n\ta lighter\n\ta orange box (containing nothing)\n\ta painting\n\ta substance called oil\n\ta oven, which is turned off. The oven door is closed. \n\ta sink, which is turned off. In the sink is: nothing.\n\ta substance called soap\n\ta stopwatch, which is deactivated. \n\ta stove, which is turned off. On the stove is: nothing.\n\ta table. On the table is: a glass cup (containing nothing).\n\ta yellow box (containing nothing)\n\ta yellow box (containing nothing)\n\ta yellow box (containing nothing)\n\ta yellow box (containing nothing)\n\ta yellow box (containing nothing)\nYou also see:\n\tA door to the bathroom (that is closed)\n\tA door to the hallway (that is closed)\n\tA door to the outside (that is closed)",
+      true
+    ],
+    [
+      "This room is called the kitchen. In it, you see: \n\tthe agent\n\ta substance called air\n\ta chair. On the chair is: nothing.\n\ta counter. On the counter is: a bowl (containing a red apple, a banana, an orange, a potato), a drawer (closed).\n\ta fridge (closed). \n\ta glass jar (closed, containing a substance called sodium chloride)\n\ta lighter\n\ta oven (closed). \n\ta painting\n\ta substance called soil\n\ta stopwatch, which reads 10 seconds.\n\ta sink (closed). In the sink, you see nothing.\n\ta substance called previous objects (closed)\nYou also see nothing else. \nIn this room, you can see everything behind the glass door (the back room). The back room is closed.",
+      true
+    ],
+    [
+      "This outside location is called the outside. Here you see: \nthe air, \nthe player, \nthe wind.\nYou see a substance called air. You see a wind. You see a player. You see a wind. You see a door (that is closed). You see a Shovel (that is located in the outside). You see a vault (that is closed). You see a\nwooden door (that is closed) connecting to the outside. You see a door (that is closed) connecting to the outside. You see a door (that is closed) connecting to the outside. You see a door (that is closed) connecting to the outside. You see a door (that is closed) connecting to the outside. You see a door (that is closed) connecting to the outside. You see a door (that is closed) connecting to the outside. You see a door (that is closed) connecting to the outside. You see a door (that is closed) connecting to the outside. You see a door (that is closed) connecting to the outside. You see a door (that is closed) connecting to the outside. You see a door (that is closed) connecting to the outside. You see a door (that is closed) connecting to the outside. You see a door (that is closed) connecting to the outside. You see a door (that is closed) connecting to the outside. You see a door (that is closed) connecting to the outside. You see a door (that is closed) connecting to the outside. You see a door (that is closed) connecting to the outside. You see a door (that is closed) connecting to the outside. You see a door (that is closed) connecting to the outside. You see a door (that is closed) connecting to the outside. You see a door (that is closed) connecting to the outside",
+      false
+    ],
+    [
+      "This room is called the kitchen. In it, you see: \n\tthe agent\n\ta substance called air\n\ta chair. On the chair is: nothing.\n\ta counter. On the counter is: a bowl (containing a red apple, a banana, an orange, a potato), a drawer.\n\ta cupboard. The cupboard door is closed. \n\ta freezer. The freezer door is closed. \n\ta fridge. The fridge door is closed. \n\ta glass jar (containing a substance called sodium chloride)\n\ta lighter\n\ta oven, which is turned off. The oven door is closed. \n\ta painting\n\ta sink, which is turned off. In the sink is: nothing.\n\ta substance called soap\n\ta stopwatch, which is deactivated. \n\ta stove, which is turned off. On the stove is: nothing.\n\ta table. On the table is: a glass cup (containing nothing).\n\ta thermometer, currently reading a temperature of 10 degrees celsius\nYou also see:\n\tA door leading to the bathroom (that is closed)\n\tA door leading to the hallway (that is open)\n\tA door leading to the outside (that is closed)",
+      true
+    ],
+    [
+      "This room is called the kitchen. In it, you see: \n\tthe agent\n\ta substance called air\n\ta chair. On the chair is: nothing.\n\ta counter. On the counter is: a bowl (containing a red apple, a banana, an orange, a potato), a drawer.\n\ta cupboard. The cupboard door is closed. \n\ta freezer. The freezer door is closed. \n\ta fridge. The fridge door is closed. \n\ta glass jar (containing a substance called sodium chloride)\n\ta lighter\n\ta oven, which is turned off. The oven door is closed. \n\ta painting\n\ta sink, which is turned off. In the sink is: nothing.\n\ta substance called soap\n\ta stopwatch, which is deactivated. \n\ta stove, which is turned off. On the stove is: nothing.\n\ta table. On the table is: a glass cup (containing nothing).\n\ta thermometer, currently reading a temperature of 10 degrees celsius\nYou also see:\n\tA door leading to the bathroom (that is closed)\n\tA door leading to the hallway (that is open)\n\tA door leading to the outside (that is closed)",
+      true
+    ],
+    [
+      "This room is called the kitchen. In it, you see: \n\tthe agent\n\ta substance called air\n\ta chair. On the chair is: nothing.\n\ta counter. On the counter is: a bowl (containing a red apple, a banana, an orange, a potato), a drawer.\n\ta cupboard. The cupboard door is closed. \n\ta freezer. The freezer door is closed. \n\ta fridge. The fridge door is closed. \n\ta glass jar (containing a substance called sodium chloride)\n\ta lighter\n\ta oven, which is turned off. The oven door is closed. \n\ta painting\n\ta sink, which is turned off. In the sink is: nothing.\n\ta substance called soap\n\ta stopwatch, which is deactivated. \n\ta stove, which is turned off. On the stove is: nothing.\n\ta table. On the table is: a glass cup (containing nothing).\n\ta thermometer, currently reading a temperature of 10 degrees celsius\nYou also see:\n\tA door leading to the bathroom (that is closed)\n\tA door leading to the hallway (that is open)\n\tA door leading to the outside (that is closed)",
+      true
+    ],
+    [
+      "This room is called the kitchen. In it, you see: \n\tthe agent\n\ta substance called air\n\ta chair. On the chair is: nothing.\n\ta counter. On the counter is: a bowl (containing a red apple, a banana, an orange, a potato), a drawer.\n\ta cupboard. The cupboard door is closed. \n\ta freezer. The freezer door is closed. \n\ta fridge. The fridge door is closed. \n\ta glass jar (containing a substance called sodium chloride)\n\ta lighter\n\ta oven, which is turned off. The oven door is closed. \n\ta painting\n\ta sink, which is turned off. In the sink is: nothing.\n\ta substance called soap\n\ta stopwatch, which is deactivated. \n\ta stove, which is turned off. On the stove is: nothing.\n\ta table. On the table is: a glass cup (containing nothing).\n\ta thermometer, currently reading a temperature of 10 degrees celsius\nYou also see:\n\tA door leading to the bathroom (that is closed)\n\tA door leading to the hallway (that is open)\n\tA door leading to the outside (that is closed)",
+      true
+    ],
+    [
+      "This room is called the kitchen. In it, you see: \n\tthe agent\n\ta substance called air\n\ta chair. On the chair is: nothing.\n\ta counter. On the counter is: a bowl (containing a red apple, a banana, an orange, a potato), a drawer.\n\ta cupboard. The cupboard door is closed. \n\ta freezer. The freezer door is closed. \n\ta fridge. The fridge door is closed. \n\ta glass jar (containing a substance called sodium chloride)\n\ta lighter\n\ta oven, which is turned off. The oven door is closed. \n\ta painting\n\ta sink, which is turned off. In the sink is: nothing.\n\ta substance called soap\n\ta stove, which is turned off. On the stove is: nothing.\n\ta table. On the table is: a glass cup (containing nothing).\n\ta thermometer\nYou also see: \n\ta door to the bathroom (that is closed)\n\ta door to the hallway (that is closed)",
+      true
+    ],
+    [
+      "This room is called the kitchen. In it, you see: \n\tthe agent\n\ta substance called air\n\ta chair. On the chair is: nothing.\n\ta counter. On the counter is: a bowl (containing a red apple, a banana, an orange, a potato), a drawer.\n\ta cupboard. The cupboard door is closed. \n\ta freezer. The freezer door is closed. \n\ta fridge. The fridge door is closed. \n\ta glass jar (containing a substance called sodium chloride)\n\ta lighter\n\ta oven, which is turned off. The oven door is closed. \n\ta painting\n\ta sink, which is turned off. In the sink is: nothing.\n\ta substance called soap\n\ta stove, which is turned off. On the stove is: nothing.\n\ta table. On the table is: a glass cup (containing nothing). \nYou also see: \n\ta door to the bathroom (that is closed)\n\ta door to the hallway (that is closed)",
+      true
+    ],
+    [
+      "This room is called the kitchen. In it, you see: \n\tthe agent\n\ta substance called air\n\ta chair. On the chair is: nothing.\n\ta counter. On the counter is: a bowl (containing a red apple, a banana, an orange, a potato), a drawer.\n\ta cupboard. The cupboard door is closed. \n\ta freezer. The freezer door is closed. \n\ta fridge. The fridge door is closed. \n\ta glass jar (containing a substance called sodium chloride)\n\ta lighter\n\ta oven, which is turned off. The oven door is closed. \n\ta painting\n\ta sink, which is turned off. In the sink is: nothing.\n\ta substance called soap\n\ta stove, which is turned off. On the stove is: nothing.\n\ta table. On the table is: a glass cup (containing nothing).\n\ta thermometer\nYou also see: \n\ta door to the bathroom (that is closed)\n\ta door to the hallway (that is closed)",
+      true
+    ],
+    [
+      "This room is called the kitchen. In it, you see: \n\tthe agent\n\ta substance called air\n\ta chair. On the chair is: nothing.\n\ta counter. On the counter is: a bowl (containing a red apple, a banana, an orange, a potato), a drawer.\n\ta cupboard. The cupboard door is closed. \n\ta freezer. The freezer door is closed. \n\ta fridge. The fridge door is closed. \n\ta glass jar (containing a substance called sodium chloride)\n\ta lighter\n\ta oven, which is turned off. The oven contains nothing.\n\ta painting\n\ta sink, which is turned off. The sink contains nothing.\n\ta substance called soap\n\ta stopwatch, which is deactivated. \n\ta stove, which is turned off. The stove has one burner. On the stove, nothing.\n\ta table. On the table is: nothing.\nYou also see: \n\ta door to the bathroom (that is closed)\n\ta door to the hallway (that is closed)\n\ta door to the outside (that is closed)",
+      true
+    ],
+    [
+      "This room is called the kitchen. In it, you see: \n\tthe agent\n\ta substance called air\n\ta chair. On the chair is: nothing.\n\ta counter. On the counter is: a bowl (containing a red apple, a strawberry, and a banana), a drawer.\n\ta cupboard. The cupboard door is closed. \n\ta freezer. The freezer door is closed. \n\ta fridge. The fridge door is closed. \n\ta glass jar (containing a substance called sodium chloride)\n\ta lighter\n\ta oven, which is turned off. The oven has a red door (closed)\n\ta sink, which is turned off. In the sink is: nothing.\n\ta substance called mercury, located in a container (container 23)\n\ta substance called unknown substance 23, located in a container (container 24)\n\ta yellow wall\nYou also see: \n\ta door to the bathroom (that is closed)\n\ta door to the outside (that is open). Through the door, you can see: a yard, and a room called the bedroom.",
+      true
+    ],
+    [
+      "This room is called the kitchen. In it, you see: \nthe agent\na substance called air\na bowl (containing nothing)\na chair. On the chair is: nothing.\na counter (containing nothing)\na drawer (closed). The drawer is located to the right of the counter.\na fridge (closed). The fridge is located to the left of the counter.\na glass cup (containing a substance called flour). The glass cup is on the counter.\na green light bulb. The light bulb is on the counter.\na substance called oil (in a container shaped like a bottle)\na sink (open). In the sink, you see nothing.\na substance called salt (in a container shaped like a jar)\na substance called sulphur, in a container shaped like a jar. The jar is closed.\na substance called unknown substance (in a container shaped like a beaker). The beaker is closed.\na door to the bathroom (closed)\na door to the hallway (open)\nYou also see a door leading outside to the yard, which is closed.",
+      true
+    ],
+    [
+      "This room is called the kitchen. In it, you see: \n\tthe agent\n\ta substance called air\n\ta chair. On the chair is: nothing.\n\ta counter. On the counter is: a bowl (containing a red apple, a strawberry, and a banana), a drawer.\n\ta cupboard. The cupboard door is closed. \n\ta freezer. The freezer door is closed. \n\ta fridge. The fridge door is closed. \n\ta glass jar (containing a substance called sodium chloride)\n\ta lighter\n\ta oven, which is turned off. The oven door is closed. \n\ta painting\n\ta sink, which is turned off. In the sink is: nothing.\n\ta substance called soap\n\ta stove, which is turned off. On the stove is: nothing.\n\ta table. On the table is: a glass cup (containing nothing).\nYou also see: \n\ta door to the bathroom (that is closed)\n\ta door to the hallway (that is closed)",
+      true
+    ],
+    [
+      "This room is called the kitchen. In it, you see: \n\tthe agent\n\ta substance called air\n\ta cabinet containing: \tbaking soda (baking soda), copper spoon (copper spoon)\n\ta chair\n\ta counter (on which is a glass jar (blue))\n\ta drawer (closed)\n\ta fridge (closed)\n\ta red box (closed)\n\ta substance called electricity\n\ta wall oven (closed)\n\ta yellow box (closed)\nYou also see a door to the bathroom. You can't see any other objects in this room.",
+      true
+    ],
+    [
+      "This room is called the kitchen. In it, you see: \n\tthe agent\n\ta substance called air\n\ta blue bowl (containing nothing)\n\ta chair. On the chair is: nothing\n\ta counter (containing nothing)\n\ta drawer (closed). This drawer is located in the kitchen.\n\ta fridge (closed). This fridge is located in the kitchen. In the fridge, you see: a bread (bread), a banana (yellow), a carrot\n\ta glass jar (closed). This glass jar is located in the kitchen. In the glass jar, you see: nothing\n\ta substance called sugar, a sink (containing nothing). The sink is located in the kitchen. \n\ta stove (closed). This stove is located in the kitchen. In the stove, you see: nothing\n\ta yellow bowl (containing nothing)\n\ta wall (located in the kitchen)\n\ta yellow box (closed). This yellow box is located in the kitchen. In the yellow box, you see: nothing\nYou also see:\n\ta bathroom door (leading to bathroom)\n\ta window (located in the kitchen). Through the window, you see: a outside, which contains a outside bowl (containing a substance called substance A), a outside jar (closed), and a outside sink (containing nothing)\n\nIn this room, you also see:\n\ta drawer (open). This drawer is located in the living room. In the drawer, you see: nothing\n\ta fridge (closed). This fridge is located in the living room. In the fridge, you see: nothing\n\ta glass jar (closed). This glass jar is located in the living room. In the glass jar, you see: nothing\n\ta sink (containing nothing). The sink is located in the living room. \n\ta wall (located in the living room)\n\ta yellow box (closed). This yellow box is located in the living room. In the yellow box",
+      false
+    ],
+    [
+      "This room is called the kitchen. In it, you see: \n\tthe agent\n\ta substance called air\n\ta blue bowl (containing nothing)\n\ta chair. On the chair is: nothing.\n\ta counter (containing nothing)\n\ta drawer (closed). This drawer is located in the kitchen.\n\ta fridge (closed). This fridge is located in the kitchen. In the fridge, you see: a bread (closed).\n\ta glass jar (containing nothing). This glass jar is located in the kitchen.\n\ta substance called oil\n\ta substance called salt\n\ta substance called unknown substance\n\ta sink (closed). This sink is located in the kitchen. In the sink, you see: a cup (containing nothing).\n\ta stopwatch\n\ta toolbox (closed). This toolbox is located in the kitchen.\n\ta yellow box (closed). This yellow box is located in the kitchen.\n\ta wall (located in the kitchen)\n\ta window (located in the kitchen). This window is closed. You see: outside.\n\tYou also see: \n\t\ta cabinet (closed). This cabinet is located in the kitchen. In the cabinet, you see: a blue bowl (containing nothing).\n\t\ta substance called butter (closed)\n\t\ta drawer (closed). This drawer is located in the kitchen. In the drawer, you see: nothing.\n\t\ta drawer (closed). This drawer is located in the kitchen. In the drawer, you see: nothing.\n\t\ta substance called sodium chloride (closed)\n\t\ta substance called unknown substance (closed)\n\t\ta yellow box (closed). This yellow box is located in the kitchen. In the yellow box, you see: nothing.\n\t\ta yellow box (closed). This yellow box is located in the kitchen. In the yellow box, you see: nothing.\n\t\ta yellow box (closed). This yellow box is located in the kitchen. In the yellow box, you see: nothing.\n",
+      false
+    ],
+    [
+      "This room is called the kitchen. In it, you see: \n\tthe agent\n\ta substance called air\n\ta chair. On the chair is: nothing.\n\ta counter. On the counter is: a bowl (containing a red apple, a banana, an orange, a potato, and a tomato), a drawer.\n\ta cupboard. The cupboard door is closed. \n\ta freezer. The freezer door is closed. \n\ta fridge. The fridge door is closed. \n\ta glass jar (containing a substance called sodium chloride)\n\ta lighter\n\ta oven, which is turned off. The oven door is closed. \n\ta painting\n\ta sink, which is turned off. In the sink is: nothing.\n\ta substance called soap\n\ta stopwatch, which is deactivated. \n\ta stove, which is turned off. On the stove is: nothing.\n\ta table. On the table is: a glass cup (containing nothing).\nYou also see:\n\tA door to the bathroom (that is closed)\n\tA door to the hallway (that is closed)\n\tA door to the kitchen (that is closed)\n\tA door to the living room (that is closed)",
+      true
+    ],
+    [
+      "This room is called the kitchen. In it, you see: \n\tthe agent\n\ta substance called air\n\ta chair. On the chair is: nothing.\n\ta counter. On the counter is: a bowl (containing a red apple, a banana, an orange, a potato), a drawer.\n\ta cupboard. The cupboard door is closed. \n\ta freezer. The freezer door is closed. \n\ta fridge. The fridge door is closed. \n\ta glass jar (containing a substance called sodium chloride)\n\ta lighter\n\ta oven, which is turned off. The oven door is closed. \n\ta painting\n\ta sink, which is turned off. In the sink is: nothing.\n\ta substance called solid matter\n\ta stopwatch, which is deactivated. \n\ta stove, which is turned off. On the stove is: nothing.\n\ta table. On the table is: a cup (containing nothing). \nYou also see:\n\tA door to the bathroom (that is closed)\n\tA door to the hallway (that is closed)\n\tA door to the kitchen outside (that is open)",
+      true
+    ],
+    [
+      "This room is called the kitchen. In it, you see: \n\tthe agent\n\ta substance called air\n\ta chair. On the chair is: nothing.\n\ta counter. On the counter is: a bowl (containing a red apple, a banana, an orange, a potato), a drawer.\n\ta cupboard. The cupboard door is closed. \n\ta freezer. The freezer door is closed. \n\ta fridge. The fridge door is closed. \n\ta glass jar (containing a substance called soodain). \n\ta sink. The sink is solid. On the sink is: nothing.\n\ta substance called solid matter\n\ta stove. On the stove is: nothing.\nYou also see: \n\ta door to the dining room (the other side is a dining room)\n\ta door to the bathroom (the other side is a bathroom)",
+      true
+    ],
+    [
+      "This room is called the kitchen. In it, you see: \n\tthe agent\n\ta substance called air\n\ta chair. On the chair is: nothing.\n\ta counter. On the counter is: a bowl (containing a red apple, a banana, an orange, a potato), a drawer.\n\ta cupboard. The cupboard door is closed. \n\ta freezer. The freezer door is closed. \n\ta fridge. The fridge door is closed. \n\ta glass jar (containing a substance called soodain). \n\ta sink. The sink is solid. On the sink is: nothing.\n\ta substance called solid matter\n\ta stopwatch, which is stopped. \nYou also see: \n\ta door to the dining room (the other side is a dining room)\n\ta door to the outside (the other side is the outside world)",
+      true
+    ],
+    [
+      "This room is called the kitchen. In it, you see: \n\tthe agent\n\ta substance called air\n\ta chair. On the chair is: nothing.\n\ta counter. On the counter is: a bowl (containing a red apple, a banana, an orange, a potato, and a tomato). \n\ta cupboard. The cupboard is closed. \n\ta drawer. The drawer is closed. \n\ta fridge. The fridge is closed. \n\ta glass jar (containing a substance called sodium chloride). \n\ta lighter\n\ta oven, which is turned off. The oven contains nothing. \n\ta sink, which is turned off. The sink contains a sink plug. The sink plug is closed. \n\ta substance called soap\n\ta stopwatch, which is stopped. \n\ta stove, which is turned off. The stove has a hot plate and a gas burner. The hot plate has nothing on it. The gas burner has nothing on it. \n\ta table. On the table, you see: nothing. \nYou also see:\n\tA door (the door is closed) to the dining room.\n\tA door (the door is open) to the kitchen. (the door is closed)\n\tA door (the door is closed) to the outside.",
+      true
+    ],
+    [
+      "This room is called the bedroom. In it, you see: \n\tthe agent\n\ta substance called air\n\ta bed. On the bed is: a mattress. On the mattress is: a white pillow.\n\ta closet. The closet door is closed.\n\ta table. On the table is: nothing.\n\ta white door, leading to: room 1 (a living room)\n\ta white door, leading to: bedroom (the other way)\nYou also see:\n\tA door to a hallway, which is closed.",
+      true
+    ],
+    [
+      "This room is called the kitchen. In it, you see: \n\tthe agent\n\ta substance called air\n\ta chair. On the chair is: nothing.\n\ta counter. On the counter is: a bowl (containing a red apple, a banana, an orange, a potato), a drawer.\n\ta cupboard. The cupboard door is closed. \n\ta freezer. The freezer door is closed. \n\ta fridge. The fridge door is closed. \n\ta glass jar (containing a substance called sodium chloride)\n\ta lighter\n\ta oven, which is turned off. The oven door is closed. \n\ta painting\n\ta sink, which is turned off. In the sink is: nothing.\n\ta substance called soap\n\ta stopwatch, which is deactivated. \n\ta stove, which is turned off. On the stove is: nothing.\n\ta table. On the table is: a glass cup (containing nothing).\n\ta thermometer, currently reading a temperature of 10 degrees celsius\nYou also see:\n\tA door to the bathroom (that is closed)\n\tA door to the hallway (that is open)\n\tA door to the outside (that is closed)",
+      true
+    ],
+    [
+      "This room is called the kitchen. In it, you see: \n\tthe agent\n\ta substance called air\n\ta chair. On the chair is: nothing.\n\ta counter. On the counter is: a bowl (containing a red apple, a banana, an orange, a potato), a drawer.\n\ta cupboard. The cupboard door is closed. \n\ta freezer. The freezer door is closed. \n\ta fridge. The fridge door is closed. \n\ta glass jar (containing a substance called sodium chloride)\n\ta lighter\n\ta oven, which is turned off. The oven door is closed. \n\ta paint thinner (containing a substance called paint thinner)\n\ta sink. In the sink, you see: a metal bowl (containing nothing)\n\ta stopwatch, pointing to 00:00\n\ta stove, which is turned off. On the stove is: nothing.\n\ta table. On the table is: a glass cup (containing nothing), a substance called object (a chair)\n\ta thermometer\n\ta yellow box (containing nothing)\nYou also see:\n\tA door to the bathroom (that is closed)\n\tA door to the hallway (that is open)\n\tA door to the outside (that is closed)",
+      true
+    ],
+    [
+      "This room is called the kitchen. In it, you see: \n\tthe agent\n\ta substance called air\n\ta chair. On the chair is: nothing.\n\ta counter. On the counter is: a bowl (containing a red apple, a banana, an orange, a potato), a drawer.\n\ta cupboard. The cupboard door is closed. \n\ta freezer. The freezer door is closed. \n\ta fridge. The fridge door is closed. \n\ta glass jar (containing a substance called sodium chloride)\n\ta lighter\n\ta oven, which is turned off. The oven door is closed. \n\ta painting\n\ta sink, which is turned off. In the sink is: nothing.\n\ta substance called soap\n\ta stopwatch, which is deactivated. \n\ta stove, which is turned off. On the stove is: nothing.\n\ta table. On the table is: a glass cup (containing nothing).\n\ta thermometer\nYou also see a door to the bathroom, and a door to the hallway.",
+      true
+    ],
+    [
+      "This room is called the kitchen. In it, you see: \n\tthe agent\n\ta substance called air\n\ta chair. On the chair is: nothing.\n\ta counter. On the counter is: a bowl (containing a red apple, a banana, an orange, a potato), a drawer.\n\ta cupboard. The cupboard door is closed. \n\ta freezer. The freezer door is closed. \n\ta fridge. The fridge door is closed. \n\ta glass jar (containing a substance called sodium chloride)\n\ta lighter\n\ta oven, which is turned off. The oven door is closed. \n\ta paintbrush (dipped in a substance called water)\n\ta pink substance (containing a substance called assign)\n\ta sink, which is turned off. In the sink is: nothing.\n\ta stopwatch, which is deactivated. \n\ta stove, which is turned off. On the stove is: nothing.\n\ta table. On the table is: a glass cup (containing nothing)\n\ta thermometer, currently reading a temperature of 10 degrees celsius\nYou also see:\n\tA door to the bathroom (that is closed)\n\tA door to the hallway (that is open)\n\tA door to the outside (that is closed)",
+      true
+    ],
+    [
+      "This room is called the kitchen. In it, you see: \n\tthe agent\n\ta substance called air\n\ta chair. On the chair is: nothing.\n\ta counter. On the counter is: a bowl (containing a red apple, a banana, an orange, a potato), a drawer.\n\ta cupboard. The cupboard door is closed. \n\ta freezer. The freezer door is closed. \n\ta fridge. The fridge door is closed. \n\ta glass jar (containing a substance called sodium chloride)\n\ta lighter\n\ta oven, which is turned off. The oven door is closed. \n\ta painting\n\ta sink, which is turned off. In the sink: nothing.\n\ta substance called soap\n\ta stopwatch, which is deactivated. \n\ta stove, which is turned off. On the stove is: nothing.\n\ta table. On the table is: a glass cup (containing nothing).\n\ta thermometer\nYou also see a door to the bathroom, and a door to the hallway.",
+      true
+    ],
+    [
+      "You hear the sound of the oven turning off. You see the substances in the environment: the air, objects, and substances. The substances are: A (a transparent, soft, non-reactive container), B (a transparent, hard, reactive container), Cotton bud (which is soft and non-reactive). You see the objects: Adjustable bed rest, cabinet, chair, cot, drawers, fridge, garbage bin, green bowl, ground, heater, hardwood floor, kitchen sink, mirror, oven, paper, red bowl, sink, table, wall. You see a light bulb in the kitchen sink. You see a light switch in the kitchen sink. You see a door (connecting to the kitchen). You see a door (connecting to the hallway). You see a door (connecting to the backyard). You see a door (connecting to the store). You see a door (connecting to the bathroom). You see a door (connecting to the freezer). You see a door (connecting to the storeroom). You see a door (connecting to the pantry). You see a door (connecting to the hallway). You see a door (connecting to the garden). You see a door (connecting to the hallway). You see a door (connecting to the hallway). You see a door (connecting to the hallway). You see a door (connecting to the hallway). You see a door (connecting to the hallway). You see a door (connecting to the hallway). You see a door (connecting to the hallway). You see a door (connecting to the hallway). You see a door (connecting to the hallway). You see a door (connecting to the hallway). You see a door (connecting to the hallway). You see a door (connecting to the hallway). You see a door (connecting to the hallway). You see a door (connecting to the hallway). You see a door (connecting to the hallway). You see",
+      false
+    ],
+    [
+      "This room is called the kitchen. In it, you see: \n\tthe agent\n\ta substance called air\n\ta chair. On the chair is: nothing.\n\ta counter. On the counter is: a bowl (containing a red apple, a banana, an orange, a potato), a drawer.\n\ta cupboard. The cupboard door is closed. \n\ta freezer. The freezer door is closed. \n\ta fridge. The fridge door is closed. \n\ta glass jar (containing a substance called sodium chloride)\n\ta lighter\n\ta oven, which is turned off. The oven door is closed. \n\ta painting\n\ta sink, which is turned off. In the sink you see: nothing.\n\ta substance called rubber eraser\n\ta shut door (door to the bathroom)\n\ta solid object (unidentified)\n\ta solid object (unidentified) (the other one)\n\ta stopwatch, which is turned off. \n\ta stove, which is turned off. On the stove you see: nothing.\n\ta table. On the table you see: a cup (containing a substance called water), a drawer.\n\ta yellow box (containing nothing)\nYou also see:\n\tA door (the front door) to the outside world, which is closed.\n\tA door (the back door) to the hallway, which is open.",
+      true
+    ],
+    [
+      "This room is called the kitchen. In it, you see: \n\tthe agent\n\ta substance called air\n\ta chair. On the chair is: nothing.\n\ta counter. On the counter is: a bowl (containing a red apple, a banana, an orange, a potato), a drawer.\n\ta cupboard. The cupboard door is closed. \n\ta freezer. The freezer door is closed. \n\ta fridge. The fridge door is closed. \n\ta glass jar (containing a substance called sodium chloride)\n\ta lighter\n\ta oven, which is turned off. The oven door is closed. \n\ta painting\n\ta sink, which is turned off. In the sink is: nothing.\n\ta substance called rubber eraser\n\ta shut door (the back door is closed)\n\ta solid object (unidentified)\n\ta stopwatch, which is deactivated\n\ta stove, which is turned off. On the stove is: nothing.\n\ta table. On the table is: a box (containing nothing).\nYou also see:\n\tA door, which is closed, connecting this room to the bathroom.\n\tA door, which is open, connecting this room to the hallway.",
+      true
+    ],
+    [
+      "This room is called the kitchen. In it, you see: \n\tthe agent\n\ta substance called air\n\ta chair. On the chair is: nothing.\n\ta counter. On the counter is: a bowl (containing a red apple, a banana, an orange, a potato), a drawer.\n\ta cupboard. The cupboard door is closed. \n\ta freezer. The freezer door is closed. \n\ta fridge. The fridge door is closed. \n\ta glass jar (containing a substance called sodium chloride)\n\ta lighter\n\ta oven, which is turned off. The oven door is closed. \n\ta painting\n\ta sink, which is turned off. In the sink, you see: nothing.\n\ta substance called rubber eraser\n\ta remote control (no batteries)\n\ta stopwatch, which is turned off. \n\ta stove, which is turned off. On the stove is: nothing.\n\ta table. On the table is: a box (containing nothing). \nYou also see\n\ta door to the bathroom (that is closed)\n\ta door to the hallway (that is open)\n\ta door to the outside (that is closed)",
+      true
+    ],
+    [
+      "This room is called the kitchen. In it, you see: \n\tthe agent\n\ta substance called air\n\ta chair. On the chair is: nothing.\n\ta counter. On the counter is: a bowl (containing a red apple, a banana, an orange, a potato), a drawer.\n\ta cupboard. The cupboard door is closed. \n\ta freezer. The freezer door is closed. \n\ta fridge. The fridge door is closed. \n\ta glass jar (containing a substance called sodium chloride)\n\ta lighter\n\ta oven, which is turned off. The oven door is closed. \n\ta painting\n\ta sink, which is turned off. In the sink is: nothing.\n\ta substance called soap\n\ta stopwatch, which is deactivated. \n\ta stove, which is turned off. On the stove is: nothing.\n\ta table. On the table is: a cup (containing nothing), a knife. \nYou also see a door to the bathroom, and a door to the hallway.",
+      true
+    ],
+    [
+      "This room is called the kitchen. In it, you see: \n\tthe agent\n\ta substance called air\n\ta chair. On the chair is: nothing.\n\ta counter. On the counter is: a bowl (containing a red apple, a banana, an orange, a potato), a drawer.\n\ta cupboard. The cupboard door is closed. \n\ta freezer. The freezer door is closed. \n\ta fridge. The fridge door is closed. \n\ta glass jar (containing a substance called lead(II) oxide)\n\ta lighter\n\ta oven. The oven door is open. Inside the oven, you see: nothing.\n\ta painting\n\ta sink. The sink is filled with water. On the sink's surface, you see: nothing.\n\ta stove. On the stove, you see: nothing.\n\ta table. On the table, you see: nothing.\n\ta thermometer\n\ta yellow box (containing nothing)\n\ta yellow box (containing nothing)\n\tA door leading to kitchen (closed) (the other side has a living room)\n\tA door leading to the bathroom (closed) (the other side has a bathroom)",
+      true
+    ],
+    [
+      "This room is called the kitchen. In it, you see: \n\tthe agent\n\ta substance called air\n\ta chair. On the chair is: nothing.\n\ta counter. On the counter is: a bowl (containing a red apple, a banana, an orange, a potato), a drawer.\n\ta cupboard. The cupboard door is open. Inside you can see: a cup, a cupboard key (in a drawer).\n\ta frying pan (containing a substance called oil). The frying pan is turned on. \n\ta fridge. The fridge door is closed. \n\ta glass jar (containing a substance called sodium chloride). \n\ta lighter\n\ta door, leading to the living room. \nYou also see a door leading to the basement.",
+      true
+    ],
+    [
+      "You see a 2000W light bulb, a 500W light bulb, and a thermometer. The thermometer is on the kitchen counter. You see a drawer and a fridge. The drawer is closed. You see a soap, and a spoon, and a cup. The cup is on the counter. You see a television, and a light switch. You see a bathroom, and a sink. The sink has a cup. You see a reader, and a stool. The reader is on the counter. You see a television, and a light switch. You see a bathroom, and a sink. The sink has a cup. You see a reader, and a stool. The reader is on the counter. You see a television, and a light switch. You see a bathroom, and a sink. The sink has a cup. You see a reader, and a stool. The reader is on the counter. You see a television, and a light switch. You see a bathroom, and a sink. The sink has a cup. You see a reader, and a stool. The reader is on the counter. You see a television, and a light switch. You see a bathroom, and a sink. The sink has a cup. You see a reader, and a stool. The reader is on the counter. You see a television, and a light switch. You see a bathroom, and a sink. The sink has a cup. You see a reader, and a stool. The reader is on the counter. You see a television, and a light switch. You see a bathroom, and a sink. The sink has a cup. You see a reader, and a stool. The reader is on the counter. You see a television, and a light switch. You see a bathroom, and a sink. The sink has a cup. You see a reader, and a stool.",
+      false
+    ],
+    [
+      "You see a soapbark, a thermometer, a radiator, a thermometer, a thermometer, a thermometer, a thermometer, a thermometer, a thermometer, a thermometer, a thermometer, a thermometer, a thermometer, a thermometer, a thermometer, a thermometer, a thermometer, a thermometer, a thermometer, a thermometer, a thermometer, a thermometer, a thermometer, a thermometer, a thermometer, a thermometer, a thermometer, a thermometer, a thermometer, a thermometer, a thermometer, a thermometer, a thermometer, a thermometer, a thermometer, a thermometer, a thermometer, a thermometer, a thermometer, a thermometer, a thermometer, a thermometer, a thermometer, a thermometer, a thermometer, a thermometer, a thermometer, a thermometer, a thermometer, a thermometer, a thermometer, a thermometer, a thermometer, a thermometer, a thermometer, a thermometer, a thermometer, a thermometer, a thermometer, a thermometer, a thermometer, a thermometer, a thermometer, a thermometer, a thermometer, a thermometer, a thermometer, a thermometer, a thermometer, a thermometer, a thermometer, a thermometer, a thermometer, a thermometer, a thermometer, a thermometer, a thermometer, a thermometer, a thermometer, a thermometer, a thermometer, a thermometer, a thermometer, a thermometer, a thermometer, a thermometer, a thermometer, a thermometer, a thermometer, a thermometer, a thermometer, a thermometer, a thermometer, a thermometer, a thermometer, a thermometer, a thermometer, a thermometer, a thermometer, a thermometer, a thermometer, a thermometer, a thermometer, a thermometer, a thermometer, a thermometer, a thermometer, a thermometer, a thermometer, a thermometer, a thermometer, a thermometer, a thermometer, a thermometer, a thermometer, a thermometer, a thermometer, a thermometer, a thermometer, a thermometer, a thermometer, a thermometer, a thermometer, a thermometer, a thermometer, a thermometer, a thermometer, a thermometer",
+      false
+    ],
+    [
+      "This room is called the art studio. In it, you see: \n\tthe agent\n\ta substance called air\n\ta large cupboard. The large cupboard door is closed. \n\ta table. On the table is: a glass cup (containing nothing).\n\ta wood cup (containing red paint)\n\ta wood cup (containing blue paint)\n\ta wood cup (containing yellow paint)\nYou also see:\n\tA door to the hallway (that is closed)",
+      true
+    ],
+    [
+      "This room is called the kitchen. In it, you see: \n\tthe agent\n\ta substance called air\n\ta chair. On the chair is: nothing.\n\ta counter. On the counter is: a bowl (containing a red apple, a banana, an orange, a potato), a drawer.\n\ta cupboard. The cupboard door is closed. \n\ta freezer. The freezer door is closed. \n\ta fridge. The fridge door is closed. \n\ta glass jar (containing a substance called sodium chloride)\n\ta lighter\n\ta oven, which is turned off. The oven door is closed. \n\ta painting\n\ta sink, which is turned off. In the sink is: nothing.\n\ta substance called soap\n\ta stopwatch, which is deactivated. \n\ta stove, which is turned off. On the stove is: nothing.\n\ta table. On the table is: a glass cup (containing nothing).\n\ta thermometer, currently reading a temperature of 10 degrees celsius\nYou also see:\n\tA door to the bathroom (that is closed)\n\tA door to the hallway (that is open)\n\tA door to the outside (that is closed)",
+      true
+    ],
+    [
+      "This room is called the kitchen. In it, you see: \n\tthe agent\n\ta substance called air\n\ta chair. On the chair is: nothing.\n\ta counter. On the counter is: a bowl (containing a red apple, a banana, an orange, a potato), a drawer.\n\ta cupboard. The cupboard door is closed. \n\ta freezer. The freezer door is closed. \n\ta fridge. The fridge door is closed. \n\ta glass jar (containing a substance called sodium chloride)\n\ta lighter\n\ta oven, which is turned off. The oven door is closed. \n\ta painting\n\ta sink, which is turned off. In the sink is: nothing.\n\ta substance called soap\n\ta stopwatch, which is deactivated. \n\ta stove, which is turned off. On the stove is: nothing.\n\ta table. On the table is: a glass cup (containing nothing).\n\ta thermometer, currently reading a temperature of 10 degrees celsius\nYou also see:\n\tA door to the bathroom (that is closed)\n\tA door to the hallway (that is open)\n\tA door to the outside (that is closed)",
+      true
+    ],
+    [
+      "This room is called the kitchen. In it, you see: \n\tthe agent\n\ta substance called air\n\ta chair. On the chair is: nothing.\n\ta counter. On the counter is: a bowl (containing a red apple, a banana, an orange, a potato), a drawer.\n\ta cupboard. The cupboard door is closed. \n\ta freezer. The freezer door is closed. \n\ta fridge. The fridge door is closed. \n\ta glass jar (containing a substance called sodium chloride)\n\ta lighter\n\ta oven, which is turned off. The oven door is closed. \n\ta painting\n\ta sink, which is turned off. In the sink is: nothing.\n\ta substance called soap\n\ta stopwatch, which is deactivated. \n\ta stove, which is turned off. On the stove is: nothing.\n\ta table. On the table is: a glass cup (containing nothing).\n\ta thermometer, currently reading a temperature of 10 degrees celsius\nYou also see:\n\tA door to the bathroom (that is closed)\n\tA door to the hallway (that is open)\n\tA door to the outside (that is closed)",
+      true
+    ],
+    [
+      "This room is called the kitchen. In it, you see: \n\tthe agent\n\ta substance called air\n\ta chair. On the chair is: nothing.\n\ta counter. On the counter is: a bowl (containing a red apple, a banana, an orange, a potato), a drawer.\n\ta cupboard. The cupboard door is closed. \n\ta freezer. The freezer door is closed. \n\ta fridge. The fridge door is closed. \n\ta glass jar (containing a substance called sodium chloride)\n\ta lighter\n\ta oven, which is turned off. The oven door is closed. \n\ta painting\n\ta sink, which is turned off. In the sink is: nothing.\n\ta substance called soap\n\ta stopwatch, which is deactivated. \n\ta stove, which is turned off. On the stove is: nothing.\n\ta table. On the table is: a glass cup (containing nothing).\n\ta thermometer, currently reading a temperature of 10 degrees celsius\nYou also see:\n\tA door to the bathroom (that is closed)\n\tA door to the hallway (that is open)\n\tA door to the outside (that is closed)",
+      true
+    ],
+    [
+      "This room is called the kitchen. In it, you see: \n\tthe agent\n\ta substance called air\n\ta chair. On the chair is: nothing.\n\ta counter. On the counter is: a bowl (containing a red apple, a banana, an orange, a potato), a drawer.\n\ta cupboard. The cupboard door is closed. \n\ta freezer. The freezer door is closed. \n\ta fridge. The fridge door is closed. \n\ta glass jar (containing a substance called sodium chloride)\n\ta lighter\n\ta oven, which is turned off. The oven door is closed. \n\ta painting\n\ta sink, which is turned off. In the sink is: nothing.\n\ta substance called soap\n\ta stopwatch, which is deactivated. \n\ta stove, which is turned off. On the stove is: nothing.\n\ta table. On the table is: a glass cup (containing nothing).\n\ta thermometer, currently reading a temperature of 10 degrees celsius\nYou also see:\n\tA door to the bathroom (that is closed)\n\tA door to the hallway (that is open)\n\tA door to the outside (that is closed)",
+      true
+    ],
+    [
+      "This room is called the kitchen. In it, you see: \n\tthe agent\n\ta substance called air\n\ta chair. On the chair is: nothing.\n\ta counter. On the counter is: a bowl (containing a red apple, a banana, an orange, a potato), a drawer.\n\ta cupboard. The cupboard door is closed. \n\ta freezer. The freezer door is closed. \n\ta fridge. The fridge door is closed. \n\ta glass jar (containing a substance called sodium chloride)\n\ta lighter\n\ta oven, which is turned off. The oven door is closed. \n\ta painting\n\ta sink, which is turned off. In the sink is: nothing.\n\ta substance called soap\n\ta stopwatch, which is deactivated. \n\ta stove, which is turned off. On the stove is: nothing.\n\ta table. On the table is: a glass cup (containing nothing).\n\ta thermometer, currently reading a temperature of 10 degrees celsius\nYou also see:\n\tA door to the bathroom (that is closed)\n\tA door to the hallway (that is open)\n\tA door to the outside (that is closed)",
+      true
+    ],
+    [
+      "This room is called the kitchen. In it, you see: \n\tthe agent\n\ta substance called air\n\ta chair. On the chair is: nothing.\n\ta counter. On the counter is: a cup (B), a knife, a mug (G). \n\ta cupboard. The cupboard is closed. \n\ta freezer. The freezer is closed. \n\ta fridge. The fridge is closed. \n\ta glass jar (A). The glass jar (A) is closed. \n\ta green mug (G). The green mug (G) is open. The liquid in it is green liquid (G). \n\ta lighter\n\ta oven, which is closed. The oven is on the right side of the room. \n\ta paintbrush\n\ta pan (H), which is filled with oil. The pan (H) is on the counter. \n\ta red cup (R). The red cup (R) is closed. \n\ta sink. The sink is empty. In the sink, you see: nothing.\n\ta substance called soapy water\n\ta stopwatch\n\ta yellow cup (Y), which is closed. \n\ta wall oven, which is closed. The wall oven is on the left side of the room. \nYou also see:\n\tA door (connecting to the living room) that is open.\n\tA door (connecting to the basement) that is closed. \nEverything else is solid. \nTo the north of the kitchen is a room called the living room. To the south of the kitchen is a room called the basement. To the west of the kitchen is a room called the bedroom. To the east of the kitchen is a room called the pantry.",
+      true
+    ],
+    [
+      "This room is called the kitchen. In it, you see: \n\tthe agent\n\ta substance called air\n\ta chair. On the chair is: nothing.\n\ta counter. On the counter is: a bowl (containing a red apple, a banana, an orange, a potato), a drawer.\n\ta cupboard. The cupboard door is closed. \n\ta freezer. The freezer door is closed. \n\ta fridge. The fridge door is closed. \n\ta glass jar (containing a substance called sodium chloride)\n\ta lighter\n\ta oven, which is turned off. The oven door is closed. \n\ta painting\n\ta sink, which is turned off. In the sink is: nothing.\n\ta substance called soap\n\ta stool\n\ta wall cabinet. The wall cabinet door is open. Inside you see: nothing.\n\ta yellow box. The yellow box is closed.\n\ta yellow box. The yellow box is closed.\n\ta yellow box. The yellow box is closed.\n\ta yellow box. The yellow box is closed.\nYou also see:\n\tA door to the bathroom (that is closed)\n\tA door to the hallway (that is open)\n\tA door to the outside (that is closed)",
+      true
+    ],
+    [
+      "This room is called the kitchen. In it, you see: \n\tthe agent\n\ta substance called air\n\ta chair. On the chair is: nothing.\n\ta counter. On the counter is: a bowl (containing a red apple, a banana, an orange, a potato), a drawer.\n\ta cupboard. The cupboard door is closed. \n\ta freezer. The freezer door is closed. \n\ta fridge. The fridge door is closed. \n\ta glass jar (containing a substance called sodium chloride)\n\ta lighter\n\ta oven, which is turned off. The oven door is closed. \n\ta painting\n\ta sink, which is turned off. In the sink is: nothing.\n\ta substance called solid matter\n\ta stopwatch, which is deactivated. \n\ta stove, which is turned off. On the stove is: nothing.\n\ta table. On the table is: a glass cup (containing nothing).\n\ta yellow wall. \nYou also see a door to the bathroom, and a door to the hallway.",
+      true
+    ],
+    [
+      "This room is called the kitchen. In it, you see: \n\tthe agent\n\ta substance called air\n\ta chair. On the chair is: nothing.\n\ta counter. On the counter is: a bowl (containing a red apple, a banana, an orange, a potato), a drawer.\n\ta cupboard. The cupboard door is closed. \n\ta freezer. The freezer door is closed. \n\ta fridge. The fridge door is closed. \n\ta glass jar (containing a substance called sodium chloride)\n\ta lighter\n\ta oven, which is turned off. The oven door is closed. \n\ta painting\n\ta sink, which is turned off. In the sink is: nothing.\n\ta substance called soap\n\ta stopwatch, which is reading 0.00 s.\n\ta stove, which is turned off. On the stove is: nothing.\n\ta table. On the table is: a substance called dirt (containing a substance called dirt).\n\ta thermometer, which is reading 25 oC.\nYou also see:\n\tA door to the bathroom (that is closed)\n\tA door to the hallway (that is closed)\n\tA door to the outside (that is closed)",
+      true
+    ],
+    [
+      "This room is called the kitchen. In it, you see: \n\tthe agent\n\ta substance called air\n\ta chair. On the chair is: nothing.\n\ta counter. On the counter is: a bowl (containing a red apple, a banana, an orange, a potato), a drawer.\n\ta cupboard. The cupboard door is closed. \n\ta freezer. The freezer door is closed. \n\ta fridge. The fridge door is closed. \n\ta glass jar (containing a substance called sodium chloride)\n\ta lighter\n\ta oven, which is turned off. The oven door is closed. \n\ta painting\n\ta sink, which is turned off. In the sink is: nothing.\n\ta substance called soap\n\ta stopwatch, which is deactivated. \n\ta stove, which is turned off. On the stove is: nothing.\n\ta table. On the table is: a glass cup (containing nothing).\n\ta thermometer, which reads 23.5 degrees Celsius.\nYou also see\n\ta door to the bathroom (that is closed)\n\ta door to the hallway (that is open)\n\ta door to the outside (that is closed)",
+      true
+    ],
+    [
+      "This room is called the kitchen. In it, you see: \n\tthe agent\n\ta substance called air\n\ta chair. On the chair is: nothing.\n\ta counter. On the counter is: a bowl (containing a red apple, a banana, an orange, a potato), a drawer.\n\ta cupboard. The cupboard door is closed. \n\ta freezer. The freezer door is closed. \n\ta fridge. The fridge door is closed. \n\ta glass jar (containing a substance called sodium chloride)\n\ta lighter\n\ta oven, which is turned off. The oven door is closed. \n\ta painting\n\ta sink, which is turned off. In the sink is: nothing.\n\ta substance called soap\n\ta stopwatch, which is deactivated. \n\ta stove, which is turned off. On the stove is: nothing.\n\ta table. On the table is: a metal cup (containing nothing)\n\ta thermometer, which reads 23.5 degrees Celsius\nYou also see:\n\tA door to the bathroom (that is closed)\n\tA door to the hallway (that is closed)\n\tA door to the outside (that is open)",
+      true
+    ],
+    [
+      "This room is called the kitchen. In it, you see: \n\tthe agent\n\ta substance called air\n\ta chair. On the chair is: nothing.\n\ta counter. On the counter is: a bowl (containing a red apple, a banana, an orange, a potato), a drawer.\n\ta cupboard. The cupboard door is closed. \n\ta freezer. The freezer door is closed. \n\ta fridge. The fridge door is closed. \n\ta glass jar (containing a substance called sodium chloride)\n\ta lighter\n\ta oven, which is turned off. The oven door is closed. \n\ta painting\n\ta sink, which is turned off. In the sink is: nothing.\n\ta substance called soap\n\ta stopwatch, which is deactivated. \n\ta stove, which is turned off. On the stove is: nothing.\n\ta table. On the table is: a metal cup (containing nothing)\n\ta thermometer, which reads 23.5 degrees Celsius\nYou also see:\n\tA door to the bathroom (that is closed)\n\tA door to the hallway (that is closed)\n\tA door to the outside (that is closed)",
+      true
+    ],
+    [
+      "This room is called the kitchen. In it, you see: \n\tthe agent\n\ta substance called air\n\ta chair. On the chair is: nothing.\n\ta counter. On the counter is: a bowl (containing a red apple, a banana, an orange, a potato, and a tomato). \n\ta cupboard. The cupboard is closed. \n\ta drawer. The drawer is closed. \n\ta freezer. The freezer is closed. \n\ta fridge. The fridge is closed. \n\ta glass jar (containing a substance called sodium chloride). \n\ta lighter\n\ta oven, which is closed. The oven contains nothing. \n\ta painting\n\ta pan, which is on a stove, and is filled with oil. The pan is closed. \n\ta phase change furnace. The furnace is closed. \n\ta sink, which is closed. The sink contains nothing. \n\ta substance called salt, on the counter. \n\ta solid object called table. On the table is: a glass cup (containing a substance called galena). \n\ta solid object called wall. \n\ta yellow substance, on the counter. \n\ta yellow substance, on the chair. \n\ta yellow substance, on the table. \n\tYou see nothing else in this room. \n\nIn this room, you also see:\n\ta door, labelled bathroom. (closed)\n\ta door, labelled door to the outside. (closed)\n\ta door, labelled hallway. (closed)\n\ta door, labelled sink. (closed)\n\ta door, labelled window. (closed)",
+      true
+    ],
+    [
+      "This room is called the hallway. In it, you see: \n\tthe agent\n\ta substance called air\n\ta picture\nYou also see:\n\tA door to the art studio (that is closed)\n\tA door to the bedroom (that is closed)\n\tA door to the greenhouse (that is closed)\n\tA door to the kitchen (that is closed)\n\tA door to the living room (that is closed)\n\tA door to the workshop (that is closed)",
+      true
+    ],
+    [
+      "This room is called the kitchen. In it, you see: \n\tthe agent\n\ta substance called air\n\ta chair. On the chair is: nothing.\n\ta counter. On the counter is: a bowl (containing a red apple, a banana, an orange, a potato), a drawer.\n\ta cupboard. The cupboard door is closed. \n\ta freezer. The freezer door is closed. \n\ta fridge. The fridge door is closed. \n\ta glass jar (containing a substance called sodium chloride)\n\ta lighter\n\ta oven, which is turned off. The oven is filled with hot air.\n\ta painting\n\ta sink, which is turned off. In the sink is: nothing.\n\ta substance called soap\n\ta stopwatch, which is deactivated. \n\ta stove, which is turned off. On the stove is: nothing.\n\ta table. On the table is: a glass cup (containing nothing).\n\ta thermometer, currently reading a temperature of 10 degrees celsius\nYou also see:\n\tA door to the bathroom (that is closed)\n\tA door to the hallway (that is open)\n\tA door to the outside (that is closed)",
+      true
+    ],
+    [
+      "This room is called the kitchen. In it, you see: \n\tthe agent\n\ta substance called air\n\ta chair. On the chair is: nothing.\n\ta counter. On the counter is: a bowl (containing a red apple, a banana, an orange, a potato), a drawer.\n\ta cupboard. The cupboard door is closed. \n\ta freezer. The freezer door is closed. \n\ta fridge. The fridge door is closed. \n\ta glass jar (containing a substance called sodium chloride)\n\ta lighter\n\ta oven, which is turned off. The oven door is closed. \n\ta painting\n\ta plastic box (containing nothing)\n\ta red apple (containing a substance called apple)\n\ta sink, which is turned off. In the sink is: nothing.\n\ta substance called soap\n\ta stopwatch, which is deactivated. \n\ta stove, which is turned off. On the stove is: nothing.\n\ta table. On the table is: a glass cup (containing nothing).\n\ta thermometer, currently reading a temperature of 10 degrees celsius\nYou also see:\n\tA door to the bathroom (that is closed)\n\tA door to the hallway (that is open)\n\tA door to the outside (that is closed)",
+      true
+    ],
+    [
+      "This room is called the kitchen. In it, you see: \n\tthe agent\n\ta substance called air\n\ta chair. On the chair is: nothing.\n\ta counter. On the counter is: a bowl (containing a red apple, a banana, an orange, a potato), a drawer.\n\ta cupboard. The cupboard door is closed. \n\ta freezer. The freezer door is closed. \n\ta fridge. The fridge door is closed. \n\ta glass jar (containing a substance called sodium chloride)\n\ta lighter\n\ta oven, which is turned off. The oven door is closed. \n\ta painting\n\ta plastic bottle (containing a substance called liquid D)\n\ta red apple (containing a substance called a red apple)\n\ta sink. On the sink is: a metal cup (containing a substance called ketchup). \n\ta stopwatch, which is turned off. \n\ta stove, which is turned off. The stove has two burners. \n\ta table. On the table is: a glass jar (containing a substance called sodium chloride), a drawer (closed). \n\ta thermometer, currently reading 23\u00b0C\n\ta yellow box (containing a substance called earth)\nYou also see:\n\tA door to the bathroom (that is closed)\n\tA door to the hallway (that is open)\n\tA door to the outside (that is closed)",
+      true
+    ],
+    [
+      "This room is called the kitchen. In it, you see: \n\tthe agent\n\ta substance called air\n\ta chair. On the chair is: nothing.\n\ta counter. On the counter is: a bowl (containing a red apple, a banana, an orange, a potato), a drawer.\n\ta cupboard. The cupboard door is closed. \n\ta freezer. The freezer door is closed. \n\ta fridge. The fridge door is closed. \n\ta glass jar (containing a substance called sodium chloride)\n\ta lighter\n\ta oven, which is turned off. The oven door is closed. \n\ta painting\n\ta plastic box (containing nothing)\n\ta red apple (containing a substance called apple)\n\ta sink, which is turned off. In the sink is: nothing.\n\ta substance called soap\n\ta stopwatch, which is deactivated. \n\ta stove, which is turned off. On the stove is: nothing.\n\ta table. On the table is: a glass cup (containing nothing).\n\ta thermometer, currently reading a temperature of 10 degrees celsius\nYou also see:\n\tA door to the bathroom (that is closed)\n\tA door to the hallway (that is open)\n\tA door to the outside (that is closed)",
+      true
+    ],
+    [
+      "This room is called the kitchen. In it, you see: \n\tthe agent\n\ta substance called air\n\ta chair. On the chair is: nothing.\n\ta counter. On the counter is: a bowl (containing a red apple, a banana, an orange, a potato), a drawer.\n\ta cupboard. The cupboard door is closed. \n\ta freezer. The freezer door is closed. \n\ta fridge. The fridge door is closed. \n\ta glass jar (containing a substance called sodium chloride)\n\ta green box (containing nothing)\n\ta green wall\n\ta lighter\n\ta oven, which is turned off. The oven door is closed. \n\ta painting\n\ta sink, which is turned off. In the sink is: nothing.\n\ta substance called soap\n\ta stopwatch, which is deactivated. \n\ta stove, which is turned off. On the stove is: nothing.\n\ta table. On the table is: a glass cup (containing nothing).\n\ta yellow wall\nYou also see:\n\tA door to the bathroom (that is closed)\n\tA door to the hallway (that is open)\n\tA door to the outside (that is closed)",
+      true
+    ],
+    [
+      "This room is called the kitchen. In it, you see: \n\tthe agent\n\ta substance called air\n\ta blue box (containing nothing)\n\ta chair. On the chair is: nothing.\n\ta counter. On the counter is: a bowl (containing a red apple, a banana, an orange, a potato), a drawer.\n\ta cupboard. The cupboard door is closed. \n\ta freezer. The freezer door is closed. \n\ta fridge. The fridge door is closed. \n\ta glass jar (containing a substance called sodium chloride)\n\ta lighter\n\ta orange box (containing nothing)\n\ta oven, which is turned off. The oven door is closed. \n\ta painting\n\ta pink cup (containing nothing)\n\ta sink, which is turned off. In the sink is: nothing.\n\ta substance called soap\n\ta stopwatch, which is deactivated. \n\ta stove, which is turned off. On the stove is: nothing.\n\ta table. On the table is: a glass cup (containing nothing).\nYou also see:\n\tA door to the bathroom (that is closed)\n\tA door to the hallway (that is open)\n\tA door to the outside (that is closed)",
+      true
+    ],
+    [
+      "This room is called the kitchen. In it, you see: \n\tthe agent\n\ta substance called air\n\ta blue box (containing nothing)\n\ta chair. On the chair is: nothing.\n\ta counter. On the counter is: a bowl (containing a red apple, a banana, an orange, a potato), a drawer.\n\ta cupboard. The cupboard door is closed. \n\ta freezer. The freezer door is closed. \n\ta fridge. The fridge door is closed. \n\ta glass jar (containing a substance called sodium chloride)\n\ta green box (containing nothing)\n\ta lighter\n\ta oven, which is turned off. The oven door is closed. \n\ta painting\n\ta sink, which is turned off. In the sink is: nothing.\n\ta substance called soap\n\ta stopwatch, which is deactivated. \n\ta stove, which is turned off. On the stove is: nothing.\n\ta table. On the table is: a glass cup (containing nothing).\nYou also see:\n\tA door to the bathroom (that is closed)\n\tA door to the hallway (that is open)\n\tA door to the outside (that is closed)",
+      true
+    ],
+    [
+      "This room is called the kitchen. In it, you see: \n\tthe agent\n\ta substance called air\n\ta blue box (containing nothing)\n\ta chair. On the chair is: nothing.\n\ta counter. On the counter is: a bowl (containing a red apple, a banana, an orange, a potato), a drawer.\n\ta cupboard. The cupboard door is closed. \n\ta freezer. The freezer door is closed. \n\ta fridge. The fridge door is closed. \n\ta glass jar (containing a substance called sodium chloride)\n\ta green box (containing nothing)\n\ta lighter\n\ta oven, which is turned off. The oven door is closed. \n\ta painting\n\ta sink, which is turned off. In the sink is: nothing.\n\ta substance called soap\n\ta yellow box (containing nothing)\n\ta yellow drawer. The yellow drawer is closed. \nYou also see:\n\tA door to the bathroom (that is closed)\n\tA door to the hallway (that is open)\n\tA door to the outside (that is closed)",
+      true
+    ],
+    [
+      "This room is called the kitchen. In it, you see: \n\tthe agent\n\ta substance called air\n\ta chair. On the chair is: nothing.\n\ta counter. On the counter is: a bowl (containing a red apple, a banana, an orange, a potato), a drawer.\n\ta cupboard. The cupboard door is closed. \n\ta freezer. The freezer door is closed. \n\ta fridge. The fridge door is closed. \n\ta glass jar (containing a substance called sodium chloride)\n\ta lighter\n\ta oven, which is turned off. The oven door is closed. \n\ta painting\n\ta sink, which is turned off. In the sink is: a plastic bowl (containing a substance called H2O)\n\ta stopwatch, which is deactivated. \n\ta stove, which is turned off. On the stove is: a white cup (containing a substance called butter).\n\ta table. On the table is: a glass cup (containing a substance called lead).\n\ta yellow box (containing a substance called sodium chloride). \nYou also see:\n\tA door to the bathroom (that is closed)\n\tA door to the hallway (that is open)\n\tA door to the outside (that is closed)",
+      true
+    ],
+    [
+      "This room is called the kitchen. In it, you see: \n\tthe agent\n\ta substance called air\n\ta chair. On the chair is: nothing.\n\ta counter. On the counter is: a bowl (containing a red apple, a banana, an orange, a potato), a drawer.\n\ta cupboard. The cupboard door is closed. \n\ta freezer. The freezer door is closed. \n\ta fridge. The fridge door is closed. \n\ta glass jar (containing a substance called sodium chloride)\n\ta lighter\n\ta oven, which is turned off. The oven door is closed. \n\ta painting\n\ta sink, which is turned off. In the sink is: a plastic bowl (containing a substance called dirt).\n\ta stopwatch, which is deactivated. \n\ta stove, which is turned off. On the stove is: a white cup (containing a substance called butter).\n\ta table. On the table is: a glass cup (containing a substance called calcium).\n\ta yellow box (containing nothing)\nYou also see:\n\tA door to the bathroom (that is closed)\n\tA door to the hallway (that is open)\n\tA door to the outside (that is closed)",
+      true
+    ],
+    [
+      "This room is called the kitchen. In it, you see: \n\tthe agent\n\ta substance called air\n\ta chair. On the chair is: nothing.\n\ta counter. On the counter is: a bowl (containing a red apple, a banana, an orange, a potato), a drawer.\n\ta cupboard. The cupboard door is closed. \n\ta freezer. The freezer door is closed. \n\ta fridge. The fridge door is closed. \n\ta glass jar (containing a substance called sodium chloride)\n\ta green box (containing nothing)\n\ta lighter\n\ta oven, which is turned off. The oven door is closed. \n\ta painting\n\ta sink, which is turned off. In the sink is: nothing.\n\ta substance called soap\n\ta yellow box (containing nothing)\n\ta yellow drawer (closed)\n\ta yellow door (closed) to the bathroom\nYou see a door to the dining room (through which you can go to the dining room, which is to the north). You see a door to the kitchen (to the south) (which is closed). You see a door to the living room (to the west) (which is closed). You see a door to the pantry (to the east) (which is closed).",
+      true
+    ],
+    [
+      "This room is called the foundry. In it, you see: \n\tthe agent\n\ta substance called air\n\ta blast furnace, which is turned off. The blast furnace door is closed. \n\ta sink, which is turned off. In the sink is: nothing.\n\ta table. On the table is: nothing.\nYou also see:\n\tA door to the outside (that is closed)",
+      true
+    ],
+    [
+      "This room is called the kitchen. In it, you see: \n\tthe agent\n\ta substance called air\n\ta blue box (containing nothing)\n\ta chair. On the chair is: nothing.\n\ta counter. On the counter is: a bowl (containing a red apple, a cookie, a lemon, an orange, a saltshaker, a stone, a tin can), a drawer.\n\ta cupboard. The cupboard door is closed. \n\ta freezer. The freezer door is closed. \n\ta fridge. The fridge door is closed. \n\ta glass jar (containing a substance called sodium chloride)\n\ta green box (containing nothing)\n\ta lighter\n\ta orange box (containing nothing)\n\ta oven, which is turned off. The oven door is closed. \n\ta painting\n\ta sink, which is turned off. In the sink is: nothing.\n\ta substance called soap\n\ta stopwatch, which is deactivated. \n\ta table. On the table is: nothing.\n\ta thermometer, currently reading a temperature of 10 degrees celsius\nYou also see:\n\tA door to the bathroom (that is closed)\n\tA door to the hallway (that is closed)\n\tA door to the outside (that is open)",
+      true
+    ],
+    [
+      "This room is called the kitchen. In it, you see: \n\tthe agent\n\ta substance called air\n\ta blue box (containing nothing)\n\ta chair. On the chair is: nothing.\n\ta counter. On the counter is: a bowl (containing a red apple, a banana, an orange, a potato, a strawberry), a drawer.\n\ta cupboard. The cupboard door is closed. \n\ta freezer. The freezer door is closed. \n\ta fridge. The fridge door is closed. \n\ta glass jar (containing a substance called sodium chloride)\n\ta green box (containing nothing)\n\ta lighter\n\ta orange box (containing nothing)\n\ta oven, which is turned off. The oven door is closed. \n\ta painting\n\ta sink, which is turned off. In the sink is: nothing.\n\ta substance called soap\n\ta stopwatch, which is deactivated. \n\ta stove, which is turned off. On the stove is: nothing.\n\ta table. On the table is: a glass cup (containing nothing).\n\ta thermometer, currently reading a temperature of 10 degrees celsius\nYou also see:\n\tA door to the bathroom (that is closed)\n\tA door to the hallway (that is closed)\n\tA door to the outside (that is open)",
+      true
+    ],
+    [
+      "This room is called the kitchen. In it, you see: \n\tthe agent\n\ta substance called air\n\ta blue box (containing nothing)\n\ta chair. On the chair is: nothing.\n\ta counter. On the counter is: a bowl (containing a red apple, a banana, an orange, a potato, a spoon), a drawer.\n\ta cupboard. The cupboard door is closed. \n\ta freezer. The freezer door is closed. \n\ta fridge. The fridge door is closed. \n\ta glass jar (containing a substance called sodium chloride)\n\ta green box (containing nothing)\n\ta lighter\n\ta orange box (containing nothing)\n\ta oven, which is turned off. The oven door is closed. \n\ta painting\n\ta sink, which is turned off. In the sink: nothing.\n\ta substance called soapy water\n\ta stopwatch, which is deactivated. \n\ta stove, which is turned off. On the stove is: nothing.\n\ta table. On the table is: a glass cup (containing nothing)\n\ta yellow box (containing nothing)\nYou also see:\n\tA door to the bathroom (that is closed)\n\tA door to the hallway (that is open)\n\tA door to the outside (that is closed)",
+      true
+    ],
+    [
+      "This room is called the kitchen. In it, you see: \n\tthe agent\n\ta substance called air\n\ta chair. On the chair is: nothing.\n\ta counter. On the counter is: a bowl (containing a red apple, a banana, an orange, a potato), a drawer.\n\ta cupboard. The cupboard door is closed. \n\ta freezer. The freezer door is closed. \n\ta fridge. The fridge door is closed. \n\ta glass jar (containing a substance called sodium chloride)\n\ta lighter\n\ta oven, which is turned off. The oven door is closed. \n\ta painting\n\ta sink, which is turned off. In the sink: nothing.\n\ta substance called soap\n\ta stopwatch, which is deactivated. \n\ta stove, which is turned off. On the stove is: nothing.\n\ta table. On the table is: a glass cup (containing nothing)\n\ta thermometer, currently reading a temperature of 10 degrees celsius\nYou also see:\n\tA door to the bathroom (that is closed)\n\tA door to the hallway (that is open)\n\tA door to the outside (that is closed)",
+      true
+    ],
+    [
+      "This room is called the kitchen. In it, you see: \n\tthe agent\n\ta substance called air\n\ta box (containing nothing). \n\ta chair. \n\ta counter with a red cup (containing a red liquid called Red liquid), a glass jar (containing a substance called Sodium nitrate)\n\ta drawer (closed). \n\ta frying pan (empty). \n\ta fridge (closed). \n\ta freezer (closed). \nYou also see:\n\ta door to the bathroom (but it's closed)\n\ta door to the hallway (open), which leads to: the hallway. \nWithin the hallway, you see: a door to the kitchen (closed), a door to the storeroom (open), which leads to: the storeroom. \nIn the storeroom, you see: a door to the hallway (open), and a door to the basement (open), which leads to: the basement. \nIn the basement, you see: a door to the storeroom (open). You do not see any other objects. \n\nYou hear: nothing. \n\nYou can see through some objects.",
+      true
+    ],
+    [
+      "This room is called the kitchen. In it, you see: \n\tthe agent\n\ta substance called air\n\ta chair. On the chair is: nothing.\n\ta counter. On the counter is: a bowl (containing a red apple, a banana, an orange, a potato), a drawer.\n\ta cupboard. The cupboard door is closed. \n\ta freezer. The freezer door is closed. \n\ta fridge. The fridge door is closed. \n\ta glass jar (containing a substance called sodium chloride)\n\ta lighter\n\ta oven, which is turned off. The oven door is closed. \n\ta painting\n\ta sink, which is turned off. In the sink: nothing.\n\ta substance called soil\n\ta stopwatch, which is deactivated. \n\ta stove, which is turned off. On the stove is: nothing.\n\ta table. On the table is: a glass cup (containing nothing)\n\ta thermometer, currently reading 23\u00b0C\nYou also see a door to the bathroom, and a door to the outside.",
+      true
+    ],
+    [
+      "This room is called the kitchen. In it, you see: \n\tthe agent\n\ta substance called air\n\ta blue box (containing nothing)\n\ta chair. On the chair is: nothing.\n\ta counter. On the counter is: a bowl (containing a red apple, a banana, an orange, a potato), a drawer.\n\ta cupboard. The cupboard door is closed. \n\ta freezer. The freezer door is closed. \n\ta fridge. The fridge door is closed. \n\ta glass jar (containing a substance called sodium chloride)\n\ta green box (containing nothing)\n\ta lighter\n\ta oven, which is turned off. The oven door is closed. \n\ta painting\n\ta sink, which is turned off. In the sink is: nothing.\n\ta substance called soap\n\ta stove, which is turned off. On the stove is: nothing.\n\ta table. On the table is: a glass cup (containing nothing).\nYou also see:\n\tA door to the bathroom (that is closed)\n\tA door to the hallway (that is open)\n\tA door to the outside (that is closed)",
+      true
+    ]
+  ]
+}

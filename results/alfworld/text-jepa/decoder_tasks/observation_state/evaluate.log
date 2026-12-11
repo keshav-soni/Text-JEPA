@@ -1,0 +1,10 @@
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 3/3 [00:00<00:00, 140.49it/s]
+You're using a Qwen2TokenizerFast tokenizer. Please note that with a fast tokenizer, using the `__call__` method is faster than using a method to encode the text followed by a call to the `pad` method to get a padded encoding.
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+reconstruction 4874 generations
+agent_location 4874 generations
+holding 4874 generations
+previous_valid 4874 generations
+object_location 6984 generations
+Verified 24000 matched tasks/windows
+/home/ubuntu/text-wm/Text-JEPA/results/alfworld/text-jepa/decoder_tasks/observation_state/alfworld_decoder_evaluation.pdf 14114 bytes; 120 plotted values verified

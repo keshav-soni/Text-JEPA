@@ -1,0 +1,517 @@
+{
+  "inputs_sha256": "9667c0c0340fb0c90b27134e46d3a0f9ab618a90858f0ac199e88b8216fa9d56",
+  "values": [
+    [
+      "the thermometer measures a temperature of 243 degrees celsius",
+      true
+    ],
+    [
+      "The thermometer shows a temperature of 246 degrees.",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 243 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 243 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 243 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 243 degrees celsius",
+      true
+    ],
+    [
+      "You focus on the orange box.",
+      true
+    ],
+    [
+      "You focus on the orange box.",
+      true
+    ],
+    [
+      "You focus on the yellow box.",
+      true
+    ],
+    [
+      "You focus on the yellow box.",
+      true
+    ],
+    [
+      "You focus on the yellow box.",
+      true
+    ],
+    [
+      "You focus on the blue box.",
+      true
+    ],
+    [
+      "You focus on the yellow box.",
+      true
+    ],
+    [
+      "You focus on the blue box.",
+      true
+    ],
+    [
+      "The temperature of the unknown substance is 243.6\u00b0C.",
+      true
+    ],
+    [
+      "The thermometer shows a temperature of 247 degrees Celsius.",
+      true
+    ],
+    [
+      "The thermometer shows a temperature of 246 degrees.",
+      true
+    ],
+    [
+      "The thermometer shows a temperature of 246 degrees Celsius.",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 245 degrees celsius",
+      true
+    ],
+    [
+      "The thermometer shows a temperature of 247 degrees Celsius.",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 246 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 246 degrees celsius",
+      true
+    ],
+    [
+      "You focus on the yellow box.",
+      true
+    ],
+    [
+      "You focus on the orange box.",
+      true
+    ],
+    [
+      "You focus on the yellow box.",
+      true
+    ],
+    [
+      "You focus on the yellow box.",
+      true
+    ],
+    [
+      "You focus on the yellow box.",
+      true
+    ],
+    [
+      "You focus on the yellow box.",
+      true
+    ],
+    [
+      "You focus on the yellow box.",
+      true
+    ],
+    [
+      "You focus on the yellow box.",
+      true
+    ],
+    [
+      "The temperature of the furnace is 250\u00b0C.",
+      true
+    ],
+    [
+      "The thermometer shows a temperature of 247 degrees Celsius.",
+      true
+    ],
+    [
+      "The thermometer shows a temperature of 246 degrees Celsius.",
+      true
+    ],
+    [
+      "The thermometer shows a temperature of 247 degrees Celsius.",
+      true
+    ],
+    [
+      "The thermometer shows a temperature of 247 degrees Celsius.",
+      true
+    ],
+    [
+      "The thermometer shows a temperature of 247 degrees Celsius.",
+      true
+    ],
+    [
+      "The thermometer shows a temperature of 246 degrees.",
+      true
+    ],
+    [
+      "The thermometer shows a temperature of 246 degrees Celsius.",
+      true
+    ],
+    [
+      "You focus on the yellow box.",
+      true
+    ],
+    [
+      "You focus on the orange box.",
+      true
+    ],
+    [
+      "You focus on the yellow box.",
+      true
+    ],
+    [
+      "You focus on the yellow box.",
+      true
+    ],
+    [
+      "You focus on the yellow box.",
+      true
+    ],
+    [
+      "You focus on the yellow box.",
+      true
+    ],
+    [
+      "You focus on the yellow box.",
+      true
+    ],
+    [
+      "You focus on the yellow box.",
+      true
+    ],
+    [
+      "The temperature of the furnace is 257\u00b0C.",
+      true
+    ],
+    [
+      "The thermometer shows a temperature of 247 degrees Celsius.",
+      true
+    ],
+    [
+      "The temperature of the furnace is 257\u00b0C.",
+      true
+    ],
+    [
+      "The thermometer shows a temperature of 253 degrees Celsius.",
+      true
+    ],
+    [
+      "The thermometer shows a temperature of 246 degrees Celsius.",
+      true
+    ],
+    [
+      "The thermometer shows a temperature of 247 degrees Celsius.",
+      true
+    ],
+    [
+      "The thermometer shows a temperature of 246 degrees Celsius.",
+      true
+    ],
+    [
+      "The thermometer shows a temperature of 246 degrees Celsius.",
+      true
+    ],
+    [
+      "You focus on the yellow box.",
+      true
+    ],
+    [
+      "You focus on the yellow box.",
+      true
+    ],
+    [
+      "You focus on the yellow box.",
+      true
+    ],
+    [
+      "You focus on the yellow box.",
+      true
+    ],
+    [
+      "You focus on the yellow box.",
+      true
+    ],
+    [
+      "You focus on the yellow box.",
+      true
+    ],
+    [
+      "You focus on the yellow box.",
+      true
+    ],
+    [
+      "You focus on the yellow box.",
+      true
+    ],
+    [
+      "The temperature of the furnace is 250\u00b0C.",
+      true
+    ],
+    [
+      "The thermometer shows a temperature of 253 degrees Celsius.",
+      true
+    ],
+    [
+      "The temperature of the furnace is 257\u00b0C.",
+      true
+    ],
+    [
+      "The thermometer shows a temperature of 253 degrees Celsius.",
+      true
+    ],
+    [
+      "The thermometer shows a temperature of 246 degrees Celsius.",
+      true
+    ],
+    [
+      "The thermometer shows a temperature of 253 degrees Celsius.",
+      true
+    ],
+    [
+      "The thermometer shows a temperature of 247 degrees Celsius.",
+      true
+    ],
+    [
+      "The thermometer shows a temperature of 253 degrees Celsius.",
+      true
+    ],
+    [
+      "You focus on the red box.",
+      true
+    ],
+    [
+      "You focus on the red box.",
+      true
+    ],
+    [
+      "You focus on the red box.",
+      true
+    ],
+    [
+      "You focus on the red box.",
+      true
+    ],
+    [
+      "You focus on the red box.",
+      true
+    ],
+    [
+      "You focus on the red box.",
+      true
+    ],
+    [
+      "You focus on the red box.",
+      true
+    ],
+    [
+      "You focus on the red box.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "You move to the hallway.",
+      true
+    ],
+    [
+      "You move to the hallway.",
+      true
+    ],
+    [
+      "You move to the hallway.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "You move to the kitchen.",
+      true
+    ],
+    [
+      "You move to the kitchen.",
+      true
+    ],
+    [
+      "You move to the kitchen.",
+      true
+    ],
+    [
+      "You move to the kitchen.",
+      true
+    ],
+    [
+      "You move to the kitchen.",
+      true
+    ],
+    [
+      "You move the thermometer to the inventory.",
+      true
+    ],
+    [
+      "You move the thermometer to the inventory.",
+      true
+    ],
+    [
+      "You move the thermometer to the inventory.",
+      true
+    ],
+    [
+      "You move the thermometer to the inventory.",
+      true
+    ],
+    [
+      "You move the thermometer to the inventory.",
+      true
+    ],
+    [
+      "You move the thermometer to the inventory.",
+      true
+    ],
+    [
+      "You move the thermometer to the inventory.",
+      true
+    ],
+    [
+      "You focus on the thermometer.",
+      true
+    ],
+    [
+      "You focus on the thermometer.",
+      true
+    ],
+    [
+      "You focus on the thermometer.",
+      true
+    ],
+    [
+      "You focus on the thermometer.",
+      true
+    ],
+    [
+      "You focus on the thermometer.",
+      true
+    ],
+    [
+      "You focus on the thermometer.",
+      true
+    ],
+    [
+      "You focus on the thermometer.",
+      true
+    ],
+    [
+      "You focus on the thermometer.",
+      true
+    ],
+    [
+      "You focus on the mercury.",
+      true
+    ],
+    [
+      "You focus on the lead.",
+      true
+    ],
+    [
+      "You focus on the lead.",
+      true
+    ],
+    [
+      "You focus on the lead.",
+      true
+    ],
+    [
+      "You focus on the lead.",
+      true
+    ],
+    [
+      "You focus on the lead.",
+      true
+    ],
+    [
+      "You focus on the lead.",
+      true
+    ],
+    [
+      "You focus on the lead.",
+      true
+    ],
+    [
+      "The cupboard is now open.",
+      true
+    ],
+    [
+      "The cupboard is now open.",
+      true
+    ],
+    [
+      "The cupboard is now open.",
+      true
+    ],
+    [
+      "The cupboard is now open.",
+      true
+    ],
+    [
+      "The cupboard is now open.",
+      true
+    ],
+    [
+      "The cupboard is now open.",
+      true
+    ],
+    [
+      "The cupboard is now open.",
+      true
+    ],
+    [
+      "The cupboard is now open.",
+      true
+    ],
+    [
+      "You move the metal pot to the inventory.",
+      true
+    ],
+    [
+      "You move the glass cup to the stove.",
+      true
+    ],
+    [
+      "You move the metal pot to the stove.",
+      true
+    ],
+    [
+      "The cupboard is now open.",
+      true
+    ],
+    [
+      "You move the lead to the pot.",
+      true
+    ]
+  ]
+}

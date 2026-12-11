@@ -20,6 +20,12 @@ SYSTEM = ('You are the ALFWorld environment. Given the interaction so far and th
           'command, return only the next environment observation.')
 
 
+def environment_name(manifest):
+    return {"alfworld": "ALFWorld", "scienceworld": "ScienceWorld", "babyai": "BabyAI-Text"}[
+        manifest.get("environment", "alfworld")
+    ]
+
+
 @dataclass(frozen=True)
 class Episode:
     """Identifiers are used for sampling and scoring only."""
@@ -31,9 +37,10 @@ class Episode:
     actions: tuple
 
 
-def episodes():
-    manifest = json.loads((DATA/'manifest.json').read_text())
-    file = DATA/'frames.jsonl.gz'
+def episodes(data=DATA):
+    manifest = json.loads((data/'manifest.json').read_text())
+    science = manifest.get('environment') == 'scienceworld'
+    file = data/'frames.jsonl.gz'
     assert digest(file) == manifest['sha256'][file.name]
     groups = defaultdict(list)
     for f in rows(file):
@@ -44,13 +51,16 @@ def episodes():
         assert [s['timestep'] for s in steps] == list(range(len(steps)))
         actions = tuple(s['action'] for s in steps[:-1])
         assert all(actions) and steps[-1]['action'] is None
-        result[split][tid] = Episode(tid, f['game'], f['task_type'], f['goal'],
+        kind = f['game'].split('/')[0] if science else f['task_type']
+        result[split][tid] = Episode(tid, f['game'], kind, f['goal'],
                                      tuple(s['obs'] for s in steps), actions)
     ids = {}
     for split, traces in result.items():
         ids[split] = {e.game for e in traces.values()}
-        assert len(ids[split]) == manifest['games'][split]
-        assert sum(len(e.actions) for e in traces.values()) == manifest['counts'][split]['inverse']
+        if not science:
+            assert len(ids[split]) == manifest['games'][split]
+        counts = manifest['counts'][f'inverse_{split}' if science else split]
+        assert sum(len(e.actions) for e in traces.values()) == counts['inverse']
     assert sum(map(len,ids.values())) == len(set.union(*ids.values()))
     return result
 
@@ -64,7 +74,7 @@ def sample_games(traces, per_type, seed):
         strata[ep.kind][ep.game].append(ep.tid)
     rng = random.Random(seed)
     return [rng.choice(sorted(games[g])) for _, games in sorted(strata.items())
-            for g in rng.sample(sorted(games), per_type)]
+            for g in rng.sample(sorted(games), min(per_type, len(games)))]
 
 
 def demonstrations(train, shots, seed):
@@ -85,9 +95,9 @@ def action_turn(goal, initial, action, first):
 
 class Chat:
     """Use Qwen's non-thinking generation prefix at *every* supervised action."""
-    def __init__(self, tok, demos=()):
+    def __init__(self, tok, demos=(), environment='ALFWorld'):
         self.tok = tok
-        system = SYSTEM
+        system = SYSTEM.replace('ALFWorld', environment)
         for i, ep in enumerate(demos,1):
             turns = [f'Example episode {i}', f'Goal: {ep.goal}', f'Initial observation: {ep.observations[0]}']
             for action, obs in zip(ep.actions, ep.observations[1:], strict=True):

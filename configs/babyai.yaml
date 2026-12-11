@@ -56,5 +56,5 @@ collection:
     # d==0 (holding target / same cell) maps into bin 1
     putnext_primary: desc_move
 probes:
-  holding_correct_instance: true
+  relative_heading: true
   dist_to_target_bin: true

@@ -1,0 +1,517 @@
+{
+  "inputs_sha256": "1e8ca1c1a5c26a41c9a835273cdcaf881fc830d609b1ee3caa6bb77ddc26196f",
+  "values": [
+    [
+      "You move the thermometer to the inventory.",
+      true
+    ],
+    [
+      "You move the thermometer to the inventory.",
+      true
+    ],
+    [
+      "You move the thermometer to the inventory.",
+      true
+    ],
+    [
+      "The cupboard is now open.",
+      true
+    ],
+    [
+      "The cupboard is now open.",
+      true
+    ],
+    [
+      "The cupboard is now open.",
+      true
+    ],
+    [
+      "The cupboard is now open.",
+      true
+    ],
+    [
+      "The cupboard is now open.",
+      true
+    ],
+    [
+      "The cupboard is now open.",
+      true
+    ],
+    [
+      "You move the metal pot to the inventory.",
+      true
+    ],
+    [
+      "You move the metal pot to the inventory.",
+      true
+    ],
+    [
+      "You move the metal pot to the inventory.",
+      true
+    ],
+    [
+      "You move the metal pot to the inventory.",
+      true
+    ],
+    [
+      "You move the metal pot to the inventory.",
+      true
+    ],
+    [
+      "You move the metal pot to the inventory.",
+      true
+    ],
+    [
+      "You move the metal pot to the inventory.",
+      true
+    ],
+    [
+      "The drawer is now open.",
+      true
+    ],
+    [
+      "The fridge is now open.",
+      true
+    ],
+    [
+      "The fridge is now open.",
+      true
+    ],
+    [
+      "The fridge is now open.",
+      true
+    ],
+    [
+      "The drawer is now open.",
+      true
+    ],
+    [
+      "The drawer is now open.",
+      true
+    ],
+    [
+      "The fridge is now open.",
+      true
+    ],
+    [
+      "The glass jar is now open.",
+      true
+    ],
+    [
+      "The fridge is now open.",
+      true
+    ],
+    [
+      "The fridge is now open.",
+      true
+    ],
+    [
+      "The fridge is now open.",
+      true
+    ],
+    [
+      "The fridge is now open.",
+      true
+    ],
+    [
+      "The fridge is now open.",
+      true
+    ],
+    [
+      "The fridge is now open.",
+      true
+    ],
+    [
+      "The fridge is now open.",
+      true
+    ],
+    [
+      "The fridge is now open.",
+      true
+    ],
+    [
+      "The fridge is now open.",
+      true
+    ],
+    [
+      "The fridge is now open.",
+      true
+    ],
+    [
+      "The drawer is now open.",
+      true
+    ],
+    [
+      "The fridge is now open.",
+      true
+    ],
+    [
+      "The fridge is now open.",
+      true
+    ],
+    [
+      "The fridge is now open.",
+      true
+    ],
+    [
+      "The drawer is now open.",
+      true
+    ],
+    [
+      "The drawer is now open.",
+      true
+    ],
+    [
+      "The fridge is now open.",
+      true
+    ],
+    [
+      "The fridge is now open.",
+      true
+    ],
+    [
+      "The fridge is now open.",
+      true
+    ],
+    [
+      "The fridge is now open.",
+      true
+    ],
+    [
+      "The fridge is now open.",
+      true
+    ],
+    [
+      "The fridge is now open.",
+      true
+    ],
+    [
+      "The fridge is now open.",
+      true
+    ],
+    [
+      "The fridge is now open.",
+      true
+    ],
+    [
+      "The fridge is now open.",
+      true
+    ],
+    [
+      "The fridge is now open.",
+      true
+    ],
+    [
+      "The fridge is now open.",
+      true
+    ],
+    [
+      "The fridge is now open.",
+      true
+    ],
+    [
+      "The fridge is now open.",
+      true
+    ],
+    [
+      "The fridge is now open.",
+      true
+    ],
+    [
+      "The fridge is now open.",
+      true
+    ],
+    [
+      "The fridge is now open.",
+      true
+    ],
+    [
+      "The fridge is now open.",
+      true
+    ],
+    [
+      "The fridge is now open.",
+      true
+    ],
+    [
+      "The fridge is now open.",
+      true
+    ],
+    [
+      "The fridge is now open.",
+      true
+    ],
+    [
+      "The fridge is now open.",
+      true
+    ],
+    [
+      "The fridge is now open.",
+      true
+    ],
+    [
+      "The fridge is now open.",
+      true
+    ],
+    [
+      "The fridge is now open.",
+      true
+    ],
+    [
+      "The fridge is now open.",
+      true
+    ],
+    [
+      "The fridge is now open.",
+      true
+    ],
+    [
+      "The fridge is now open.",
+      true
+    ],
+    [
+      "The fridge is now open.",
+      true
+    ],
+    [
+      "The fridge is now open.",
+      true
+    ],
+    [
+      "The fridge is now open.",
+      true
+    ],
+    [
+      "The fridge is now open.",
+      true
+    ],
+    [
+      "The fridge is now open.",
+      true
+    ],
+    [
+      "You move the object to the metal door.",
+      true
+    ],
+    [
+      "You move the object to the metal door.",
+      true
+    ],
+    [
+      "The fridge is now open.",
+      true
+    ],
+    [
+      "The fridge is now open.",
+      true
+    ],
+    [
+      "The fridge is now open.",
+      true
+    ],
+    [
+      "The fridge is now open.",
+      true
+    ],
+    [
+      "The fridge is now open.",
+      true
+    ],
+    [
+      "The fridge is now open.",
+      true
+    ],
+    [
+      "The fridge is now open.",
+      true
+    ],
+    [
+      "The fridge is now open.",
+      true
+    ],
+    [
+      "The fridge is now open.",
+      true
+    ],
+    [
+      "The fridge is now open.",
+      true
+    ],
+    [
+      "The fridge is now open.",
+      true
+    ],
+    [
+      "The fridge is now open.",
+      true
+    ],
+    [
+      "The fridge is now open.",
+      true
+    ],
+    [
+      "The fridge is now open.",
+      true
+    ],
+    [
+      "You can't do that.",
+      true
+    ],
+    [
+      "You can't do that. You have to choose between: \n- your own actions (e.g. put, take, move, open, close, use, etc.)\n- or the environment's actions (e.g. wind, rain, etc.)",
+      true
+    ],
+    [
+      "The fridge is now open.",
+      true
+    ],
+    [
+      "The fridge is now open.",
+      true
+    ],
+    [
+      "You can hear the sound of the metal jar being opened.",
+      true
+    ],
+    [
+      "The fridge is now open.",
+      true
+    ],
+    [
+      "The fridge is now open.",
+      true
+    ],
+    [
+      "The fridge is now open.",
+      true
+    ],
+    [
+      "The fridge is now open.",
+      true
+    ],
+    [
+      "The fridge is now open.",
+      true
+    ],
+    [
+      "The fridge is now open.",
+      true
+    ],
+    [
+      "The fridge is now open.",
+      true
+    ],
+    [
+      "The fridge is now open.",
+      true
+    ],
+    [
+      "The fridge is now open.",
+      true
+    ],
+    [
+      "The fridge is now open.",
+      true
+    ],
+    [
+      "The fridge is now open.",
+      true
+    ],
+    [
+      "You pour the contents of the transparent jug into the metal pot.",
+      true
+    ],
+    [
+      "You can see the alcohol.",
+      true
+    ],
+    [
+      "The fridge is now open.",
+      true
+    ],
+    [
+      "The fridge is now open.",
+      true
+    ],
+    [
+      "The fridge is now open.",
+      true
+    ],
+    [
+      "The fridge is now open.",
+      true
+    ],
+    [
+      "The fridge is now open.",
+      true
+    ],
+    [
+      "The fridge is now open.",
+      true
+    ],
+    [
+      "You can move the metal pot to the workbench.",
+      true
+    ],
+    [
+      "The fridge is now open.",
+      true
+    ],
+    [
+      "The fridge is now open.",
+      true
+    ],
+    [
+      "The fridge is now open.",
+      true
+    ],
+    [
+      "The cardboard box is now open.",
+      true
+    ],
+    [
+      "The drawer of the oven is open. The fridge is full. The freezer is empty. The microwave is empty. The cupboard is empty. The oven is empty. The pantry is empty. The sink is empty. The shelves are empty. The glass cabinet is empty. The iron is empty. The trash can is full. The window is open. The air is fresh. The objects in the room are: banana, chocolate, coffee, coconut, coconut oil, corn, egg, flour, grapefruit, ice, jam, lemon, lime, meat, milk, orange, pineapple, rice, salt, sugar, and water. The objects in the room are: banana, chocolate, coffee, coconut, coconut oil, corn, egg, flour, grapefruit, ice, jam, lemon, lime, meat, milk, orange, pineapple, rice, salt, sugar, and water.",
+      true
+    ],
+    [
+      "The drawer of the oven is open. The fridge is empty. The freezer is empty. The bowl is empty. The cereal box is empty. The coffee machine is empty. The coat rack has a coat. The curtain is closed. The door is closed. The drawers are closed. The oven is empty. The pantry is empty. The sink is empty. The stove is empty. The trash can is empty. The window is open. The cupboard 0 has a bottle of basil, a bottle of cinnamon, a bottle of lemon, a bottle of oregano, a bottle of thyme, and a jar of pickles. The cupboard 1 has a bowl, a cup, a jar of pickles, and a jar of soup. The cupboard 2 has a bowl, a jar of pickles, and a jar of soup. The cupboard 3 has a bowl, a cup, a jar of pickles, and a jar of soup. The cupboard 4 has a bowl, a cup, a jar of pickles, and a jar of soup. The cupboard 5 has a bowl, a cup, a jar of pickles, and a jar of soup. The cupboard 6 has a bowl, a cup, a jar of pickles, and a jar of soup. The cupboard 7 has a bowl, a cup, a jar of pickles, and a jar of soup. The cupboard 8 has a bowl, a cup, a jar of pickles, and a jar of soup. The cupboard 9 has a bowl, a cup, a jar of pickles, and a jar of soup. The glass oven is empty. The ground is empty. The ice tray is empty. The kitchen counter is empty. The microwave is empty. The oven is empty. The pantry is empty. The refrigerator is empty. The sink is empty. The toaster is empty. The",
+      false
+    ],
+    [
+      "The drawer of the oven is open. The fridge is full. The freezer is empty. The ingredients for coffee are all present. The ingredients for wine are all present. The jar of cinnamon is on the work\u53f0. The kettle is on the work\u53f0. The oven is on the work\u53f0. The pantry is empty. The plant is on the work\u53f0. The recipe for wine is on the work\u53f0. The refrigerator is full. The sink is clean. The toaster is on the work\u53f0. The window is open. The yellow cardboard box is on the work\u53f0. The jar of vanilla is on the work\u53f0. The oven is open. The air is fresh. The smell of ethanol is present. The smell of cinnamon is present. The smell of vanilla is present. The smell of wine is present. The smell of coffee is present. The smell of the plant is present. The smell of the ethanol is present. The smell of the air is fresh. The smell of the ethanol is present. The smell of the air is fresh. The smell of the ethanol is present. The smell of the air is fresh. The smell of the ethanol is present. The smell of the air is fresh. The smell of the ethanol is present. The smell of the air is fresh. The smell of the ethanol is present. The smell of the air is fresh. The smell of the ethanol is present. The smell of the air is fresh. The smell of the ethanol is present. The smell of the air is fresh. The smell of the ethanol is present. The smell of the air is fresh. The smell of the ethanol is present. The smell of the air is fresh. The smell of the ethanol is present. The smell of the air is fresh. The smell of the ethanol is present. The smell of the air is fresh. The smell of the ethanol is present. The smell of the air is fresh",
+      false
+    ],
+    [
+      "You can move the metal pot to the workbench.",
+      true
+    ],
+    [
+      "You can look at the glass.",
+      true
+    ],
+    [
+      "You can see the metal pot.",
+      true
+    ],
+    [
+      "The fridge is now open.",
+      true
+    ],
+    [
+      "The fridge is now open.",
+      true
+    ],
+    [
+      "The fridge is now open.",
+      true
+    ],
+    [
+      "The fridge is open.",
+      true
+    ],
+    [
+      "The fridge is open.",
+      true
+    ]
+  ]
+}

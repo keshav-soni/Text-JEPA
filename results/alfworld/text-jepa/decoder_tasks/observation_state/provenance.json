@@ -1,0 +1,31 @@
+{
+  "dataset_sha256": "fd6bd494e203669c7a1a17808bb80f36ef59bf11918896af88e4e9e5d6b00c82",
+  "projection_sha256": "43b725d0fb91954d6d7e1e90054883aaee5eb99a99eb3dfff46407e5f3277546",
+  "dynamics_checkpoint_sha256": "4b5d0f43c9023a28bcd5e0e52d99460804db1e72ffd2b191b20f53b955393ca2",
+  "predictions_sha256": "3123d6967cf5e5162bc7f7aab7535b39325cf9e12e295c4145e41fc9bff26353",
+  "qwen_snapshot": "1cfa9a7208912126459214e8b04321603b3df60c",
+  "split": "test",
+  "games": 140,
+  "horizons": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "task_windows": 24000,
+  "training_counts": {
+    "reconstruction": 96000,
+    "agent_location": 24018,
+    "previous_valid": 23800,
+    "holding": 24038,
+    "object_location": 24144
+  },
+  "training_updates": 3000,
+  "qa_token_cap": 192,
+  "reconstruction_token_cap": 387,
+  "evaluation_source": "8b5177b9868197a5d9404bc6a47bc76875c4d8f028a93b13cd9ccddee921fdb4"
+}

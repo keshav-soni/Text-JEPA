@@ -153,7 +153,7 @@ def prepare_probes(run, training_run, data_root, root=ROOT):
     return [sys.executable, '-u', str(run / 'source/scripts/run_rollout_probes.py'), '--run-dir', str(run)]
 
 
-def prepare_scienceworld(run, backbone, smoke, root=ROOT):
+def prepare_scienceworld(run, backbone, smoke, root=ROOT, data_root=None):
     from transformers import AutoTokenizer
 
     reference = load(root / 'results/alfworld/text-jepa/frozen_modernbert/models.json')
@@ -175,15 +175,18 @@ def prepare_scienceworld(run, backbone, smoke, root=ROOT):
         config.pop('sampler_group_size')
     config['max_history_tokens'] = context - tokenizer.num_special_tokens_to_add(pair=False)
 
-    paths = {split: root / 'data/scienceworld' / f'{split}.jsonl'
-             for split in ('train', 'dev', 'test')}
+    data_root = Path(data_root or root / 'data/scienceworld').resolve()
+    paths = {split: data_root / f'{split}.jsonl' for split in ('train', 'dev', 'test')}
     split_ids = {}
+    seen_trajectories = set()
     for split, path in paths.items():
         episodes = [json.loads(line) for line in path.read_text().splitlines() if line.strip()]
         ids = {ep['task_id'] for ep in episodes}
-        if (not ids or len(ids) != len(episodes)
+        trajectories = {ep['trajectory_id'] for ep in episodes}
+        if (not ids or len(trajectories) != len(episodes) or trajectories & seen_trajectories
                 or any(ep['split'] != split or ep['official_split'] != split for ep in episodes)):
             raise ValueError(f'Invalid ScienceWorld {split} trajectories')
+        seen_trajectories.update(trajectories)
         split_ids[split] = ids
     if len(set.union(*split_ids.values())) != sum(map(len, split_ids.values())):
         raise ValueError('ScienceWorld splits overlap')
@@ -200,7 +203,8 @@ def prepare_scienceworld(run, backbone, smoke, root=ROOT):
         dataset_sha256=digest(paths['train']), backbone=str(backbone.resolve()),
         backbone_revision=reference['backbone_revision'], held_out=True,
         split_sha256=digest(run / 'split.json'), source_sha256=sources,
-        split_dataset_sha256={split: digest(path) for split, path in paths.items()})
+        split_dataset_sha256={split: digest(path) for split, path in paths.items()},
+        split_labels_sha256={split: digest(data_root / f'{split}_labels.jsonl') for split in paths})
     for key in ('batch_size', 'learning_rate', 'sigreg_weight', 'updates', 'model',
                 'warmup_updates', 'sigreg_scope', 'sigreg_batch_scaling'):
         manifest[key] = config[key]
@@ -233,6 +237,7 @@ def main():
                        help='Compute SIGReg per encoded horizon and average the four losses')
     world.add_argument('--backbone', type=Path, default=os.environ.get('TEXT_JEPA_BACKBONE'))
     scienceworld = commands.add_parser('scienceworld', help='Prepare frozen-mean ScienceWorld training')
+    scienceworld.add_argument('--data-root', type=Path, default=ROOT / 'data/scienceworld')
     scienceworld.add_argument('--backbone', type=Path, default=os.environ.get('TEXT_JEPA_BACKBONE'))
     scienceworld.add_argument('--smoke', action='store_true', help='Prepare a four-update CPU check')
     probes = commands.add_parser('probes', help='Prepare probes for a newly trained world model')
@@ -259,7 +264,7 @@ def main():
                                       batch_64_12k=args.batch_64_12k, batch_128_3k=args.batch_128_3k,
                                       fixed_mean_state=args.fixed_mean_state, initial_checkpoint=args.initial_checkpoint)
     elif args.kind == 'scienceworld':
-        command = prepare_scienceworld(run, args.backbone, args.smoke)
+        command = prepare_scienceworld(run, args.backbone, args.smoke, data_root=args.data_root)
     else:
         command = prepare_probes(run, args.training_run.resolve(), args.data_root)
     import shlex

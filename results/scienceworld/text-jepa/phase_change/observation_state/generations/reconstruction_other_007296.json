@@ -1,0 +1,517 @@
+{
+  "inputs_sha256": "6fc79267d695e525c03e3a20eac58a04bf37103f6357941c2dad93d0c49b9df1",
+  "values": [
+    [
+      "You focus on the metal door.",
+      true
+    ],
+    [
+      "You focus on the iron door.",
+      true
+    ],
+    [
+      "You focus on the yellow metal door. It is locked.",
+      true
+    ],
+    [
+      "You focus on the yellow metal.",
+      true
+    ],
+    [
+      "You focus on the yellow metal.",
+      true
+    ],
+    [
+      "You focus on the yellow box.",
+      true
+    ],
+    [
+      "You are standing in front of a metal door.",
+      true
+    ],
+    [
+      "You look at the metal door. It is closed.",
+      true
+    ],
+    [
+      "You are now aware of what is happening to the east of the room. The door is now open and you can move through it.",
+      true
+    ],
+    [
+      "You move to the right.",
+      true
+    ],
+    [
+      "You move to the kitchen.",
+      true
+    ],
+    [
+      "You move to the kitchen.",
+      true
+    ],
+    [
+      "You move to the kitchen.",
+      true
+    ],
+    [
+      "You move to the kitchen.",
+      true
+    ],
+    [
+      "You are facing the window of the laboratory.",
+      true
+    ],
+    [
+      "You are looking at the door.",
+      true
+    ],
+    [
+      "The metal door is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "You step through the door and into the main part of the castle. The air is thick with tension, and you can feel the weight of the moment. The heavy wooden door behind you slams shut, sealing you inside. The walls are lined with ancient stone, and the floor is cold and damp. You can hear the distant sound of dripping water and the faint creak of the wooden beams above. The atmosphere is heavy with the scent of old wood and damp stone. You take a deep breath, trying to steady yourself. This is where the real test begins.",
+      true
+    ],
+    [
+      "You look at the door and see that it is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "You look at the door. It is now open.",
+      true
+    ],
+    [
+      "You are standing in front of a door that is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "You look at the metal door. It is closed.",
+      true
+    ],
+    [
+      "You are now standing in front of a large, heavy, iron door.",
+      true
+    ],
+    [
+      "You are now inside the bathroom.",
+      true
+    ],
+    [
+      "You are now inside the bathroom.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "You are now inside the door.",
+      true
+    ],
+    [
+      "You look at the door. It is now open.",
+      true
+    ],
+    [
+      "You look at the door. It is now open.",
+      true
+    ],
+    [
+      "You are looking at a heavy, iron door.",
+      true
+    ],
+    [
+      "You are now inside the bathroom.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "You look at the oven and see that it is empty.",
+      true
+    ],
+    [
+      "You look at the door and realize it is a door to a new room.",
+      true
+    ],
+    [
+      "You look at the door and see that it is now open.",
+      true
+    ],
+    [
+      "You look at the door. It is now open.",
+      true
+    ],
+    [
+      "You are being moved to the metal door.",
+      true
+    ],
+    [
+      "You are now aware of the fact that the door is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "The door is now open.",
+      true
+    ],
+    [
+      "You are standing in front of a door. The door is closed.",
+      true
+    ],
+    [
+      "The metal door is now open.",
+      true
+    ],
+    [
+      "You look at the door and see that it is now open.",
+      true
+    ],
+    [
+      "The metal door is now open.",
+      true
+    ],
+    [
+      "The metal door is now open.",
+      true
+    ],
+    [
+      "You are standing in front of a large, heavy door. The door is closed.",
+      true
+    ],
+    [
+      "You are looking at the door. It is closed.",
+      true
+    ],
+    [
+      "The metal door swings open.",
+      true
+    ],
+    [
+      "You hear the sound of the metal door slamming shut.",
+      true
+    ],
+    [
+      "The metal door is now open.",
+      true
+    ],
+    [
+      "The metal door is now open.",
+      true
+    ],
+    [
+      "The metal door is now open.",
+      true
+    ],
+    [
+      "The blast furnace is now operational.",
+      true
+    ],
+    [
+      "The blast furnace is now operational.",
+      true
+    ],
+    [
+      "The blast furnace is now operational.",
+      true
+    ],
+    [
+      "The blast furnace is now operational.",
+      true
+    ],
+    [
+      "You hear the sound of a metal object being dropped. You look around and see a large, heavy object being thrown. You realize that the object is a metal door, and you hear it slam shut with a loud thud.",
+      true
+    ],
+    [
+      "The window is now open.",
+      true
+    ],
+    [
+      "The window is now open.",
+      true
+    ],
+    [
+      "The blast furnace is now operational.",
+      true
+    ],
+    [
+      "The blast furnace is now operational.",
+      true
+    ],
+    [
+      "The blast furnace is now operational.",
+      true
+    ],
+    [
+      "The blast furnace is now operational.",
+      true
+    ],
+    [
+      "The blast furnace is now operational.",
+      true
+    ],
+    [
+      "You place the object in front of the green door.",
+      true
+    ],
+    [
+      "You are standing in front of a door.",
+      true
+    ],
+    [
+      "You are standing in front of a door.",
+      true
+    ],
+    [
+      "You are standing in front of a door.",
+      true
+    ],
+    [
+      "You are standing in front of a metal door.",
+      true
+    ],
+    [
+      "You are standing in front of a door.",
+      true
+    ],
+    [
+      "You are standing in front of a metal door.",
+      true
+    ],
+    [
+      "You are standing in front of a heavy, dark coloured door.",
+      true
+    ],
+    [
+      "You are standing in front of a metal door that is closed.",
+      true
+    ],
+    [
+      "The metal pot is placed on the counter.",
+      true
+    ],
+    [
+      "The laboratory's door is now open.",
+      true
+    ],
+    [
+      "The laboratory's door is open. The door is made of iron. There is a heavy iron lock on the door. The lock is closed. There is a key on the table. The key is made of iron. The key is rusty. The key is in front of the door. The key is on the table. The table is made of wood. There is a fire alarm on the wall. The fire alarm is broken. There is a heavy iron door with a lock. The lock is closed. There is a key on the table. The key is made of iron. The key is rusty. The key is in front of the door. The key is on the table. The table is made of wood. There is a fire alarm on the wall. The fire alarm is broken. The door is made of iron. The door is closed. The lock is closed. There is a key on the table. The key is made of iron. The key is rusty. The key is in front of the door. The key is on the table. The table is made of wood. There is a fire alarm on the wall. The fire alarm is broken. The door is made of iron. The door is closed. The lock is closed. There is a key on the table. The key is made of iron. The key is rusty. The key is in front of the door. The key is on the table. The table is made of wood. There is a fire alarm on the wall. The fire alarm is broken. The door is made of iron. The door is closed. The lock is closed. There is a key on the table. The key is made of iron. The key is rusty. The key is in front of the door. The key is on the table. The table is made of wood. There is a fire alarm on the wall. The fire alarm is broken. The door",
+      false
+    ],
+    [
+      "The laboratory's door is closed.",
+      true
+    ],
+    [
+      "The laboratory's door is closed.",
+      true
+    ],
+    [
+      "The oven is now set to 200\u00b0C.",
+      true
+    ],
+    [
+      "The sound of the thermometer is heard.",
+      true
+    ],
+    [
+      "You place the object in the inventory.",
+      true
+    ],
+    [
+      "You are standing in front of a door. The door is closed.",
+      true
+    ],
+    [
+      "You place the mug on the shelf.",
+      true
+    ],
+    [
+      "You are standing in front of a metal door.",
+      true
+    ],
+    [
+      "You are standing in front of a metal door.",
+      true
+    ],
+    [
+      "You are standing in front of a metal door.",
+      true
+    ],
+    [
+      "You are standing in front of a metal door.",
+      true
+    ],
+    [
+      "You are standing in front of a metal door.",
+      true
+    ],
+    [
+      "The oven is now set to 250.0\u00b0C.",
+      true
+    ],
+    [
+      "You place the object in the second slot of the inventory.",
+      true
+    ],
+    [
+      "You hear the sound of a metal object being dropped. You feel the heat of the oven. You smell the scent of a hot oven. You see a hot oven. You see a metal object being dropped. You see a wooden door. You see a green curtain. You see a green curtain. You see a green curtain. You see a green curtain. You see a green curtain. You see a green curtain. You see a green curtain. You see a green curtain. You see a green curtain. You see a green curtain. You see a green curtain. You see a green curtain. You see a green curtain. You see a green curtain. You see a green curtain. You see a green curtain. You see a green curtain. You see a green curtain. You see a green curtain. You see a green curtain. You see a green curtain. You see a green curtain. You see a green curtain. You see a green curtain. You see a green curtain. You see a green curtain. You see a green curtain. You see a green curtain. You see a green curtain. You see a green curtain. You see a green curtain. You see a green curtain. You see a green curtain. You see a green curtain. You see a green curtain. You see a green curtain. You see a green curtain. You see a green curtain. You see a green curtain. You see a green curtain. You see a green curtain. You see a green curtain. You see a green curtain. You see a green curtain. You see a green curtain. You see a green curtain. You see a green curtain. You see a green curtain. You see a green curtain. You see a green curtain. You see a green curtain. You see a green curtain. You see a green curtain. You see a green curtain. You see a green curtain. You see a green curtain. You see a",
+      false
+    ],
+    [
+      "The laboratory has a new temperature. The temperature is now 100.0\u00b0C.",
+      true
+    ],
+    [
+      "The laboratory has a metal door with a green light. The door is locked. The laboratory has a metal table with a beaker. The beaker is filled with a green liquid. The beaker is filled with a green liquid. The beaker is filled with a green liquid. The beaker is filled with a green liquid. The beaker is filled with a green liquid. The beaker is filled with a green liquid. The beaker is filled with a green liquid. The beaker is filled with a green liquid. The beaker is filled with a green liquid. The beaker is filled with a green liquid. The beaker is filled with a green liquid. The beaker is filled with a green liquid. The beaker is filled with a green liquid. The beaker is filled with a green liquid. The beaker is filled with a green liquid. The beaker is filled with a green liquid. The beaker is filled with a green liquid. The beaker is filled with a green liquid. The beaker is filled with a green liquid. The beaker is filled with a green liquid. The beaker is filled with a green liquid. The beaker is filled with a green liquid. The beaker is filled with a green liquid. The beaker is filled with a green liquid. The beaker is filled with a green liquid. The beaker is filled with a green liquid. The beaker is filled with a green liquid. The beaker is filled with a green liquid. The beaker is filled with a green liquid. The beaker is filled with a green liquid. The beaker is filled with a green liquid. The beaker is filled with a green liquid. The beaker is filled with a green liquid. The beaker is filled with a green liquid. The beaker is filled with a green liquid. The beaker is filled with a green liquid.",
+      false
+    ],
+    [
+      "The laboratory has a new object: a metal cabinet. The cabinet has 3 drawers. The cabinet is open. The cabinet's left drawer contains a copper beaker. The cabinet's middle drawer contains a glass beaker. The cabinet's right drawer contains a glass beaker. The cabinet's top shelf contains a copper beaker. The cabinet's bottom shelf contains a copper beaker. The cabinet's top shelf also contains a glass beaker. The cabinet's bottom shelf also contains a glass beaker. The cabinet's top shelf also contains a copper beaker. The cabinet's bottom shelf also contains a copper beaker. The cabinet's top shelf also contains a glass beaker. The cabinet's bottom shelf also contains a glass beaker. The cabinet's top shelf also contains a copper beaker. The cabinet's bottom shelf also contains a copper beaker. The cabinet's top shelf also contains a glass beaker. The cabinet's bottom shelf also contains a glass beaker. The cabinet's top shelf also contains a copper beaker. The cabinet's bottom shelf also contains a copper beaker. The cabinet's top shelf also contains a glass beaker. The cabinet's bottom shelf also contains a glass beaker. The cabinet's top shelf also contains a copper beaker. The cabinet's bottom shelf also contains a copper beaker. The cabinet's top shelf also contains a glass beaker. The cabinet's bottom shelf also contains a glass beaker. The cabinet's top shelf also contains a copper beaker. The cabinet's bottom shelf also contains a copper beaker. The cabinet's top shelf also contains a glass beaker. The cabinet's bottom shelf also contains a glass beaker. The cabinet's top shelf also contains a copper beaker. The cabinet's bottom shelf also contains a copper beaker. The cabinet's top shelf also contains a glass beaker. The cabinet's bottom shelf also contains a glass",
+      false
+    ],
+    [
+      "The laboratory has a new object: a metal cabinet. The cabinet has 3 drawers. The cabinet is open. The cabinet's left drawer contains a wooden bowl. The cabinet's middle drawer contains a metal bowl. The cabinet's right drawer contains a metal pot. The cabinet is closed. The laboratory has a wooden bowl. The wooden bowl is on the workbench. The workbench has a metal pot. The workbench has a wooden bowl. The workbench has a metal bowl. The workbench has a metal pot. The workbench has a metal pot. The workbench has a metal pot. The workbench has a metal pot. The workbench has a metal pot. The workbench has a metal pot. The workbench has a metal pot. The workbench has a metal pot. The workbench has a metal pot. The workbench has a metal pot. The workbench has a metal pot. The workbench has a metal pot. The workbench has a metal pot. The workbench has a metal pot. The workbench has a metal pot. The workbench has a metal pot. The workbench has a metal pot. The workbench has a metal pot. The workbench has a metal pot. The workbench has a metal pot. The workbench has a metal pot. The workbench has a metal pot. The workbench has a metal pot. The workbench has a metal pot. The workbench has a metal pot. The workbench has a metal pot. The workbench has a metal pot. The workbench has a metal pot. The workbench has a metal pot. The workbench has a metal pot. The workbench has a metal pot. The workbench has a metal pot. The workbench has a metal pot. The workbench has a metal pot. The workbench has a metal pot. The workbench has a metal pot. The",
+      false
+    ],
+    [
+      "The laboratory has a new temperature. The temperature is now 100.0\u00b0C.",
+      true
+    ],
+    [
+      "You place the object in the metal container.",
+      true
+    ],
+    [
+      "You are standing in front of a door.",
+      true
+    ],
+    [
+      "You are standing in front of a metal door.",
+      true
+    ],
+    [
+      "You are standing in front of a door.",
+      true
+    ],
+    [
+      "You are holding a metal mug.",
+      true
+    ],
+    [
+      "You are holding a metal mug.",
+      true
+    ],
+    [
+      "You are standing in front of a metal door.",
+      true
+    ],
+    [
+      "You are holding a metal mug.",
+      true
+    ],
+    [
+      "The oven is now set to 500\u00b0C.",
+      true
+    ],
+    [
+      "The oven is now set to 350.",
+      true
+    ]
+  ]
+}

@@ -1,0 +1,517 @@
+{
+  "inputs_sha256": "360b98cbb9f8317eb5b0fdd43d1b7b0a6e34fd0007ab7cc592305cc3961d48ed",
+  "values": [
+    [
+      "the modernist house is a house in the modernist style.",
+      true
+    ],
+    [
+      "the modernist house is a house in the modernist style.",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 93 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 83 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 93 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 83 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 87 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 83 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 81 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 81 degrees celsius",
+      true
+    ],
+    [
+      "solid unknown substance F",
+      true
+    ],
+    [
+      "solid unknown substance D",
+      true
+    ],
+    [
+      "solid unknown substance D",
+      true
+    ],
+    [
+      "solid unknown substance D",
+      true
+    ],
+    [
+      "solid unknown substance D",
+      true
+    ],
+    [
+      "the modernist house is a house with a modernist design.",
+      true
+    ],
+    [
+      "the modernist house is a house in the modernist style.",
+      true
+    ],
+    [
+      "the modernist house is a house in the modernist style.",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 117 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 117 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 105 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 103 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 107 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 107 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 103 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 93 degrees celsius",
+      true
+    ],
+    [
+      "solid unknown substance F",
+      true
+    ],
+    [
+      "solid unknown substance D",
+      true
+    ],
+    [
+      "solid unknown substance D",
+      true
+    ],
+    [
+      "solid unknown substance D",
+      true
+    ],
+    [
+      "The observation is: \"The state is 'solid' and the object is 'thermometer'.\"",
+      true
+    ],
+    [
+      "the modernist house is a house with a modernist design, characterized by its use of glass, steel, and concrete, and its emphasis on open spaces and minimalism. the house is situated in a suburban area, with a large garden and a modernist-style garage. the overall atmosphere is calm and serene, with natural light flooding the interior spaces. the house is a testament to the modernist movement, blending functionality with aesthetic appeal.",
+      true
+    ],
+    [
+      "the modernist house is a house with a modernist design.",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 80 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 127 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 127 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 116 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 116 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 116 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 107 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 103 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 107 degrees celsius",
+      true
+    ],
+    [
+      "solid unknown substance F",
+      true
+    ],
+    [
+      "solid unknown substance D",
+      true
+    ],
+    [
+      "solid unknown substance D",
+      true
+    ],
+    [
+      "solid unknown substance D",
+      true
+    ],
+    [
+      "the solid unknown compound 2 is a liquid at 100 celsius degrees",
+      true
+    ],
+    [
+      "the solid unknown compound 2 is a liquid at 100 celsius degrees",
+      true
+    ],
+    [
+      "the modernist revival of the 19th century",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 110 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 130 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 137 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 127 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 127 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 127 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 127 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 127 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 127 degrees celsius",
+      true
+    ],
+    [
+      "solid unknown substance F",
+      true
+    ],
+    [
+      "solid unknown substance D",
+      true
+    ],
+    [
+      "solid unknown substance D",
+      true
+    ],
+    [
+      "solid unknown substance D",
+      true
+    ],
+    [
+      "solid unknown substance D",
+      true
+    ],
+    [
+      "the solid unknown compound D is a liquid at 100 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer shows a reading of 120 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer shows a reading of 120 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 140 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 140 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 136 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 136 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 136 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 136 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 127 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 126 degrees celsius",
+      true
+    ],
+    [
+      "solid unknown substance F",
+      true
+    ],
+    [
+      "solid unknown substance D",
+      true
+    ],
+    [
+      "solid unknown substance D",
+      true
+    ],
+    [
+      "solid unknown substance D",
+      true
+    ],
+    [
+      "solid unknown substance D",
+      true
+    ],
+    [
+      "the solid unknown compound 2 is a liquid at 120 degree celsius",
+      true
+    ],
+    [
+      "the thermometer shows a reading of 120 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer shows a reading of 120 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 151 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 140 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 140 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 145 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 145 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 140 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 136 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 136 degrees celsius",
+      true
+    ],
+    [
+      "solid unknown substance F",
+      true
+    ],
+    [
+      "solid unknown substance D",
+      true
+    ],
+    [
+      "solid unknown substance D",
+      true
+    ],
+    [
+      "solid unknown substance D",
+      true
+    ],
+    [
+      "solid unknown substance D",
+      true
+    ],
+    [
+      "the thermometer shows a temperature of 130 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer shows a temperature of 120 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer shows a temperature of 140 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 157 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 157 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 151 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 146 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 146 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 145 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 145 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 145 degrees celsius",
+      true
+    ],
+    [
+      "solid unknown substance F",
+      true
+    ],
+    [
+      "solid unknown substance F",
+      true
+    ],
+    [
+      "solid unknown substance D",
+      true
+    ],
+    [
+      "solid unknown substance D",
+      true
+    ],
+    [
+      "solid unknown substance D",
+      true
+    ],
+    [
+      "the thermometer shows a temperature of 160 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer shows a temperature of 160 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer shows a temperature of 160 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 157 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 161 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 157 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 157 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 151 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 151 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 151 degrees celsius",
+      true
+    ],
+    [
+      "the thermometer measures a temperature of 151 degrees celsius",
+      true
+    ],
+    [
+      "solid unknown substance F",
+      true
+    ],
+    [
+      "solid unknown substance F",
+      true
+    ],
+    [
+      "solid unknown substance D",
+      true
+    ],
+    [
+      "solid unknown substance D",
+      true
+    ],
+    [
+      "solid unknown substance D",
+      true
+    ],
+    [
+      "the thermometer shows a temperature of 170 degrees celsius",
+      true
+    ]
+  ]
+}

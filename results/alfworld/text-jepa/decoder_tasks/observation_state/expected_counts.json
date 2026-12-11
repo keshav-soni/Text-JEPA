@@ -1,0 +1,61 @@
+{
+  "training": {
+    "reconstruction": 96000,
+    "agent_location": 24018,
+    "previous_valid": 23800,
+    "holding": 24038,
+    "object_location": 24144
+  },
+  "evaluation": {
+    "agent_location": [
+      1092,
+      952,
+      812,
+      672,
+      532,
+      392,
+      258,
+      164
+    ],
+    "holding": [
+      1092,
+      952,
+      812,
+      672,
+      532,
+      392,
+      258,
+      164
+    ],
+    "object_location": [
+      909,
+      909,
+      808,
+      672,
+      532,
+      392,
+      258,
+      164
+    ],
+    "previous_valid": [
+      952,
+      952,
+      812,
+      672,
+      532,
+      392,
+      258,
+      164
+    ],
+    "reconstruction": [
+      1092,
+      952,
+      812,
+      672,
+      532,
+      392,
+      258,
+      164
+    ]
+  }
+}

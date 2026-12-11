@@ -11,7 +11,7 @@ import torch
 from torch.nn import functional as F
 from transformers import AutoModelForCausalLM, AutoTokenizer
 
-from generative_alfworld import BASE, DATA, RUN, Chat, episodes, run_config, sample_games
+from generative_alfworld import BASE, DATA, RUN, Chat, environment_name, episodes, run_config, sample_games
 from state_probe_common import digest, save
 
 
@@ -64,18 +64,21 @@ def save_epoch(out, epoch, model, optimizer, metrics):
 
 def train(args):
     torch.manual_seed(42)
-    data=episodes()
+    data=episodes(args.data)
     train_ids=sorted(data['train'])
     if args.train_per_type:
         train_ids=sample_games(data['train'],args.train_per_type,42)
     dev_ids=sample_games(data['dev'],2,123)
     tok=AutoTokenizer.from_pretrained(BASE,local_files_only=True)
-    chat=Chat(tok)
+    manifest=json.loads((args.data/'manifest.json').read_text())
+    environment=environment_name(manifest)
+    chat=Chat(tok,environment=environment)
     examples=[chat.training(data['train'][tid]) for tid in train_ids]
     dev=[chat.training(data['dev'][tid]) for tid in dev_ids]
     counts=[sum(v!=-100 for v in y) for _,y in examples]
     n=len(examples)
-    run_config(args.out, dict(base=str(BASE),dataset=digest(DATA/'manifest.json'),train_ids=train_ids,
+    run_config(args.out, dict(base=str(BASE),dataset=digest(args.data/'manifest.json'),train_ids=train_ids,
+               environment=environment, micro=args.micro, transitions_per_epoch=sum(len(data['train'][t].actions) for t in train_ids),
                dev_ids=dev_ids, epochs=args.epochs,batch=args.batch,seed=42,lr=args.lr,
                warmup=args.warmup,weight_decay=0.,clip=100.,optimizer='fused AdamW, fp32 parameters and moments, bf16 autocast',
                tokens_per_epoch=sum(len(x) for x,_ in examples),targets_per_epoch=sum(counts),
@@ -133,6 +136,7 @@ def train(args):
 
 if __name__=='__main__':
     p=argparse.ArgumentParser(description=__doc__)
+    p.add_argument('--data',type=Path,default=DATA)
     p.add_argument('--out',type=Path,default=RUN/'sft')
     p.add_argument('--epochs',type=int,default=5)
     p.add_argument('--batch',type=int,default=128)

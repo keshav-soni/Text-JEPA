@@ -1,7 +1,7 @@
 """Prepare BabyAI world-model runs without touching the ALFWorld helper.
 
 Points train_updates.py at:
-- config: configs/rollout_probes_babyai.json
+- config: configs/babyai_fixed_mean.json
 - dataset: data/trajectories/babyai_train.jsonl
 """
 
@@ -16,9 +16,20 @@ import shutil
 import sys
 
 ROOT = Path(__file__).resolve().parents[1]
-DEFAULT_CONFIG = ROOT / "configs/rollout_probes_babyai.json"
+DEFAULT_CONFIG = ROOT / "configs/babyai_fixed_mean.json"
 DEFAULT_DATASET = ROOT / "data/trajectories/babyai_train.jsonl"
 DEFAULT_TEST = ROOT / "data/trajectories/babyai_test.jsonl"
+
+
+def frozen_backbone(manifest: dict) -> str:
+    if manifest["model"].get("observation_pooling") != "masked_mean" or manifest["sigreg_weight"] != 0:
+        raise ValueError("BabyAI requires frozen masked-mean observations and prediction loss alone")
+    path = Path(manifest["backbone"])
+    if not path.is_dir() and path.parent.name == "snapshots":
+        path = ROOT / ".cache/runtime/hf-home/hub" / path.parent.parent.name / "snapshots" / path.name
+    if not path.is_dir():
+        raise FileNotFoundError(f"Missing BabyAI backbone snapshot: {path}")
+    return str(path)
 
 
 def digest(path: Path) -> str:
@@ -102,6 +113,7 @@ def babyai_split(train_episodes: list[dict], test_path: Path, seed: int) -> dict
 def prepare_world_model(run: Path, config_path: Path, dataset: Path, backbone: Path,
                         test_path: Path = DEFAULT_TEST) -> list[str]:
     config = load(config_path)
+    frozen_backbone(dict(config, backbone=str(backbone)))
     if config.get("sigreg_batch_scaling"):
         raise ValueError("BabyAI portable recipe keeps sigreg_batch_scaling=false")
     train_episodes = verify_babyai_dataset(dataset)
@@ -134,7 +146,7 @@ def prepare_world_model(run: Path, config_path: Path, dataset: Path, backbone: P
             model=train_config["model"],
             sigreg_scope=train_config.get("sigreg_scope"),
             sigreg_batch_scaling=False,
-            probes=config.get("probes", ["holding", "facing"]),
+            probes=config.get("probes", ["relative_heading", "dist_to_target_bin"]),
         ),
     )
     return [
