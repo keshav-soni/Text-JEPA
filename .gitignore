@@ -55,6 +55,12 @@ runs/
 # Downloaded ALFWorld game assets
 data/alfworld/
 
+# Local model snapshots and cached inputs for the ALFWorld observation-state decoder
+/results/alfworld/text-jepa/decoder_tasks/observation_state/inputs/bert/
+/results/alfworld/text-jepa/decoder_tasks/observation_state/inputs/qwen/
+/results/alfworld/text-jepa/decoder_tasks/observation_state/inputs/dynamics.pt
+/results/alfworld/text-jepa/decoder_tasks/observation_state/inputs/views/current.npy
+
 AGENTS.md
 
 # Local conda installation and runtime caches
